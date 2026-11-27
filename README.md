@@ -55,3 +55,7 @@ Release `v1.0.1` bổ sung bản bài giảng có QR; các tệp và ZIP ngoại
 ## Đồng bộ QR ở cả 6 chuyên đề · v1.0.2
 
 Mỗi CD01–CD06 có trang mở đầu ghi tên chuyên đề, mã QR và liên kết khảo sát. PowerPoint, PDF, bản xem trước và liên kết trang PDF thống nhất; từng bộ chuyên đề có thêm 1 trang. Bài giảng V5 tổng hợp có 163 trang (156 trang gốc + 6 trang mở đầu chuyên đề + QR chung), bản TRAINING tổng hợp có 139 trang. Bản gốc và v1.0.0/v1.0.1 giữ nguyên. Học viên đã có mã xác nhận không cần gửi lại cùng khảo sát ở các buổi sau.
+
+## QR website học liệu ở cuối chuyên đề · v1.0.3
+
+CD01–CD06 giữ QR khảo sát ở đầu, thêm trang cuối có QR và liên kết đến website học liệu. PowerPoint, PDF, bản xem trước, số trang và liên kết tải đồng bộ. V5 có 20/24/32/36/27/19 trang theo chuyên đề và 169 trang tổng hợp; TRAINING có 24/24/26/24/24/22 trang theo chuyên đề và 145 trang tổng hợp. Gói ZIP mới đủ PowerPoint/PDF và hai loại QR. Các bản trước và release v1.0.0–v1.0.2 giữ nguyên.
