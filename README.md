@@ -45,3 +45,9 @@ Font Be Vietnam Pro: SIL Open Font License 1.1, kèm tại `docs/assets/fonts/OF
 Form trực tuyến: https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt.site
 
 Trang quản lý: https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt.site/quan-ly (tài khoản ChatGPT chủ sở hữu). Dữ liệu lưu trên D1 của Site, không nằm trong repository GitHub Pages. `docs/khao-sat.html` giới thiệu hai lựa chọn; bản xử lý cục bộ trước đây được giữ tại `docs/khao-sat-ngoai-tuyen.html`.
+
+## Mã QR khảo sát và slide mở đầu
+
+Mã QR ở trang chủ và `khao-sat.html` dẫn thẳng tới form lưu dữ liệu trên ChatGPT Sites. Ảnh PNG/SVG tải từ `docs/assets/qr-khao-sat.*`. Trình xem toàn khóa bắt đầu bằng trang QR, tiếp theo là 156 slide V5; PDF và PPTX tổng hợp mới có 157 trang. Sáu tệp chuyên đề giữ nguyên. Slide QR riêng có PPTX/PDF để dùng trong các buổi khác.
+
+Release `v1.0.1` bổ sung bản bài giảng có QR; các tệp và ZIP ngoại tuyến trong `v1.0.0` được giữ nguyên.
