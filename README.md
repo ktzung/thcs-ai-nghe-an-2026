@@ -6,6 +6,7 @@ Website giới thiệu và cung cấp học liệu cho chương trình **Phát t
 
 ## Nội dung
 
+- **13 xưởng theo môn** tại [`/mon-hoc/`](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/): mỗi môn/phân môn có trang chuyên sâu, sản phẩm tương tác riêng, kịch bản tổ chức, phiếu thực hành, tiêu chí đánh giá và Master Prompt. Có gói ngoại tuyến riêng, tải bài làm JSON/TXT và in/lưu PDF. [Hướng dẫn](docs/resources/subject-studio/HUONG_DAN.md).
 - Sáu chuyên đề, 156 slide nội dung V5 (169 trang khi gồm QR đầu/cuối); xem từng trang trực tiếp, tìm tiêu đề, chọn chuyên đề, toàn màn hình; đọc PDF và tải PowerPoint.
 - 32 bộ tài nguyên có tìm kiếm, lọc theo chuyên đề và loại học liệu.
 - 36 Master Prompt / 12 kho V4: chỉnh dữ kiện, sao chép, tải TXT, đọc sản phẩm mẫu và phép kiểm.
@@ -37,6 +38,8 @@ Nội dung phát triển từ yêu cầu khóa tập huấn; kế thừa bài gi
 Ảnh minh họa AI và dữ liệu học sinh/tài liệu nội bộ trong các mẫu là hư cấu. Audio là TTS; video ghép ảnh/slide với TTS. Các mẫu web chạy theo kịch bản/quy tắc, không gọi mô hình AI. Bộ ca thử trợ lý chưa chạy trên mô hình đích. Chưa có số liệu hiệu quả học tập đã đo. Giáo viên cần thẩm định kiến thức, mục tiêu, nguồn và điều kiện thực tế. Nguồn pháp lý kế thừa V3 cần được kiểm tra hiệu lực khi áp dụng.
 
 Website GitHub Pages không cài analytics hay tài khoản. Kho Master Prompt và bản khảo sát ngoại tuyến xử lý trong trình duyệt. Form trực tuyến trên ChatGPT Sites lưu câu trả lời khi học viên chủ động gửi theo thông báo trên form; bản ngoại tuyến cần tải và chủ động nộp tệp kết quả. GitHub và các dịch vụ liên kết có chính sách riêng.
+
+Các xưởng bộ môn giữ bản nháp phiếu riêng trong localStorage nếu trình duyệt cho phép; không tự gửi nội dung tới máy chủ hoặc dịch vụ AI. Trạng thái tương tác được đưa vào tệp JSON khi người dùng tải bài. Sản phẩm chạy theo quy tắc với giả định được công bố trên từng trang; không có mô hình AI trực tiếp hay chấm năng lực tự động.
 
 Font Be Vietnam Pro: SIL Open Font License 1.1, kèm tại `docs/assets/fonts/OFL.txt`. Không sử dụng logo hay danh nghĩa cơ quan tổ chức để chứng thực website. Nguồn bên thứ ba giữ điều kiện sử dụng riêng; kho không áp dụng một giấy phép mở chung cho toàn bộ tài liệu.
 
