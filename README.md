@@ -6,10 +6,11 @@ Website giới thiệu và cung cấp học liệu cho chương trình **Phát t
 
 ## Nội dung
 
-- Sáu chuyên đề, 156 slide V5; đọc PDF và tải PowerPoint.
+- Sáu chuyên đề, 156 slide V5; xem từng trang trực tiếp, tìm tiêu đề, chọn chuyên đề, toàn màn hình; đọc PDF và tải PowerPoint.
 - 32 bộ tài nguyên có tìm kiếm, lọc theo chuyên đề và loại học liệu.
 - 36 Master Prompt / 12 kho V4: chỉnh dữ kiện, sao chép, tải TXT, đọc sản phẩm mẫu và phép kiểm.
-- Video có phụ đề, audio TTS, infographic, sách lật, trò chơi và các mẫu web ngoại tuyến.
+- Video có phụ đề, audio TTS; trải nghiệm 5 sản phẩm ngay trong website: sách lật, trò chơi, đóng vai, đề cương và infographic.
+- Khảo sát đầu vào: 18 mục tự đánh giá theo 6 nhóm và 4 tình huống. Tải JSON/CSV, in kết quả và tổng hợp các tệp JSON trên máy giảng viên; dữ liệu chưa quan sát được giữ riêng, không tính thành 0. Công cụ định hướng hỗ trợ, chưa chuẩn hóa để chứng nhận hoặc xếp loại.
 - Giáo trình, sổ tay, biểu mẫu và công cụ Excel nền V3.
 - Kế hoạch chuyển hóa sau tập huấn trong 4 tuần.
 
@@ -35,6 +36,6 @@ Nội dung phát triển từ yêu cầu khóa tập huấn; kế thừa bài gi
 
 Ảnh minh họa AI và dữ liệu học sinh/tài liệu nội bộ trong các mẫu là hư cấu. Audio là TTS; video ghép ảnh/slide với TTS. Các mẫu web chạy theo kịch bản/quy tắc, không gọi mô hình AI. Bộ ca thử trợ lý chưa chạy trên mô hình đích. Chưa có số liệu hiệu quả học tập đã đo. Giáo viên cần thẩm định kiến thức, mục tiêu, nguồn và điều kiện thực tế. Nguồn pháp lý kế thừa V3 cần được kiểm tra hiệu lực khi áp dụng.
 
-Website không cài analytics, không có tài khoản hay biểu mẫu gửi dữ liệu. Tìm kiếm và chỉnh prompt thực hiện trong trình duyệt. GitHub và liên kết bên ngoài có chính sách riêng.
+Website không cài analytics hay tài khoản. Tìm kiếm, chỉnh prompt và khảo sát thực hiện trong trình duyệt. Học viên chủ động tải và nộp kết quả; website không tự gửi câu trả lời hay tệp tổng hợp lên máy chủ. GitHub và liên kết bên ngoài có chính sách riêng.
 
 Font Be Vietnam Pro: SIL Open Font License 1.1, kèm tại `docs/assets/fonts/OFL.txt`. Không sử dụng logo hay danh nghĩa cơ quan tổ chức để chứng thực website. Nguồn bên thứ ba giữ điều kiện sử dụng riêng; kho không áp dụng một giấy phép mở chung cho toàn bộ tài liệu.
