@@ -51,3 +51,7 @@ Trang quản lý: https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt
 Mã QR ở trang chủ và `khao-sat.html` dẫn thẳng tới form lưu dữ liệu trên ChatGPT Sites. Ảnh PNG/SVG tải từ `docs/assets/qr-khao-sat.*`. Trình xem toàn khóa bắt đầu bằng trang QR, tiếp theo là 156 slide V5; PDF và PPTX tổng hợp mới có 157 trang. Sáu tệp chuyên đề giữ nguyên. Slide QR riêng có PPTX/PDF để dùng trong các buổi khác.
 
 Release `v1.0.1` bổ sung bản bài giảng có QR; các tệp và ZIP ngoại tuyến trong `v1.0.0` được giữ nguyên.
+
+## Đồng bộ QR ở cả 6 chuyên đề · v1.0.2
+
+Mỗi CD01–CD06 có trang mở đầu ghi tên chuyên đề, mã QR và liên kết khảo sát. PowerPoint, PDF, bản xem trước và liên kết trang PDF thống nhất; từng bộ chuyên đề có thêm 1 trang. Bài giảng V5 tổng hợp có 163 trang (156 trang gốc + 6 trang mở đầu chuyên đề + QR chung), bản TRAINING tổng hợp có 139 trang. Bản gốc và v1.0.0/v1.0.1 giữ nguyên. Học viên đã có mã xác nhận không cần gửi lại cùng khảo sát ở các buổi sau.
