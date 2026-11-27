@@ -8,6 +8,8 @@ Pages uses the `main` branch, `/docs` directory, legacy branch build. There is n
 
 Subject studio hub: https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/
 
+The builder also calls `build_teacher_workspaces.py`; subject-specific daily-work content is in `subject_workflows.py`. It adds six filled recipes per subject with static HTML/MD examples, guides and prompts. Browser behavior is in `workflows.js`/`workflows.css`. KaTeX JS/CSS is vendored with its MIT license and fonts with their OFL 1.1 notice and is not fetched from a CDN at runtime.
+
 Regenerate static subject pages and their offline package:
 
 ```sh

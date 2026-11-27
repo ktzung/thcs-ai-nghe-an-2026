@@ -4,6 +4,35 @@
 
 Mỗi môn có một trang riêng, một sản phẩm tương tác đặc trưng và bộ dạy học đi kèm. Đây là ví dụ đã biên soạn để thực hành thiết kế, không phải một chương trình môn học đầy đủ hoặc công cụ đánh giá chuẩn hóa.
 
+## Sáu kho công việc trên mỗi chuyên trang
+
+Mỗi môn có đủ sáu nhóm dưới đây, tổng cộng 78 bộ mẫu, 78 Master Prompt và 78 hướng dẫn. Các sản phẩm được điền theo chủ đề gốc của môn, có thể đọc riêng, tải bản chỉnh sửa và in/lưu PDF.
+
+| Công việc | Sản phẩm đã biên soạn | Cách dùng |
+|---|---|---|
+| Kế hoạch bài dạy / giáo án | Mục tiêu, minh chứng, chuỗi hoạt động, câu hỏi, phân hóa, bản giấy | Đối chiếu yêu cầu cần đạt và điều kiện lớp; thử câu giao việc trước khi dùng |
+| Bài giảng & học liệu | Storyboard 8 trang có nội dung, biểu diễn và ghi chú tổ chức | Xem bản trình chiếu nhỏ trên trang, rồi dùng prompt tạo biến thể hoặc PPTX trong công cụ phù hợp |
+| Trò chơi học tập | Luật chơi, ba thẻ thử thách và phản hồi theo nội dung môn | Chơi thử ngay trên trang; in thẻ khi thiếu thiết bị; không lấy điểm vui làm điểm năng lực |
+| Đề kiểm tra & rubric | Ma trận nhỏ, 3 câu lựa chọn, 3 nhiệm vụ tự luận/thực hành, đáp án và hướng dẫn chấm | Cấu trúc 10 điểm chỉ là ví dụ. Bản HTML riêng ẩn đáp án, có nút bật dành cho giảng viên |
+| Phản hồi & phân hóa | Ca bài làm hư cấu, phản hồi có căn cứ và hai mức giàn đỡ | Tập xác định lỗi, giao một việc sửa; không viết thay bài hay suy đoán gian lận |
+| Sáng kiến kinh nghiệm | Đề cương, kế hoạch bốn tuần, chỉ báo, công cụ và cách phân tích dự kiến | Chỉ viết kết quả sau khi thu được dữ liệu; mẫu không tạo số liệu hay khẳng định hiệu quả |
+
+### Làm theo từng bước
+
+1. Trong “Công việc hằng ngày”, chọn nhóm việc và đọc “Sản phẩm mẫu”. Các mẫu này gắn chủ đề gốc của chuyên trang.
+2. Mở “Master Prompt”, chỉnh chủ đề, lớp, mục tiêu, điều kiện và ngữ liệu. Khi đổi chủ đề, mục tiêu và dữ liệu cũ được xóa khỏi khung đầu vào để tránh lẫn bài.
+3. Điền đủ dữ kiện mới, bấm “Cập nhật prompt từ dữ kiện”. Có thể chỉnh tiếp văn bản prompt. Sao chép hoặc tải prompt hiện tại sang công cụ AI giáo viên lựa chọn.
+4. Dùng thẻ “Hướng dẫn từng bước” để chuẩn bị, tạo bản đầu, thẩm định chuyên môn, thử và sửa, hoàn thiện. Đánh dấu bước đã làm; tiến độ chỉ lưu trên thiết bị.
+5. Đọc “Nghiệm thu”, ghi lỗi đã phát hiện và cách sửa. Chốt bản giáo viên/học sinh, font, công thức, nguồn, điểm và thời lượng.
+
+Prompt hiện tại có thể khác tệp “prompt mẫu đã điền”: tệp mẫu giữ bài gốc, còn prompt hiện tại sử dụng bối cảnh và chỉnh sửa của giáo viên. Việc tạo nội dung bằng AI diễn ra trong công cụ giáo viên chọn; website chỉ hỗ trợ soạn prompt, xem mẫu và thử các tương tác.
+
+### Đặc thù từng môn và công thức Toán
+
+Mục “Nghiệp vụ đặc thù” nêu các phép kiểm riêng như dẫn chứng Văn, khoảng trống thông tin Anh, biến kiểm soát KHTN, hồ sơ nguồn Lịch sử, đơn vị/bản đồ Địa lí, giả mã/ca thử Tin, phép thử nguyên mẫu Công nghệ, các bên liên quan GDCD, tiết tấu Âm nhạc, bố cục Mĩ thuật, dấu hiệu quan sát GDTC và phụ thuộc nhiệm vụ HĐTN.
+
+Trang Toán có xưởng LaTeX xem trước bằng KaTeX cục bộ, với phân số, hệ phương trình, căn thức và hình học. Công thức xuất HTML có MathML và mã nguồn để tiếp tục chỉnh; khả năng dán vào Word phụ thuộc phiên bản. Giáo viên dùng Equation và kiểm tra lại dạng hiển thị, điều kiện xác định và nội dung toán học. Xem [hướng dẫn chính thức Microsoft](https://support.microsoft.com/en-us/word/training/write-an-equation-or-formula) và [cú pháp KaTeX](https://katex.org/docs/supported.html).
+
 | Môn / phân môn | Sản phẩm tương tác | Minh chứng học sinh tạo |
 |---|---|---|
 | [Toán](../../mon-hoc/toan/index.html) | Đồ thị động hai phương án chi phí | Công thức, điểm giao, quyết định theo miền và đơn vị |
@@ -35,6 +64,8 @@ Các tệp `bo-day-hoc.md`, `phieu-hoc-tap.md`, `master-prompt.txt` trên từng
 
 Giải nén toàn bộ ZIP, mở `BAT_DAU.html`. Không cần cài đặt hoặc API. Các đường dẫn nguồn bên ngoài và website khóa học cần mạng. Âm thanh tổng hợp chỉ phát sau thao tác chủ động. Trình duyệt có thể hạn chế lưu trên `file://`; hãy tải bài làm trước khi đóng trang. Để triển khai trong mạng nội bộ, có thể phục vụ cả thư mục bằng một HTTP server tĩnh.
 
+Gói cập nhật chứa 13 lab, 78 bộ công việc, prompt, hướng dẫn, bản mẫu HTML/MD và bộ hiển thị công thức ngoại tuyến. [Gói 13 xưởng ban đầu được giữ riêng](Bo_san_pham_13_mon_v1.zip). Các bản PowerPoint/PDF và release học liệu trước đây không bị thay thế bởi gói chuyên trang này.
+
 Phiếu của mỗi môn có bản nháp riêng trên trình duyệt. Sản phẩm tương tác mở lại ở trạng thái mẫu; bài tải JSON chứa cả trạng thái tương tác tại thời điểm tải. Không có cơ chế nộp bài, chấm điểm hay đồng bộ lên máy chủ trong các trang sản phẩm này. Học sinh chủ động gửi tệp nếu giáo viên yêu cầu. Không nhập thông tin nhận diện học sinh.
 
 ## Thẩm định và nguồn
@@ -44,3 +75,5 @@ Khối lớp, mục tiêu và thời lượng là đề xuất, cần đối chi
 Nguồn chuyên môn được dẫn trực tiếp tại từng trang: Khan Academy, PhET/University of Colorado, British Council, Bảo tàng Lịch sử Quốc gia, USGS, Princeton Algorithms, UNESCO và National Gallery. Nguồn hỗ trợ nguyên lý hoặc đối chiếu; không chứng thực sản phẩm. Ảnh vector do bộ học liệu tự dựng. Font Be Vietnam Pro kèm giấy phép OFL trong gói.
 
 Định hướng kế thừa [SHD-AI](https://diavn.github.io/research/shd-ai/?lang=vi#content): giữ hoạt động nhận thức, quyền phán đoán của giáo viên và minh chứng học tập trong trung tâm thiết kế. Không có đo lường tác động học tập của bộ mẫu này.
+
+Tham khảo cách tổ chức nhiệm vụ – lab – prompt từ [Ngữ văn số THCS](https://hieutachi.github.io/ngu-van-ai-thcs/#/home), nguồn được xem ở commit `e5c4c294cc7d488c7f4fdbb4e832169e6fd2a9f9` ngày 27/11/2026. Bộ mở rộng này viết nội dung và mã riêng, không sao chép các chức năng chấm nháp, nhận dạng giọng nói, soi AI hay kết nối API của trang tham khảo. KaTeX 0.19.1: thư viện JS/CSS theo MIT, font theo OFL 1.1; kèm các thông báo trong gói.

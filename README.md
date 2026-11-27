@@ -6,9 +6,9 @@ Website giới thiệu và cung cấp học liệu cho chương trình **Phát t
 
 ## Nội dung
 
-- **13 xưởng theo môn** tại [`/mon-hoc/`](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/): mỗi môn/phân môn có trang chuyên sâu, sản phẩm tương tác riêng, kịch bản tổ chức, phiếu thực hành, tiêu chí đánh giá và Master Prompt. Có gói ngoại tuyến riêng, tải bài làm JSON/TXT và in/lưu PDF. [Hướng dẫn](docs/resources/subject-studio/HUONG_DAN.md).
+- **13 chuyên trang theo môn** tại [`/mon-hoc/`](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/): 78 bộ công việc mẫu và 78 Master Prompt cho giáo án, bài giảng, trò chơi, đề kiểm tra, phản hồi và sáng kiến. Mỗi bộ có mẫu đã điền, hướng dẫn sáu bước và phép kiểm. Giữ 13 lab đặc trưng; thêm nghiệp vụ riêng từng môn và xưởng công thức Toán dùng KaTeX cục bộ. Tải MD/TXT, in/lưu PDF, giữ bản nháp và dùng ngoại tuyến. [Hướng dẫn](docs/resources/subject-studio/HUONG_DAN.md).
 - Sáu chuyên đề, 156 slide nội dung V5 (169 trang khi gồm QR đầu/cuối); xem từng trang trực tiếp, tìm tiêu đề, chọn chuyên đề, toàn màn hình; đọc PDF và tải PowerPoint.
-- 32 bộ tài nguyên có tìm kiếm, lọc theo chuyên đề và loại học liệu.
+- 33 bộ tài nguyên có tìm kiếm, lọc theo chuyên đề và loại học liệu.
 - 36 Master Prompt / 12 kho V4: chỉnh dữ kiện, sao chép, tải TXT, đọc sản phẩm mẫu và phép kiểm.
 - Video có phụ đề, audio TTS; trải nghiệm 5 sản phẩm ngay trong website: sách lật, trò chơi, đóng vai, đề cương và infographic.
 - Khảo sát đầu vào 2.0: 30 mục tự đánh giá theo 6 nhóm, 6 tình huống và nhu cầu thực hành chi tiết. Tải JSON/CSV, in kết quả và tổng hợp các tệp JSON trên máy giảng viên; dữ liệu chưa quan sát được giữ riêng, không tính thành 0. Công cụ định hướng hỗ trợ, chưa chuẩn hóa để chứng nhận hoặc xếp loại.
@@ -40,6 +40,10 @@ Nội dung phát triển từ yêu cầu khóa tập huấn; kế thừa bài gi
 Website GitHub Pages không cài analytics hay tài khoản. Kho Master Prompt và bản khảo sát ngoại tuyến xử lý trong trình duyệt. Form trực tuyến trên ChatGPT Sites lưu câu trả lời khi học viên chủ động gửi theo thông báo trên form; bản ngoại tuyến cần tải và chủ động nộp tệp kết quả. GitHub và các dịch vụ liên kết có chính sách riêng.
 
 Các xưởng bộ môn giữ bản nháp phiếu riêng trong localStorage nếu trình duyệt cho phép; không tự gửi nội dung tới máy chủ hoặc dịch vụ AI. Trạng thái tương tác được đưa vào tệp JSON khi người dùng tải bài. Sản phẩm chạy theo quy tắc với giả định được công bố trên từng trang; không có mô hình AI trực tiếp hay chấm năng lực tự động.
+
+Kho công việc giữ bối cảnh, prompt chỉnh sửa và tiến độ theo từng môn trên thiết bị. Khi đổi chủ đề, mục tiêu và ngữ liệu của ví dụ cũ được gỡ khỏi khung dữ kiện; giáo viên điền bài mới rồi cập nhật prompt. Các bản mẫu minh họa giữ chủ đề gốc và không tự đổi nội dung theo tên bài nhập. Đề cương sáng kiến là kế hoạch, không có số liệu/hiệu quả tự tạo. Bản đề kiểm tra riêng ẩn đáp án theo mặc định, giảng viên có thể bật lại hoặc ẩn trước khi in.
+
+Tham khảo cách tổ chức nhiệm vụ, lab và thư viện prompt từ [Ngữ văn số THCS](https://hieutachi.github.io/ngu-van-ai-thcs/#/home). Nội dung và mã mở rộng được biên soạn riêng. KaTeX 0.19.1: thư viện JS/CSS dùng MIT, font dùng OFL 1.1; kèm các thông báo giấy phép trong `docs/mon-hoc/assets/vendor/katex/`.
 
 Font Be Vietnam Pro: SIL Open Font License 1.1, kèm tại `docs/assets/fonts/OFL.txt`. Không sử dụng logo hay danh nghĩa cơ quan tổ chức để chứng thực website. Nguồn bên thứ ba giữ điều kiện sử dụng riêng; kho không áp dụng một giấy phép mở chung cho toàn bộ tài liệu.
 

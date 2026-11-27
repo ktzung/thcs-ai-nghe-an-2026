@@ -108,9 +108,13 @@ def package():
             if p.is_file():z.write(p,p.relative_to(ROOT/'docs'))
         z.write(ROOT/'docs/assets/favicon.svg','assets/favicon.svg')
         guide=ROOT/'docs/resources/subject-studio/HUONG_DAN.md'
-        if guide.exists():z.writestr('resources/subject-studio/HUONG_DAN.md',guide.read_text().replace('[Tải bộ ngoại tuyến](Bo_san_pham_13_mon.zip)','Bản ngoại tuyến đã giải nén'))
+        if guide.exists():z.writestr('resources/subject-studio/HUONG_DAN.md',guide.read_text().replace('[Tải bộ ngoại tuyến](Bo_san_pham_13_mon.zip)','Bản ngoại tuyến đã giải nén').replace('(Bo_san_pham_13_mon_v1.zip)','('+BASE+'resources/subject-studio/Bo_san_pham_13_mon_v1.zip)'))
         report=ROOT/'docs/resources/subject-studio/KIEM_DINH.md'
         if report.exists():z.write(report,'resources/subject-studio/KIEM_DINH.md')
     print('Packaged offline studios.')
 
-if __name__=='__main__':build();package()
+if __name__=='__main__':
+    build()
+    from build_teacher_workspaces import extend
+    extend(SUBJECTS,OUT,BASE)
+    package()

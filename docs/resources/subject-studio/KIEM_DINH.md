@@ -2,6 +2,17 @@
 
 Ngày kiểm tra: 27/11/2026. Phạm vi: 13 trang môn, một trang danh mục và phần tích hợp vào website học liệu.
 
+## Bổ sung: công việc hằng ngày của giáo viên
+
+- 78 bộ công việc trên 13 môn, mỗi bộ có Master Prompt, bản mẫu HTML/MD, hướng dẫn sáu bước và phép kiểm.
+- 823 phép kiểm Playwright đã đạt: chọn đủ 6 nhóm mỗi môn; xem mẫu đã điền; prompt đúng nhóm việc; bước hướng dẫn; liên kết 312 tệp mẫu/prompt/hướng dẫn; ba thẻ trò chơi; storyboard đủ 8 trang; lưu tiến độ; ẩn/hiện đáp án giảng viên.
+- Kiểm tra đổi chủ đề: gỡ mục tiêu và dữ liệu bài cũ khỏi đầu vào; prompt mới không trộn bảng giá Toán cũ vào bài Pythagore. Tệp tải trùng nội dung prompt đã chỉnh; khôi phục đúng sau khi tải lại; dữ liệu các môn tách riêng.
+- Xưởng công thức Toán hiển thị bốn mẫu bằng KaTeX, chặn xuất khi lỗi cú pháp, xuất MathML kèm LaTeX và không cho URL hành động không được tin cậy.
+- Các phần của kho công việc không tràn ngang toàn trang ở 360, 390, 768, 1024, 1440 px. Đã xem ảnh dựng của cả 13 kho và các mẫu điện thoại.
+- Bản đề riêng kèm dữ kiện/ngữ liệu phù hợp môn. In thử đề Toán học sinh thành PDF: đủ sáu câu và không lộ phần đáp án giảng viên. Đề cương sáng kiến được kiểm tra có trạng thái chưa triển khai, không tự tạo kết quả.
+
+Mã kiểm tra bổ sung: `scripts/qa_teacher_workspaces.mjs`. Các con số trên là số phép kiểm phần mềm, không phải số học viên hoặc minh chứng hiệu quả dạy học.
+
 ## Kiểm tra đã thực hiện
 
 - 142 phép kiểm tự động bằng Chromium/Playwright: chức năng, ảnh tải và giải mã được, liên kết, tải bài làm, khôi phục phiếu theo môn, bố cục và chế độ in.

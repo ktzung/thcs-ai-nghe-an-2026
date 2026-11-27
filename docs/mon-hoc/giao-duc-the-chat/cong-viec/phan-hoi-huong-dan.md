@@ -1,0 +1,24 @@
+# Phản hồi & phân hóa · Giáo dục thể chất
+
+## Chuẩn bị đầu vào
+Dùng ca hư cấu bên dưới hoặc bài đã ẩn danh theo quy trình của giáo viên. Môn này cần lưu ý: Vẽ rõ vai trò, bóng và hướng chơi; chỉ ra thông tin sơ đồ chưa mô phỏng.
+
+## Điền bối cảnh và đọc prompt
+Chỉnh lớp, mục tiêu, thời lượng/thiết bị và nguồn trong khung bên cạnh. Giữ bản mẫu nếu chỉ luyện thử; khi đổi bài, kiểm tra lại toàn bộ ví dụ và đáp án cũ.
+
+## Tạo bản đầu trong công cụ AI
+Sao chép prompt đã điền sang công cụ AI giáo viên lựa chọn. Yêu cầu trả trọn sản phẩm theo định dạng; giữ phiên bản đầu để biết đã sửa gì. Trang này chỉ soạn prompt và hiển thị mẫu biên soạn sẵn.
+
+## Thẩm định chuyên môn
+Đánh dấu câu/chi tiết thật sự có trong bài; chỉ phản hồi lỗi có minh chứng. Mẫu chỉ phân tích chiến thuật, không kê bài tập thể lực, đánh giá sức khỏe hay thay quy trình an toàn của giáo viên.
+
+## Thử và yêu cầu sửa
+Đọc phản hồi như học sinh: có biết việc tiếp theo phải sửa và cách biết mình đã sửa đúng không? Gửi lại một lỗi cụ thể, căn cứ và tiêu chí cần đạt thay vì chỉ nói “hay hơn”.
+
+## Hoàn thiện để dùng
+Tách bản giáo viên/học sinh khi phù hợp. Kiểm tra font, nguồn, bố cục, khả năng in; tải bản cuối và ghi chú vai trò AI. Dùng điểm dừng đánh giá để điều chỉnh sau tiết học.
+
+## Nghiệm thu
+- Đánh dấu câu/chi tiết thật sự có trong bài; chỉ phản hồi lỗi có minh chứng.
+- Mẫu chỉ phân tích chiến thuật, không kê bài tập thể lực, đánh giá sức khỏe hay thay quy trình an toàn của giáo viên.
+- Đọc lại bản cuối sau khi dán sang công cụ đích; giáo viên quyết định sử dụng.
