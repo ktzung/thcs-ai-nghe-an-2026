@@ -17,13 +17,16 @@ Mỗi môn có đủ sáu nhóm dưới đây, tổng cộng 78 bộ mẫu, 78 M
 | Phản hồi & phân hóa | Ca bài làm hư cấu, phản hồi có căn cứ và hai mức giàn đỡ | Tập xác định lỗi, giao một việc sửa; không viết thay bài hay suy đoán gian lận |
 | Sáng kiến kinh nghiệm | Đề cương, kế hoạch bốn tuần, chỉ báo, công cụ và cách phân tích dự kiến | Chỉ viết kết quả sau khi thu được dữ liệu; mẫu không tạo số liệu hay khẳng định hiệu quả |
 
-### Làm theo từng bước
+### Làm theo từng bước · giao diện 28/11/2026
 
-1. Trong “Công việc hằng ngày”, chọn nhóm việc và đọc “Sản phẩm mẫu”. Các mẫu này gắn chủ đề gốc của chuyên trang.
-2. Mở “Master Prompt”, chỉnh chủ đề, lớp, mục tiêu, điều kiện và ngữ liệu. Khi đổi chủ đề, mục tiêu và dữ liệu cũ được xóa khỏi khung đầu vào để tránh lẫn bài.
-3. Điền đủ dữ kiện mới, bấm “Cập nhật prompt từ dữ kiện”. Có thể chỉnh tiếp văn bản prompt. Sao chép hoặc tải prompt hiện tại sang công cụ AI giáo viên lựa chọn.
-4. Dùng thẻ “Hướng dẫn từng bước” để chuẩn bị, tạo bản đầu, thẩm định chuyên môn, thử và sửa, hoàn thiện. Đánh dấu bước đã làm; tiến độ chỉ lưu trên thiết bị.
-5. Đọc “Nghiệm thu”, ghi lỗi đã phát hiện và cách sửa. Chốt bản giáo viên/học sinh, font, công thức, nguồn, điểm và thời lượng.
+1. Mở khu **Soạn học liệu**, chọn một trong sáu công việc. Trên điện thoại dùng ô “Công việc đang chọn”.
+2. Trong **Mẫu dùng ngay**, xem đúng trang của tệp Office/PDF. Có thể chuyển sang “Đọc văn bản”. Dùng “Phóng to” để đọc lớn trong trang; nhấn Escape hoặc “Đóng” để quay lại.
+3. Bấm **Tải Word/PowerPoint** để chỉnh sửa, hoặc **Xem PDF** để đọc/in. “Tải thêm” chứa PDF tải về, bản MD, hướng dẫn và ZIP. Nút **Tải bộ môn · ZIP** ở đầu trang chứa đủ 14 tệp.
+4. Khi muốn làm bài khác, mở **Tạo biến thể**, chỉnh chủ đề, lớp, mục tiêu, điều kiện và ngữ liệu. Đổi chủ đề sẽ gỡ mục tiêu và dữ liệu bài cũ. Điền dữ kiện mới rồi bấm **Cập nhật Master Prompt**; sao chép hoặc tải prompt hiện tại để dùng trong công cụ AI đã chọn.
+5. Mở **Hướng dẫn & kiểm tra** để làm theo sáu bước, đối chiếu tiêu chí và ghi lỗi đã sửa. Storyboard 8 trang và ba thẻ thử trò chơi nằm trong “Ý tưởng thiết kế và thử nhanh”. Bản PowerPoint tải về có 12 slide.
+6. Khu **Trải nghiệm bộ môn** chứa lab, cách tổ chức lớp, phiếu thực hành, đánh giá và prompt riêng cho lab. Phiếu có thể tải JSON/TXT hoặc in/lưu PDF.
+
+Liên kết ghi nhớ công việc, tab, tài liệu và trang xem trước; Back/Forward và tải lại đưa về đúng trạng thái. Bản prompt và tiến độ lưu theo từng môn trên thiết bị nếu trình duyệt cho phép. Khi đặt lại dữ kiện bài mẫu có thể dùng **Hoàn tác**.
 
 Prompt hiện tại có thể khác tệp “prompt mẫu đã điền”: tệp mẫu giữ bài gốc, còn prompt hiện tại sử dụng bối cảnh và chỉnh sửa của giáo viên. Việc tạo nội dung bằng AI diễn ra trong công cụ giáo viên chọn; website chỉ hỗ trợ soạn prompt, xem mẫu và thử các tương tác.
 
@@ -82,3 +85,10 @@ Tham khảo cách tổ chức nhiệm vụ – lab – prompt từ [Ngữ văn s
 ## Tệp Word, PowerPoint và PDF
 
 Bổ sung 78 Word, 13 PowerPoint và 91 PDF theo chủ đề mẫu của 13 môn. Xem trực tiếp từng trang và tải riêng hoặc trọn bộ theo môn trong mục Sản phẩm mẫu. [Đọc hướng dẫn tệp Office/PDF](TEP_WORD_POWERPOINT_PDF.md). [Giữ lại bộ công việc cũ trước khi bổ sung Office](Bo_san_pham_13_mon_v2.zip).
+
+
+## Giao diện và bản trước nâng cấp
+
+Trang chủ dẫn vào Khóa học, Xưởng bộ môn, Kho tài nguyên và Khảo sát. Bộ xem slide đầy đủ ở trang Khóa học; Kho tài nguyên có ba khu Tìm tài nguyên, Trải nghiệm mẫu và Tải ngoại tuyến & hỗ trợ.
+
+[Bộ Office và lab trước khi nâng cấp giao diện](Bo_san_pham_13_mon_v3_Office.zip) được giữ nguyên. Các tệp Word, PowerPoint, PDF và các gói V1/V2 không thay nội dung trong đợt nâng cấp này.

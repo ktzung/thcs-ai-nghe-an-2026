@@ -14,9 +14,10 @@ const circle=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
 let snapshot={};function track(v){snapshot=v;}
 
 if($('subject-search')){
- let group='';const search=$('subject-search'),cards=all('.subject-card');
- function filter(){const term=norm(search.value.trim()).replace(/\s+/g,' ');let count=0;cards.forEach(c=>{const show=(!group||c.dataset.group===group)&&norm(c.dataset.search).includes(term);c.hidden=!show;if(show)count++;});$('subject-count').textContent=count+' / '+cards.length+' xưởng học liệu';$('subject-empty').hidden=count>0;}
- search.addEventListener('input',filter);all('[data-filter]').forEach(b=>b.addEventListener('click',()=>{group=b.dataset.filter;all('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));filter();}));$('reset-filter').onclick=()=>{search.value='';group='';all('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(!b.dataset.filter)));filter();search.focus();};
+ const search=$('subject-search'),cards=all('.subject-card');let group='';
+ function read(){const params=location.protocol==='file:'?new URLSearchParams(location.hash.replace(/^#tim\?/,'')):new URLSearchParams(location.search);search.value=params.get('q')||'';group=params.get('nhom')||'';if(!all('[data-filter]').some(b=>b.dataset.filter===group))group='';filter();}
+ function filter(write=false,push=false){const term=norm(search.value.trim()).replace(/\s+/g,' ');let count=0;cards.forEach(c=>{const show=(!group||c.dataset.group===group)&&norm(c.dataset.search).includes(term);c.hidden=!show;if(show)count++;});$('subject-count').textContent=count+' / '+cards.length+' xưởng học liệu';$('subject-empty').hidden=count>0;all('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===group)));if(write){const url=new URL(location.href),params=new URLSearchParams();if(search.value.trim())params.set('q',search.value.trim());if(group)params.set('nhom',group);if(location.protocol==='file:')url.hash=params.size?'tim?'+params:'';else url.search=params;try{history[push?'pushState':'replaceState'](null,'',url);}catch{}}}
+ search.addEventListener('input',()=>filter(true));all('[data-filter]').forEach(b=>b.addEventListener('click',()=>{group=b.dataset.filter;filter(true,true);}));$('reset-filter').onclick=()=>{search.value='';group='';filter(true,true);search.focus();};window.addEventListener('popstate',read);window.addEventListener('hashchange',read);read();
  return;
 }
 const s=(window.SUBJECT_STUDIOS||[]).find(x=>x.slug===document.body.dataset.subject);if(!s)return;

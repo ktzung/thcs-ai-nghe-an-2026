@@ -14,6 +14,9 @@ if (document.getElementById('module-grid') && window.COURSE_MODULES) {
 if (document.getElementById('resource-list') && window.COURSE_RESOURCES) {
   const search=document.getElementById('resource-search'), theme=document.getElementById('resource-theme'), list=document.getElementById('resource-list'), more=document.getElementById('resource-more'), reset=document.getElementById('resource-reset');
   let kind='', limit=8;
+  function remember(push=false){const url=new URL(location.href);for(const name of ['q','chuyen-de','loai','n'])url.searchParams.delete(name);if(search.value.trim())url.searchParams.set('q',search.value.trim());if(theme.value)url.searchParams.set('chuyen-de',theme.value);if(kind)url.searchParams.set('loai',kind);if(limit>8)url.searchParams.set('n',String(limit));try{history[push?'pushState':'replaceState'](null,'',url);}catch{}}
+  function restore(){const params=new URLSearchParams(location.search);search.value=params.get('q')||'';theme.value=params.get('chuyen-de')||'';kind=params.get('loai')||'';if(![...document.querySelectorAll('.filter')].some(b=>b.dataset.kind===kind))kind='';limit=Math.max(8,Math.min(COURSE_RESOURCES.length,Number(params.get('n'))||8));document.querySelectorAll('.filter').forEach(b=>{b.classList.toggle('active',b.dataset.kind===kind);b.setAttribute('aria-pressed',String(b.dataset.kind===kind));});render();}
+
   function render() {
     const terms=normalize(search.value.trim()).split(/\s+/).filter(Boolean);
     const items=COURSE_RESOURCES.filter(r=>(!kind || r.kind===kind) && (!theme.value || !r.themes.length || r.themes.includes(theme.value)) && terms.every(t=>normalize([r.title,r.description,r.kind,...r.themes].join(' ')).includes(t)));
@@ -23,8 +26,8 @@ if (document.getElementById('resource-list') && window.COURSE_RESOURCES) {
     more.hidden=items.length<=limit;more.textContent='Xem thêm '+Math.min(8,Math.max(0,items.length-limit))+' bộ học liệu';reset.hidden=!kind&&!theme.value&&!search.value;
     document.getElementById('empty-reset')?.addEventListener('click',clear);
   }
-  function clear(){search.value='';theme.value='';kind='';limit=8;document.querySelectorAll('.filter').forEach(b=>{b.classList.toggle('active',b.dataset.kind==='');b.setAttribute('aria-pressed',String(b.dataset.kind===''));});render();}
-  search.addEventListener('input',()=>{limit=8;render();});theme.addEventListener('change',()=>{limit=8;render();});
-  document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.kind;limit=8;document.querySelectorAll('.filter').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});render();}));
-  more.addEventListener('click',()=>{const old=limit;limit+=8;render();list.children[old]?.querySelector('a')?.focus({preventScroll:true});});reset.addEventListener('click',clear);render();
+  function clear(){search.value='';theme.value='';kind='';limit=8;document.querySelectorAll('.filter').forEach(b=>{b.classList.toggle('active',b.dataset.kind==='');b.setAttribute('aria-pressed',String(b.dataset.kind===''));});render();remember(true);}
+  search.addEventListener('input',()=>{limit=8;render();remember();});theme.addEventListener('change',()=>{limit=8;render();remember(true);});
+  document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.kind;limit=8;document.querySelectorAll('.filter').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});render();remember(true);}));
+  more.addEventListener('click',()=>{const old=limit;limit+=8;render();remember(true);list.children[old]?.querySelector('a')?.focus({preventScroll:true});});reset.addEventListener('click',clear);window.addEventListener('popstate',restore);restore();
 }

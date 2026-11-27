@@ -11,7 +11,9 @@ if 'data-kind="Sản phẩm mẫu"' not in page:
 section='''<!-- SUBJECT-STUDIOS:START -->
 <section class="section wrap subject-home" id="san-pham-theo-mon"><div class="section-heading"><div><p class="eyebrow">XƯỞNG SẢN PHẨM THEO MÔN</p><h2>Mỗi môn một cách khám phá.<br>Mỗi mẫu một việc học sinh làm.</h2></div><p>13 chuyên trang với 78 bộ công việc mẫu: giáo án, bài giảng, trò chơi, đề kiểm tra, phản hồi và sáng kiến. Lab đặc trưng đi từ đồ thị, chứng cứ đọc hiểu đến mạch điện, bàn nhịp và xưởng poster. Mỗi bộ có mẫu đã điền, Master Prompt và hướng dẫn thực hiện từng bước. Bổ sung 78 Word, 13 PowerPoint và 91 PDF có xem trước, tải trực tiếp để chỉnh sửa.</p></div><div class="subject-home-feature"><div class="subject-home-images"><img src="mon-hoc/assets/toan.svg" alt="Đồ thị hai phương án chi phí" width="480" height="355" loading="lazy"><img src="mon-hoc/assets/mi-thuat.svg" alt="Thử các bố cục poster" width="480" height="355" loading="lazy"><img src="mon-hoc/assets/khoa-hoc-tu-nhien.svg" alt="Mạch điện lý tưởng để kiểm tra giả thuyết" width="480" height="355" loading="lazy"></div><div class="subject-home-copy"><p class="eyebrow">THỬ · GIẢI THÍCH · TỰ LÀM LẠI</p><h3>Học liệu mang bản sắc<br>của môn thầy cô dạy.</h3><p>Mở sản phẩm, thử nhiệm vụ rồi tạo biến thể cho lớp. Các mẫu chạy trong trình duyệt, không cần tài khoản hay API.</p><a class="button primary" href="mon-hoc/">Khám phá 13 xưởng bộ môn</a><a class="text-link" href="resources/subject-studio/Bo_san_pham_13_mon.zip" download>Tải bộ sản phẩm ngoại tuyến · ZIP</a></div></div><nav class="subject-home-links" aria-label="Chọn sản phẩm theo môn">'''+''.join(f'<a href="mon-hoc/{s["slug"]}/">{E(s["name"])}</a>' for s in SUBJECTS)+'''</nav></section>
 <!-- SUBJECT-STUDIOS:END -->'''
-if '<!-- SUBJECT-STUDIOS:START -->' in page:
+if 'data-ui-version="3"' in page:
+    pass  # The task-first homepage already has its compact 13-subject directory.
+elif '<!-- SUBJECT-STUDIOS:START -->' in page:
     page=re.sub(r'<!-- SUBJECT-STUDIOS:START -->.*?<!-- SUBJECT-STUDIOS:END -->',section,page,flags=re.S)
 else:
     at=page.rfind('  <section',0,page.index('id="san-pham"'))

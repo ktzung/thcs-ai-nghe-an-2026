@@ -1,6 +1,6 @@
 # Tệp Word, PowerPoint và PDF cho 13 môn
 
-Mở [danh mục chuyên trang](../../mon-hoc/index.html), chọn môn và công việc, rồi chọn **Sản phẩm mẫu**. Phần đầu hiển thị đúng các trang của tệp tải về. Dùng nút Trang/Slide trước–tiếp hoặc hộp chọn trang. Chọn **Mở PDF đầy đủ** để phóng lớn hoặc in.
+Mở [danh mục chuyên trang](../../mon-hoc/index.html), chọn môn và công việc, rồi chọn **Mẫu dùng ngay**. Phần đầu hiển thị đúng các trang của tệp tải về. Dùng nút Trang/Slide trước–tiếp hoặc hộp chọn trang. Chọn **Phóng to** để đọc lớn ngay trong trang, hoặc **Xem PDF** để đọc/in. “Tải thêm” chứa liên kết tải PDF và định dạng văn bản.
 
 Mỗi môn có bảy sản phẩm chỉnh sửa được và bảy bản PDF:
 
@@ -20,8 +20,8 @@ Tổng cộng **78 DOCX, 13 PPTX, 91 PDF** và **325 ảnh xem trước**. Bản
 
 Đề cương sáng kiến là kế hoạch dự kiến, chưa có dữ liệu triển khai hay kết quả thực nghiệm. Giáo viên thu minh chứng trước khi viết phần kết quả. Các câu trả lời mở có thể có phương án hợp lý khác đáp án tham khảo.
 
-**Tải ngoại tuyến:** nút “Tải trọn bộ môn” chứa 14 tệp của môn. [Bộ ngoại tuyến 13 môn](Bo_san_pham_13_mon.zip) chứa cả tệp Office/PDF, ảnh xem trước, Master Prompt, hướng dẫn và lab; giải nén toàn bộ rồi mở `BAT_DAU.html`. Có thể mở và chuyển trang xem trước khi không có mạng.
+**Tải ngoại tuyến:** nút “Tải bộ môn · ZIP” chứa 14 tệp của môn. [Bộ ngoại tuyến 13 môn](Bo_san_pham_13_mon.zip) chứa cả tệp Office/PDF, ảnh xem trước, Master Prompt, hướng dẫn và lab; giải nén toàn bộ rồi mở `BAT_DAU.html`. Có thể mở và chuyển trang xem trước khi không có mạng.
 
-**Bản cũ:** [bộ công việc và prompt trước khi bổ sung Office](Bo_san_pham_13_mon_v2.zip), [bộ lab ban đầu](Bo_san_pham_13_mon_v1.zip).
+**Bản cũ:** [bộ Office và lab trước nâng cấp giao diện](Bo_san_pham_13_mon_v3_Office.zip), [bộ công việc và prompt trước khi bổ sung Office](Bo_san_pham_13_mon_v2.zip), [bộ lab ban đầu](Bo_san_pham_13_mon_v1.zip).
 
 Phiên bản tệp 1.0 · 28/11/2026.

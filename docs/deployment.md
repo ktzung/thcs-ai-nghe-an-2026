@@ -22,3 +22,22 @@ The page content source is `scripts/subject_content.py`; the builder generates H
 Preview: serve `docs` locally. Run `scripts/qa_subject_studios.mjs` with Node and Playwright; its optional `BASE_URL` selects a preview or production base ending in `/`. `BROWSER_EXECUTABLE` can override the local browser path.
 
 Rollback: revert the relevant published commit and push a new commit. Do not rewrite branch history or delete earlier learning resources/releases. The survey data service is a separate ChatGPT Site; it is unaffected by static subject pages.
+
+
+## Task-first interface · 28 November 2026
+
+The homepage is a compact starting screen. Full slide viewing is at `khoa-hoc.html`; `hoc-lieu.html` separates resource search, live examples and downloads. Existing homepage fragments route to their corresponding destinations. Shared navigation and styling are in `docs/assets/ui.js` and `ui.css`.
+
+All thirteen subject pages have teacher and lab areas. The teacher area keeps six jobs and three panes; `workflows.js` supports legacy `#viec-<id>` links and shareable `#viec-<id>/<pane>/<document>/<page>` states. Back/Forward, draft editing, guide progress and preview position are retained. `office-viewer.js` adds an in-page large viewer and moves auxiliary formats into “Tải thêm”.
+
+`scripts/build_subject_studio.py` calls `upgrade_ui.py` after the original content and Office integration, before packaging. The existing two-command rebuild above remains supported. To apply interface changes to existing content without regenerating Office files:
+
+```sh
+python3 scripts/upgrade_ui.py
+python3 -c "import sys; sys.path.insert(0, 'scripts'); from build_subject_studio import package; package()"
+python3 scripts/integrate_subject_studio.py
+```
+
+`docs/versions/ui-v2/index.html` and its original `site.js` preserve the previous homepage and are also the source for the existing course/resource sections. `Bo_san_pham_13_mon_v3_Office.zip` is the exact pre-upgrade Office package. The current `Bo_san_pham_13_mon.zip` includes the new interface plus all editable files, PDFs, previews and lab assets. Existing releases and earlier V1/V2 packages stay intact.
+
+Validation: `qa_task_ui.mjs` exercises the task navigation, three panes, Office previews, draft/route restoration, legacy URLs, shared headers and 5 responsive widths. `qa_subject_studios.mjs` covers the original lab calculations and interactions; `qa_teacher_workspaces.mjs` covers all 78 prompts, guides, authored quizzes and storyboards. `qa_ui_integrity.py` checks local links and package contents; when `.build/ui-v3/baseline.json` exists it also verifies pre-upgrade path and file preservation. Set `BASE_URL`, `PLAYWRIGHT_MODULE` and `BROWSER_EXECUTABLE` as needed for the browser checks.

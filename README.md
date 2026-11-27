@@ -80,3 +80,10 @@ Gói `Hoc_lieu_THCS_AI_Nghe_An_2026_Offline_QR_Dau_Cuoi.zip` gồm website chạ
 Phiếu 2.0 có 30 mục (5 mục/chuyên đề), 6 tình huống, thông tin nhu cầu theo môn/khối, công cụ, ưu tiên, trở ngại và điều kiện hỗ trợ. Bản nháp, JSON/CSV và tổng hợp ngoại tuyến phân biệt V1/V2. Form lưu tập trung giữ dữ liệu cũ, nhận cả V1/V2, lưu toàn bộ câu trả lời gốc; quản lý có xuất CSV/JSONL và sao lưu JSON nhiều phần. Không đặt trần số phiếu hoặc hạn mức chung theo IP/trình duyệt trong ứng dụng; hạ tầng Sites/Cloudflare vẫn có hạn mức dung lượng và thực thi.
 
 Slide QR mới ghi 30 mục / 6 tình huống / 15–18 phút. Tên tệp mới có `_v2`; PDF, PPTX và 7 ảnh mở đầu trong trình xem đồng bộ. Tất cả tệp/bản phát hành trước được giữ lại, có liên kết tải gói v1.0.0 trên website.
+
+
+## Giao diện theo công việc · 28/11/2026
+
+Trang chủ dẫn nhanh vào Khóa học, Xưởng bộ môn, Kho tài nguyên và Khảo sát. Cả 13 chuyên trang tách Soạn học liệu/Trải nghiệm bộ môn, dùng ba tab Mẫu dùng ngay/Tạo biến thể/Hướng dẫn & kiểm tra. Có bộ xem lớn trong trang, liên kết ghi nhớ công việc–tab–tài liệu–trang, lịch sử Back/Forward và bản nháp theo môn.
+
+Bộ xưởng ngoại tuyến hiện tại đồng bộ giao diện mới. Bộ Office trước nâng cấp được giữ nguyên ở `Bo_san_pham_13_mon_v3_Office.zip`; danh mục `docs/versions/index.html` liên kết trang chủ trước nâng cấp, các bộ V1/V2/V3 và release khóa học cũ. Nội dung Word/PPTX/PDF, QR, phiếu và dịch vụ khảo sát không thay đổi trong đợt này. Xem `docs/deployment.md` để tái tạo và kiểm định giao diện.
