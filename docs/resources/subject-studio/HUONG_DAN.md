@@ -77,3 +77,8 @@ Nguồn chuyên môn được dẫn trực tiếp tại từng trang: Khan Acade
 Định hướng kế thừa [SHD-AI](https://diavn.github.io/research/shd-ai/?lang=vi#content): giữ hoạt động nhận thức, quyền phán đoán của giáo viên và minh chứng học tập trong trung tâm thiết kế. Không có đo lường tác động học tập của bộ mẫu này.
 
 Tham khảo cách tổ chức nhiệm vụ – lab – prompt từ [Ngữ văn số THCS](https://hieutachi.github.io/ngu-van-ai-thcs/#/home), nguồn được xem ở commit `e5c4c294cc7d488c7f4fdbb4e832169e6fd2a9f9` ngày 27/11/2026. Bộ mở rộng này viết nội dung và mã riêng, không sao chép các chức năng chấm nháp, nhận dạng giọng nói, soi AI hay kết nối API của trang tham khảo. KaTeX 0.19.1: thư viện JS/CSS theo MIT, font theo OFL 1.1; kèm các thông báo trong gói.
+
+
+## Tệp Word, PowerPoint và PDF
+
+Bổ sung 78 Word, 13 PowerPoint và 91 PDF theo chủ đề mẫu của 13 môn. Xem trực tiếp từng trang và tải riêng hoặc trọn bộ theo môn trong mục Sản phẩm mẫu. [Đọc hướng dẫn tệp Office/PDF](TEP_WORD_POWERPOINT_PDF.md). [Giữ lại bộ công việc cũ trước khi bổ sung Office](Bo_san_pham_13_mon_v2.zip).

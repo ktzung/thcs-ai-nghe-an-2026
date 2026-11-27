@@ -2,6 +2,17 @@
 
 Ngày kiểm tra: 27/11/2026. Phạm vi: 13 trang môn, một trang danh mục và phần tích hợp vào website học liệu.
 
+## Bổ sung tệp Office và PDF · 28/11/2026
+
+- 78 Word, 13 PowerPoint, 91 PDF; 325 trang/slide được dựng và rà soát trực quan. Sửa nguồn bị đẩy sang trang lẻ, giữ phần chấm với câu trả lời, chỉnh đồ thị Toán và ký hiệu ampe kế.
+- 839 phép kiểm tệp đạt: gói Office nguyên vẹn, chữ/bảng chỉnh sửa được, công thức Toán OMML; 12 slide và ghi chú mỗi bài, bảng PowerPoint gốc ở slide 6; PDF đủ trang, không trang trắng, không placeholder chưa giải quyết; đề học sinh không có đáp án; đề cương sáng kiến nêu rõ chưa triển khai.
+- 759 phép kiểm trình xem đạt trên 13 môn: sáu nhóm công việc, hai bản đề/đáp án, chuyển tới trang cuối/quay lại, liên kết Office/PDF đúng dung lượng, nút tải thực và năm chiều rộng 360/390/768/1024/1440 px. Không lỗi JavaScript, tài nguyên thiếu hoặc tràn ngang trong phạm vi kiểm tra.
+- Chạy lại 823 phép kiểm kho công việc và 145 phép kiểm lab: đạt. Các prompt chỉnh sửa, tiến độ và sản phẩm tương tác cũ được giữ.
+- 287 phép kiểm ngoại tuyến đạt: chặn mạng, mở trực tiếp 13 chuyên trang đã giải nén bằng `file://`, chuyển tới trang cuối của 91 tài liệu và kiểm tra tệp Office/PDF đủ dung lượng; kiểm tra tên ZIP tải thực.
+- Gói ngoại tuyến có đủ 182 tệp Office/PDF, 325 ảnh xem trước và 13 ZIP từng môn. Hai gói cũ v1/v2 giữ nguyên; gói v2 lưu trước khi thêm Office.
+
+Mã kiểm tra: `scripts/qa_office_samples.py`, `scripts/qa_office_viewer.mjs`. Đây là kiểm định tệp và chức năng, không phải dữ liệu về hiệu quả học tập.
+
 ## Bổ sung: công việc hằng ngày của giáo viên
 
 - 78 bộ công việc trên 13 môn, mỗi bộ có Master Prompt, bản mẫu HTML/MD, hướng dẫn sáu bước và phép kiểm.

@@ -6,7 +6,7 @@ Website giới thiệu và cung cấp học liệu cho chương trình **Phát t
 
 ## Nội dung
 
-- **13 chuyên trang theo môn** tại [`/mon-hoc/`](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/): 78 bộ công việc mẫu và 78 Master Prompt cho giáo án, bài giảng, trò chơi, đề kiểm tra, phản hồi và sáng kiến. Mỗi bộ có mẫu đã điền, hướng dẫn sáu bước và phép kiểm. Giữ 13 lab đặc trưng; thêm nghiệp vụ riêng từng môn và xưởng công thức Toán dùng KaTeX cục bộ. Tải MD/TXT, in/lưu PDF, giữ bản nháp và dùng ngoại tuyến. [Hướng dẫn](docs/resources/subject-studio/HUONG_DAN.md).
+- **13 chuyên trang theo môn** tại [`/mon-hoc/`](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/): 78 bộ công việc mẫu và 78 Master Prompt cho giáo án, bài giảng, trò chơi, đề kiểm tra, phản hồi và sáng kiến. Có **78 Word, 13 PowerPoint, 91 PDF**, xem trực tiếp 325 trang/slide và tải riêng hoặc ZIP theo môn. Mỗi bộ có mẫu đã điền, hướng dẫn sáu bước và phép kiểm. Giữ 13 lab đặc trưng, nghiệp vụ riêng từng môn và xưởng công thức Toán dùng KaTeX cục bộ. [Hướng dẫn](docs/resources/subject-studio/TEP_WORD_POWERPOINT_PDF.md).
 - Sáu chuyên đề, 156 slide nội dung V5 (169 trang khi gồm QR đầu/cuối); xem từng trang trực tiếp, tìm tiêu đề, chọn chuyên đề, toàn màn hình; đọc PDF và tải PowerPoint.
 - 33 bộ tài nguyên có tìm kiếm, lọc theo chuyên đề và loại học liệu.
 - 36 Master Prompt / 12 kho V4: chỉnh dữ kiện, sao chép, tải TXT, đọc sản phẩm mẫu và phép kiểm.
@@ -30,6 +30,12 @@ GitHub Pages xuất bản từ nhánh `main`, thư mục `/docs`. `.nojekyll` ch
 Tệp PowerPoint mới và gói ngoại tuyến đầy đủ được cung cấp qua Release `v1.1.0`; các release `v1.0.0`–`v1.0.3` được giữ nguyên. Các tệp lớn không được commit vào lịch sử Git. ZIP công khai được chọn lọc từ học liệu, loại dữ liệu dựng và đường dẫn máy biên soạn; không thay thế hay sửa bản gốc.
 
 Các script trong `scripts/` hỗ trợ chuẩn bị bản sao từ bộ học liệu gốc, đóng gói ZIP và kiểm tra với Playwright. Kiểm tra giao diện cần cài `playwright`; có thể chọn browser qua biến `BROWSER_EXECUTABLE`, URL qua `BASE_URL`.
+
+### Dựng bộ Office theo môn
+
+`build_office_samples.py` dùng python-docx, `subject_content.py`, `subject_workflows.py`, `office_content.py` để tạo DOCX và dữ liệu tác giả trong `.build/office`. `build_sample_slides.mjs` dùng `@oai/artifact-tool` và finalizer của runtime Presentations; truyền `PRESENTATIONS_SKILL_DIR`, `RUNTIME_NODE_MODULES`, `RUNTIME_PYTHON`, chạy từ thư mục dự án có module runtime. Mỗi lần dựng tạo đầu ra riêng và receipt kín trong `.build` trước khi sao chép bản đã kiểm định vào thư mục công khai.
+
+`render_office_samples.py` gọi renderer chuẩn của runtime Documents (biến `DOCUMENTS_SKILL_DIR`), xuất PDF và WebP từ chính DOCX/PPTX cuối. Xem ảnh từng trang trước khi chạy `integrate_office_samples.py` để dựng manifest, ZIP từng môn và gắn trình xem. Tệp công khai nằm tại `docs/mon-hoc/<môn>/tai-lieu/v1/`; không đưa PNG QA hoặc receipt vào website. Chạy `qa_office_samples.py`, `qa_office_viewer.mjs`, các bộ kiểm tra lab/kho công việc; đóng gói bằng `build_subject_studio.package()` và cập nhật danh mục bằng `integrate_subject_studio.py`. Giữ ZIP cũ trước khi thay gói tổng.
 
 ## Nguồn và phạm vi
 
