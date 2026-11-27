@@ -6,11 +6,11 @@ Website giới thiệu và cung cấp học liệu cho chương trình **Phát t
 
 ## Nội dung
 
-- Sáu chuyên đề, 156 slide V5; xem từng trang trực tiếp, tìm tiêu đề, chọn chuyên đề, toàn màn hình; đọc PDF và tải PowerPoint.
+- Sáu chuyên đề, 156 slide nội dung V5 (169 trang khi gồm QR đầu/cuối); xem từng trang trực tiếp, tìm tiêu đề, chọn chuyên đề, toàn màn hình; đọc PDF và tải PowerPoint.
 - 32 bộ tài nguyên có tìm kiếm, lọc theo chuyên đề và loại học liệu.
 - 36 Master Prompt / 12 kho V4: chỉnh dữ kiện, sao chép, tải TXT, đọc sản phẩm mẫu và phép kiểm.
 - Video có phụ đề, audio TTS; trải nghiệm 5 sản phẩm ngay trong website: sách lật, trò chơi, đóng vai, đề cương và infographic.
-- Khảo sát đầu vào: 18 mục tự đánh giá theo 6 nhóm và 4 tình huống. Tải JSON/CSV, in kết quả và tổng hợp các tệp JSON trên máy giảng viên; dữ liệu chưa quan sát được giữ riêng, không tính thành 0. Công cụ định hướng hỗ trợ, chưa chuẩn hóa để chứng nhận hoặc xếp loại.
+- Khảo sát đầu vào 2.0: 30 mục tự đánh giá theo 6 nhóm, 6 tình huống và nhu cầu thực hành chi tiết. Tải JSON/CSV, in kết quả và tổng hợp các tệp JSON trên máy giảng viên; dữ liệu chưa quan sát được giữ riêng, không tính thành 0. Công cụ định hướng hỗ trợ, chưa chuẩn hóa để chứng nhận hoặc xếp loại.
 - Giáo trình, sổ tay, biểu mẫu và công cụ Excel nền V3.
 - Kế hoạch chuyển hóa sau tập huấn trong 4 tuần.
 
@@ -26,7 +26,7 @@ Mở `http://localhost:8765/`. Sửa nội dung trong `docs/`; `data/catalog.js`
 
 GitHub Pages xuất bản từ nhánh `main`, thư mục `/docs`. `.nojekyll` cho phép phục vụ nguyên trạng các tệp học liệu.
 
-Tệp PowerPoint V5 và ZIP ngoại tuyến được cung cấp qua Release `v1.0.0`. Các tệp lớn không được commit vào lịch sử Git. ZIP công khai được chọn lọc từ học liệu, loại dữ liệu dựng và đường dẫn máy biên soạn; không thay thế hay sửa bản gốc.
+Tệp PowerPoint mới và gói ngoại tuyến đầy đủ được cung cấp qua Release `v1.1.0`; các release `v1.0.0`–`v1.0.3` được giữ nguyên. Các tệp lớn không được commit vào lịch sử Git. ZIP công khai được chọn lọc từ học liệu, loại dữ liệu dựng và đường dẫn máy biên soạn; không thay thế hay sửa bản gốc.
 
 Các script trong `scripts/` hỗ trợ chuẩn bị bản sao từ bộ học liệu gốc, đóng gói ZIP và kiểm tra với Playwright. Kiểm tra giao diện cần cài `playwright`; có thể chọn browser qua biến `BROWSER_EXECUTABLE`, URL qua `BASE_URL`.
 
@@ -46,7 +46,7 @@ Form trực tuyến: https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chat
 
 Trang quản lý: https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt.site/quan-ly (tài khoản ChatGPT chủ sở hữu). Dữ liệu lưu trên D1 của Site, không nằm trong repository GitHub Pages. `docs/khao-sat.html` giới thiệu hai lựa chọn; bản xử lý cục bộ trước đây được giữ tại `docs/khao-sat-ngoai-tuyen.html`.
 
-## Mã QR khảo sát và slide mở đầu
+## Lịch sử · mã QR khảo sát và slide mở đầu · v1.0.1
 
 Mã QR ở trang chủ và `khao-sat.html` dẫn thẳng tới form lưu dữ liệu trên ChatGPT Sites. Ảnh PNG/SVG tải từ `docs/assets/qr-khao-sat.*`. Trình xem toàn khóa bắt đầu bằng trang QR, tiếp theo là 156 slide V5; PDF và PPTX tổng hợp mới có 157 trang. Sáu tệp chuyên đề giữ nguyên. Slide QR riêng có PPTX/PDF để dùng trong các buổi khác.
 
@@ -59,3 +59,11 @@ Mỗi CD01–CD06 có trang mở đầu ghi tên chuyên đề, mã QR và liên
 ## QR website học liệu ở cuối chuyên đề · v1.0.3
 
 CD01–CD06 giữ QR khảo sát ở đầu, thêm trang cuối có QR và liên kết đến website học liệu. PowerPoint, PDF, bản xem trước, số trang và liên kết tải đồng bộ. V5 có 20/24/32/36/27/19 trang theo chuyên đề và 169 trang tổng hợp; TRAINING có 24/24/26/24/24/22 trang theo chuyên đề và 145 trang tổng hợp. Gói ZIP mới đủ PowerPoint/PDF và hai loại QR. Các bản trước và release v1.0.0–v1.0.2 giữ nguyên.
+
+## Gói ngoại tuyến đầy đủ và khảo sát 2.0 · v1.1.0
+
+Gói `Hoc_lieu_THCS_AI_Nghe_An_2026_Offline_QR_Dau_Cuoi.zip` gồm website chạy bằng `BAT_DAU.html`, 169 ảnh xem trước, hai bộ V5/TRAINING (14 cặp PPTX/PDF có QR đầu/cuối), 36 Master Prompt, 12 bộ sản phẩm, video/audio/phụ đề, sổ tay, biểu mẫu và công cụ Excel. Đường dẫn tải trên bản ngoại tuyến trỏ tới tệp nằm trong gói. QR và dịch vụ trực tuyến cần mạng; phiếu khảo sát ngoại tuyến xuất JSON và có thể nhập vào form trực tuyến để kiểm tra, đồng ý gửi khi có mạng.
+
+Phiếu 2.0 có 30 mục (5 mục/chuyên đề), 6 tình huống, thông tin nhu cầu theo môn/khối, công cụ, ưu tiên, trở ngại và điều kiện hỗ trợ. Bản nháp, JSON/CSV và tổng hợp ngoại tuyến phân biệt V1/V2. Form lưu tập trung giữ dữ liệu cũ, nhận cả V1/V2, lưu toàn bộ câu trả lời gốc; quản lý có xuất CSV/JSONL và sao lưu JSON nhiều phần. Không đặt trần số phiếu hoặc hạn mức chung theo IP/trình duyệt trong ứng dụng; hạ tầng Sites/Cloudflare vẫn có hạn mức dung lượng và thực thi.
+
+Slide QR mới ghi 30 mục / 6 tình huống / 15–18 phút. Tên tệp mới có `_v2`; PDF, PPTX và 7 ảnh mở đầu trong trình xem đồng bộ. Tất cả tệp/bản phát hành trước được giữ lại, có liên kết tải gói v1.0.0 trên website.
