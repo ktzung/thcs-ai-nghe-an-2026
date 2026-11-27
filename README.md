@@ -36,6 +36,12 @@ Nội dung phát triển từ yêu cầu khóa tập huấn; kế thừa bài gi
 
 Ảnh minh họa AI và dữ liệu học sinh/tài liệu nội bộ trong các mẫu là hư cấu. Audio là TTS; video ghép ảnh/slide với TTS. Các mẫu web chạy theo kịch bản/quy tắc, không gọi mô hình AI. Bộ ca thử trợ lý chưa chạy trên mô hình đích. Chưa có số liệu hiệu quả học tập đã đo. Giáo viên cần thẩm định kiến thức, mục tiêu, nguồn và điều kiện thực tế. Nguồn pháp lý kế thừa V3 cần được kiểm tra hiệu lực khi áp dụng.
 
-Website không cài analytics hay tài khoản. Tìm kiếm, chỉnh prompt và khảo sát thực hiện trong trình duyệt. Học viên chủ động tải và nộp kết quả; website không tự gửi câu trả lời hay tệp tổng hợp lên máy chủ. GitHub và liên kết bên ngoài có chính sách riêng.
+Website GitHub Pages không cài analytics hay tài khoản. Kho Master Prompt và bản khảo sát ngoại tuyến xử lý trong trình duyệt. Form trực tuyến trên ChatGPT Sites lưu câu trả lời khi học viên chủ động gửi theo thông báo trên form; bản ngoại tuyến cần tải và chủ động nộp tệp kết quả. GitHub và các dịch vụ liên kết có chính sách riêng.
 
 Font Be Vietnam Pro: SIL Open Font License 1.1, kèm tại `docs/assets/fonts/OFL.txt`. Không sử dụng logo hay danh nghĩa cơ quan tổ chức để chứng thực website. Nguồn bên thứ ba giữ điều kiện sử dụng riêng; kho không áp dụng một giấy phép mở chung cho toàn bộ tài liệu.
+
+## Khảo sát có lưu dữ liệu
+
+Form trực tuyến: https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt.site
+
+Trang quản lý: https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt.site/quan-ly (tài khoản ChatGPT chủ sở hữu). Dữ liệu lưu trên D1 của Site, không nằm trong repository GitHub Pages. `docs/khao-sat.html` giới thiệu hai lựa chọn; bản xử lý cục bộ trước đây được giữ tại `docs/khao-sat-ngoai-tuyen.html`.
