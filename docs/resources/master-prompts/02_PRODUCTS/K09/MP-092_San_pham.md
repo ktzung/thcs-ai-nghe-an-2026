@@ -1,0 +1,3 @@
+Màn hình hiện câu số n/8 và các lựa chọn. Nút “Kiểm tra” chỉ hoạt động khi đã chọn. Chấm lần đầu được lưu cục bộ trong bộ nhớ trang; lần thử tiếp theo giúp luyện tập, không thay kết quả lần đầu. Khi trả lời đủ 8 câu, nút tải JSON ghi các trường question_id, first_answer, correct, attempts và không có họ tên.
+
+Chưa làm câu nào: hiển thị “Chưa trả lời”, không phải “Sai”. Nút làm lại xóa lượt hiện tại sau thao tác của người dùng. App mẫu không gửi mạng, không lưu dữ liệu sau khi đóng trang. Giáo viên dùng JSON như một minh chứng phụ, không tự kết luận năng lực từ điểm.

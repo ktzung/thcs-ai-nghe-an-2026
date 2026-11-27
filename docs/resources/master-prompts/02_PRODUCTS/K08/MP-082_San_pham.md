@@ -1,0 +1,3 @@
+Sách mẫu có 6 trang. Mở Sach_lat.html trong trình duyệt; nút “Trang sau” và phím phải tăng một trang, nút “Trang trước” và phím trái giảm một trang. Ở trang đầu/cuối, nút tương ứng bị vô hiệu hóa. Tiến độ luôn hiện “Trang n/6”. Ảnh có mô tả thay thế. Nút “In bản đọc” hiển thị cả sáu trang khi in.
+
+Không dùng hiệu ứng lật 3D để tránh chóng mặt và lỗi máy yếu. Không nạp font hay thư viện qua mạng. Mục “Gợi ý cho giáo viên” đóng mặc định. Bản in giữ văn bản và nhiệm vụ tương đương.

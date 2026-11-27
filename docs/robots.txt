@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ktzung.github.io/thcs-ai-nghe-an-2026/sitemap.xml

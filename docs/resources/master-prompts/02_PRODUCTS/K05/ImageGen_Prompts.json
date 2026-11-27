@@ -1,0 +1,26 @@
+[
+  {
+    "key": "Luu_vuc",
+    "prompt": "Use case: educational editorial illustration. Create a wide 16:9 watercolor and gouache landscape for a Vietnamese middle-school lesson about the water cycle. Ocean on the left, winding river flowing downhill from a mountain in the center toward the ocean, clear sunlight from the upper left, a few realistic clouds above the mountain, green vegetation. Show a modest soil cross section at the bottom right with soil layers and saturated porous material, no giant hollow underground cave or lake. No arrows, no labels, no writing, no numbers, no logos. Do not depict invisible water vapor as visible white smoke. Leave clean space in the sky and neutral landscape areas for labels later. Calm teal, ocean blue and ochre palette, sophisticated textbook editorial painting, coherent scale and plausible landscape. This is an illustrative model, not measured evidence.",
+    "source": "[đường dẫn biên soạn đã lược bỏ]",
+    "mode": "built-in image_gen.imagegen",
+    "file": "Luu_vuc.png",
+    "saved_path": "[đường dẫn biên soạn đã lược bỏ] huan Nghe An/THCS_AI_MASTER_PROMPT_V4/02_PRODUCTS/K05/Luu_vuc.png"
+  },
+  {
+    "key": "Truyen_tranh",
+    "prompt": "Create one landscape 16:9 sheet with four equal comic panels in a 2 by 2 grid and clean white gutters. Vietnamese middle-school educational watercolor comic. Two consistent Vietnamese young teenagers, a girl with short black hair and a boy with straight black hair, wearing ordinary modest school shirts, at a school washing area. Panel 1: they notice a tap dripping into a sink, concern and curiosity. Panel 2: they point to a simple blank maintenance notice near the sink and decide to report, no one dismantles anything. Panel 3: they tell an adult female teacher who takes a note; no tools in children's hands. Panel 4: on the next day they check the sink, closed tap, one teen records in a notebook. Keep character appearance consistent. No speech bubbles, no words, no letters, no logos, no numerical water-saving claims. Clear sequence, warm ochre and teal, attractive restrained detailed comic illustration for readers aged 11–15, not kindergarten style.",
+    "source": "[đường dẫn biên soạn đã lược bỏ]",
+    "mode": "built-in image_gen.imagegen",
+    "file": "Truyen_tranh.png",
+    "saved_path": "[đường dẫn biên soạn đã lược bỏ] huan Nghe An/THCS_AI_MASTER_PROMPT_V4/02_PRODUCTS/K05/Truyen_tranh.png"
+  },
+  {
+    "key": "Giot_mua",
+    "prompt": "Use case: original storybook cover illustration. Portrait 4:5 sophisticated watercolor picture for a Vietnamese middle-school reading story titled later outside the image. A small friendly translucent blue water-drop character, clearly a literary personification, perched on the tip of a leaf above a quiet lake after rain. In background a distant mountain, pale clouds, a river continuing through the landscape and sunlit foliage. The water drop has a very subtle face, no human limbs and no giant cartoon eyes. Poetic, atmospheric blue and green with warm ochre highlights, editorial literature illustration suitable for ages 11–15. Leave the top quarter mostly pale sky for a title added later. No text, no letters, no arrows, no logo. This is a fictional story illustration and must not look like a scientific diagram.",
+    "source": "[đường dẫn biên soạn đã lược bỏ]",
+    "mode": "built-in image_gen.imagegen",
+    "file": "Giot_mua.png",
+    "saved_path": "[đường dẫn biên soạn đã lược bỏ] huan Nghe An/THCS_AI_MASTER_PROMPT_V4/02_PRODUCTS/K05/Giot_mua.png"
+  }
+]

@@ -1,0 +1,37 @@
+﻿Ma,Kho,Ten,V3,Prompt_MD,San_pham_MD
+MP-011,Thiết kế bài dạy và phân hóa,Kế hoạch bài dạy 45 phút,"CD03-07, CD03-08, CD03-14, CD03-15, CD03-16, CD03-17, CD03-24",01_LIBRARY/Prompts/K01/MP-011.md,02_PRODUCTS/K01/MP-011_San_pham.md
+MP-012,Thiết kế bài dạy và phân hóa,Ma trận mục tiêu hoạt động minh chứng,"CD03-07, CD03-08, CD03-14, CD03-15, CD03-16, CD03-17, CD03-24",01_LIBRARY/Prompts/K01/MP-012.md,02_PRODUCTS/K01/MP-012_San_pham.md
+MP-013,Thiết kế bài dạy và phân hóa,Ba mức giàn giáo cùng một đích,"CD03-07, CD03-08, CD03-14, CD03-15, CD03-16, CD03-17, CD03-24",01_LIBRARY/Prompts/K01/MP-013.md,02_PRODUCTS/K01/MP-013_San_pham.md
+MP-021,Tri thức có căn cứ và kiểm chứng,Tóm tắt hồ sơ kèm mã nguồn,"CD02-06, CD02-07, CD02-08, CD02-09, CD02-10",01_LIBRARY/Prompts/K02/MP-021.md,02_PRODUCTS/K02/MP-021_San_pham.md
+MP-022,Tri thức có căn cứ và kiểm chứng,Phiếu SIFT cho một tin lan truyền,"CD02-06, CD02-07, CD02-08, CD02-09, CD02-10",01_LIBRARY/Prompts/K02/MP-022.md,02_PRODUCTS/K02/MP-022_San_pham.md
+MP-023,Tri thức có căn cứ và kiểm chứng,Bộ câu hỏi truy xuất nguồn có kiểm lỗi,"CD02-06, CD02-07, CD02-08, CD02-09, CD02-10",01_LIBRARY/Prompts/K02/MP-023.md,02_PRODUCTS/K02/MP-023_San_pham.md
+MP-031,Đề kiểm tra phản hồi và dữ liệu,Bài chẩn đoán sáu câu và đáp án,"CD05-05, CD05-06, CD05-07, CD05-08, CD05-13, CD05-15",01_LIBRARY/Prompts/K03/MP-031.md,02_PRODUCTS/K03/MP-031_San_pham.md
+MP-032,Đề kiểm tra phản hồi và dữ liệu,Phản hồi để học sinh tự sửa,"CD05-05, CD05-06, CD05-07, CD05-08, CD05-13, CD05-15",01_LIBRARY/Prompts/K03/MP-032.md,02_PRODUCTS/K03/MP-032_San_pham.md
+MP-033,Đề kiểm tra phản hồi và dữ liệu,Phân tích dữ liệu với mẫu số rõ ràng,"CD05-05, CD05-06, CD05-07, CD05-08, CD05-13, CD05-15",01_LIBRARY/Prompts/K03/MP-033.md,02_PRODUCTS/K03/MP-033_San_pham.md
+MP-041,Slide trực quan và nâng cấp bài giảng,Storyboard sáu slide một câu hỏi,"CD04-05, CD04-06, CD04-10, CD04-21",01_LIBRARY/Prompts/K04/MP-041.md,02_PRODUCTS/K04/MP-041_San_pham.md
+MP-042,Slide trực quan và nâng cấp bài giảng,Cải tiến slide nhiều chữ,"CD04-05, CD04-06, CD04-10, CD04-21",01_LIBRARY/Prompts/K04/MP-042.md,02_PRODUCTS/K04/MP-042_San_pham.md
+MP-043,Slide trực quan và nâng cấp bài giảng,Kiểm duyệt slide trước trình chiếu,"CD04-05, CD04-06, CD04-10, CD04-21",01_LIBRARY/Prompts/K04/MP-043.md,02_PRODUCTS/K04/MP-043_San_pham.md
+MP-051,Ảnh infographic và truyện tranh,Ảnh nền cho bài học nước,"CD04-08, CD04-09, CD04-16, CD04-18",01_LIBRARY/Prompts/K05/MP-051.md,02_PRODUCTS/K05/MP-051_San_pham.md
+MP-052,Ảnh infographic và truyện tranh,Infographic giải thích quá trình,"CD04-08, CD04-09, CD04-16, CD04-18",01_LIBRARY/Prompts/K05/MP-052.md,02_PRODUCTS/K05/MP-052_San_pham.md
+MP-053,Ảnh infographic và truyện tranh,Truyện tranh bốn khung có nhiệm vụ,"CD04-08, CD04-09, CD04-16, CD04-18",01_LIBRARY/Prompts/K05/MP-053.md,02_PRODUCTS/K05/MP-053_San_pham.md
+MP-061,Âm thanh thơ và nhạc giáo dục,Đối thoại nghe A1 có đáp án,"CD04-14, CD04-17",01_LIBRARY/Prompts/K06/MP-061.md,02_PRODUCTS/K06/MP-061_San_pham.md
+MP-062,Âm thanh thơ và nhạc giáo dục,Thơ mới và hướng dẫn giọng đọc,"CD04-14, CD04-17",01_LIBRARY/Prompts/K06/MP-062.md,02_PRODUCTS/K06/MP-062_San_pham.md
+MP-063,Âm thanh thơ và nhạc giáo dục,Lời ca và brief tạo nhạc,"CD04-14, CD04-17",01_LIBRARY/Prompts/K06/MP-063.md,02_PRODUCTS/K06/MP-063_San_pham.md
+MP-071,Video micro learning và chuyển động,Kịch bản video 72 giây,"CD04-11, CD04-12, CD04-14, CD04-17",01_LIBRARY/Prompts/K07/MP-071.md,02_PRODUCTS/K07/MP-071_San_pham.md
+MP-072,Video micro learning và chuyển động,Prompt chuyển ảnh thành cảnh video,"CD04-11, CD04-12, CD04-14, CD04-17",01_LIBRARY/Prompts/K07/MP-072.md,02_PRODUCTS/K07/MP-072_San_pham.md
+MP-073,Video micro learning và chuyển động,Đóng gói video phụ đề và kiểm lỗi,"CD04-11, CD04-12, CD04-14, CD04-17",01_LIBRARY/Prompts/K07/MP-073.md,02_PRODUCTS/K07/MP-073_San_pham.md
+MP-081,Sách lật và câu chuyện học tập,Truyện sáu trang có câu hỏi,"CD04-13, CD04-21, CD04-22",01_LIBRARY/Prompts/K08/MP-081.md,02_PRODUCTS/K08/MP-081_San_pham.md
+MP-082,Sách lật và câu chuyện học tập,Chuyển truyện thành sách lật ngoại tuyến,"CD04-13, CD04-21, CD04-22",01_LIBRARY/Prompts/K08/MP-082.md,02_PRODUCTS/K08/MP-082_San_pham.md
+MP-083,Sách lật và câu chuyện học tập,Phiếu đọc hiểu và phản hồi,"CD04-13, CD04-21, CD04-22",01_LIBRARY/Prompts/K08/MP-083.md,02_PRODUCTS/K08/MP-083_San_pham.md
+MP-091,Trò chơi và ứng dụng học tập,Trò chơi sửa hiểu nhầm,"CD04-19, CD04-20, CD04-22",01_LIBRARY/Prompts/K09/MP-091.md,02_PRODUCTS/K09/MP-091_San_pham.md
+MP-092,Trò chơi và ứng dụng học tập,Ứng dụng luyện tập và xuất kết quả cục bộ,"CD04-19, CD04-20, CD04-22",01_LIBRARY/Prompts/K09/MP-092.md,02_PRODUCTS/K09/MP-092_San_pham.md
+MP-093,Trò chơi và ứng dụng học tập,Thẩm định app do AI tạo,"CD04-19, CD04-20, CD04-22",01_LIBRARY/Prompts/K09/MP-093.md,02_PRODUCTS/K09/MP-093_San_pham.md
+MP-101,Gia sư tiếng Anh có giàn giáo,Gia sư hội thoại từng lượt,"CD03-14, CD03-23, CD05-13",01_LIBRARY/Prompts/K10/MP-101.md,02_PRODUCTS/K10/MP-101_San_pham.md
+MP-102,Gia sư tiếng Anh có giàn giáo,Phản hồi nói với giới hạn rõ,"CD03-14, CD03-23, CD05-13",01_LIBRARY/Prompts/K10/MP-102.md,02_PRODUCTS/K10/MP-102_San_pham.md
+MP-103,Gia sư tiếng Anh có giàn giáo,Rubric và phiếu quan sát hội thoại,"CD03-14, CD03-23, CD05-13",01_LIBRARY/Prompts/K10/MP-103.md,02_PRODUCTS/K10/MP-103_San_pham.md
+MP-111,Quản trị lớp học và PLC,Biên bản quyết định và việc phải làm,"CD06-05, CD06-06, CD06-07, CD06-09, CD06-10, CD06-11, CD06-13",01_LIBRARY/Prompts/K11/MP-111.md,02_PRODUCTS/K11/MP-111_San_pham.md
+MP-112,Quản trị lớp học và PLC,Thông báo phụ huynh có kiểm nguồn,"CD06-05, CD06-06, CD06-07, CD06-09, CD06-10, CD06-11, CD06-13",01_LIBRARY/Prompts/K11/MP-112.md,02_PRODUCTS/K11/MP-112_San_pham.md
+MP-113,Quản trị lớp học và PLC,Kế hoạch PLC bốn tuần có RACI,"CD06-05, CD06-06, CD06-07, CD06-09, CD06-10, CD06-11, CD06-13",01_LIBRARY/Prompts/K11/MP-113.md,02_PRODUCTS/K11/MP-113_San_pham.md
+MP-121,Trợ lý chuyên biệt agent và sáng kiến,System instructions và bộ kiểm thử,"CD05-17, CD05-18, CD05-19, CD05-20, CD05-21, CD06-08",01_LIBRARY/Prompts/K12/MP-121.md,02_PRODUCTS/K12/MP-121_San_pham.md
+MP-122,Trợ lý chuyên biệt agent và sáng kiến,Agent tổ chức kho ở chế độ xem trước,"CD05-17, CD05-18, CD05-19, CD05-20, CD05-21, CD06-08",01_LIBRARY/Prompts/K12/MP-122.md,02_PRODUCTS/K12/MP-122_San_pham.md
+MP-123,Trợ lý chuyên biệt agent và sáng kiến,Đề cương sáng kiến có kế hoạch lấy minh chứng,"CD05-17, CD05-18, CD05-19, CD05-20, CD05-21, CD06-08",01_LIBRARY/Prompts/K12/MP-123.md,02_PRODUCTS/K12/MP-123_San_pham.md

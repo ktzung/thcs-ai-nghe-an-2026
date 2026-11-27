@@ -1,0 +1,12 @@
+HỌC LIỆU THCS · NGHỆ AN 2026
+Bản trình chiếu chính: V5 (156 slide); kho Master Prompt: V4 (36 mẫu / 12 kho).
+Giáo trình, sổ tay và công cụ nền: V3. Các bản gốc được giữ nguyên.
+Các ví dụ, nhân vật, dữ liệu lớp học và tài liệu nội bộ trong bộ mẫu là hư cấu.
+Ảnh minh họa được tạo bằng AI; âm thanh mẫu là TTS; video được ghép từ ảnh/slide và TTS.
+Sản phẩm web ngoại tuyến là minh họa có kịch bản hoặc theo quy tắc, không kết nối AI trực tiếp.
+Ca thử trợ lý chưa chạy trên mô hình đích. Chưa có số liệu hiệu quả học tập đã đo.
+Giáo viên thẩm định kiến thức, mục tiêu, nguồn và điều kiện lớp học trước khi dùng.
+Nguồn pháp lý tham khảo kế thừa V3; cần đối chiếu hiệu lực văn bản khi áp dụng.
+Không nhập dữ liệu nhận diện học sinh vào công cụ AI công cộng.
+Định hướng tham khảo: https://diavn.github.io/research/shd-ai/?lang=vi#content
+Font Be Vietnam Pro được phân phối theo SIL OFL 1.1 (assets/fonts/OFL.txt).
