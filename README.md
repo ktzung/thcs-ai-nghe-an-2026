@@ -1,0 +1,40 @@
+# Sư phạm số THCS · Nghệ An 2026
+
+Website giới thiệu và cung cấp học liệu cho chương trình **Phát triển năng lực số và sư phạm số thích ứng dành cho giáo viên THCS trong thời đại trí tuệ nhân tạo**.
+
+**Website:** https://ktzung.github.io/thcs-ai-nghe-an-2026/
+
+## Nội dung
+
+- Sáu chuyên đề, 156 slide V5; đọc PDF và tải PowerPoint.
+- 32 bộ tài nguyên có tìm kiếm, lọc theo chuyên đề và loại học liệu.
+- 36 Master Prompt / 12 kho V4: chỉnh dữ kiện, sao chép, tải TXT, đọc sản phẩm mẫu và phép kiểm.
+- Video có phụ đề, audio TTS, infographic, sách lật, trò chơi và các mẫu web ngoại tuyến.
+- Giáo trình, sổ tay, biểu mẫu và công cụ Excel nền V3.
+- Kế hoạch chuyển hóa sau tập huấn trong 4 tuần.
+
+## Chạy và cập nhật
+
+Trang tĩnh HTML/CSS/JavaScript, không cần build hay khóa API.
+
+```sh
+python3 -m http.server 8765 --directory docs
+```
+
+Mở `http://localhost:8765/`. Sửa nội dung trong `docs/`; `data/catalog.js` chứa danh mục và `data/library.js` chứa kho prompt. Đường dẫn đều hỗ trợ GitHub Pages project subpath.
+
+GitHub Pages xuất bản từ nhánh `main`, thư mục `/docs`. `.nojekyll` cho phép phục vụ nguyên trạng các tệp học liệu.
+
+Tệp PowerPoint V5 và ZIP ngoại tuyến được cung cấp qua Release `v1.0.0`. Các tệp lớn không được commit vào lịch sử Git. ZIP công khai được chọn lọc từ học liệu, loại dữ liệu dựng và đường dẫn máy biên soạn; không thay thế hay sửa bản gốc.
+
+Các script trong `scripts/` hỗ trợ chuẩn bị bản sao từ bộ học liệu gốc, đóng gói ZIP và kiểm tra với Playwright. Kiểm tra giao diện cần cài `playwright`; có thể chọn browser qua biến `BROWSER_EXECUTABLE`, URL qua `BASE_URL`.
+
+## Nguồn và phạm vi
+
+Nội dung phát triển từ yêu cầu khóa tập huấn; kế thừa bài giảng V5, kho mẫu V4 và sổ tay/công cụ V3 của cùng bộ học liệu. Định hướng tham khảo: [SHD-AI](https://diavn.github.io/research/shd-ai/?lang=vi#content).
+
+Ảnh minh họa AI và dữ liệu học sinh/tài liệu nội bộ trong các mẫu là hư cấu. Audio là TTS; video ghép ảnh/slide với TTS. Các mẫu web chạy theo kịch bản/quy tắc, không gọi mô hình AI. Bộ ca thử trợ lý chưa chạy trên mô hình đích. Chưa có số liệu hiệu quả học tập đã đo. Giáo viên cần thẩm định kiến thức, mục tiêu, nguồn và điều kiện thực tế. Nguồn pháp lý kế thừa V3 cần được kiểm tra hiệu lực khi áp dụng.
+
+Website không cài analytics, không có tài khoản hay biểu mẫu gửi dữ liệu. Tìm kiếm và chỉnh prompt thực hiện trong trình duyệt. GitHub và liên kết bên ngoài có chính sách riêng.
+
+Font Be Vietnam Pro: SIL Open Font License 1.1, kèm tại `docs/assets/fonts/OFL.txt`. Không sử dụng logo hay danh nghĩa cơ quan tổ chức để chứng thực website. Nguồn bên thứ ba giữ điều kiện sử dụng riêng; kho không áp dụng một giấy phép mở chung cho toàn bộ tài liệu.
