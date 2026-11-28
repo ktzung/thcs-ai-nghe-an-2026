@@ -17,7 +17,7 @@ def section(page, *, id=None, cls=None):
     raise ValueError(f'Missing section {id or cls}')
 
 def header(prefix='',active=''):
-    nav=[('khoa-hoc.html','Khóa học','course'),('mon-hoc/','Xưởng bộ môn','subjects'),('hoc-lieu.html','Kho tài nguyên','resources'),('khao-sat.html','Khảo sát','survey')]
+    nav=[('khoa-hoc.html','Khóa học','course'),('mon-hoc/','Xưởng bộ môn','subjects'),('hoc-lieu.html','Kho tài nguyên','resources'),('khao-sat.html','Khảo sát','survey'),('de-thi/','Đề thi cuối khoá','exam')]
     mark='<svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M5 9c7-2 12-1 17 3 5-4 10-5 17-3v27c-7-2-12-1-17 3-5-4-10-5-17-3V9Z" stroke="currentColor" stroke-width="2.3"/><path d="M22 12v27M10 18h7m10 0h7M10 24h7m10 0h7" stroke="currentColor" stroke-width="2"/><circle cx="35" cy="8" r="6" fill="#e3b968" stroke="white" stroke-width="2"/></svg>'
     links=''.join(f'<a href="{prefix+p}" {"aria-current=\"page\"" if active==key else ""} data-online="{BASE+p}" {"data-local-subjects" if key=="subjects" else ""}>{label}</a>' for p,label,key in nav)
     return f'''<a class="skip" href="#main">Đến nội dung chính</a><header class="app-header"><div class="app-header-inner"><a class="app-brand" href="{prefix}index.html" data-home>{mark}<span>Sư phạm số<small>THCS · NGHỆ AN 2026</small></span></a><button type="button" class="app-menu-toggle" aria-expanded="false" aria-controls="app-nav">Danh mục <span aria-hidden="true">☰</span></button><nav id="app-nav" aria-label="Điều hướng chính">{links}<a class="app-download" href="{prefix}hoc-lieu.html#tai-ve" data-online="{BASE}hoc-lieu.html#tai-ve">Tải ngoại tuyến</a></nav></div></header>'''
