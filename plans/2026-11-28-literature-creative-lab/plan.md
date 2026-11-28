@@ -1,6 +1,6 @@
 ---
 title: Không gian sáng tạo học liệu Ngữ văn
-status: in-progress
+status: completed
 priority: P1
 effort: large
 branch: main
@@ -20,9 +20,9 @@ Các giai đoạn và minh chứng nghiệm thu nằm trong các tệp phase bê
 | Giai đoạn | Trạng thái | Căn cứ |
 | --- | --- | --- |
 | 1 · Khảo sát và hợp đồng dữ liệu | completed | Kiến trúc được rà; kho có đủ 60 ID, 10 nhóm và chính sách nguồn |
-| 2 · Giao diện và workflow | completed | Có triển khai; đang sửa các cửa kiểm prompt, payload và bảo toàn sửa tay |
-| 3 · 12 mẫu tiêu biểu | completed | Có nội dung/renderer; chờ kiểm bản phân phối sau sửa in |
-| 4 · Mở rộng 60 tài nguyên | completed | Kho dữ liệu đủ; chờ kiểm toàn bộ bản giáo viên/học sinh và gói tải |
-| 5 · Kiểm định và công bố | in-progress | Chờ báo cáo mới, bảo toàn học liệu và receipt GitHub Pages đúng commit |
+| 2 · Giao diện và workflow | completed | 137 kiểm UI và 2.001 kiểm hoàn thiện đạt; prompt, payload và khôi phục sửa tay đã kiểm |
+| 3 · 12 mẫu tiêu biểu | completed | 12 mẫu tiêu biểu chạy trong bản phân phối; ảnh thực và PDF đã dựng, rà nội dung |
+| 4 · Mở rộng 60 tài nguyên | completed | 120 bản giáo viên/học sinh, 120 PDF, 300 TXT và hai ZIP ngoại tuyến đạt kiểm |
+| 5 · Kiểm định và công bố | completed | GitHub Pages built đúng commit 4d621d2; 17 tệp công khai trùng SHA256 bản chốt |
 
-Các checkbox trong cả năm phase sẽ được rà lại cùng bằng chứng. Không tự gán điểm chất lượng từ số kiểm tra; thẩm định chuyên môn và hiệu quả học tập được nêu riêng trong hồ sơ kiểm định.
+Cả năm phase đã đối chiếu với bằng chứng hoàn thiện và công bố. Không tự gán điểm chất lượng từ số kiểm tra; thẩm định chuyên môn và hiệu quả học tập được nêu riêng trong hồ sơ kiểm định.

@@ -1,7 +1,7 @@
 ---
 phase: 5
 title: Giai đoạn 5
-status: in-progress
+status: completed
 priority: P1
 dependencies: []
 ---
@@ -12,8 +12,10 @@ Content, interaction, accessibility, compatibility and deployment evidence.
 
 ## Nghiệm thu
 
-- [ ] Catalog validators and browser tests pass; old learning-resource hashes remain intact; live GitHub Pages matches verified output.
+- [x] Catalog validators and browser tests pass; old learning-resource hashes remain intact; live GitHub Pages matches verified output.
 
-## Minh chứng đang đối chiếu
+## Minh chứng hoàn thành
 
-Đã có triển khai; chờ báo cáo kiểm bản dựng sau khắc phục và cửa kiểm của giai đoạn. Không dùng kết quả phiên cũ để đánh dấu hoàn thành bản sửa.
+Bản chốt đạt 2.001 kiểm hoàn thiện, 137 kiểm giao diện và kiểm nội dung 120 PDF/338 trang. Hai gói ZIP đã kiểm ngoại tuyến và cho SHA256 giống nhau qua hai lượt đóng gói. GitHub Pages đã built đúng commit phát hành; 17 tệp công khai trùng byte bản chốt.
+
+Publication receipt: `4d621d2d60195e82decb936e7ee9bbd88e503bf5`, GitHub Pages `built` at `2026-11-28T05:39:53Z`; `.build/literature/live-release.json` passed all17 current/archive file SHA256 checks.
