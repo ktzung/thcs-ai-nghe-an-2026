@@ -1,0 +1,91 @@
+{
+  "id": "PED04",
+  "title": "Bộ khởi động: Sáu cách mở một câu hỏi",
+  "description": "Sáu thẻ khởi động có mục đích riêng: điều kiện, điểm nhìn, căn cứ, phản biện, biểu diễn và nhan đề.",
+  "work": "Mở câu hỏi từ một hành lang",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chiều thứ sáu, nhóm của Linh muốn đặt một chậu bàng nhỏ ở hành lang. Mọi người chọn ngay chỗ có nắng cạnh cửa lớp. Bác bảo vệ đi qua, nhắc rằng lối ấy còn dùng để chuyển đồ và giúp người di chuyển khó khăn đi lại. Một bạn đề nghị bỏ chậu cây; Linh lại lấy giấy vẽ hai cách đặt khác.\nSáng hôm sau, nhóm mang bản vẽ hỏi người thường đi qua hành lang. Có người cần lối rộng, có người thích nhìn thấy cây từ trong lớp. Cuối cùng, nhóm chọn một góc không chắn đường và làm thẻ nhắc lịch chăm cây. Linh giữ cả bản vẽ bị bỏ: nhờ nó, nhóm hiểu rằng một chỗ đẹp còn phải là chỗ để nhiều người cùng sử dụng.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "cards",
+    "title": "Mở câu hỏi từ một hành lang",
+    "subtitle": "Ngữ liệu và tình huống tự biên soạn cho tập huấn; không phải văn bản SGK.",
+    "cards": [
+      {
+        "title": "Đổi một điều kiện",
+        "prompt": "Nếu vị trí có nắng là lối đi duy nhất, em cần hỏi gì trước khi đặt cây?",
+        "detail": "Cá nhân viết một câu hỏi, chưa chọn vị trí.",
+        "tag": "Dự đoán"
+      },
+      {
+        "title": "Hai dòng đối thoại",
+        "prompt": "Viết hai lời ngắn của hai người có nhu cầu khác nhau ở hành lang.",
+        "detail": "Mỗi lời tối đa15 chữ, gắn nhãn lời tự biên soạn.",
+        "tag": "Đổi góc nhìn"
+      },
+      {
+        "title": "Chi tiết không được bỏ",
+        "prompt": "Trong bản tóm tắt ba câu, em giữ chi tiết nào để người đọc hiểu vì sao nhóm sửa?",
+        "detail": "Chọn một chi tiết và nói tác dụng.",
+        "tag": "Chọn căn cứ"
+      },
+      {
+        "title": "Một câu gây tranh luận",
+        "prompt": "Phản biện câu “Bản vẽ không được chọn là vô ích”.",
+        "detail": "Nêu một lí do và một chi tiết.",
+        "tag": "Phản biện"
+      },
+      {
+        "title": "Vẽ bằng ba nét",
+        "prompt": "Vẽ hoặc mô tả vị trí cây, lối đi và người sử dụng; ghi điều hình chưa cho biết.",
+        "detail": "Không chấm kỹ năng vẽ; nhãn chữ có thể thay hình.",
+        "tag": "Biểu diễn"
+      },
+      {
+        "title": "Đặt một nhan đề khác",
+        "prompt": "Đề xuất nhan đề mới và giải thích nó làm nổi điều gì.",
+        "detail": "Nhóm nêu hai nhan đề rồi chọn có lí do.",
+        "tag": "Sáng tạo"
+      }
+    ]
+  }
+}

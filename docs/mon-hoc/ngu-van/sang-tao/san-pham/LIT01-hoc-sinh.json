@@ -1,0 +1,114 @@
+{
+  "id": "LIT01",
+  "title": "Infographic Thánh Gióng: truyện kể và ký ức cộng đồng",
+  "description": "Năm bảng thông tin tách anh hùng huyền thoại, địa điểm, nghi lễ và diễn giải văn hóa; mỗi bảng có căn cứ kiểm tra được.",
+  "work": "Thánh Gióng — hồ sơ truyền thuyết và lễ hội",
+  "author": "Tóm lược từ hồ sơ UNESCO và Cục Di sản văn hóa",
+  "sourceType": "paraphrase",
+  "sourceText": "Thánh Gióng được tôn thờ như một anh hùng huyền thoại. Hội Gióng tại Phù Đổng và Sóc tái hiện chiến công bảo vệ cộng đồng qua nghi lễ, biểu tượng. Đền Sóc gắn mô-típ Gióng về trời. Hội được UNESCO ghi danh năm 2010; hoa tre xuất hiện trong thực hành lễ hội.",
+  "references": [
+    {
+      "id": "GIONG",
+      "title": "UNESCO — Gióng festival of Phù Đổng and Sóc temples",
+      "url": "https://ich.unesco.org/en/RL/ging-festival-of-ph-ng-and-sc-temples-00443",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "type": "Primary heritage record",
+      "verified": true,
+      "supports": [
+        "Thánh Gióng được mô tả là anh hùng huyền thoại được tôn thờ.",
+        "Lễ hội tái hiện chiến công bảo vệ cộng đồng bằng biểu tượng nghi lễ.",
+        "Đền Sóc gắn với mô-típ Gióng về trời.",
+        "Hội Gióng được ghi danh năm2010."
+      ],
+      "limits": "Ghi rõ truyền thuyết/huyền thoại, không viết như biên niên sử hay chứng cứ khảo cổ. Nguồn này hỗ trợ hồ sơ di sản, không thay bản kể truyện cụ thể. Không tái sử dụng ảnh UNESCO nếu chưa xác định giấy phép."
+    },
+    {
+      "id": "GIONG_DSVH",
+      "title": "Cục Di sản văn hóa — Hội Gióng ở đền Phù Đổng và đền Sóc",
+      "url": "https://dsvh.gov.vn/hoi-giong-o-den-phu-dong-va-den-soc-486",
+      "publisher": "Cục Di sản văn hóa",
+      "type": "Primary heritage record",
+      "verified": true,
+      "supports": [
+        "Lễ hội thể hiện câu chuyện Gióng qua các biểu tượng, trong đó có hoa tre.",
+        "Hai địa điểm Phù Đổng và Sóc có sinh hoạt lễ hội riêng.",
+        "Nguồn xác nhận việc ghi danh UNESCO tháng11/2010."
+      ],
+      "limits": "Tách mô-típ truyện, thực hành lễ hội và diễn giải văn hóa. Không đồng nhất mọi dị bản."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "infographic",
+    "title": "Thánh Gióng: ba lớp thông tin",
+    "subtitle": "Hồ sơ bối cảnh văn hóa; không thay bản kể truyền thuyết. Hình tự dựng.",
+    "sections": [
+      {
+        "title": "Anh hùng trong huyền thoại",
+        "body": "Thánh Gióng được tôn thờ như một anh hùng huyền thoại. Cách gọi này định vị nhân vật trong truyện kể và tín ngưỡng cộng đồng.",
+        "evidence": "GIONG: mô tả anh hùng huyền thoại.",
+        "question": "Vì sao nhãn “huyền thoại” cần xuất hiện ngay trên bảng?",
+        "tag": "Truyện kể"
+      },
+      {
+        "title": "Hai địa điểm, hai thực hành",
+        "body": "Hồ sơ giới thiệu hội tại Phù Đổng và Sóc. Hai địa điểm có sinh hoạt lễ hội riêng; không gom thành một cảnh truyện duy nhất.",
+        "evidence": "GIONG_DSVH: Phù Đổng và Sóc.",
+        "question": "Tên địa điểm giúp kiểm tra điều gì, và chưa cho biết điều gì về bản kể?",
+        "tag": "Địa điểm"
+      },
+      {
+        "title": "Mô-típ về trời",
+        "body": "Đền Sóc gắn với mô-típ Gióng về trời. Từ “mô-típ” nhắc người đọc đang nói về yếu tố truyện kể được tưởng nhớ.",
+        "evidence": "GIONG: đền Sóc và mô-típ về trời.",
+        "question": "Nếu bỏ từ “mô-típ”, câu trên dễ bị hiểu lệch thế nào?",
+        "tag": "Biểu tượng"
+      },
+      {
+        "title": "Hoa tre trong lễ hội",
+        "body": "Hoa tre xuất hiện trong thực hành lễ hội theo hồ sơ của Cục Di sản văn hóa. Mối liên hệ với ý nghĩa truyện cần được lập luận, không tự động coi là một đáp án duy nhất.",
+        "evidence": "GIONG_DSVH: biểu tượng hoa tre.",
+        "question": "Em cần thêm bằng chứng nào để giải thích biểu tượng hoa tre trong một bản kể?",
+        "tag": "Nghi lễ"
+      },
+      {
+        "title": "Một mốc có thể kiểm chứng",
+        "body": "Hội Gióng được UNESCO ghi danh năm 2010. Đây là mốc hồ sơ di sản, không phải niên đại của chiến công huyền thoại.",
+        "evidence": "GIONG và GIONG_DSVH: ghi danh năm 2010.",
+        "question": "Hãy viết một câu ghép giữ hai lớp thời gian không bị trộn.",
+        "tag": "Hồ sơ"
+      }
+    ]
+  }
+}

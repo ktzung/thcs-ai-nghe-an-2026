@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Người hướng dẫn viết đoạn văn với giàn đỡ chứng cứ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Khung hỗ trợ: {{sentence_frame}}
+Nhiệm vụ chuyển giao: {{writing_transfer}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo quy trình sửa bản nháp về Chiếc ghế dưới cây bàng theo bốn thao tác; giữ bản trước, bản sau minh họa và lý do cụ thể cho từng sửa.
+Phiên bản: Cơ bản — Sửa hai lỗi sự việc trước, sau đó thêm một câu giải thích chi tiết.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Học sinh tự khoanh lỗi trước khi xem bản sau.
+- Bản sau là một phương án minh họa, không phải đoạn phải chép.
+- Mỗi lần sửa phải chỉ ra chi tiết hoặc logic buộc thay câu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sửa nhận xét luôn nghĩ cho người khác thành nhận xét về sự thay đổi trong truyện.
+- Sửa ghế mới và người viết lời nhắn theo D4,D5.
+- Thay quy tắc giữ mọi đồ cũ bằng một kết có giới hạn.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML có bản trước, bản sau và bốn thẻ sửa chứa từ/câu cũ, phương án mới, lý do và căn cứ; người học ghi cách sửa riêng, in hoặc xuất bản đang dùng.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán bản nháp giả định cho học sinh thật.
+- Không bắt bản sửa phải giống từng chữ của mẫu.
+- Không sửa giọng văn chỉ để tăng vẻ học thuật khi làm mất ý của người viết.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Bốn đoạn from có thật trong bản trước và to có thật trong bản sau.
+- Các chi tiết sửa đúng D4,D5, không bổ sung kết quả hoạt động ngoài truyện.
+- Sau khi ẩn bản sau, học sinh vẫn biết bốn thao tác cần thực hiện.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Giữ bốn phép kiểm nhưng thay nhận xét trung tâm bằng một cách đọc khác có căn cứ; yêu cầu giải thích điều giữ và điều sửa.

@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Biên tập viên infographic văn học kiêm người kiểm chứng hồ sơ di sản
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Thánh Gióng — hồ sơ truyền thuyết và lễ hội
+Tác giả/đơn vị biên soạn: Tóm lược từ hồ sơ UNESCO và Cục Di sản văn hóa
+Loại văn bản: Truyền thuyết
+Tình trạng nguồn: Tóm lược sự kiện có nguồn, không phải nguyên văn
+NGỮ LIỆU:
+Thánh Gióng được tôn thờ như một anh hùng huyền thoại. Hội Gióng tại Phù Đổng và Sóc tái hiện chiến công bảo vệ cộng đồng qua nghi lễ, biểu tượng. Đền Sóc gắn mô-típ Gióng về trời. Hội được UNESCO ghi danh năm 2010; hoa tre xuất hiện trong thực hành lễ hội.
+THAM SỐ RIÊNG:
+Lớp thông tin cần phân biệt: Huyền thoại — thực hành lễ hội — diễn giải văn hóa
+Độ dài chú thích: Mỗi bảng không quá 45 từ, kèm tên nguồn
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Phân loại ít nhất bốn thông tin vào truyện kể, thực hành lễ hội hoặc diễn giải.
+Giải thích một biểu tượng bằng căn cứ của hồ sơ di sản.
+Viết chú thích phân biệt truyền thuyết với sự kiện ghi danh di sản.
+
+5. TASK — NHIỆM VỤ
+Tạo infographic năm bảng về Thánh Gióng từ hai hồ sơ đã cung cấp; chia rõ lớp huyền thoại, thực hành lễ hội và diễn giải của người đọc.
+Phiên bản: Cơ bản — Ba bảng: anh hùng huyền thoại, hai địa điểm lễ hội, ghi danh di sản; học sinh gắn nhãn căn cứ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi bảng đặt một câu hỏi để học sinh phân loại thông tin trước khi đọc gợi ý.
+- Không lấy mốc kiểm kê hay công nhận của di sản làm mốc xảy ra sự kiện trong tác phẩm.
+- Cho người đọc đánh dấu thông tin nguồn có và điều còn phải tìm trong bản kể.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Nêu Thánh Gióng là anh hùng huyền thoại, không phải nhân vật lịch sử đã được xác nhận.
+- Chỉ dùng Phù Đổng, Sóc, mô-típ về trời, hoa tre và ghi danh 2010 trong phạm vi nguồn.
+- Đặt chú thích nguồn ngay cạnh bảng, dùng diễn giải ngắn thay lời trích tự tạo.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bố cục tờ triển lãm dọc; navy, giấy sáng và vàng đồng; hai tuyến ký hiệu phân biệt truyện kể với hồ sơ di sản; hình SVG tự dựng.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML/SVG rộng 960px thích ứng điện thoại: năm bảng có tiêu đề, nội dung, căn cứ và câu hỏi; chế độ trình chiếu từng bảng; bản in giữ chú thích nguồn.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không thêm sự kiện chiến trận, tuổi nhân vật hoặc lời thoại khi nguồn không nêu.
+- Không lấy ảnh từ UNESCO hay bảo tàng nếu chưa rõ quyền sử dụng.
+- Không gắn tác phẩm vào một bộ SGK hay một lớp bắt buộc.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Đối chiếu 2010 với nguồn GIONG và GIONG_DSVH.
+- Tìm và sửa mọi câu biến huyền thoại thành biên niên sử.
+- Tắt màu vẫn nhận ra ba lớp thông tin bằng chữ và đường viền.
+Tiêu chí của tôi:
+Nhân vật được gọi là anh hùng huyền thoại, không được xác nhận như nhân vật lịch sử.
+Nhiệm vụ phân lớp phù hợp mức đọc của lớp được chọn; nhãn khối chỉ là gợi ý.
+Mỗi bảng phục vụ mục tiêu phân biệt truyện kể với hồ sơ văn hóa.
+
+12. ITERATION — CẢI TIẾN
+Đổi trọng tâm từ di sản sang biểu tượng; giữ bảng nguồn, yêu cầu giáo viên bổ sung bản kể trước khi phân tích chi tiết truyện.

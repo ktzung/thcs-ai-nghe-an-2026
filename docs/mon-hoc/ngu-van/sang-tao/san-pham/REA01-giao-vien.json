@@ -1,0 +1,95 @@
+{
+  "id": "REA01",
+  "title": "Phiếu đọc hiểu: giữ lại một chỗ ngồi",
+  "description": "Năm điểm dừng đọc yêu cầu nêu chi tiết, diễn giải và điều chưa biết trong truyện Chiếc ghế dưới cây bàng.",
+  "work": "Chiếc ghế dưới cây bàng",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chiều thứ sáu, sân trường chỉ còn tiếng chổi. Hân kéo chiếc ghế gỗ sứt một chân ra khỏi kho, định đem bỏ.\nDưới cây bàng, bác bảo vệ đặt lên ghế một cuốn sách bọc giấy báo. “Đợi bác kê lại đã”, bác nói. Hân đứng giữ chiếc chân ghế đang nghiêng.\nHai bạn lớp bên đi qua, dừng lại đọc trang sách mở. Một người chạy về lấy miếng gỗ; người kia mang thêm hai cuốn truyện.\nHân lau mặt ghế. Vết mực cũ vẫn còn, nhưng chiếc ghế không chao nữa. Em viết lên tấm bìa: “Đọc xong, để lại một lời nhắn”.\nSáng thứ hai, trên tấm bìa có thêm dòng chữ nhỏ: “Cảm ơn vì chỗ ngồi”. Hân không biết người viết là ai.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "worksheet",
+    "title": "Đọc thấy gì, hiểu thêm gì?",
+    "subtitle": "Phiếu cho truyện tự biên soạn; câu trả lời mở cần được giải thích, không chép gợi ý.",
+    "notes": [
+      {
+        "segment": "D1",
+        "phrase": "sứt một chân",
+        "layer": "từ ngữ",
+        "explanation": "Chi tiết cho biết tình trạng vật thể, làm căn cứ cho ý định ban đầu của Hân.",
+        "question": "Hân định làm gì, chi tiết nào giúp hiểu quyết định ấy?",
+        "teacher": "Nêu ý định đem bỏ và tình trạng ghế; chưa vội gán Hân là người vô tâm."
+      },
+      {
+        "segment": "D2",
+        "phrase": "đứng giữ",
+        "layer": "nghệ thuật",
+        "explanation": "Một động tác nhỏ làm gián đoạn ý định ban đầu.",
+        "question": "Hành động này khác điều Hân định làm ở D1 như thế nào?",
+        "teacher": "So sánh đem bỏ với giúp kê lại; lý do thay đổi cần được nói ở mức suy luận."
+      },
+      {
+        "segment": "D3",
+        "phrase": "mang thêm hai cuốn truyện",
+        "layer": "diễn giải",
+        "explanation": "Việc góp sách mở thêm khả năng dùng chiếc ghế như một chỗ đọc.",
+        "question": "Vì sao sự xuất hiện của hai bạn quan trọng với câu chuyện?",
+        "teacher": "Có vật liệu và sách từ nhiều người; tránh gọi đó là một phong trào của cả trường."
+      },
+      {
+        "segment": "D4",
+        "phrase": "Vết mực cũ vẫn còn",
+        "layer": "nghệ thuật",
+        "explanation": "Truyện giữ dấu cũ trong khi công dụng chiếc ghế thay đổi.",
+        "question": "Nếu ghế được tả là mới tinh, cách hiểu có khác không?",
+        "teacher": "Có thể bàn về giữ lại dấu vết và thay đổi cách dùng; chấp nhận cách đọc khác có chi tiết."
+      },
+      {
+        "segment": "D5",
+        "phrase": "không biết người viết là ai",
+        "layer": "diễn giải",
+        "explanation": "Người viết lời nhắn không được xác định trong ngữ liệu.",
+        "question": "Điều gì có thể khẳng định về lời nhắn và điều gì chưa biết?",
+        "teacher": "Biết lời cảm ơn xuất hiện sáng thứ hai; chưa biết người viết, không tự đặt tên."
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Biên tập viên hướng dẫn sửa câu giữ nguyên thông tin
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 7
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Luyện tập
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Tin nhắn sau cơn mưa
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản tự sự
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Lớp tôi hẹn dọn góc đọc vào chiều thứ Sáu nhưng cơn mưa đến sớm làm những tấm bìa ngoài hành lang bị ướt và chúng tôi phải mang sách vào phòng học rồi nhận ra chưa ai giữ bản danh sách các việc cần làm. Mai quay lại lấy chiếc sổ cũ, Huy tìm khăn lau, còn tôi đứng nhìn chồng sách lộn xộn và nghĩ mọi chuyện đã hỏng. Cô giáo không làm thay. Cô hỏi việc nào còn làm được khi trời mưa. Chúng tôi chia lại công việc, chuyển phần trang trí sang hôm sau và dành buổi chiều để bọc những cuốn sách đang cần sửa.
+THAM SỐ RIÊNG:
+Đích sửa: Rõ thời gian và nguyên nhân
+Thông tin phải giữ: Mưa làm bìa ướt; chuyển sách; cô hỏi; nhóm chia lại việc
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nhận ra câu đầu chứa nhiều sự việc và quan hệ.
+Sửa cấu trúc câu nhưng giữ thông tin nguồn.
+Giải thích một lựa chọn tách hoặc nối bằng tác động đến người đọc.
+
+5. TASK — NHIỆM VỤ
+Tạo hai bản đoạn kể và bốn chú giải sửa câu, tập trung tải thông tin và quan hệ mưa–đổi kế hoạch.
+Phiên bản: Cơ bản — Chỉ tách câu đầu và giải thích hai quan hệ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Soát danh sách sự việc trước và sau.
+- Mỗi thay đổi có một mục đích đọc hiểu.
+- Cho giữ một câu dài nếu nhịp và nghĩa vẫn rõ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ các nhân vật Mai, Huy, tôi và cô giáo.
+- Không thêm giờ, mức hư hỏng hay kết quả ngoài nguồn.
+- Có bốn thay đổi chỉ rõ phần trước–sau.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bàn biên tập hai cột, nối thay đổi bằng chỉ dẫn mảnh; giấy trắng, xanh ngọc cho phần liên kết.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML so sánh bản trước–sau, bốn thẻ giải thích; bản in có đủ hai đoạn và nhiệm vụ tự sửa.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gọi mọi câu dài là câu sai.
+- Không đổi việc cô giáo đặt câu hỏi thành cô giáo làm thay.
+- Không khẳng định nhờ là quan hệ duy nhất có thể diễn giải.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Danh sách sự việc hai bản tương ứng.
+- Mỗi từ nối bổ sung phù hợp mạch nguồn.
+- Bốn lí do sửa liên quan rõ nghĩa, không chỉ làm câu ngắn.
+Tiêu chí của tôi:
+Danh sách sự việc hai bản tương ứng.
+Mỗi từ nối bổ sung phù hợp mạch nguồn.
+Bốn lí do sửa liên quan rõ nghĩa, không chỉ làm câu ngắn.
+
+12. ITERATION — CẢI TIẾN
+Bỏ lần lượt một từ nối để kiểm tra quan hệ có còn đọc được không.

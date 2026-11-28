@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Chuyên viên phân tích minh chứng đánh giá Ngữ văn và biên tập báo cáo có giới hạn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Phạm vi báo cáo: {{report_scope}}
+Khoảng hỗ trợ dự kiến: {{support_window}}
+Giới hạn bắt buộc: {{caution}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo báo cáo từ12 bản ghi mô phỏng, kiểm phép tính, phát hiện nhu cầu đọc thêm và lập kế hoạch hỗ trợ7 ngày.
+Phiên bản: Nâng cao — So nhóm kèm điều kiện nhiệm vụ và thiết kế đối chiếu minh chứng sau hỗ trợ, không tự kết luận tác động.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Bắt đầu bằng phạm vi và chú giải dữ liệu.
+- Mọi phát hiện nối với việc đọc minh chứng gốc.
+- Tách mô tả, giả thuyết nguyên nhân và quyết định hỗ trợ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có tổng24/18/21/23 và trung bình bốn mã.
+- Liệt kê6 ID có mã viết<=1, không nêu tên.
+- Có kế hoạch7 ngày, người phụ trách và dấu hiệu theo dõi.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Báo cáo5 phần, bảng12 hàng, ba phát hiện và kế hoạch hỗ trợ; xuất theo định dạng thực tế triển khai.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không viết đã cải thiện khi chưa có dữ liệu sau.
+- Không suy người học lười hoặc giáo viên dạy kém.
+- Không chuyển mã 0–3 thành điểm thi chính thức.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Cộng đúng tổng24,18,21,23.
+- Đếm đúng6/12 bản viết<=1 và nhómA2, nhómB4.
+- Mỗi câu kết luận có nhãn phạm vi và không gán quan hệ nhân quả.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Rà một câu suy diễn trong báo cáo, viết lại thành phát hiện và câu hỏi cần kiểm.

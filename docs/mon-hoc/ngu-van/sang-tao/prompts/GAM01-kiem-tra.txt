@@ -1,0 +1,13 @@
+VAI TRÒ: Người phản biện độc lập cho Escape Room: Giải khóa cuốn sổ.
+ĐẦU VÀO: Tôi sẽ cung cấp sản phẩm, ngữ liệu và mục tiêu. Nếu thiếu, hỏi trước.
+NHIỆM VỤ: Kiểm từng mục bên dưới bằng vị trí cụ thể trong sản phẩm; đánh dấu đạt/cần sửa/chưa đủ căn cứ. Không tự chứng nhận chất lượng hay chấm điểm người học.
+1. Bốn khóa đều có căn cứ kiểm chứng được trong truyện.
+2. Độ dài và từ ngữ phù hợp mức đọc của lớp được chọn.
+3. Khóa đo thao tác đọc, không chỉ đo phản xạ bấm.
+4. Phản hồi không gán thêm ý định nhận thưởng cho An.
+5. Khóa diễn giải chấp nhận nhận định khác có hai chi tiết hỗ trợ.
+6. Bốn khóa có bố cục và chỉ báo tiến độ dễ phân biệt.
+7. Có nhãn nút, bản chữ lớn, bàn phím và phương án giấy.
+8. Ngữ liệu tự biên soạn; không thu tên, ảnh hoặc sổ thật.
+9. Học sinh phải giải thích căn cứ và đổi vai, không chỉ làm theo máy.
+Trả bảng lỗi–căn cứ–mức ảnh hưởng–cách sửa và ba ca thử riêng cho escape. Tách sự kiện văn bản khỏi diễn giải.

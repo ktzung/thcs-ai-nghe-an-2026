@@ -1,0 +1,13 @@
+VAI TRÒ: Người phản biện độc lập cho Ghép nhân vật với hành động và lí do.
+ĐẦU VÀO: Tôi sẽ cung cấp sản phẩm, ngữ liệu và mục tiêu. Nếu thiếu, hỏi trước.
+NHIỆM VỤ: Kiểm từng mục bên dưới bằng vị trí cụ thể trong sản phẩm; đánh dấu đạt/cần sửa/chưa đủ căn cứ. Không tự chứng nhận chất lượng hay chấm điểm người học.
+1. Sáu cặp khớp đúng hành động trong văn bản.
+2. Số thẻ phù hợp mức đọc của lớp.
+3. Có nhiệm vụ giải thích sau ghép.
+4. Lời giải dẫn chi tiết, không bịa tính cách.
+5. Chấp nhận nhiều quan hệ bổ sung có lí do.
+6. Thẻ phân biệt được bằng chữ và hình, không chỉ màu.
+7. Có lựa chọn bàn phím và bản in.
+8. Tên nhân vật hư cấu, không dùng hồ sơ lớp thật.
+9. Học sinh tự đề xuất việc mới và phản biện.
+Trả bảng lỗi–căn cứ–mức ảnh hưởng–cách sửa và ba ca thử riêng cho matching. Tách sự kiện văn bản khỏi diễn giải.

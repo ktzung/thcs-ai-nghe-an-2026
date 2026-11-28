@@ -1,0 +1,70 @@
+1. ROLE — VAI TRÒ
+Biên tập viên hồ sơ chứng cứ tự sự và người điều phối tranh luận đọc hiểu
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Lão Hạc — hồ sơ sự việc tóm lược
+Tác giả/đơn vị biên soạn: Nam Cao; phần tóm lược do Bộ học liệu biên soạn
+Loại văn bản: Truyện ngắn
+Tình trạng nguồn: Tóm lược sự kiện có nguồn, không phải nguyên văn
+NGỮ LIỆU:
+Ông giáo kể chuyện lão Hạc. Con trai lão đi đồn điền cao su. Lão bán cậu Vàng trong đau xót, nhờ ông giáo giữ vườn cho con và tiền hậu sự. Tin từ Binh Tư khiến ông giáo tạm hiểu lầm; cái chết của lão làm cách hiểu thay đổi.
+THAM SỐ RIÊNG:
+Quy tắc lập giả thuyết: Hai căn cứ ủng hộ và một điều buộc cân nhắc lại
+Trọng tâm điểm nhìn: Thông tin ông giáo nhận từ lão Hạc và từ Binh Tư
+Phạm vi hồ sơ: Chỉ dùng sự việc đã đối chiếu; không tạo lời trích
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Phân biệt sự việc, lời truyền tin và suy luận của người đọc qua năm manh mối.
+Lập hai giả thuyết có ít nhất hai căn cứ và một điều cần xét lại.
+Điều chỉnh một nhận định sau khi đối chiếu luồng thông tin của người kể.
+
+5. TASK — NHIỆM VỤ
+Tạo hồ sơ năm manh mối cho Lão Hạc, giúp người đọc xem ông giáo biết điều gì ở mỗi nguồn thông tin và thử hai giả thuyết không loại trừ cảm xúc phức tạp.
+Phiên bản: Cơ bản — Ba manh mối về quan hệ và một giả thuyết có câu “chưa đủ để khẳng định…”.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi manh mối phân biệt sự việc và cách hiểu, không dùng nhãn nghi phạm.
+- Trước khi bật gợi ý, học sinh phải chọn hai manh mối ủng hộ và một điều làm yếu giả thuyết.
+- Đánh giá khả năng sửa phán đoán, không tìm một kết án nhân vật.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có điểm nhìn ông giáo, con trai đi xa, việc bán Vàng, lời nhờ giữ và tin từ Binh Tư.
+- Nêu việc cách hiểu của ông giáo thay đổi sau cái chết, không thêm lời kể bị thiếu.
+- Hai giả thuyết đều ghi căn cứ, phản biện và giới hạn suy luận; không trích lời tự tạo.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Hồ sơ lưu trữ có thẻ manh mối, nhãn nguồn và hai bàn giả thuyết; navy–đồng, hình vẽ tự dựng; tránh thẩm mỹ hình sự hóa con người.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML có năm thẻ manh mối và hai bảng giả thuyết; người dùng chọn căn cứ, đọc phản chứng và ghi nhận định sửa; bản in giữ nguồn và mức chưa chắc.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không phát minh câu trích hoặc nguyên nhân chi tiết ngoài hồ sơ được kiểm.
+- Không biến Binh Tư thành người kể toàn tri hoặc phán quyết cuối.
+- Không sử dụng bản chép hoàn thiện50% như toàn văn chuẩn của tác phẩm.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm từng ID manh mối trong support tồn tại và thực sự liên quan.
+- Mỗi giả thuyết có một phản chứng hoặc giới hạn, không chỉ gom chi tiết thuận.
+- Đổi thứ tự đọc tin Binh Tư để kiểm người dùng có nhận ra giới hạn thông tin của ông giáo.
+Tiêu chí của tôi:
+Năm manh mối chỉ dùng sự việc và quan hệ đã được nguồn hỗ trợ.
+Hoạt động phân tích điểm nhìn được điều chỉnh độ khó theo lớp đề xuất.
+Từng thao tác điều tra dẫn tới đọc và sửa phán đoán, không chơi hình sự hóa nhân vật.
+
+12. ITERATION — CẢI TIẾN
+Bổ sung một chi tiết do giáo viên trích từ ấn bản hợp pháp, ghi đủ nguồn rồi xem giả thuyết nào cần sửa; không tự điền chỗ thiếu.

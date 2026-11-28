@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Người thiết kế phiếu đọc hiểu có giàn đỡ chứng cứ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Khung câu trả lời: {{answer_shape}}
+Giàn đỡ: {{support_mode}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo năm điểm dừng trên truyện Chiếc ghế dưới cây bàng; mỗi điểm có cụm từ neo, câu hỏi, ô trả lời chi tiết–suy luận và gợi ý giáo viên tách riêng.
+Phiên bản: Nâng cao — Năm điểm dừng và nhiệm vụ tự viết thêm một câu hỏi mở có tiêu chí kiểm căn cứ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đi từ tìm chi tiết tới suy luận, không gắn tất cả câu hỏi cùng độ khó.
+- Bắt buộc chỉ vị trí căn cứ trước khi đưa cách hiểu.
+- Cho phép học sinh nói hoặc vẽ rồi mới viết một câu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Phủ D1–D5 với năm câu hỏi khác chức năng.
+- Có câu kiểm tra điều truyện không cho biết về người viết lời nhắn.
+- Gợi ý tham chiếu chỉ mô tả căn cứ tối thiểu, không soạn bài văn hoàn chỉnh.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML năm điểm dừng có thể chọn, trường ghi câu trả lời và bản in; chế độ học sinh ẩn gợi ý giáo viên; xuất đúng dữ liệu đang ghi.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không tự điền đáp án vào ô học sinh.
+- Không thêm tiểu sử hay hoàn cảnh của Hân ngoài truyện.
+- Không kết luận người viết lời nhắn là bác bảo vệ.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi cụm neo xuất hiện nguyên vẹn trong đúng đoạn nguồn.
+- Câu D5 phải chấp nhận đáp lời “chưa xác định” kèm căn cứ.
+- Bản in để đủ khoảng ghi và không lộ phần tham chiếu khi ở chế độ học sinh.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Giảm số câu xuống ba cho người cần hỗ trợ hoặc thêm một câu so sánh hai hành động của Hân cho người đọc vững.

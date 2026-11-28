@@ -1,0 +1,98 @@
+{
+  "id": "ASS02",
+  "title": "Rubric đánh giá đoạn nghị luận có căn cứ",
+  "description": "Bốn tiêu chí, bốn mức quan sát được, trọng số đủ100 và bài neo để cùng thảo luận cách đánh giá.",
+  "work": "Một đề xuất cần có giới hạn",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Tổ đọc sách đề nghị dành mười phút đầu giờ sinh hoạt cho một lượt đọc tự chọn. Một số bạn muốn được đọc truyện ngắn; vài bạn thích sách thông tin hoặc cần nghe bạn kể trước khi chọn. Có người lo rằng lịch mới làm mất thời gian trao đổi việc lớp.\nNhóm đề xuất thử trong hai buổi, giữ lại phần việc lớp cần thiết và mời mỗi bạn viết một dòng phản hồi không ghi tên. Sau lượt thử, nhóm sẽ xem điều gì thuận lợi, điều gì gây khó và có nên điều chỉnh. Nhóm chưa khẳng định mười phút đọc sẽ làm điểm số tăng; đó là điều cần bằng chứng khác, không thể suy từ hai buổi.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "rubric",
+    "title": "Một đề xuất cần có giới hạn",
+    "subtitle": "Mẫu tự biên soạn; giáo viên đối chiếu mục tiêu và minh chứng trước khi dùng.",
+    "criteria": [
+      {
+        "name": "Luận điểm và phạm vi",
+        "weight": 30,
+        "levels": [
+          "Chưa nêu được đề xuất hoặc khẳng định tuyệt đối.",
+          "Có đề xuất nhưng phạm vi mơ hồ, chưa cho biết thử ở đâu/khi nào.",
+          "Đề xuất rõ và nêu được phạm vi thử phù hợp.",
+          "Đề xuất rõ, giới hạn nhất quán và biết nêu điều chưa thể kết luận."
+        ]
+      },
+      {
+        "name": "Lí lẽ và bằng chứng",
+        "weight": 25,
+        "levels": [
+          "Không có lí do hoặc dùng thông tin không có trong ngữ liệu.",
+          "Có lí do nhưng căn cứ chưa gắn với nhận định.",
+          "Dùng ít nhất hai chi tiết liên quan và giải thích được mối nối.",
+          "Chọn chi tiết xác đáng, giải thích quan hệ và nhận ra giới hạn của bằng chứng."
+        ]
+      },
+      {
+        "name": "Đối thoại với ý kiến khác",
+        "weight": 25,
+        "levels": [
+          "Bỏ qua hoặc công kích người có ý kiến khác.",
+          "Nhắc lo ngại nhưng trả lời còn chung chung.",
+          "Nêu đúng lo ngại về việc lớp và một cách đáp ứng khả thi.",
+          "Tôn trọng lo ngại, cân nhắc đánh đổi và nêu điều kiện điều chỉnh."
+        ]
+      },
+      {
+        "name": "Tổ chức và tự sửa",
+        "weight": 20,
+        "levels": [
+          "Ý rời rạc, chưa có bản sửa.",
+          "Có mạch ý nhưng liên kết yếu; sửa chủ yếu thay từ.",
+          "Đoạn mạch lạc; chỉ ra một lần sửa giúp ý rõ hoặc chính xác hơn.",
+          "Tổ chức cô đọng, liên kết có dụng ý; giải thích được tác dụng của lần sửa."
+        ]
+      }
+    ],
+    "sampleResponse": "Tôi đề nghị thử mười phút đọc tự chọn ở đầu hai buổi sinh hoạt, rồi mới quyết định có duy trì. Người thích sách thông tin hoặc cần nghe kể trước khi đọc cũng nên có lựa chọn phù hợp. Lo ngại mất giờ việc lớp là hợp lý, nên các việc cần quyết định chung phải được giữ. Một dòng góp ý không ghi tên có thể giúp nhóm biết lịch và cách chọn sách còn khó ở đâu. Sau hai buổi, chúng ta chỉ nên báo điều đã quan sát, chưa thể khẳng định điểm số sẽ tăng.",
+    "teacherReference": "Bài neo có đề xuất, phạm vi hai buổi, căn cứ về nhu cầu và lo ngại việc lớp; có giới hạn kết luận. Tiêu chí tổ chức–tự sửa chưa thể chốt mức cao chỉ từ bản cuối: cần xem bản trước và lí do sửa. Không dùng một mức tổng quát để dán nhãn năng lực người viết.",
+    "scaleNote": "Bốn mức mô tả minh chứng của nhiệm vụ; trọng số là phân bổ quy ước cho thảo luận, giáo viên quyết định cách dùng."
+  }
+}

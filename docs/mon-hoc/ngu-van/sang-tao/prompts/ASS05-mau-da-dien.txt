@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Người thiết kế hồ sơ học tập phản tư môn Ngữ văn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Đánh giá
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Hồ sơ đọc–viết về một cuốn sổ
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản nghị luận
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Hồ sơ dưới đây mô phỏng một người học trong dự án góc đọc, gồm bốn dấu mốc từ lựa chọn sách tới sửa lời giới thiệu. Tất cả ngày, bản viết và nhận xét là dữ liệu hư cấu do bộ học liệu tạo để minh họa cách tổ chức hồ sơ. Các mục không chứng minh hiệu quả của một lớp thật.
+Hồ sơ ưu tiên vật chứng nhỏ: một câu hỏi đọc, một đoạn có căn cứ, một lần phản hồi và một quyết định sửa. Người học giải thích vì sao chọn vật chứng và sẽ làm gì tiếp. Khi dùng với lớp, giáo viên thống nhất phạm vi lưu, người được xem và cách bỏ thông tin nhận diện trước khi chia sẻ.
+THAM SỐ RIÊNG:
+Giai đoạn hồ sơ: Bốn tuần minh họa tháng11/2026
+Mục tiêu được theo dõi: Đọc có căn cứ và sửa nhận định quá rộng
+Phạm vi chia sẻ: Người học và giáo viên; chỉ chia sẻ bản đã ẩn nhận diện
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Chọn vật chứng liên quan một mục tiêu học tập.
+Giải thích sự thay đổi giữa hai bản viết.
+Đề xuất bước tiếp có thể quan sát được.
+
+5. TASK — NHIỆM VỤ
+Tạo hồ sơ mẫu bốn dấu mốc cho chuỗi đọc–viết về cuốn sổ, mỗi dấu mốc có vật chứng đầy đủ, lời tự nhìn lại và việc tiếp theo.
+Phiên bản: Cơ bản — Hai dấu mốc trước–sau với câu hỏi phản tư có khung.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Vật chứng phải nối với mục tiêu, không chỉ là sản phẩm đẹp.
+- Phản tư nói thay đổi trong cách đọc/viết.
+- Người học giữ quyền chọn và giải thích vật chứng.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Bốn mục có ngày minh họa, nhãn hư cấu, nội dung vật chứng, phản tư và bước tiếp.
+- Dấu mốc3 có phản hồi giúp sửa khẳng định quá rộng.
+- Dấu mốc4 không tuyên bố đã thành thạo toàn bộ năng lực.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Hồ sơ giấy gấp bốn mốc, màu navy–đồng và thẻ chú giải; không dùng ảnh chân dung.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Trang hồ sơ4 mục có thể mở từng mốc, in hoặc xuất dữ liệu; kèm quy tắc chia sẻ tối thiểu.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không giả mạo hồ sơ học sinh thật.
+- Không dùng số lượng mục như thước đo năng lực duy nhất.
+- Không công khai phản hồi riêng ngoài phạm vi đã thống nhất.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Bốn ngày tăng dần và vật chứng cho thấy quá trình có lí do.
+- Mỗi bước tiếp là hành động cụ thể, không chỉ “cố gắng hơn”.
+- Mọi dữ liệu mẫu đều có nhãn hư cấu.
+Tiêu chí của tôi:
+Mỗi mục có vật chứng thật sự được viết đầy đủ trong mẫu.
+Quy mô hồ sơ vừa mức lớp và thời gian.
+Vật chứng nối rõ mục tiêu được theo dõi.
+
+12. ITERATION — CẢI TIẾN
+Chọn lại một vật chứng ít liên quan và giải thích vì sao mục mới phù hợp mục tiêu hơn.

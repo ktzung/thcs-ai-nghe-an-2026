@@ -1,0 +1,87 @@
+{
+  "id": "REA06",
+  "title": "Hai cách đọc Cánh cửa thư viện",
+  "description": "Bảng đối chiếu đọc sự thay đổi cá nhân và đọc điều kiện tham gia; cả hai phải giữ cùng sự việc và tránh đoán ý định ngoài nguồn.",
+  "work": "Cánh cửa thư viện",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Giờ ra chơi, Minh đứng ở cửa thư viện. Bên trong, chiếc bàn gần cửa sổ đã kín người; em nghĩ phòng đọc không còn chỗ cho mình.\nCô thủ thư chỉ chiếc ghế dài sát giá sách. Minh ngồi xuống, đặt cặp lên đùi. Qua ô cửa sổ, em thấy đội bóng đang chia lại người.\nTrên bàn mượn sách có một tờ giấy: “Ai cũng có thể đề nghị một cuốn sách”. Minh viết tên một tập truyện tranh rồi gấp mép giấy lại.\nCuối buổi, bảng giới thiệu sách có thêm một ô trống mang tên “Bạn đọc chọn”. Cô thủ thư ghim mẩu giấy của Minh vào đó.\nLần sau, Minh đẩy cửa đi vào trước khi chuông hết giờ. Em kéo chiếc ghế dài ra một chút, chừa chỗ cho người đến sau.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "comparison",
+    "title": "Một câu chuyện, hai trọng tâm đọc",
+    "subtitle": "Không có cột thắng mặc định; cân nhắc căn cứ, sức giải thích và giới hạn.",
+    "leftTitle": "Đọc sự thay đổi của Minh",
+    "rightTitle": "Đọc điều kiện tham gia",
+    "rows": [
+      {
+        "aspect": "Cánh cửa",
+        "left": "Minh từ đứng ở ngưỡng chuyển sang tự bước vào.",
+        "right": "Một nơi tưởng không có chỗ vẫn có khả năng mở ra cho người đến.",
+        "evidence": "D1 và D5."
+      },
+      {
+        "aspect": "Ghế dài",
+        "left": "Minh thử nhận một chỗ chưa được mình nhận ra trước đó.",
+        "right": "Lời chỉ chỗ cụ thể có thể tạo điều kiện tham gia hơn một lời khuyên chung.",
+        "evidence": "D2."
+      },
+      {
+        "aspect": "Tờ đề nghị sách",
+        "left": "Minh bày tỏ một sở thích đọc bằng việc viết tên truyện.",
+        "right": "Quyền đề nghị cho người đọc cơ hội đóng góp vào thư viện.",
+        "evidence": "D3."
+      },
+      {
+        "aspect": "Bạn đọc chọn",
+        "left": "Sở thích của Minh được nhìn thấy trên bảng chung.",
+        "right": "Một mẩu giấy cá nhân được cô thủ thư đưa vào không gian giới thiệu sách.",
+        "evidence": "D4."
+      },
+      {
+        "aspect": "Chừa chỗ",
+        "left": "Minh chủ động kéo ghế và chú ý tới người đến sau.",
+        "right": "Người đã nhận chỗ tiếp tục tạo một điều kiện cho người khác.",
+        "evidence": "D5."
+      }
+    ]
+  }
+}

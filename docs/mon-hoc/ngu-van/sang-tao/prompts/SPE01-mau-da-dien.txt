@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Người điều phối tranh biện học đường có căn cứ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Sáng thứ Bảy không màn hình
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản nghị luận
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Sáng thứ Bảy, câu lạc bộ đọc thử một giờ không màn hình. Mỗi bạn mang một cuốn sách giấy và một câu hỏi muốn trao đổi. Linh lo rằng không có điện thoại sẽ khó tra nghĩa từ; Huy lại muốn tránh những thông báo làm mình mất tập trung. Mai đề nghị đặt một bàn tra cứu chung, chỉ mở thiết bị khi cả nhóm đã thử đoán nghĩa trong ngữ cảnh. Một bạn nhắc rằng có người cần phóng to chữ hoặc nghe văn bản để đọc thuận lợi hơn. Cả nhóm chưa chốt quy định. Họ quyết định thử hai cách tổ chức và ghi điều gì giúp mình đọc, thay vì thi xem ai có thể rời điện thoại lâu hơn.
+THAM SỐ RIÊNG:
+Mệnh đề tranh biện: Lớp nên thử một giờ đọc hạn chế màn hình có điều chỉnh tiếp cận
+Quy tắc nghe: Nhắc đúng ý đối diện rồi mới phản hồi
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nêu một lập trường có điều kiện và căn cứ.
+Tóm tắt đúng ý của người nói khác trước khi đáp.
+Phân biệt đề xuất thử nghiệm với kết quả đã đo.
+
+5. TASK — NHIỆM VỤ
+Tạo sáu thẻ để tranh biện về giờ đọc hạn chế màn hình, có vai nghe, kiểm căn cứ và điều chỉnh tiếp cận.
+Phiên bản: Cơ bản — Chọn ba thẻ lập trường, tiếp cận, chốt thử nghiệm.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Yêu cầu nhắc lại ý đối diện trước phản biện.
+- Không biến nhu cầu hỗ trợ đọc thành ngoại lệ bị xem nhẹ.
+- Đích là quyết định có điều kiện chứ không thắng bằng số phiếu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Mỗi thẻ có nhiệm vụ nói và căn cứ nghe.
+- Có một thẻ phản biện sự khái quát thiếu dữ liệu.
+- Có thẻ đưa ra kế hoạch thử có thể quan sát.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Thẻ tranh biện hai mặt; mặt hỏi ngắn, mặt hướng dẫn nghe và lí lẽ; điểm nhấn đồng và xanh ngọc.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu thẻ HTML/in, mở tham chiếu sau lượt nói; có phiếu ghi ý đối diện.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không bịa nghiên cứu hay tỉ lệ lợi ích đọc giấy.
+- Không cấm phương tiện hỗ trợ tiếp cận.
+- Không lấy âm lượng hoặc sự nhanh miệng làm điểm lập luận.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Căn cứ của sáu thẻ truy được về tình huống.
+- Ít nhất một nhiệm vụ buộc tóm tắt ý đối diện.
+- Kết luận thử nghiệm không được trình bày như kết quả đã đo.
+Tiêu chí của tôi:
+Căn cứ của sáu thẻ truy được về tình huống.
+Ít nhất một nhiệm vụ buộc tóm tắt ý đối diện.
+Kết luận thử nghiệm không được trình bày như kết quả đã đo.
+
+12. ITERATION — CẢI TIẾN
+Đổi quy định từ cấm thành điều kiện sử dụng và kiểm xem còn mục tiêu chung không.

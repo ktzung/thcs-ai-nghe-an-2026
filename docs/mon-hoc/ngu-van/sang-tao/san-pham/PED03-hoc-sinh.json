@@ -1,0 +1,97 @@
+{
+  "id": "PED03",
+  "title": "Kế hoạch bài dạy phân hóa: Cùng mục tiêu, khác giàn đỡ",
+  "description": "Kịch bản 45 phút với mục tiêu chung, ba mức hỗ trợ và minh chứng trước–sau; không phân loại cố định học sinh.",
+  "work": "Một chỗ cho cây bàng · kế hoạch45 phút",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chiều thứ sáu, nhóm của Linh muốn đặt một chậu bàng nhỏ ở hành lang. Mọi người chọn ngay chỗ có nắng cạnh cửa lớp. Bác bảo vệ đi qua, nhắc rằng lối ấy còn dùng để chuyển đồ và giúp người di chuyển khó khăn đi lại. Một bạn đề nghị bỏ chậu cây; Linh lại lấy giấy vẽ hai cách đặt khác.\nSáng hôm sau, nhóm mang bản vẽ hỏi người thường đi qua hành lang. Có người cần lối rộng, có người thích nhìn thấy cây từ trong lớp. Cuối cùng, nhóm chọn một góc không chắn đường và làm thẻ nhắc lịch chăm cây. Linh giữ cả bản vẽ bị bỏ: nhờ nó, nhóm hiểu rằng một chỗ đẹp còn phải là chỗ để nhiều người cùng sử dụng.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "lesson",
+    "title": "Một chỗ cho cây bàng · kế hoạch45 phút",
+    "subtitle": "Ngữ liệu và tình huống tự biên soạn cho tập huấn; không phải văn bản SGK.",
+    "sections": [
+      {
+        "title": "Mục tiêu và minh chứng",
+        "body": "Cuối bài, học sinh nêu hai điều kiện của một quyết định, giải thích một lần sửa và viết đoạn4–5 câu có hai chi tiết. Minh chứng là bảng dữ kiện–suy luận và đoạn viết trước khi xem tham chiếu.",
+        "evidence": "Lời bác bảo vệ, hỏi người sử dụng và giữ bản vẽ cũ.",
+        "question": "Dấu hiệu nào cho thấy học sinh đã đọc có căn cứ?",
+        "tag": "Chuẩn bị"
+      },
+      {
+        "title": "Khởi động · 5 phút",
+        "body": "Cho hai hình vị trí cây: đẹp nhưng cản lối, và thoáng lối nhưng ít nổi bật. Học sinh chọn tạm và nêu thông tin còn thiếu, chưa chốt đáp án.",
+        "evidence": "Ngữ liệu chưa cung cấp số đo hoặc phương án duy nhất.",
+        "question": "Muốn chọn cần biết điều gì?",
+        "tag": "Khởi động"
+      },
+      {
+        "title": "Đọc có giàn đỡ · 12 phút",
+        "body": "Nhóm cần hỗ trợ dùng thẻ ba câu quan trọng; nhóm khác tự tìm. Tất cả hoàn thành hai cột điều được kể và điều suy ra. Người có khó khăn viết có thể nói để bạn ghi, vẫn giữ ý của mình.",
+        "evidence": "Ba điểm: lời nhắc lối đi; hỏi người dùng; giữ bản cũ.",
+        "question": "Câu nào là căn cứ, câu nào là cách em hiểu?",
+        "tag": "Đọc"
+      },
+      {
+        "title": "Thảo luận · 10 phút",
+        "body": "Nhóm bốn chọn một quyết định và giải thích vì sao sửa. Nhóm mở rộng so sánh hai cách hiểu về bản vẽ bị bỏ; nhóm hỗ trợ dùng khung vì–nên.",
+        "evidence": "Linh không bỏ mục tiêu có cây mà đổi vị trí.",
+        "question": "Giữ mục tiêu và đổi phương án khác nhau ra sao?",
+        "tag": "Đối thoại"
+      },
+      {
+        "title": "Viết cá nhân · 8 phút",
+        "body": "Viết4–5 câu về điều nhóm học được. Có ít nhất hai chi tiết và một câu lí giải. Người viết nhanh nêu giới hạn hoặc cách hiểu khác; không yêu cầu cả lớp viết cùng một câu mở.",
+        "evidence": "Hai chi tiết được người viết tự chọn từ truyện.",
+        "question": "Đoạn của em có thêm điều không được kể không?",
+        "tag": "Viết"
+      },
+      {
+        "title": "Tự kiểm và chuyển giao · 10 phút",
+        "body": "Cặp đôi chỉ một chỗ có căn cứ và một chỗ cần giải thích thêm. Mỗi em sửa một câu, ghi lí do. Chuyển sang tình huống đặt tủ sách lớp và nêu một câu hỏi cần hỏi người dùng.",
+        "evidence": "Bản trước–sau và một câu hỏi mới.",
+        "question": "Lần sửa giúp ý chính xác hơn ở đâu?",
+        "tag": "Đánh giá"
+      }
+    ]
+  }
+}

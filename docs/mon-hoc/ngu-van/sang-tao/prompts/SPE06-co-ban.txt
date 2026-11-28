@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Chuyên gia thiết kế tình huống giao tiếp hợp tác
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Nhu cầu cần giữ: {{shared_needs}}
+Câu sửa hiểu lầm: {{repair_phrase}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Soạn sáu lượt giao tiếp về bảng góc đọc, có nhắc ý, câu hỏi làm rõ, thử phương án và đổi ý có căn cứ.
+Phiên bản: Cơ bản — Thực hiện ba lượt nêu nhu cầu–hỏi lại–đề xuất thử.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đánh giá cách nghe và thương lượng, không chỉ đáp án cuối.
+- Cho người nói quyền sửa cách được nhắc lại.
+- Tách nhu cầu khỏi một vị trí duy nhất.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ hai nhu cầu dễ nhìn và không vướng lối.
+- Ghi nhãn điều kiện giữ kích thước bảng là đề xuất thêm.
+- Có một lượt giải thích đổi ý.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML sáu lượt, phiếu người ghi và bản in đóng vai; không thu âm hay nhận diện giọng.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không đưa tình huống thật có tên học sinh cần xử lí.
+- Không khẳng định vị trí an toàn thực tế từ mô phỏng.
+- Không chấm giọng vùng miền hoặc tốc độ phản hồi.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Các lượt đáp có liên hệ nhu cầu ở lượt trước.
+- Phép thử phân biệt quan sát và đề xuất thêm.
+- Đổi ý có lí do, không bị mô tả là thua tranh luận.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thay một lời phủ định bằng câu nhắc nhu cầu rồi hỏi điều kiện.

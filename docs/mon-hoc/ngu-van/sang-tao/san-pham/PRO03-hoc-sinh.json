@@ -1,0 +1,86 @@
+{
+  "id": "PRO03",
+  "title": "Phiếu nhận xét: Nêu việc đã làm, mở việc tiếp",
+  "description": "Một tình huống nhận xét hư cấu, hai bản và bốn thay đổi giúp chuyển từ nhãn người sang minh chứng và hướng sửa.",
+  "work": "Phiếu nhận xét M04 · dữ liệu hư cấu",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Phiếu nhận xét dùng hồ sơ hư cấu M04 trong một nhiệm vụ đọc hình ảnh. Bài viết của M04 đã chọn hình ảnh bến nhỏ và nêu chi tiết ghế chờ người đọc, nhưng chưa giải thích mối nối với ý nghĩa của việc đọc. Người học có một lần sửa được ghi lại, chưa đủ dữ liệu để nhận xét toàn bộ quá trình học tập.\nMục đích tập huấn là thay lời phán xét chung bằng mô tả minh chứng, câu hỏi giúp tự sửa và việc hỗ trợ tiếp theo. Bản trước là ví dụ cần tránh, không phải cách nhận xét được khuyến nghị. Bản sau là một phương án minh họa, có thể điều chỉnh theo bài gốc và lời giải thích của người học.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "feedback",
+    "title": "Phiếu nhận xét M04 · dữ liệu hư cấu",
+    "subtitle": "Mẫu tự biên soạn và dữ liệu hư cấu để tập huấn; không phải hồ sơ của trường hoặc học sinh thật.",
+    "before": "Em còn lười và không có năng khiếu học Văn. Đoạn viết của em quá đơn giản, nên chắc chắn em chưa đọc kỹ. Nếu chưa giống ý cô thì em chưa hiểu bài. Em cần cố gắng nhiều hơn và viết hay hơn trong lần sau. Cô chưa thấy em có tiến bộ gì, vì bài chưa đạt điều cô mong muốn. Em nên nhìn bài của bạn khá hơn để làm giống cách ấy thay vì giữ cách hiểu của mình.",
+    "after": "Trong nhiệm vụ này, em đã chọn hình ảnh bến nhỏ và nêu chi tiết ghế chờ người đọc. Đoạn viết cần thêm lời giải thích nối chi tiết với cách em hiểu về việc đọc. Em có thể giữ cách hiểu riêng nếu chỉ ra căn cứ và trả lời câu hỏi của bạn. Lần tới, hãy viết thêm một câu bắt đầu bằng “Hình ảnh này gợi… vì…”, rồi tự kiểm xem lời giải thích có dựa ngữ cảnh không. Cô đã thấy một lần sửa được ghi lại; chưa đủ minh chứng để kết luận toàn bộ quá trình học tập của em.",
+    "changes": [
+      {
+        "label": "Thay nhãn người bằng việc đã làm",
+        "from": "Em còn lười và không có năng khiếu học Văn.",
+        "to": "em đã chọn hình ảnh bến nhỏ và nêu chi tiết ghế chờ người đọc.",
+        "reason": "Nhận xét cần bám sản phẩm có thể quan sát, không phán xét phẩm chất hoặc năng khiếu.",
+        "evidence": "Hồ sơ mẫu chỉ có bài viết và một lần sửa."
+      },
+      {
+        "label": "Nêu chỗ cần hỗ trợ",
+        "from": "chắc chắn em chưa đọc kỹ",
+        "to": "cần thêm lời giải thích nối chi tiết với cách em hiểu về việc đọc",
+        "reason": "Chỉ ra việc có thể sửa thay vì đoán quá trình chưa quan sát.",
+        "evidence": "Bài có chi tiết nhưng thiếu mối nối lí giải."
+      },
+      {
+        "label": "Giữ quyền diễn giải",
+        "from": "Nếu chưa giống ý cô thì em chưa hiểu bài.",
+        "to": "Em có thể giữ cách hiểu riêng nếu chỉ ra căn cứ và trả lời câu hỏi của bạn.",
+        "reason": "Khác cách hiểu không tự động là sai; phải xét căn cứ.",
+        "evidence": "Nhiệm vụ đọc hình ảnh cho phép diễn giải được lí giải."
+      },
+      {
+        "label": "Giao việc tiếp theo",
+        "from": "viết hay hơn trong lần sau",
+        "to": "hãy viết thêm một câu bắt đầu bằng “Hình ảnh này gợi… vì…”",
+        "reason": "Người học biết hành động cụ thể cần làm.",
+        "evidence": "Mục tiêu ưu tiên là nối chi tiết với cách hiểu."
+      }
+    ],
+    "task": "Viết lại một nhận xét ngắn theo ba phần: minh chứng đã thấy, điều cần hỗ trợ và việc tiếp theo. Không đoán động cơ hoặc năng khiếu."
+  }
+}

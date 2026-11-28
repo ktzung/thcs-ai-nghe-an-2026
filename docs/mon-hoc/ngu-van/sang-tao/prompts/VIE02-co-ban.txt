@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Người thiết kế hoạt động phân tích ngôn ngữ giàu hình ảnh
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Biện pháp ưu tiên: {{device_focus}}
+Câu hỏi dẫn: {{interpretive_question}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Làm infographic năm ô từ đoạn mầm xanh; phân biệt dấu hiệu, bằng chứng, tác dụng và giới hạn diễn giải.
+Phiên bản: Cơ bản — Làm ba ô so sánh, nhân hóa, điệp từ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Yêu cầu tìm dấu hiệu trước tên gọi.
+- Tách phép tu từ từ vựng khỏi tổ chức không gian đoạn.
+- Cho nhiều cách giải thích tác dụng nếu cùng dựa trên nguồn.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Mỗi ô có một trích đoạn ngắn chính xác.
+- Giải thích tác dụng bằng câu cụ thể, tránh công thức tăng sức gợi hình.
+- Liên kết hành động dời ghế với nhịp chờ.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Infographic SVG/HTML năm ô và bản in A4; chạm vào nhãn để đọc căn cứ và câu hỏi.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không xác nhận tác giả thật có dụng ý đã được phỏng vấn.
+- Không gọi đối sánh không gian là phép so sánh có từ như.
+- Không tô màu quá nhiều làm mất thứ tự đọc.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Phân loại so sánh và nhân hóa có dấu hiệu kiểm được.
+- Câu hỏi tu từ được giải thích theo ngữ cảnh chứ không chỉ dấu hỏi.
+- Mỗi tác dụng liên hệ ít nhất một vị trí trong nguồn.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Giảm tên thuật ngữ, yêu cầu giải thích bằng lời của học sinh trước khi bổ sung nhãn.

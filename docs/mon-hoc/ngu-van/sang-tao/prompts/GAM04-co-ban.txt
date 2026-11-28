@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Biên kịch tương tác giáo dục và người thiết kế tình huống công dân số.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Thời hạn tình huống: {{deadline}}
+Đánh đổi cần xem: {{branch_focus}}
+Số kết thúc: {{ending_count}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Viết tám cảnh phân nhánh cho Mai thiết kế tờ giới thiệu, giữ ba kết thúc khác nhau và cơ hội sửa sau lựa chọn vội.
+Phiên bản: Cơ bản — Năm cảnh với hai kết thúc và lời nhắc quan sát hệ quả.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi nhánh thể hiện đánh đổi, không chỉ thưởng/phạt.
+- Cho người học quay lại thử đường khác rồi so sánh.
+- Đánh giá lí giải và cách sửa hơn là chọn nhãn tốt/xấu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ cảnh đầu có thời hạn một giờ và sự đồng ý chưa đầy đủ.
+- Mỗi lựa chọn có phản hồi, đích đến hợp lệ và hậu quả nối với cảnh trước.
+- Ba kết thúc thể hiện khắc phục, suy giảm lòng tin và hoàn thành mục tiêu có điều kiện.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML truyện tám cảnh có nút chọn, quay lại, bắt đầu lại và bản đồ nhánh cho giáo viên.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không trình bày im lặng như đồng ý.
+- Không đòi người từ chối phải kể lí do riêng.
+- Không gán điểm phẩm chất hoặc kết luận pháp lý.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mọi đích đến đều là ID cảnh có thật.
+- Thử đường bat_dau→in_voi→mat_tin và đường bat_dau→kiem_tra→ban_moi→ket_noi.
+- Thử bắt đầu lại: không giữ một kết thúc cũ làm kết quả mới.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thêm một phương án hình ảnh không nhận diện và kiểm tra nó còn đạt mục tiêu lời mời hay không.

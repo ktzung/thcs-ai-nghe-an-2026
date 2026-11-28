@@ -1,0 +1,97 @@
+{
+  "id": "PRO04",
+  "title": "Sinh hoạt tổ: Đọc bài trước, bàn cách dạy sau",
+  "description": "Kịch bản 60 phút với chuẩn bị, quan sát, phân tích, thử câu giao việc và cam kết theo dõi có minh chứng.",
+  "work": "Từ chi tiết tới lời giải thích · phiên tổ60 phút",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Một tổ Ngữ văn mô phỏng có sáu giáo viên muốn trao đổi về việc học sinh nêu được chi tiết nhưng chưa giải thích tác dụng. Tổ không bắt đầu bằng một báo cáo thành tích. Mỗi người mang một đoạn bài làm đã ẩn nhận diện hoặc dùng bài hư cấu do bộ học liệu cung cấp.\nPhiên sinh hoạt kéo dài sáu mươi phút, ưu tiên xem minh chứng, thử câu giao việc và chọn một điều chỉnh nhỏ. Tổ thống nhất ghi điều đã quan sát, điều đang giả thuyết và dấu hiệu cần theo dõi ở buổi dạy sau. Người điều phối không xếp hạng giáo viên theo số lỗi trong bài học sinh.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "plan",
+    "title": "Từ chi tiết tới lời giải thích · phiên tổ60 phút",
+    "subtitle": "Mẫu tự biên soạn và dữ liệu hư cấu để tập huấn; không phải hồ sơ của trường hoặc học sinh thật.",
+    "sections": [
+      {
+        "title": "Chuẩn bị trước phiên",
+        "body": "Điều phối viên gửi mục tiêu: giúp người học nối chi tiết với lời giải thích. Mỗi giáo viên chuẩn bị một đoạn đã có quyền sử dụng và bỏ nhận diện, hoặc dùng bài hư cấu. Cử người giữ thời gian, ghi chép và phản biện căn cứ.",
+        "evidence": "Một đoạn bài, phiếu quan sát và mục tiêu chung.",
+        "question": "Có đủ quyền và đủ ngữ cảnh để đọc bài không?",
+        "tag": "Chuẩn bị"
+      },
+      {
+        "title": "Mở phiên · 10 phút",
+        "body": "2 phút nhắc quy tắc tôn trọng;3 phút đọc mục tiêu;5 phút viết cá nhân điều nhìn thấy trong bài. Chỉ mô tả câu chữ, chưa suy người học lười hay giáo viên dạy chưa tốt.",
+        "evidence": "Phiếu quan sát có trích đoạn ngắn được phép.",
+        "question": "Đâu là quan sát, đâu là cách hiểu?",
+        "tag": "Nhìn minh chứng"
+      },
+      {
+        "title": "Phân tích bài · 15 phút",
+        "body": "Chia cặp, nêu một chỗ có chi tiết và một chỗ thiếu mối nối. Đổi cặp kiểm căn cứ. Ghi hai giả thuyết hỗ trợ, không chốt nguyên nhân khi chưa biết điều kiện làm bài.",
+        "evidence": "Bảng đã thấy/chưa biết/cần hỏi.",
+        "question": "Cần hỏi người học điều gì trước khi sửa cách dạy?",
+        "tag": "Phân tích"
+      },
+      {
+        "title": "Thiết kế và thử · 20 phút",
+        "body": "Mỗi cặp viết một câu giao việc yêu cầu nối chi tiết–tác dụng. Thử trên bài hư cấu, một người làm người học, một người quan sát. Sửa câu giao việc nếu nó chỉ khiến chép lại chi tiết.",
+        "evidence": "Câu giao việc trước–sau và ghi chép khi thử.",
+        "question": "Câu hỏi này có buộc giải thích hay chỉ tìm?",
+        "tag": "Thử"
+      },
+      {
+        "title": "Cam kết và theo dõi · 10 phút",
+        "body": "Chọn một điều chỉnh để dùng ở buổi sau. Ghi người thực hiện, mốc dự kiến và loại minh chứng sẽ xem. Giữ cùng tiêu chí khi đối chiếu, ghi rõ hỗ trợ đã thay đổi.",
+        "evidence": "Một việc nhỏ, một minh chứng, một mốc rà.",
+        "question": "Khi nào biết cần đổi tiếp?",
+        "tag": "Chuyển hóa"
+      },
+      {
+        "title": "Khép phiên · 5 phút",
+        "body": "Mỗi người nói một điều học được và một điều chưa chắc. Thư ký gửi biên bản có phần phạm vi dữ liệu và điều chưa kết luận; không đưa tên người học vào bản chia sẻ.",
+        "evidence": "Biên bản 60 phút và một câu hỏi còn mở.",
+        "question": "Điều gì nên được kiểm ở phiên kế tiếp?",
+        "tag": "Tổng kết"
+      }
+    ]
+  }
+}

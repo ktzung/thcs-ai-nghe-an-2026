@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Chuyên gia thiết kế bài học phân hóa theo mục tiêu và minh chứng.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Tổng thời lượng: {{lesson_total}}
+Các mức giàn đỡ: {{scaffold_levels}}
+Minh chứng cá nhân: {{individual_evidence}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Soạn kế hoạch45 phút đọc truyện cây bàng, giữ ba mục tiêu chung và thay mức giàn đỡ, độ mở, hình thức trả lời.
+Phiên bản: Nâng cao — Ba mức linh hoạt, hai cách hiểu và biên bản điều chỉnh hỗ trợ theo minh chứng.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Dùng mục tiêu chung cho mọi nhóm.
+- Cho thay nhóm theo nhu cầu, không nhãn cố định.
+- Thu được minh chứng cá nhân trước và sau phản hồi.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu phần gồm mục tiêu, khởi động5, đọc12, thảo luận10, viết8, tự kiểm10 phút.
+- Có thẻ chi tiết, khung vì–nên, nhiệm vụ mở rộng hai cách hiểu.
+- Nêu câu giao việc, sản phẩm và tiêu chí quan sát từng bước.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Kế hoạch45 phút hoàn chỉnh có ba mức hỗ trợ, phiếu hai cột, đoạn viết và cách phản hồi.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán nhãn người học từ một nhiệm vụ.
+- Không cung cấp sẵn bài văn để nhóm hỗ trợ chép.
+- Không lấy hình thức trả lời khác làm lí do hạ yêu cầu tư duy.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng5+12+10+8+10=45 phút.
+- Mọi giàn đỡ vẫn dẫn tới nhận định có căn cứ.
+- Có minh chứng cá nhân, không chỉ sản phẩm nhóm.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Sau lượt thử, bỏ giàn đỡ không cần nữa và tăng câu hỏi mở thay vì tăng số lượng chữ.

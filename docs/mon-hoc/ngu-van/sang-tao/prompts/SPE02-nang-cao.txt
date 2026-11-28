@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Điều phối viên đối thoại văn học và nhà thiết kế phiên điều trần
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Vấn đề cần điều trần: {{hearing_question}}
+Ba cột ghi nhận: {{evidence_columns}}
+Quyền của người được nhắc tới: {{role_rule}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Soạn phiên điều trần bốn vai, tám lượt trên Chuyện chiếc cặp; giữ rõ dữ kiện nguồn và lời thoại chuyển thể, kết luận dựa trên ba cột căn cứ–diễn giải–hành động.
+Phiên bản: Nâng cao — Thêm vai người đọc trong nhóm nhận tin; đối thoại về trách nhiệm lan truyền mà không dựng dữ kiện mới.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi vai có quyền được nghe và chỉnh cách được tóm tắt.
+- Cho xem lại kết luận khi có thông tin mới.
+- Không đóng phiên bằng phán quyết pháp luật hoặc buộc tha thứ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Bảo toàn trình tự thấy cặp–kết luận–thông tin sổ mượn–sửa lời nhắn.
+- Gắn nhãn lời thoại được thêm.
+- Có hai cách hiểu về sự im lặng cuối truyện và giới hạn của chúng.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML trình diễn tám lượt với bốn vai; bản giáo viên có chú thích, bản học sinh có câu hỏi; phiếu ba cột và bản in.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không áp dụng cho vụ việc thật có người nhận diện được.
+- Không biến lời thoại Huy thành nguyên văn truyện.
+- Không coi im lặng hoặc gật đầu là bằng chứng đã tha thứ hoàn toàn.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Từng nhận định gắn đúng dữ kiện nguồn hoặc nhãn lời thoại thêm.
+- Không có vai nào bị loại quyền phản hồi hay ép nhận lỗi.
+- Kết luận giữ phần chưa biết về cảm xúc và ý định.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Đổi người điều phối và yêu cầu viết lại một câu hỏi đang dẫn dắt thành câu hỏi mở.

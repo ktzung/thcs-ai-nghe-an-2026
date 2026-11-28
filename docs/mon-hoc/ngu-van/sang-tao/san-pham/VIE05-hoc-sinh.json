@@ -1,0 +1,85 @@
+{
+  "id": "VIE05",
+  "title": "Bộ thẻ sửa lỗi dùng từ",
+  "description": "Sáu cách dùng lệch ngữ cảnh trong bản tin có chủ đích; sửa từ và nêu phần nghĩa gây vướng.",
+  "work": "Bản tin cần biên tập — ngữ liệu có lỗi chủ đích",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Bản tin đầu tiên của nhóm em được viết rất nhanh. Người biên tập đã đề bạt ba cách bảo quản sách cho mùa mưa. Mai rất kiên cố khi nhắc mọi người kiểm tra nguồn ảnh. Huy cấp phát cho nhóm một lời khuyên về cách đặt tiêu đề. Trong phần giới thiệu, người viết nói rằng nhân vật tự thú cảm xúc qua cái nhìn ra cửa. Đến cuối buổi, nhóm thống kê một cuộc họp để nghe góp ý. Một bạn nhận xét lập luận đã khá phổ cập vì có dẫn chứng rõ. Cả nhóm quyết định đọc lại từng câu trước khi đăng bản tin lên bảng lớp.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Bộ thẻ sửa lỗi dùng từ",
+    "subtitle": "Bản tin cần biên tập — ngữ liệu có lỗi chủ đích · Ngữ liệu tự biên soạn",
+    "type": "word-repair",
+    "pairs": [
+      {
+        "left": "đề bạt ba cách bảo quản sách",
+        "right": "đề xuất ba cách bảo quản sách",
+        "reason": "Đề bạt thường gắn việc đưa người lên vị trí; đề xuất phù hợp nêu giải pháp."
+      },
+      {
+        "left": "Mai rất kiên cố khi nhắc kiểm tra nguồn ảnh",
+        "right": "Mai rất kiên định khi nhắc kiểm tra nguồn ảnh",
+        "reason": "Trong ngữ cảnh thông thường, kiên định diễn tả giữ quan điểm; kiên cố thường nói kết cấu vững."
+      },
+      {
+        "left": "Huy cấp phát cho nhóm một lời khuyên",
+        "right": "Huy đưa ra cho nhóm một lời khuyên",
+        "reason": "Cấp phát thường dùng với vật, kinh phí hoặc phương tiện; lời khuyên là hành vi góp ý."
+      },
+      {
+        "left": "nhân vật tự thú cảm xúc qua cái nhìn",
+        "right": "nhân vật bộc lộ cảm xúc qua cái nhìn",
+        "reason": "Tự thú gắn với nhận điều lỗi/tội; nguồn chỉ nói thể hiện cảm xúc."
+      },
+      {
+        "left": "nhóm thống kê một cuộc họp để nghe góp ý",
+        "right": "nhóm tổ chức một cuộc họp để nghe góp ý",
+        "reason": "Thống kê là tập hợp và xử lí dữ liệu; ở đây nhóm thực hiện việc họp."
+      },
+      {
+        "left": "lập luận khá phổ cập vì có dẫn chứng rõ",
+        "right": "lập luận khá thuyết phục vì có dẫn chứng rõ",
+        "reason": "Thuyết phục phù hợp đánh giá sức nặng lập luận; phổ cập nói tính được phổ biến rộng."
+      }
+    ]
+  }
+}

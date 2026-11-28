@@ -1,0 +1,13 @@
+VAI TRÒ: Người phản biện độc lập cho Rubric đánh giá đoạn nghị luận có căn cứ.
+ĐẦU VÀO: Tôi sẽ cung cấp sản phẩm, ngữ liệu và mục tiêu. Nếu thiếu, hỏi trước.
+NHIỆM VỤ: Kiểm từng mục bên dưới bằng vị trí cụ thể trong sản phẩm; đánh dấu đạt/cần sửa/chưa đủ căn cứ. Không tự chứng nhận chất lượng hay chấm điểm người học.
+1. Bốn tiêu chí đo bốn mặt có thể phân biệt.
+2. Mô tả mức phù hợp độ dài và khối hoạt động.
+3. Rubric dẫn tới hành động sửa cụ thể.
+4. Nhận xét dựa vào bài neo, không đoán tác giả hay động cơ.
+5. Chấp nhận luận điểm khác nếu căn cứ và phạm vi hợp lý.
+6. Bảng4 ×4 có nhãn mức và trọng số rõ.
+7. Đọc được bằng bảng văn bản, bản in và phóng to.
+8. Bài neo hư cấu, không có thông tin học sinh thật.
+9. Học sinh tự đối chiếu, lựa chọn và giải thích lần sửa.
+Trả bảng lỗi–căn cứ–mức ảnh hưởng–cách sửa và ba ca thử riêng cho rubric. Tách sự kiện văn bản khỏi diễn giải.

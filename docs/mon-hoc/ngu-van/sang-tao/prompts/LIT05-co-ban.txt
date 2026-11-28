@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Nhà thiết kế bản đồ không gian tự sự
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Cách đọc không gian: {{space_lens}}
+Loại đường nối: {{link_types}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Dựng sơ đồ sáu địa điểm/vật thể không gian trong Cánh cửa thư viện; mỗi nút có hành động, mỗi đường nối nêu sự chuyển dịch hoặc liên hệ chứ không giả tỷ lệ.
+Phiên bản: Cơ bản — Bốn vị trí và một câu về sự thay đổi cách bước qua cửa.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Tìm tên nơi chốn trước khi gán ý nghĩa.
+- Cho học sinh đổi vị trí nút mà vẫn giữ đúng quan hệ văn bản.
+- Yêu cầu một cách đọc khác về chiếc ghế hoặc cánh cửa.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có cửa, bàn cửa sổ, ghế dài, bàn mượn sách, bảng giới thiệu và khoảng chỗ chừa lại.
+- Giữ khác biệt giữa chỗ kín người và chỗ cô thủ thư chỉ cho Minh.
+- Nối đề nghị của Minh với ô Bạn đọc chọn, không nói em tự lập bảng.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu nút và năm đường quan hệ có thể chọn; bảng vị trí–hành động–diễn giải kèm bản in, không cần định vị địa lý.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không tạo tọa độ hay bản vẽ thật của thư viện.
+- Không đồng nhất ở ngoài cửa với bị người khác xua đuổi.
+- Không biến biểu tượng “chỗ cho mình” thành câu chữ của tác giả khác.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi nơi có căn cứ D1–D5 và một hành động được ghi đúng.
+- Kiểm không gán việc ghim mẩu giấy cho Minh.
+- Thử đọc bằng bảng thay SVG; mọi quan hệ chính vẫn hiểu được.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Đổi sơ đồ hành trình thành hai cụm “quan sát từ ngoài” và “chủ động tham gia”; so sánh cách nhấn ý nghĩa.

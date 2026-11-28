@@ -1,0 +1,103 @@
+{
+  "id": "PED02",
+  "title": "Slide kể chuyện: Từ chỗ đẹp đến chỗ dùng chung",
+  "description": "Sáu trang kể chuyện có điểm dừng, câu giao việc và ghi chú tổ chức; lời thoại chuyển thể được ghi rõ.",
+  "work": "Một chỗ cho cây bàng · sáu điểm dừng",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chiều thứ sáu, nhóm của Linh muốn đặt một chậu bàng nhỏ ở hành lang. Mọi người chọn ngay chỗ có nắng cạnh cửa lớp. Bác bảo vệ đi qua, nhắc rằng lối ấy còn dùng để chuyển đồ và giúp người di chuyển khó khăn đi lại. Một bạn đề nghị bỏ chậu cây; Linh lại lấy giấy vẽ hai cách đặt khác.\nSáng hôm sau, nhóm mang bản vẽ hỏi người thường đi qua hành lang. Có người cần lối rộng, có người thích nhìn thấy cây từ trong lớp. Cuối cùng, nhóm chọn một góc không chắn đường và làm thẻ nhắc lịch chăm cây. Linh giữ cả bản vẽ bị bỏ: nhờ nó, nhóm hiểu rằng một chỗ đẹp còn phải là chỗ để nhiều người cùng sử dụng.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "slides",
+    "title": "Một chỗ cho cây bàng · sáu điểm dừng",
+    "subtitle": "Ngữ liệu và tình huống tự biên soạn cho tập huấn; không phải văn bản SGK.",
+    "panels": [
+      {
+        "title": "Chỗ có nắng",
+        "caption": "Nhóm chọn cạnh cửa; đây là hình minh họa tự dựng, không phải ảnh sự kiện thật.",
+        "dialogue": "Chỗ này có nắng, mình đặt cây ở đây nhé?",
+        "scene": "school",
+        "speaker": "Một thành viên nhóm",
+        "mood": "Hào hứng"
+      },
+      {
+        "title": "Một thông tin mới",
+        "caption": "Dùng mũi tên lối đi để thể hiện điều kiện sử dụng hành lang, không gán số đo.",
+        "dialogue": "Lối này còn để chuyển đồ và giúp người đi lại khó khăn.",
+        "scene": "school",
+        "speaker": "Bác bảo vệ · lời chuyển thể từ tình huống",
+        "mood": "Cân nhắc"
+      },
+      {
+        "title": "Giữ mục tiêu, đổi cách đặt",
+        "caption": "Hai bản vẽ A/B được đặt cạnh nhau; hình không làm thay lí giải.",
+        "dialogue": "Nếu giữ cây mà đổi chỗ thì sao?",
+        "scene": "room",
+        "speaker": "Linh · lời chuyển thể",
+        "mood": "Tò mò"
+      },
+      {
+        "title": "Nghe những người sẽ dùng",
+        "caption": "Bóng người và thẻ nhu cầu thay ảnh nhận diện; hai ưu tiên cùng hiện diện.",
+        "dialogue": "Tôi cần lối rộng. Tôi muốn nhìn thấy cây từ lớp.",
+        "scene": "school",
+        "speaker": "Hai người sử dụng · lời minh họa",
+        "mood": "Đối thoại"
+      },
+      {
+        "title": "Lựa chọn có lời giải thích",
+        "caption": "Cây ở góc không chắn đường, bên cạnh là thẻ chăm cây; vị trí chỉ mang tính minh họa.",
+        "dialogue": "Chỗ này giữ lối đi và vẫn nhìn thấy cây.",
+        "scene": "school",
+        "speaker": "Nhóm thiết kế · lời minh họa",
+        "mood": "Thống nhất có điều kiện"
+      },
+      {
+        "title": "Giữ bản đã bỏ",
+        "caption": "Bản vẽ cũ được đặt trong hồ sơ, mở câu hỏi về giá trị của quá trình sửa.",
+        "dialogue": "Bản chưa được chọn giúp chúng mình hiểu thêm điều gì?",
+        "scene": "library",
+        "speaker": "Câu hỏi dành cho người học",
+        "mood": "Phản tư"
+      }
+    ]
+  }
+}

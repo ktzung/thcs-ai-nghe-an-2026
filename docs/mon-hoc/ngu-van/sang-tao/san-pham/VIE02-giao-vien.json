@@ -1,0 +1,95 @@
+{
+  "id": "VIE02",
+  "title": "Infographic biện pháp tu từ",
+  "description": "Đọc năm cách tổ chức hình ảnh trong một đoạn văn; nối tên gọi với bằng chứng và tác dụng có giới hạn.",
+  "work": "Mầm xanh trong khe gạch",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Mầm xanh đứng giữa khe gạch, nhỏ như một dấu chấm than. Đêm qua, mưa gõ cửa mái hiên, còn viên gạch cũ lặng lẽ giữ một hạt nước. Ai bảo đá chỉ biết im lặng? Sáng nay, tôi thấy một chiếc lá nhô lên khỏi chỗ nứt. Tôi chờ một lá, chờ hai lá, chờ một khoảng trời đủ rộng cho màu xanh ấy. Bên ngoài, xe vẫn chạy qua, mang theo bụi và tiếng còi. Bên trong khe nhỏ, rễ chậm rãi tìm đường. Tôi không nhổ mầm lên để xem nó lớn ra sao. Tôi dời chiếc ghế, để nắng đi tới.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Infographic biện pháp tu từ",
+    "subtitle": "Mầm xanh trong khe gạch · Ngữ liệu tự biên soạn",
+    "type": "rhetoric",
+    "sections": [
+      {
+        "title": "So sánh: dấu chấm than xanh",
+        "body": "Từ như nối hình dáng mầm với dấu chấm than; điểm nhìn nhấn sự nhỏ bé mà nổi bật.",
+        "evidence": "nhỏ như một dấu chấm than",
+        "question": "Sự liên tưởng làm em nhìn mầm xanh khác thế nào?",
+        "teacher": "Có thể nhấn sức sống hoặc sự ngạc nhiên; cần nêu căn cứ.",
+        "tag": "So sánh"
+      },
+      {
+        "title": "Nhân hóa: mưa gõ cửa",
+        "body": "Hoạt động gõ cửa của con người được dùng cho tiếng mưa trên mái hiên.",
+        "evidence": "mưa gõ cửa mái hiên",
+        "question": "Đọc thành mưa rơi trên mái hiên, sắc thái nào giảm?",
+        "teacher": "Không khẳng định mưa có chủ ý; đây là cách biểu đạt.",
+        "tag": "Nhân hóa"
+      },
+      {
+        "title": "Câu hỏi tu từ",
+        "body": "Câu hỏi không chỉ tìm người trả lời; nó gợi người đọc xét lại cách nhìn về đá và sự sống.",
+        "evidence": "Ai bảo đá chỉ biết im lặng?",
+        "question": "Em có cần trả lời tên một người cụ thể không?",
+        "teacher": "Giải thích chức năng trong đoạn, không gán mọi câu hỏi là tu từ.",
+        "tag": "Câu hỏi"
+      },
+      {
+        "title": "Điệp từ và nhịp chờ",
+        "body": "Ba lần chờ mở rộng mong muốn từ chiếc lá đến khoảng trời.",
+        "evidence": "chờ một lá, chờ hai lá, chờ một khoảng trời",
+        "question": "Nhịp lặp có khiến việc chờ trở nên thụ động hoàn toàn không?",
+        "teacher": "Nối với hành động dời ghế ở cuối để tránh kết luận đơn giản.",
+        "tag": "Điệp"
+      },
+      {
+        "title": "Đối sánh hai không gian",
+        "body": "Xe, bụi, còi bên ngoài đặt cạnh rễ tìm đường trong khe nhỏ; hai nhịp sống làm nổi sự bền bỉ.",
+        "evidence": "Bên ngoài, xe vẫn chạy qua / Bên trong khe nhỏ, rễ chậm rãi tìm đường",
+        "question": "Hai không gian đối sánh giúp em chú ý điều gì?",
+        "teacher": "Đối sánh là cách tổ chức đoạn; không ép gọi đây là một phép tu từ từ vựng.",
+        "tag": "Cấu trúc"
+      }
+    ]
+  }
+}

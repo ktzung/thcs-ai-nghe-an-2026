@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Biên tập viên trailer văn học trung thực với nguồn
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Chiếc thẻ chưa gửi
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Vy giữ trong túi áo một tấm thẻ mời chưa gửi. Câu lạc bộ sách sắp mở buổi đọc đầu tiên ở chiếc sân nhỏ sau trường. Vy muốn mời người bạn đã lâu không nói chuyện cùng, nhưng viết rồi xóa vì sợ lời mời nghe như một yêu cầu phải hòa giải ngay. Trong buổi chuẩn bị, em thấy trên ghế có một tấm thẻ khác chỉ ghi rằng người đọc có thể đến, ngồi yên và chưa cần nói. Vy viết lại lời mời của mình, giữ chỗ trống để bạn tự quyết định. Sáng hôm sau, chiếc ghế vẫn trống. Vy đặt cuốn sách xuống ghế bên cạnh, mở trang đầu và bắt đầu đọc với những người đã tới.
+THAM SỐ RIÊNG:
+Thời lượng chuỗi HTML: 42 giây
+Điều không được khép hộ: Không cho người bạn xuất hiện và không kết luận đã hòa giải
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Chọn hình ảnh khơi câu hỏi mà không bịa cao trào.
+Giải thích khác biệt giữa trailer và tóm tắt toàn truyện.
+Nhận ra kết mở cho phép nhiều cách hiểu có căn cứ.
+
+5. TASK — NHIỆM VỤ
+Tạo chuỗi trailer HTML sáu cảnh, tổng 42 giây, dùng lời dẫn và hình tượng để mời đọc Chiếc thẻ chưa gửi.
+Phiên bản: Cơ bản — Dùng bốn cảnh tĩnh, tên truyện và một câu hỏi.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đặt câu hỏi đọc thay vì tiết lộ một đáp án chung.
+- Phân biệt lời dẫn chuyển thể với nguồn.
+- Giữ quyền không xuất hiện hoặc đáp lời của người nhận.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu cảnh có thời lượng và chuyển động nhẹ.
+- Không thêm cảnh bạn đến để khép kết mở.
+- Có tên truyện, nguồn tự biên soạn và lời mời đọc.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Cinematic tối giản, khung ghế trống và tấm thẻ; xanh navy, giấy vàng nhạt, chuyển cảnh ít hiệu ứng.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Trailer chạy theo thời gian trong HTML, có điều khiển trình chiếu và bản in storyboard; không có tệp MP4 nếu chưa render.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dùng âm thanh hoặc hình của người thật khi chưa có quyền.
+- Không giả tệp MP4 bằng một liên kết HTML.
+- Không thêm cảnh hòa giải chắc chắn hoặc ép tha thứ.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Thời lượng sáu cảnh cộng thành 42 giây.
+- Mọi sự việc đều từ nguồn; lời dẫn có nhãn chuyển thể.
+- Kết mở và câu hỏi của truyện được bảo toàn.
+Tiêu chí của tôi:
+Thời lượng sáu cảnh cộng thành 42 giây.
+Mọi sự việc đều từ nguồn; lời dẫn có nhãn chuyển thể.
+Kết mở và câu hỏi của truyện được bảo toàn.
+
+12. ITERATION — CẢI TIẾN
+Rút còn 30 giây bằng lược lời, không thêm kịch tính; kiểm khán giả nhớ câu hỏi nào.

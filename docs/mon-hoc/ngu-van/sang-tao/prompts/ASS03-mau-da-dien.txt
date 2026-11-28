@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Người thiết kế đánh giá thường xuyên ngắn cho lớp Ngữ văn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 30 phút
+Giai đoạn: Đánh giá
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Trước khi khép giờ đọc
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản nghị luận
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Tổ đọc sách đề nghị dành mười phút đầu giờ sinh hoạt cho một lượt đọc tự chọn. Một số bạn muốn được đọc truyện ngắn; vài bạn thích sách thông tin hoặc cần nghe bạn kể trước khi chọn. Có người lo rằng lịch mới làm mất thời gian trao đổi việc lớp.
+Nhóm đề xuất thử trong hai buổi, giữ lại phần việc lớp cần thiết và mời mỗi bạn viết một dòng phản hồi không ghi tên. Sau lượt thử, nhóm sẽ xem điều gì thuận lợi, điều gì gây khó và có nên điều chỉnh. Nhóm chưa khẳng định mười phút đọc sẽ làm điểm số tăng; đó là điều cần bằng chứng khác, không thể suy từ hai buổi.
+THAM SỐ RIÊNG:
+Thời gian điền phiếu: 5
+Buổi dạy sẽ điều chỉnh: Buổi đọc–viết tiếp theo
+Cách trả lời: Viết tay hoặc nhập văn bản
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Tóm tắt đề xuất mà không bỏ điều kiện.
+Nối một chi tiết với nhận định.
+Nêu được một giới hạn hiểu biết và bước kiểm tiếp.
+
+5. TASK — NHIỆM VỤ
+Soạn ba câu Exit Ticket cho bài mười phút đọc và ba quy tắc điều chỉnh tiết sau dựa vào kiểu thiếu minh chứng.
+Phiên bản: Cơ bản — Hai câu: phạm vi và một bằng chứng.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Phiếu làm được trong3–5 phút.
+- Câu hỏi phải đo các chỗ dễ hiểu sai của bài vừa học.
+- Kết quả dùng để điều chỉnh dạy, không xếp hạng.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Ba câu lần lượt phạm vi đề xuất, mối nối căn cứ và giới hạn kết luận.
+- Mỗi câu có tham chiếu ngắn, chấp nhận diễn đạt khác.
+- Ba quy tắc nếu–thì chỉ rõ hoạt động đầu buổi tiếp theo.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Phiếu nhỏ ba ô rộng, màu giấy–xanh; có phiên bản chữ lớn.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Một phiếu3 câu, tham chiếu giáo viên và bảng3 quy tắc quyết định hỗ trợ.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không đưa tên học sinh vào phiếu mẫu.
+- Không gọi một câu trả lời sai là năng lực yếu.
+- Không thêm câu thu thập cảm xúc riêng tư ngoài mục tiêu.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Thử làm trong5 phút với độ dài yêu cầu.
+- Ba quy tắc đều liên kết một dấu hiệu với một hành động dạy cụ thể.
+- Bản học sinh không hiện tham chiếu.
+Tiêu chí của tôi:
+Ba câu bám đúng nội dung đã học.
+Dung lượng vừa3–5 phút và khả năng tiếp cận.
+Mỗi câu giúp chọn một việc hỗ trợ.
+
+12. ITERATION — CẢI TIẾN
+Sau một buổi dùng, bỏ câu không tạo được quyết định hỗ trợ và thay bằng câu rõ hơn.

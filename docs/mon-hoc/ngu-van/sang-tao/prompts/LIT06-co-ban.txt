@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Người thiết kế mạng mô-típ và hướng dẫn diễn giải thẩm mỹ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Cụm hình ảnh muốn khảo sát: {{motif_focus}}
+Cách đọc thay thế cần thử: {{counter_reading}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo mạng năm hình ảnh của Chiếc lá ép trong sách; cạnh ghi kiểu quan hệ, căn cứ đoạn và một giới hạn để tránh bảng mã biểu tượng cứng.
+Phiên bản: Cơ bản — Ba hình ảnh chính với hai cạnh được giải thích bằng câu ngắn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Khởi đầu từ chi tiết nhìn thấy, không bắt học sinh đoán ý nghĩa bí mật.
+- Mỗi hình ảnh có thể tham gia nhiều quan hệ.
+- So sánh ít nhất hai cách đọc dòng cuối và tôn trọng phần chưa được nói.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ lá nâu, lá xanh, trang sổ, giấy lót và dòng bỏ trống.
+- Lá xanh và lá nâu không chạm nhau nhưng cùng hiện khi mở sổ.
+- Mẹ không kể thêm và Linh không hỏi phải viết gì là hai hành động riêng.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML/SVG năm nút, năm cạnh có nhãn; chọn nút đọc chi tiết, chọn cạnh đối chiếu cách hiểu; bảng mạng in được.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không công bố nghĩa duy nhất cho từng chiếc lá.
+- Không tạo quá khứ cụ thể của mẹ từ ngày tháng không được nêu.
+- Không biến khoảng trống thành bằng chứng về một biến cố ngoài truyện.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tất cả nhãn chỉ tới D1–D5 và không thêm nội dung ngày tháng.
+- Kiểm cạnh “cùng hiện” không bị đổi thành hai lá cùng nguồn gốc.
+- Yêu cầu một diễn giải khác giữ nguyên sự im lặng và việc để dòng trống.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thay một nhãn quan hệ và giải thích mạng mới làm nổi giá trị gì; bỏ cạnh không có căn cứ.

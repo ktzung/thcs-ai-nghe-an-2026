@@ -1,0 +1,129 @@
+{
+  "id": "REA05",
+  "title": "Hồ sơ thám tử: ông giáo đã biết gì về lão Hạc?",
+  "description": "Năm manh mối về sự việc và luồng thông tin giúp kiểm hai giả thuyết đọc, thay phán đoán nhân vật bằng lập luận có giới hạn.",
+  "work": "Lão Hạc — hồ sơ sự việc tóm lược",
+  "author": "Nam Cao; phần tóm lược do Bộ học liệu biên soạn",
+  "sourceType": "paraphrase",
+  "sourceText": "Ông giáo kể chuyện lão Hạc. Con trai lão đi đồn điền cao su. Lão bán cậu Vàng trong đau xót, nhờ ông giáo giữ vườn cho con và tiền hậu sự. Tin từ Binh Tư khiến ông giáo tạm hiểu lầm; cái chết của lão làm cách hiểu thay đổi.",
+  "references": [
+    {
+      "id": "LAOHAC",
+      "title": "Nam Cao — Lão Hạc, bản chép trên Wikisource, revision206140",
+      "url": "https://vi.wikisource.org/w/index.php?title=L%C3%A3o_H%E1%BA%A1c&oldid=206140",
+      "publisher": "Wikisource tiếng Việt; người đóng góp chép văn bản Nam Cao",
+      "type": "Primary literary-text transcription, incomplete",
+      "verified": true,
+      "supports": [
+        "Người kể xưng tôi là ông giáo.",
+        "Con trai lão Hạc đi làm đồn điền cao su, lão sống với cậu Vàng.",
+        "Lão bán chó, đau xót, rồi nhờ ông giáo giữ vườn cho con và tiền lo hậu sự.",
+        "Thông tin của Binh Tư làm ông giáo tạm hiểu lầm; sau cái chết của lão, cách hiểu thay đổi."
+      ],
+      "limits": "Trang gắn mức hoàn thiện50% và có dấu[sót lời]. Chỉ dùng để đối chiếu trình tự sự việc/quan hệ cơ bản; không sao chép để làm văn bản chuẩn hoặc tạo câu trích giả. Đề nghị giáo viên đối chiếu ấn bản hợp pháp. Không tuyên bố tác phẩm tự do bản quyền ở mọi nước."
+    },
+    {
+      "id": "NAMCAO",
+      "title": "Bảo tàng Văn học Việt Nam — Nhà văn Nam Cao",
+      "url": "https://baotangvanhoc.vn/giai-thuong-ho-chi-minh/dot-1/nha-van-nam-cao-1917-1951/",
+      "publisher": "Bảo tàng Văn học Việt Nam",
+      "type": "Museum author record",
+      "verified": true,
+      "supports": [
+        "Nam Cao là tác giả được hồ sơ bảo tàng giới thiệu.",
+        "Hồ sơ tác phẩm liệt kê Lão Hạc."
+      ],
+      "limits": "Dùng cho quan hệ tác giả–tác phẩm, không suy từ hồ sơ sang chi tiết cốt truyện. Tránh đưa năm sinh vào giao diện vì tài liệu hiện hành có cách ghi khác nhau."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "detective",
+    "title": "Hồ sơ đọc: phán đoán nào cần sửa?",
+    "subtitle": "Tóm lược đối chiếu từ bản chép chưa hoàn thiện; không trích nguyên văn và không thay toàn văn hợp pháp.",
+    "clues": [
+      {
+        "id": "C1",
+        "title": "Ai kể?",
+        "detail": "Ông giáo là người kể xưng tôi, có trải nghiệm và giới hạn biết riêng.",
+        "evidence": "LAOHAC: hình thức người kể xưng tôi."
+      },
+      {
+        "id": "C2",
+        "title": "Một người con vắng mặt",
+        "detail": "Con trai lão đi làm đồn điền cao su; sự vắng mặt cần được đặt cạnh việc lão nhờ giữ vườn cho con.",
+        "evidence": "LAOHAC: con đi đồn điền và vườn hướng về con."
+      },
+      {
+        "id": "C3",
+        "title": "Bán Vàng không xóa đau xót",
+        "detail": "Việc bán cậu Vàng được kể đi cùng đau xót; không thể chỉ dựa hành động bán để phủ nhận tình cảm.",
+        "evidence": "LAOHAC: sự việc bán chó và phản ứng đau xót."
+      },
+      {
+        "id": "C4",
+        "title": "Sự nhờ giữ",
+        "detail": "Lão nhờ ông giáo giữ mảnh vườn cho con và tiền hậu sự; đây là những việc có đối tượng cụ thể.",
+        "evidence": "LAOHAC: người được nhờ và mục đích giữ."
+      },
+      {
+        "id": "C5",
+        "title": "Tin đến rồi cách hiểu đổi",
+        "detail": "Tin từ Binh Tư khiến ông giáo tạm hiểu lầm; sau cái chết của lão, cách hiểu thay đổi.",
+        "evidence": "LAOHAC: trình tự thông tin và thay đổi cách hiểu; không tái tạo đoạn thiếu."
+      }
+    ],
+    "hypotheses": [
+      {
+        "claim": "Việc giữ vườn và tiền hậu sự có thể được đọc như sự cố gắng giữ trách nhiệm trong cảnh bế tắc.",
+        "support": [
+          "C2",
+          "C4"
+        ],
+        "counter": "Các việc chuẩn bị không tự nói hết nội tâm hoặc mọi nguyên nhân hành động; cần toàn văn để phân tích sâu hơn.",
+        "teacher": "Chấp nhận giả thuyết nếu học sinh tách sự việc khỏi phán đoán đạo đức, không biến trách nhiệm thành lời kết chắc chắn về mọi động cơ."
+      },
+      {
+        "claim": "Truyện có thể được đọc như một lời nhắc về việc trì hoãn phán xét khi hiểu biết về người khác còn giới hạn.",
+        "support": [
+          "C1",
+          "C3",
+          "C5"
+        ],
+        "counter": "Sự thay đổi cách hiểu của người kể không làm mọi thông tin trước đó thành vô giá trị; cần chỉ ra thông tin nào được giữ và điều gì được xem lại.",
+        "teacher": "Yêu cầu nêu người biết và nguồn tin; không biến thông điệp đề xuất thành phát ngôn trực tiếp của Nam Cao."
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Biên tập viên chú giải văn bản đa tầng
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Tầng đọc ưu tiên: {{annotation_layers}}
+Quy tắc neo: {{anchor_policy}}
+Giới hạn diễn giải: {{interpretation_limit}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Biên soạn chín chú giải cho Ngọn đèn bên bến, phân bố trên năm đoạn và ba lớp: từ ngữ, nghệ thuật, diễn giải; mỗi chú giải có cụm neo nguyên vẹn, câu hỏi và ghi chú giáo viên.
+Phiên bản: Nâng cao — Chín chú giải với hai cách đọc ở một neo, kèm chức năng bật từng tầng và ghi lý do sửa chú giải.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Ẩn lớp diễn giải trong lượt đọc đầu để học sinh tự nhận xét.
+- Cho học sinh so sánh một chú giải nghệ thuật với một chú giải suy luận cùng vị trí.
+- Để học sinh phản biện nhãn chú giải bằng chi tiết, không xem chú giải là lời giải cuối.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giải thích tác dụng mức chắc chắn của “có lẽ”.
+- Phân tích chuỗi động tác với chiếc đèn và sự im lặng mà không viết hộ nội tâm.
+- Có chú giải cho cả kết thúc và khoảng thiếu lời nói của An.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML văn bản năm đoạn, chín neo tương tác; bộ lọc ba tầng, bảng chú giải tuyến tính, chế độ học sinh và bản in có thể giữ riêng câu hỏi.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không sửa chữ nguồn để khớp chú giải.
+- Không dùng “chắc chắn” cho cảm xúc chỉ được suy từ cử chỉ.
+- Không lấy chú giải từ một tác phẩm khác ghép vào truyện này.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Từng phrase phải tìm thấy trong đúng D1–D5.
+- Thử tắt lớp diễn giải: văn bản và câu hỏi quan sát vẫn dùng được.
+- Kiểm có ít nhất một chú giải nêu cách hiểu thay thế và một điều chưa biết.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Chọn một chú giải quá dài, rút thành câu hỏi; yêu cầu học sinh viết và bảo vệ chú giải của mình.

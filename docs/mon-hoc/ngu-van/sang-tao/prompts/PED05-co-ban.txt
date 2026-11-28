@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Chuyên gia thiết kế dự án đọc liên môn gắn minh chứng.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Số buổi: {{project_sessions}}
+Sản phẩm phải bàn giao: {{project_outputs}}
+Quy tắc nguồn: {{source_rule}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Lập dự án4 buổi Sách xanh, câu hỏi thật với3 thẻ sách, một poster và phiên trao đổi10 phút; chỉ đặt mục tiêu có thể quan sát.
+Phiên bản: Cơ bản — Hai buổi, một thẻ và một phiên đọc thử nhỏ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Giữ hoạt động đọc và kiểm nguồn ở trung tâm.
+- Mỗi vai có việc bàn giao cụ thể.
+- Có lượt thử trước công bố và ghi lí do sửa.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Lịch4 buổi 45 phút,4 vai, đầu ra từng mốc.
+- Mẫu thẻ đã điền từ văn bản tự biên soạn.
+- Quy trình ghi nguồn và góp ý không nhận diện.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Hồ sơ dự án gồm6 phần, lịch, phân công, thẻ mẫu, kịch bản 10 phút và bảng đánh giá trước–sau.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán tác động môi trường khi chỉ tổ chức một buổi.
+- Không tạo sách/tác giả/thống kê không tồn tại.
+- Không công bố ảnh bạn đọc chưa có quyền.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng phiên trao đổi2+3+3+2=10 phút.
+- Cả4 vai đều có sản phẩm bàn giao và người nhận.
+- Mỗi thẻ có nguồn và câu hỏi gắn đúng nội dung.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Bỏ một đầu ra trang trí nếu quá tải, giữ kiểm nguồn và lượt thử–sửa.

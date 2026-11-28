@@ -1,0 +1,86 @@
+{
+  "id": "WRI04",
+  "title": "Phòng sửa đoạn: bỏ lời đoán, giữ dấu hiệu",
+  "description": "Bốn lỗi thường gặp được đặt trong một bản nháp giả định: dán nhãn, thêm lời thoại, tuyệt đối hóa và nói chắc nội tâm.",
+  "work": "Ngọn đèn bên bến",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Mưa ngớt, An vẫn đứng trong hiên nhìn con đường ra bến. Em đã hứa mang chiếc đèn pin cho bà Tư, nhưng vừa nghe bạn gọi sang xem trận bóng.\nAn cho chiếc đèn vào túi rồi lại đặt lên bàn. Ngoài ngõ, nước đọng phản chiếu một khoảng trời sáng; em nghĩ có lẽ bà chưa cần đèn ngay.\nBà Tư đi ngang cửa, tay lần mép chiếc áo mưa. Bà chỉ hỏi: “Đường xuống bến còn trơn không cháu?” An nhìn đôi dép dính bùn của bà, không đáp.\nEm cầm đèn chạy theo. Suốt quãng đường, An soi xuống chân bà. Khi tới bến, em không nhắc lời hứa ban chiều.\nBà Tư trả đèn. An lắc đầu, đặt nó vào túi áo mưa của bà rồi chạy về phía nhà.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "revision",
+    "title": "Đoạn trôi chảy vẫn cần kiểm căn cứ",
+    "subtitle": "Bài viết giả định cố ý có lỗi để luyện biên tập; không phải lời nguyên tác hay bài làm học sinh thật.",
+    "task": "Tự tìm câu không có căn cứ, viết phương án riêng rồi đối chiếu bốn phép sửa; giữ lại một lựa chọn diễn đạt khác mẫu.",
+    "before": "An là một người xấu vì thích xem bóng. Bà Tư mắng An không giữ lời nên em chạy theo bà. Khi tới bến, An xin lỗi và hứa từ nay sẽ luôn giúp mọi người. Chiếc đèn cho thấy ai cũng phải hy sinh thú vui của mình. Em hoàn toàn chắc chắn An hối hận suốt đường đi.",
+    "after": "An trì hoãn lời hứa khi bị cuộc vui thu hút. Đến D3, câu hỏi về đường trơn và đôi dép dính bùn của bà đặt nhu cầu đi lại trước mắt em; văn bản không kể một lời mắng. Ở D4, An soi xuống chân bà và không nhắc lời hứa. Có thể đọc hành động này như sự chú ý tới người khác, nhưng chưa đủ để khẳng định một trạng thái nội tâm duy nhất hoặc một quy tắc hy sinh trong mọi hoàn cảnh.",
+    "changes": [
+      {
+        "label": "Bỏ nhãn tính cách tuyệt đối",
+        "from": "An là một người xấu vì thích xem bóng",
+        "to": "An trì hoãn lời hứa khi bị cuộc vui thu hút",
+        "reason": "Nguồn cho hành động trì hoãn, không đủ để gắn nhãn toàn bộ con người.",
+        "evidence": "D1–D2."
+      },
+      {
+        "label": "Không thêm lời trách",
+        "from": "Bà Tư mắng An không giữ lời",
+        "to": "văn bản không kể một lời mắng",
+        "reason": "Bà hỏi đường trơn; câu hỏi không thể tự đổi thành lời mắng.",
+        "evidence": "D3."
+      },
+      {
+        "label": "Giữ sự im lặng được kể",
+        "from": "An xin lỗi và hứa từ nay sẽ luôn giúp mọi người",
+        "to": "An soi xuống chân bà và không nhắc lời hứa",
+        "reason": "Hành động hỗ trợ có trong nguồn; lời xin lỗi và lời hứa mới thì không.",
+        "evidence": "D4."
+      },
+      {
+        "label": "Giới hạn kết luận",
+        "from": "Em hoàn toàn chắc chắn An hối hận suốt đường đi",
+        "to": "chưa đủ để khẳng định một trạng thái nội tâm duy nhất",
+        "reason": "Có thể đề xuất cảm xúc, nhưng không coi nó là dữ kiện đã được người kể xác nhận.",
+        "evidence": "D3–D5; suy luận phải ghi mức độ."
+      }
+    ]
+  }
+}

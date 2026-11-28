@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Chuyên gia xây dựng ma trận và đặc tả kiểm tra Ngữ văn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Thời lượng làm bài: {{test_minutes}}
+Số câu: {{question_count}}
+Tổng điểm: {{total_points}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Thiết kế một đề sáu câu cho ngữ liệu Mười phút đọc với tổng10 điểm, câu hỏi thực tế và đáp án/thang chấm tách khỏi bản học sinh.
+Phiên bản: Cơ bản — Bốn câu tổng10 điểm, có hai câu đọc và một đoạn viết ngắn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Gắn từng câu với minh chứng cần quan sát.
+- Đánh giá cả đọc điều kiện và giới hạn suy luận.
+- Dành một câu để học sinh tự sửa, không chỉ tái hiện đáp án.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu hàng ma trận có năng lực, mức độ, dạng, số câu và tổng điểm hàng.
+- Sáu câu hỏi đầy đủ; câu 5 là đoạn80–100 chữ.
+- Có đáp án mở và hướng dẫn phân điểm không ép một giải pháp duy nhất.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Ma trận6 hàng tổng10 điểm, đề học sinh6 câu 45 phút và bản giáo viên có thang chấm từng ý.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không trình bày mẫu như đề thi chính thức.
+- Không gán mã yêu cầu cần đạt chưa kiểm chứng.
+- Không đưa lời giải vào bản học sinh.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Cộng điểm1+1+2+2+2+2=10.
+- Mỗi câu trong đề xuất hiện đúng một hàng ma trận.
+- Câu 4 không buộc học sinh khẳng định hiệu quả chưa đo.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Nếu câu 5 quá tải thời gian, giảm dung lượng nhưng giữ bằng chứng về đề xuất–lí do–khả thi.

@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Biên tập viên podcast giáo dục tập trung đọc–nghe chủ động
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 7
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Lắng nghe một trang sách
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Kịch bản âm thanh
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Chiều nay, câu lạc bộ đọc chọn một trang sách thay vì chọn người đọc nhanh nhất. Mỗi bạn tìm một câu khiến mình dừng lại và ghi một câu hỏi ở mép giấy. Linh chọn câu miêu tả khoảng sân vắng, còn Huy chọn lời một nhân vật chưa nói hết. Khi đọc thành tiếng, cả hai nhận ra dấu phẩy làm nhịp chậm và chỗ xuống dòng mở một khoảng im lặng. Nhóm không thống nhất được một cách đọc duy nhất. Họ thu một bản thử bằng lời của mình, nghe lại, rồi ghi rõ đâu là câu nguồn, đâu là lời dẫn. Bản chia sẻ chỉ được đăng sau khi người tham gia đồng ý và nguồn trích được kiểm tra.
+THAM SỐ RIÊNG:
+Trọng tâm tập nghe: Ngắt nhịp và giữ câu hỏi khi đọc
+Nhiệm vụ tại điểm dừng: Ghi một chi tiết và một điều cần hỏi lại
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nghe và ghi được chi tiết cùng câu hỏi cần làm rõ.
+Thử hai cách ngắt nhịp và giải thích tác động.
+Phân biệt nguồn trích, lời dẫn và điều kiện chia sẻ bản thu.
+
+5. TASK — NHIỆM VỤ
+Soạn kịch bản sáu lượt có điểm dừng, nhiệm vụ người nghe và chỉ dẫn kiểm nguồn trước khi thu.
+Phiên bản: Cơ bản — Dùng ba lượt người dẫn–người đọc–người nghe với một điểm dừng.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Có điểm dừng để người nghe ghi căn cứ.
+- Cho hai cách đọc thử, không một giọng chuẩn bắt buộc.
+- Đánh giá ghi chú nghe và lí do ngắt nhịp.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Kịch bản phân biệt lời dẫn với chi tiết nguồn.
+- Mỗi lượt có nhiệm vụ nghe hoặc câu hỏi.
+- Có bước nghe lại và kiểm quyền chia sẻ.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Phòng nghe tối giản với đường nhịp SVG và khoảng trắng; các lượt như bản ghi biên tập.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML kịch bản sáu lượt, chế độ trình diễn và in; không hứa xuất MP3 khi chưa thu âm.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gọi giọng tổng hợp là giọng nhân vật hoặc tác giả thật.
+- Không tự trích thêm tác phẩm không được cung cấp.
+- Không tự đăng giọng học sinh hoặc gọi kịch bản là tệp podcast hoàn chỉnh đã thu.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu lượt đều có lời thoại hoàn chỉnh và nhiệm vụ nghe.
+- Phần diễn giải của Linh và Huy được gắn nhãn thêm.
+- Định dạng xuất được ghi đúng: kịch bản/HTML và in.
+Tiêu chí của tôi:
+Sáu lượt đều có lời thoại hoàn chỉnh và nhiệm vụ nghe.
+Phần diễn giải của Linh và Huy được gắn nhãn thêm.
+Định dạng xuất được ghi đúng: kịch bản/HTML và in.
+
+12. ITERATION — CẢI TIẾN
+Thu thử một đoạn ngắn, nghe lại độ rõ và sửa câu quá dài trước khi thu toàn bộ.

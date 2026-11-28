@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Chuyên gia thiết kế thẻ đọc truyện và học tập hợp tác.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Số cặp: {{matching_count}}
+Nhiệm vụ sau ghép: {{follow_up}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo sáu cặp ghép nhân vật–hành động từ ngữ liệu góc đọc, rồi thêm lượt giải thích quan hệ giữa hai đóng góp.
+Phiên bản: Cơ bản — Bốn cặp, tên được tô trong ngữ liệu.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Sau ghép phải có câu hỏi vì sao.
+- Chấp nhận nhiều cặp bổ sung nhau nếu có căn cứ.
+- Cho thao tác bằng chọn lựa, không bắt buộc kéo thả.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ đúng sáu tên và sáu hành động.
+- Mỗi cặp có lời giải thích dựa vào câu kể.
+- Có một câu hỏi kết nối tiếp cận, vật liệu và nhu cầu.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu cặp tương tác có phản hồi và bộ thẻ in hai cột; cuối lượt có ô giải thích.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không tạo nhân vật mới.
+- Không diễn giải một hành động thành phẩm chất trọn đời.
+- Không giới hạn thao tác vào kéo thả chuột.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm tra mỗi tên xuất hiện đúng một lần ở cột trái.
+- Sáu hành động không trùng ý gây hai đáp án cùng đúng.
+- Thử ghép Bình với kệ thấp bằng bàn phím.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thay hai cặp nhớ chi tiết bằng hai câu hỏi kết nối hành động để tăng chiều sâu.

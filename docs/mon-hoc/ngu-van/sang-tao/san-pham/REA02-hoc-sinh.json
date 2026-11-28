@@ -1,0 +1,118 @@
+{
+  "id": "REA02",
+  "title": "Chú giải đa tầng: đọc dưới ánh đèn",
+  "description": "Chín chú giải neo đúng cụm từ trong truyện; bật từng lớp để thấy lời văn, thủ pháp và cách hiểu có quan hệ nhưng không đồng nhất.",
+  "work": "Ngọn đèn bên bến",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Mưa ngớt, An vẫn đứng trong hiên nhìn con đường ra bến. Em đã hứa mang chiếc đèn pin cho bà Tư, nhưng vừa nghe bạn gọi sang xem trận bóng.\nAn cho chiếc đèn vào túi rồi lại đặt lên bàn. Ngoài ngõ, nước đọng phản chiếu một khoảng trời sáng; em nghĩ có lẽ bà chưa cần đèn ngay.\nBà Tư đi ngang cửa, tay lần mép chiếc áo mưa. Bà chỉ hỏi: “Đường xuống bến còn trơn không cháu?” An nhìn đôi dép dính bùn của bà, không đáp.\nEm cầm đèn chạy theo. Suốt quãng đường, An soi xuống chân bà. Khi tới bến, em không nhắc lời hứa ban chiều.\nBà Tư trả đèn. An lắc đầu, đặt nó vào túi áo mưa của bà rồi chạy về phía nhà.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "annotation",
+    "title": "Ngọn đèn bên bến: ba tầng đọc",
+    "subtitle": "Câu chữ nguồn giữ nguyên. Diễn giải là lời gợi mở của bộ học liệu, có thể được phản biện.",
+    "notes": [
+      {
+        "segment": "D1",
+        "phrase": "đã hứa",
+        "layer": "từ ngữ",
+        "explanation": "Dấu thời gian cho biết lời cam kết có trước cuộc rủ rê đang diễn ra.",
+        "question": "Lời hứa xuất hiện trước hay sau lời gọi của bạn?"
+      },
+      {
+        "segment": "D1",
+        "phrase": "nhưng",
+        "layer": "nghệ thuật",
+        "explanation": "Quan hệ đối lập đặt lời hứa cạnh một sức hút khác, mở tình huống lựa chọn.",
+        "question": "Nếu bỏ từ nối này, quan hệ hai vế còn nổi như trước không?"
+      },
+      {
+        "segment": "D2",
+        "phrase": "rồi lại đặt lên bàn",
+        "layer": "nghệ thuật",
+        "explanation": "Hai động tác trái hướng biểu hiện một quyết định chưa ổn định mà không cần lời giải thích dài.",
+        "question": "Chuỗi động tác cho em biết điều gì, chưa cho biết điều gì?"
+      },
+      {
+        "segment": "D2",
+        "phrase": "có lẽ",
+        "layer": "từ ngữ",
+        "explanation": "Cụm từ giảm mức chắc chắn: đây là ý nghĩ của An, không phải dữ kiện đã hỏi bà.",
+        "question": "Đổi “có lẽ” thành “chắc chắn” làm sai điều gì?"
+      },
+      {
+        "segment": "D3",
+        "phrase": "đôi dép dính bùn",
+        "layer": "nghệ thuật",
+        "explanation": "Chi tiết cụ thể đặt nhu cầu đi lại của bà trước mắt An.",
+        "question": "Vì sao chi tiết đôi dép có thể tác động mạnh hơn một lời trách?"
+      },
+      {
+        "segment": "D3",
+        "phrase": "không đáp",
+        "layer": "diễn giải",
+        "explanation": "Sự im lặng có thể được đọc như khựng lại hoặc chưa biết nói gì; truyện không gọi tên cảm xúc.",
+        "question": "Hai cách đọc nào cùng giữ được chi tiết này?"
+      },
+      {
+        "segment": "D4",
+        "phrase": "soi xuống chân bà",
+        "layer": "nghệ thuật",
+        "explanation": "Hướng ánh sáng gắn chiếc đèn với việc giúp bà đi trên đường, thay vì một biểu tượng tách rời hành động.",
+        "question": "Hướng soi cụ thể giúp kiểm tra cách hiểu nào?"
+      },
+      {
+        "segment": "D4",
+        "phrase": "không nhắc lời hứa",
+        "layer": "diễn giải",
+        "explanation": "Hành động có thể thay lời thanh minh; cũng có thể giữ một khoảng ngại ngần. Không có lời xin lỗi được kể trực tiếp.",
+        "question": "Tại sao chưa nên viết An đã nói lời xin lỗi?"
+      },
+      {
+        "segment": "D5",
+        "phrase": "đặt nó vào túi áo mưa của bà",
+        "layer": "diễn giải",
+        "explanation": "An để đèn lại cho bà; người đọc có thể hiểu đó là chú ý tới nhu cầu tiếp theo hơn là việc hoàn thành một lời hứa duy nhất.",
+        "question": "Nếu An nhận đèn ngay, cách đọc kết thúc thay đổi ở đâu?"
+      }
+    ]
+  }
+}

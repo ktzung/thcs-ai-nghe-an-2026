@@ -1,0 +1,73 @@
+1. ROLE — VAI TRÒ
+Biên tập viên cấu trúc bài nghị luận theo người đọc
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Luyện tập
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Góc đọc không có cuộc thi
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản nghị luận tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Tổ văn đề nghị xây dựng một góc đọc không tổ chức thi số trang đã đọc. Mục tiêu là giúp học sinh tìm được cuốn sách phù hợp và có người để trao đổi.
+Nhiều em chỉ ghé thư viện khi phải hoàn thành một phiếu bắt buộc. Một góc đọc thân thiện cần có sách dễ tiếp cận, thời gian lựa chọn và quyền không giới thiệu công khai điều riêng tư.
+Có ý kiến cho rằng thiếu cuộc thi thì ít người tham gia. Đây là lo ngại cần xem xét, nhưng chưa đủ để coi phần thưởng là động lực duy nhất của việc đọc.
+Nhóm đề xuất mở một phiên đọc thử, cho phép đổi sách, vẽ hoặc nói ngắn về một chi tiết. Chúng tôi sẽ hỏi người tham gia điều gì hữu ích, thay vì xếp hạng ai đọc nhanh nhất.
+THAM SỐ RIÊNG:
+Người đọc bản đề xuất: Tổ chuyên môn Ngữ văn và nhóm phụ trách thư viện
+Độ chi tiết dàn ý: 5 phần; mỗi phần một ý trung tâm, một căn cứ và một chức năng
+Hành động mong muốn ở kết: Cho phép tổ chức một phiên đọc thử và thu phản hồi
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Lập dàn ý năm phần với vai trò khác nhau.
+Đặt phản biện và cách phản hồi vào quan hệ hợp lý với luận điểm.
+Giải thích một lựa chọn sắp ý theo người đọc và điều kiện thực hiện.
+
+5. TASK — NHIỆM VỤ
+Tạo dàn ý năm phần cho đề xuất Góc đọc không có cuộc thi gửi tổ văn; mỗi phần có ý đã điền, chức năng và dữ kiện được phép dùng.
+Phiên bản: Cơ bản — Ba phần có câu luận điểm, hai lý do và điều cần thử.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Dàn ý phải làm rõ điều muốn người đọc đồng ý hoặc cân nhắc.
+- Giữ ý kiến cần cuộc thi như một lo ngại cần phản hồi, không chế giễu.
+- Chỉ viết ý và liên kết, để người học tự phát triển lời văn.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Mở bằng vấn đề tìm sách và trao đổi, không bằng khẳng định chung về cả giới trẻ.
+- Nêu điều kiện tiếp cận, quyền lựa chọn và phản biện về động lực tham gia.
+- Kết bằng phiên thử và cách nhận phản hồi, không tuyên bố hoạt động đã thành công.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bản thiết kế bài viết như năm thẻ biên tập nối dọc; navy cho luận điểm, đồng cho phản biện, cột bên giải thích chức năng.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML dàn ý năm phần, xem từng phần và bảng lý do; có bản in và khung ghi ý sửa. Mỗi phần phải có nội dung cụ thể thay tên đề mục chung.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không bịa số lượng người tham gia hoặc kết quả khảo sát.
+- Không viết sẵn toàn bài để học sinh chép thay việc triển khai ý.
+- Không xem phần thưởng là luôn xấu hoặc không bao giờ cần.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi phần có một ý riêng không trùng vai trò với phần khác.
+- Thứ tự phản biện–phản hồi–thử nghiệm giữ quan hệ logic.
+- Kiểm câu kết là đề nghị thử, không giả làm báo cáo thành tích.
+Tiêu chí của tôi:
+Dàn ý giữ đúng tính chất đề xuất, không chuyển thành báo cáo đã triển khai.
+Số tầng ý và yêu cầu giải thích chức năng phù hợp lớp đề xuất.
+Mỗi phần giúp hình thành một bước trong lập luận cho người đọc xác định.
+
+12. ITERATION — CẢI TIẾN
+Đổi người đọc từ tổ văn sang nhóm học sinh; giữ luận điểm và điều chỉnh thứ tự, ngôn ngữ, điều kiện cần giải thích.

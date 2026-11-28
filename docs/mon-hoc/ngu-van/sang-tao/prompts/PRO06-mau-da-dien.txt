@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Người sản xuất sự kiện giáo dục đọc và chuyên gia tiếp cận học liệu.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Ngày hội đọc · kế hoạch mô phỏng90 phút
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản thông tin
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Ngày hội đọc mẫu được dự kiến tổ chức trong một thư viện mô phỏng vào chiều thứ sáu của tuần 4. Chương trình kéo dài chín mươi phút, ưu tiên việc đọc, đặt câu hỏi và giới thiệu có căn cứ. Nhóm tổ chức không dùng số ảnh chụp hoặc lượt thích làm thước đo duy nhất của thành công.
+Kế hoạch có người phụ trách từng khu, phương án không dùng màn hình và cách tham gia cho người cần chữ lớn hoặc không muốn nói trước đám đông. Dữ liệu theo dõi chỉ gồm số lượt hoạt động và góp ý tự nguyện không ghi tên. Sau ngày hội, nhóm xem lại điều đã diễn ra, việc phải sửa và giới hạn của các nhận định về tác động.
+THAM SỐ RIÊNG:
+Thời lượng sự kiện: 90 phút,14:00–15:30
+Ba khu: Đọc yên tĩnh; giới thiệu có nguồn; đối thoại câu hỏi
+Quy tắc ghi nhận: Góp ý tự nguyện không ghi tên; ảnh chỉ dùng khi có quyền
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Thiết kế sự kiện đọc có mục tiêu quan sát được.
+Phân công và dự phòng theo dòng hoạt động.
+Lập cách ghi nhận tối thiểu và báo cáo trung thực.
+
+5. TASK — NHIỆM VỤ
+Tạo hồ sơ ngày hội đọc90 phút với ba khu hoạt động, lịch14:00–15:30, phân vai, dự phòng và ghi nhận tối thiểu.
+Phiên bản: Cơ bản — Ngày hội45 phút với hai khu và một phiếu ra về.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mục tiêu đọc và câu hỏi phải đi trước trình diễn.
+- Có nhiều cách tham gia cho người ít nói hoặc cần hỗ trợ.
+- Kết thúc bằng một việc sửa, không chỉ tổng kết thành tích.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Lịch6 chặng tổng90 phút.
+- Ba khu đều có nhiệm vụ và vật chứng.
+- Có phân vai, dự phòng mất màn hình, chữ lớn và quy tắc ảnh.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Sơ đồ ngày hội dạng mặt bằng mở và vé đọc, navy–vàng đồng; chữ giờ lớn, không bản đồ trang trí khó hiểu.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Hồ sơ6 phần, lịch90 phút, bảng vai, danh sách kiểm tiếp cận và mẫu báo cáo chưa điền kết quả giả.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không ghi kết quả khi sự kiện chưa thực hiện.
+- Không thu tên hoặc ảnh không cần thiết.
+- Không coi lượt thích hay ảnh đông là bằng chứng duy nhất.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng10+20+20+20+15+5=90 phút, khung giờ không chồng.
+- Mỗi khu có phương án giấy và người hỗ trợ.
+- Báo cáo tách hoạt động đã làm với tác động chưa đo.
+Tiêu chí của tôi:
+Lịch90 phút và các khung giờ không chồng.
+Hoạt động phù hợp lứa tuổi, địa điểm và quy mô thật sau đối chiếu.
+Mỗi khu nối mục tiêu đọc/nói/nghe với vật chứng.
+
+12. ITERATION — CẢI TIẾN
+Mô phỏng bắt đầu muộn10 phút hoặc mất màn hình rồi điều chỉnh lịch mà giữ đọc và phản hồi.

@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Biên tập viên tiếng Việt xây dựng thẻ chẩn đoán lỗi dùng từ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Luyện tập
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Bản tin cần biên tập — ngữ liệu có lỗi chủ đích
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Bản tin học đường
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Bản tin đầu tiên của nhóm em được viết rất nhanh. Người biên tập đã đề bạt ba cách bảo quản sách cho mùa mưa. Mai rất kiên cố khi nhắc mọi người kiểm tra nguồn ảnh. Huy cấp phát cho nhóm một lời khuyên về cách đặt tiêu đề. Trong phần giới thiệu, người viết nói rằng nhân vật tự thú cảm xúc qua cái nhìn ra cửa. Đến cuối buổi, nhóm thống kê một cuộc họp để nghe góp ý. Một bạn nhận xét lập luận đã khá phổ cập vì có dẫn chứng rõ. Cả nhóm quyết định đọc lại từng câu trước khi đăng bản tin lên bảng lớp.
+THAM SỐ RIÊNG:
+Nguyên tắc sửa: Thay ít nhất có thể, giữ ý người viết
+Số phương án được cân nhắc: 2 phương án cho mỗi lỗi
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nhận diện sáu chỗ dùng từ lệch ngữ cảnh.
+Giải thích phần nghĩa không phù hợp của từ đã chọn.
+Đề xuất cách sửa bảo toàn ý định của bản tin.
+
+5. TASK — NHIỆM VỤ
+Tạo sáu thẻ sửa từ của bản tin; mỗi thẻ yêu cầu nêu đối tượng, nghĩa của từ và phương án thay.
+Phiên bản: Cơ bản — Làm ba cặp đề bạt, kiên cố, cấp phát.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đọc cả câu trước khi kết luận.
+- Phân biệt nghĩa từ với một cách dùng ẩn dụ có chủ đích.
+- Cho nhiều phương án sửa hợp lí.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Ghi rõ đoạn có lỗi chủ đích.
+- Giữ nguyên ý định bản tin khi thay từ.
+- Tách cặp lỗi–sửa và giải thích nghĩa.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Thẻ biên tập có dấu bút đỏ đất vừa đủ; từ sửa màu xanh, phần giải thích bằng chữ.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu cặp ghép HTML và bản in thẻ; mở lời giải sau lượt chọn.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không nói một từ luôn sai trong mọi văn cảnh.
+- Không tự bổ sung hành vi phạm lỗi cho nhân vật để hợp từ tự thú.
+- Không công khai tên người viết thật.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu cụm lỗi tìm được trong nguồn có nhãn lỗi chủ đích.
+- Mỗi phương án sửa giữ thông tin và hợp đối tượng.
+- Lí do giải thích nghĩa, không chỉ khẳng định nghe hay hơn.
+Tiêu chí của tôi:
+Sáu cụm lỗi tìm được trong nguồn có nhãn lỗi chủ đích.
+Mỗi phương án sửa giữ thông tin và hợp đối tượng.
+Lí do giải thích nghĩa, không chỉ khẳng định nghe hay hơn.
+
+12. ITERATION — CẢI TIẾN
+Cho học sinh thử một từ sửa khác rồi kiểm xem có làm đổi thông tin.

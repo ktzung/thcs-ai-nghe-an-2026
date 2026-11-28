@@ -1,0 +1,73 @@
+1. ROLE — VAI TRÒ
+Người hướng dẫn viết đoạn văn với giàn đỡ chứng cứ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Luyện tập
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Chiếc ghế dưới cây bàng
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Đoạn nghị luận văn học
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Chiều thứ sáu, sân trường chỉ còn tiếng chổi. Hân kéo chiếc ghế gỗ sứt một chân ra khỏi kho, định đem bỏ.
+Dưới cây bàng, bác bảo vệ đặt lên ghế một cuốn sách bọc giấy báo. “Đợi bác kê lại đã”, bác nói. Hân đứng giữ chiếc chân ghế đang nghiêng.
+Hai bạn lớp bên đi qua, dừng lại đọc trang sách mở. Một người chạy về lấy miếng gỗ; người kia mang thêm hai cuốn truyện.
+Hân lau mặt ghế. Vết mực cũ vẫn còn, nhưng chiếc ghế không chao nữa. Em viết lên tấm bìa: “Đọc xong, để lại một lời nhắn”.
+Sáng thứ hai, trên tấm bìa có thêm dòng chữ nhỏ: “Cảm ơn vì chỗ ngồi”. Hân không biết người viết là ai.
+THAM SỐ RIÊNG:
+Khung hỗ trợ: Tôi nhận thấy…; chi tiết ở D… cho thấy…; tuy vậy chưa thể khẳng định…
+Nhiệm vụ chuyển giao: Viết đoạn 80–100 từ về vai trò hai bạn đi qua, dùng hai chi tiết
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Viết một nhận xét tập trung vào sự thay đổi được kể.
+Chọn hai chi tiết làm căn cứ và giải thích tác dụng bằng lời của mình.
+Viết câu kết không biến cách đọc thành quy tắc tuyệt đối.
+
+5. TASK — NHIỆM VỤ
+Tạo quy trình sửa bản nháp về Chiếc ghế dưới cây bàng theo bốn thao tác; giữ bản trước, bản sau minh họa và lý do cụ thể cho từng sửa.
+Phiên bản: Cơ bản — Sửa hai lỗi sự việc trước, sau đó thêm một câu giải thích chi tiết.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Học sinh tự khoanh lỗi trước khi xem bản sau.
+- Bản sau là một phương án minh họa, không phải đoạn phải chép.
+- Mỗi lần sửa phải chỉ ra chi tiết hoặc logic buộc thay câu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sửa nhận xét luôn nghĩ cho người khác thành nhận xét về sự thay đổi trong truyện.
+- Sửa ghế mới và người viết lời nhắn theo D4,D5.
+- Thay quy tắc giữ mọi đồ cũ bằng một kết có giới hạn.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bàn viết giấy trắng, cột bản nháp và bản sửa; chỉ đánh dấu bốn vùng cần đọc lại, không tô đỏ kín đoạn; màu đồng cho câu hỏi sửa.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML có bản trước, bản sau và bốn thẻ sửa chứa từ/câu cũ, phương án mới, lý do và căn cứ; người học ghi cách sửa riêng, in hoặc xuất bản đang dùng.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán bản nháp giả định cho học sinh thật.
+- Không bắt bản sửa phải giống từng chữ của mẫu.
+- Không sửa giọng văn chỉ để tăng vẻ học thuật khi làm mất ý của người viết.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Bốn đoạn from có thật trong bản trước và to có thật trong bản sau.
+- Các chi tiết sửa đúng D4,D5, không bổ sung kết quả hoạt động ngoài truyện.
+- Sau khi ẩn bản sau, học sinh vẫn biết bốn thao tác cần thực hiện.
+Tiêu chí của tôi:
+Bản trước được gắn nhãn cố ý có lỗi; bản sau đúng sự việc D1–D5.
+Độ dài đoạn và số thao tác vừa sức lớp đề xuất.
+Mỗi sửa gắn với nhận xét, chi tiết, giải thích hoặc giới hạn lập luận.
+
+12. ITERATION — CẢI TIẾN
+Giữ bốn phép kiểm nhưng thay nhận xét trung tâm bằng một cách đọc khác có căn cứ; yêu cầu giải thích điều giữ và điều sửa.

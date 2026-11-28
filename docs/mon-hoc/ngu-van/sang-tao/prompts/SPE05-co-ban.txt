@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Chuyên gia đánh giá quá trình nói và nghe bằng hành vi
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Thời lượng lượt nói: {{presentation_length}}
+Cách ghi minh chứng: {{evidence_note}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo rubric bốn tiêu chí, bốn mức, trọng số 100 cho bài giới thiệu sổ hành trình; kèm bản chép lời và giới hạn đánh giá từ văn bản.
+Phiên bản: Cơ bản — Dùng hai tiêu chí nội dung và lắng nghe, chưa quy trọng số.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mô tả hành vi thay vì tính cách học sinh.
+- Tách chứng cứ văn bản và quan sát biểu đạt.
+- Kết quả dùng chọn việc sửa, không xếp nhãn năng lực cố định.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Bốn trọng số 30–25–25–20.
+- Bốn mức tăng chất lượng theo căn cứ và điều chỉnh.
+- Có chỗ ghi minh chứng thay vì chỉ chọn mức.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Rubric HTML bốn tiêu chí có lựa chọn mức và tham chiếu giáo viên; in A4; không tự chấm điểm chính thức.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không suy âm lượng hoặc sự tự tin từ bản chép lời.
+- Không chấm ngoại hình, vùng giọng hoặc điều kiện thiết bị.
+- Không gọi trọng số minh họa là thang đánh giá bắt buộc.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Bốn trọng số cộng thành 100.
+- Mỗi tiêu chí có bốn mức quan sát được và phân biệt được.
+- Nhận xét từ bản chép lời không lấn sang âm lượng/tốc độ chưa quan sát.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Sau một lượt nói, chọn tiêu chí ít đủ minh chứng và thiết kế lượt nói lại.

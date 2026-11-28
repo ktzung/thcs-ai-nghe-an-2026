@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Người sản xuất sự kiện giáo dục đọc và chuyên gia tiếp cận học liệu.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Thời lượng sự kiện: {{festival_duration}}
+Ba khu: {{festival_zones}}
+Quy tắc ghi nhận: {{privacy_rule}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo hồ sơ ngày hội đọc90 phút với ba khu hoạt động, lịch14:00–15:30, phân vai, dự phòng và ghi nhận tối thiểu.
+Phiên bản: Cơ bản — Ngày hội45 phút với hai khu và một phiếu ra về.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mục tiêu đọc và câu hỏi phải đi trước trình diễn.
+- Có nhiều cách tham gia cho người ít nói hoặc cần hỗ trợ.
+- Kết thúc bằng một việc sửa, không chỉ tổng kết thành tích.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Lịch6 chặng tổng90 phút.
+- Ba khu đều có nhiệm vụ và vật chứng.
+- Có phân vai, dự phòng mất màn hình, chữ lớn và quy tắc ảnh.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Hồ sơ6 phần, lịch90 phút, bảng vai, danh sách kiểm tiếp cận và mẫu báo cáo chưa điền kết quả giả.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không ghi kết quả khi sự kiện chưa thực hiện.
+- Không thu tên hoặc ảnh không cần thiết.
+- Không coi lượt thích hay ảnh đông là bằng chứng duy nhất.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng10+20+20+20+15+5=90 phút, khung giờ không chồng.
+- Mỗi khu có phương án giấy và người hỗ trợ.
+- Báo cáo tách hoạt động đã làm với tác động chưa đo.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Mô phỏng bắt đầu muộn10 phút hoặc mất màn hình rồi điều chỉnh lịch mà giữ đọc và phản hồi.

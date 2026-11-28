@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Chuyên gia viết thông điệp học đường theo ngữ cảnh giao tiếp
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Hai nhóm người nhận: {{audience_pair}}
+Thông tin không được đổi: {{fixed_information}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+So sánh hai cách viết lời mời góp sách ở năm phương diện; đánh dấu thông tin giữ nguyên và phần giọng được chuyển thể.
+Phiên bản: Nâng cao — Viết bản đọc trên loa và bản tin nhắn, giải thích giới hạn của từng kênh.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Xác định người gửi–người nhận trước khi sửa từ.
+- Không xếp giọng thân mật thấp hơn giọng trang trọng.
+- Kiểm nội dung và khả năng thực hiện độc lập của mỗi bản.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ chiều thứ Sáu và cửa thư viện.
+- Giữ việc không có chỉ tiêu sách bắt buộc.
+- Có năm hàng đối chiếu và lời giải thích khác biệt.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML bảng so sánh năm phương diện, có câu hỏi kiểm thông tin; in A4 dễ đọc.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dựng yêu cầu quyên góp bắt buộc.
+- Không dùng từ lóng khó hiểu cho bản gửi gia đình.
+- Không gán hai bản là nguyên văn của người gửi thật.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Hai bản giữ đúng thông tin thời gian–địa điểm.
+- Khác biệt xưng hô phục vụ quan hệ giao tiếp.
+- Bản độc lập phải đủ điều kiện sách và cách tham gia khác.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Đổi người nhận thành thư viện khác và soát lại lời xưng hô, kênh gửi.

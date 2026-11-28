@@ -1,0 +1,70 @@
+1. ROLE — VAI TRÒ
+Người thiết kế hành trình học tập và dự án văn hóa đọc.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 7
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Hành trình mở góc đọc
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Trước ngày mở góc đọc, nhóm nhận ba nhiệm vụ: chọn sách, viết lời mời và chuẩn bị cách mượn. Các bạn ban đầu chỉ chọn những cuốn mình thích. Khi thử giới thiệu cho lớp bên cạnh, nhóm nhận ra có người cần chữ lớn, có người thích nghe kể trước khi đọc, có người chỉ có mười phút giờ ra chơi.
+Nhóm thay ba việc làm theo sở thích bằng ba câu hỏi: ai sẽ dùng, họ cần gì, làm sao biết việc này có ích? Cuối tuần, nhóm chưa công bố thành tích. Các bạn giữ lại những phiếu góp ý ngắn để sửa cách giới thiệu trong lượt mở cửa tiếp theo.
+THAM SỐ RIÊNG:
+Người đọc trọng tâm: Bạn có mười phút giờ ra chơi và cần chọn sách nhanh
+Sản phẩm cuối: Lời mời hai câu và một câu báo cáo giới hạn
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nối nhu cầu người đọc với quyết định thiết kế.
+Phân biệt phản hồi thực tế với lời khen tự tạo.
+Viết báo cáo ngắn nêu phạm vi và giới hạn.
+
+5. TASK — NHIỆM VỤ
+Tạo quest bốn chặng giúp nhóm xây một lời mời góc đọc từ hiểu nhu cầu tới báo cáo lượt thử.
+Phiên bản: Cơ bản — Ba chặng và một mẫu lời mời có khung.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi chặng phải tạo một quyết định có thể dùng.
+- Cho thay đổi phương án sau khi nhận thông tin mới.
+- Đánh giá sự phù hợp nhu cầu, không đếm huy hiệu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có bốn câu hỏi, ba phương án và phản hồi riêng.
+- Nêu rõ người đọc ít thời gian và người cần hỗ trợ tiếp cận.
+- Kết thúc có lời mời hai câu và câu báo cáo giới hạn.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bản đồ hành trình thư viện màu xanh ngọc, mỗi điểm dừng mang một vật dụng đọc.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML bốn chặng có tiến độ và phiếu nhiệm vụ in; lưu được quyết định bằng tệp.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dựng phản hồi rồi gọi là dữ liệu khảo sát thật.
+- Không đồng nhất người đọc với một sở thích.
+- Không ép học sinh công khai thói quen cá nhân.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Đáp án tham chiếu lần lượt 1,0,2,1.
+- Lời mời cho mười phút phải nêu hành động làm được trong thời gian ấy.
+- Báo cáo cuối phải nêu phạm vi lượt thử và việc cần sửa.
+Tiêu chí của tôi:
+Bốn chặng nối đúng chu trình hiểu–thiết kế–thử–sửa.
+Từ ngữ dự án phù hợp khối đề xuất.
+Có lời mời thực tế làm sản phẩm cuối.
+
+12. ITERATION — CẢI TIẾN
+Đổi đối tượng sang người cần nghe kể và làm lại lời mời, giữ mục tiêu tiếp cận.

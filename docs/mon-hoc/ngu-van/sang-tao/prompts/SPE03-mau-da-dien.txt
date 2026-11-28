@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Biên kịch talkshow văn học chú trọng điểm nhìn
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 7
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Người giữ chiếc đèn
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Trong ngõ nhỏ, bà Tư giữ một chiếc đèn ở cửa sổ mỗi tối. Lan tưởng bà chờ người thân đi xa trở về. Một hôm mất điện, Lan sang hỏi mượn đèn pin và thấy trên bàn bà có những cuốn sách chữ lớn. Bà nói mấy người hàng xóm thường ghé đọc cùng vì trong nhà họ không đủ ánh sáng. Chiếc đèn ngoài cửa là dấu hiệu buổi đọc còn mở. Lan muốn làm một tấm biển thật đẹp, nhưng bà hỏi trước: người đi qua cần nhìn thấy điều gì từ xa? Tối hôm sau, Lan treo một tấm biển ít chữ, đặt thấp vừa tầm nhìn. Chiếc đèn vẫn ở đó; Lan không còn nghĩ nó chỉ dành cho một người.
+THAM SỐ RIÊNG:
+Điểm nhìn cần khám phá: Lan trước và sau khi vào nhà bà Tư
+Việc người nghe ghi: Chi tiết / lời chuyển thể / cách hiểu
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Đặt câu hỏi phỏng vấn đi từ chi tiết đến diễn giải.
+Nhận ra sự thay đổi điểm nhìn của nhân vật.
+Lắng nghe và phân biệt lời thoại thêm với lời nguồn.
+
+5. TASK — NHIỆM VỤ
+Viết talkshow sáu lượt về cách Lan đọc chiếc đèn, có căn cứ cho mỗi câu hỏi và nhãn thoại chuyển thể.
+Phiên bản: Cơ bản — Phỏng vấn Lan qua ba câu hỏi về trước–sau–lí do đổi.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Câu hỏi mở phải có điểm tựa văn bản.
+- Cho nhân vật nói chưa biết thay vì bắt trả lời mọi chuyện.
+- Người nghe ghi mức chắc chắn của thông tin.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ chi tiết đèn, sách chữ lớn và tấm biển.
+- Không thêm người thân hay quá khứ của bà Tư.
+- Có một lượt phân biệt nghĩa trực tiếp và nghĩa gợi.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Sân khấu trò chuyện ấm, nền giấy và quầng đèn SVG; mỗi vai có nhãn chữ rõ.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu lượt trình diễn HTML, thẻ vai và phiếu người nghe; in kịch bản.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không tự biến suy đoán ban đầu thành sự thật về đời bà.
+- Không gọi thoại phỏng vấn là nguyên văn.
+- Không đánh giá học sinh theo khả năng diễn xuất giống nhân vật.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi câu hỏi dựa vào một chi tiết có trong nguồn.
+- Sự đổi cách hiểu của Lan được nêu bằng trình tự.
+- Lời bình biểu tượng có nhãn diễn giải.
+Tiêu chí của tôi:
+Mỗi câu hỏi dựa vào một chi tiết có trong nguồn.
+Sự đổi cách hiểu của Lan được nêu bằng trình tự.
+Lời bình biểu tượng có nhãn diễn giải.
+
+12. ITERATION — CẢI TIẾN
+Thay một câu hỏi áp đặt bằng câu hỏi gợi bằng chứng và thử lại lượt đáp.

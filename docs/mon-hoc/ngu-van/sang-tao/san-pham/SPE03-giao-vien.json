@@ -1,0 +1,109 @@
+{
+  "id": "SPE03",
+  "title": "Talkshow cùng nhân vật",
+  "description": "Phỏng vấn Lan và bà Tư để kiểm cách hiểu chiếc đèn; lời thoại phỏng vấn được ghi là chuyển thể.",
+  "work": "Người giữ chiếc đèn",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Trong ngõ nhỏ, bà Tư giữ một chiếc đèn ở cửa sổ mỗi tối. Lan tưởng bà chờ người thân đi xa trở về. Một hôm mất điện, Lan sang hỏi mượn đèn pin và thấy trên bàn bà có những cuốn sách chữ lớn. Bà nói mấy người hàng xóm thường ghé đọc cùng vì trong nhà họ không đủ ánh sáng. Chiếc đèn ngoài cửa là dấu hiệu buổi đọc còn mở. Lan muốn làm một tấm biển thật đẹp, nhưng bà hỏi trước: người đi qua cần nhìn thấy điều gì từ xa? Tối hôm sau, Lan treo một tấm biển ít chữ, đặt thấp vừa tầm nhìn. Chiếc đèn vẫn ở đó; Lan không còn nghĩ nó chỉ dành cho một người.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Talkshow cùng nhân vật",
+    "subtitle": "Người giữ chiếc đèn · Ngữ liệu tự biên soạn",
+    "type": "talkshow",
+    "roles": [
+      {
+        "name": "Người dẫn",
+        "mission": "Hỏi từ dữ kiện và cho nhân vật sửa câu hỏi."
+      },
+      {
+        "name": "Lan",
+        "mission": "Giải thích cách hiểu thay đổi sau khi sang nhà bà."
+      },
+      {
+        "name": "Bà Tư",
+        "mission": "Nói về cách tổ chức buổi đọc; không được gán mọi bí mật ngoài nguồn."
+      },
+      {
+        "name": "Người nghe",
+        "mission": "Ghi một câu được căn cứ hỗ trợ và một câu còn cần hỏi."
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "Người dẫn",
+        "text": "Lan từng nghĩ chiếc đèn có nghĩa gì, và em đã biết điều đó bằng cách nào?",
+        "evidence": "Lan tưởng bà chờ người thân đi xa trở về.",
+        "question": "Từ tưởng cho thấy mức chắc chắn ra sao?"
+      },
+      {
+        "speaker": "Lan",
+        "text": "Em nhìn ánh đèn rồi tự ghép nó với chuyện chờ đợi. Em chưa sang hỏi bà nên cách hiểu ấy còn là suy đoán.",
+        "evidence": "Lời thoại chuyển thể dựa trên trình tự truyện.",
+        "question": "Điểm nhìn ban đầu của Lan có phải thông tin toàn tri không?"
+      },
+      {
+        "speaker": "Bà Tư",
+        "text": "Người trong ngõ ghé đọc cùng. Chiếc đèn giúp họ biết buổi đọc còn mở; sách chữ lớn trên bàn là một phần của việc chuẩn bị.",
+        "evidence": "Truyện nêu buổi đọc chung và sách chữ lớn.",
+        "question": "Chi tiết nào khiến chiếc đèn có thêm nghĩa cộng đồng?"
+      },
+      {
+        "speaker": "Người dẫn",
+        "text": "Vì sao bà không chọn ngay tấm biển nhiều chữ và nhiều màu mà Lan hình dung?",
+        "evidence": "Bà hỏi người đi qua cần thấy điều gì từ xa.",
+        "question": "Câu hỏi này hướng sự chú ý từ trang trí sang nhu cầu nào?"
+      },
+      {
+        "speaker": "Lan",
+        "text": "Em đổi từ việc làm đẹp theo ý mình sang hỏi người đọc nhìn có rõ không. Tấm biển ít chữ và đặt thấp là lựa chọn em thử.",
+        "evidence": "Tối hôm sau, Lan treo biển ít chữ, đặt thấp vừa tầm nhìn.",
+        "question": "Một chi tiết hình thức có thể mang ý nghĩa sư phạm nào?"
+      },
+      {
+        "speaker": "Người nghe",
+        "text": "Tôi thấy ánh đèn vừa chỉ một buổi đọc cụ thể vừa có thể gợi sự chào đón. Đó là cách hiểu của tôi, không phải lời truyện xác nhận mọi người đều nghĩ vậy.",
+        "evidence": "Lời bình được bộ học liệu thêm để mẫu hóa diễn giải có giới hạn.",
+        "question": "Làm sao nêu ý nghĩa biểu tượng mà vẫn giữ căn cứ?"
+      }
+    ]
+  }
+}

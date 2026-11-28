@@ -1,0 +1,115 @@
+{
+  "id": "MED03",
+  "title": "Video trailer tác phẩm",
+  "description": "Một trailer HTML sáu cảnh có thời lượng và lời dẫn, giữ kết mở của truyện thay vì hứa bản MP4.",
+  "work": "Chiếc thẻ chưa gửi",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Vy giữ trong túi áo một tấm thẻ mời chưa gửi. Câu lạc bộ sách sắp mở buổi đọc đầu tiên ở chiếc sân nhỏ sau trường. Vy muốn mời người bạn đã lâu không nói chuyện cùng, nhưng viết rồi xóa vì sợ lời mời nghe như một yêu cầu phải hòa giải ngay. Trong buổi chuẩn bị, em thấy trên ghế có một tấm thẻ khác chỉ ghi rằng người đọc có thể đến, ngồi yên và chưa cần nói. Vy viết lại lời mời của mình, giữ chỗ trống để bạn tự quyết định. Sáng hôm sau, chiếc ghế vẫn trống. Vy đặt cuốn sách xuống ghế bên cạnh, mở trang đầu và bắt đầu đọc với những người đã tới.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Video trailer tác phẩm",
+    "subtitle": "Chiếc thẻ chưa gửi · Ngữ liệu tự biên soạn",
+    "type": "trailer",
+    "panels": [
+      {
+        "title": "Một tấm thẻ",
+        "caption": "Cận mép thẻ trong túi áo; chưa thấy tên người nhận.",
+        "dialogue": "Có lời mời nào khó viết hơn một lời giải thích?",
+        "scene": "room",
+        "speaker": "Lời dẫn",
+        "mood": "băn khoăn",
+        "duration": 6,
+        "camera": "Cận vật"
+      },
+      {
+        "title": "Chiếc sân sắp mở",
+        "caption": "Ghế được đặt dưới bóng cây, vài cuốn sách trên bàn.",
+        "dialogue": "Một buổi đọc đầu tiên. Một chỗ ngồi chưa có người.",
+        "scene": "school",
+        "speaker": "Lời dẫn",
+        "mood": "chờ đợi",
+        "duration": 7,
+        "camera": "Toàn cảnh"
+      },
+      {
+        "title": "Viết rồi xóa",
+        "caption": "Vy gạch một câu trong thẻ, không lộ nội dung riêng tư.",
+        "dialogue": "Một lời mời có cần buộc người kia phải trả lời ngay?",
+        "scene": "room",
+        "speaker": "Lời dẫn",
+        "mood": "do dự",
+        "duration": 8,
+        "camera": "Cận tay"
+      },
+      {
+        "title": "Thẻ trên ghế",
+        "caption": "Một tấm thẻ cho phép đến, ngồi yên và chưa cần nói.",
+        "dialogue": "Có thể chỉ cần một nơi để bắt đầu lại việc đọc.",
+        "scene": "school",
+        "speaker": "Lời dẫn",
+        "mood": "dịu lại",
+        "duration": 8,
+        "camera": "Cận ghế và thẻ"
+      },
+      {
+        "title": "Khoảng trống được giữ",
+        "caption": "Vy đặt cuốn sách cạnh chiếc ghế còn trống.",
+        "dialogue": "Khoảng trống ấy là thất bại, hay là quyền tự quyết của một người?",
+        "scene": "school",
+        "speaker": "Lời dẫn",
+        "mood": "mở",
+        "duration": 7,
+        "camera": "Trung cảnh"
+      },
+      {
+        "title": "Mời đọc truyện",
+        "caption": "Tên truyện xuất hiện trên nền sân và cuốn sách đang mở.",
+        "dialogue": "Chiếc thẻ chưa gửi — đọc câu chuyện, giữ câu hỏi của riêng bạn.",
+        "scene": "school",
+        "speaker": "Lời dẫn",
+        "mood": "gợi mở",
+        "duration": 6,
+        "camera": "Khung tên tác phẩm"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Người thiết kế mạng quan hệ tự sự và biên tập viên chứng cứ truyện ngắn
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Quy tắc nối cạnh: {{edge_policy}}
+Quan hệ muốn đọc sâu: {{focus_relation}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Dựng bản đồ Lão Hạc gồm người, vật nuôi, tài sản và người kể; mỗi cạnh có sự việc tham chiếu và nhãn xác định đó là quan hệ văn bản hay diễn giải.
+Phiên bản: Nâng cao — Thêm luồng thông tin của Binh Tư, hai trạng thái cách hiểu của ông giáo và lớp cạnh diễn giải có thể bật/tắt.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Cho học sinh chọn cạnh trước khi mở gợi ý.
+- Phân biệt nhân vật vừa tham gia sự việc vừa giữ vai trò người kể xưng tôi.
+- Để trống kết luận về động cơ khi hồ sơ sự việc chưa đủ, thay bằng câu hỏi kiểm chứng.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có Lão Hạc, con trai, cậu Vàng, ông giáo, Binh Tư và mảnh vườn.
+- Cạnh giữ vườn cho con phải đi qua việc nhờ ông giáo, không đổi thành chuyển quyền sở hữu cho ông giáo.
+- Cạnh Binh Tư–ông giáo thể hiện luồng thông tin dẫn tới hiểu lầm tạm thời.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML/SVG có sáu nút, ít nhất sáu cạnh có nhãn; chọn nút/cạnh để đọc căn cứ và giới hạn; bảng văn bản tương đương cho bàn phím và bản in.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không bịa lời nói của Nam Cao hoặc nhân vật.
+- Không suy từ việc bán chó thành kết luận lão không có tình cảm.
+- Không dùng bản chép chưa hoàn thiện làm toàn văn chuẩn; yêu cầu giáo viên đối chiếu ấn bản hợp pháp.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm mọi cạnh có một sự việc nằm trong hồ sơ nguồn.
+- Kiểm mảnh vườn gắn với người con qua sự nhờ giữ, không bị nối sai người hưởng.
+- Thử bỏ một cạnh và nêu thông tin nào bị mất, tránh cạnh chỉ để làm đẹp.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Cho nhóm đề xuất một cách đọc khác về trách nhiệm; chỉ thêm cạnh diễn giải nếu ghi căn cứ và phản chứng.

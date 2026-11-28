@@ -1,0 +1,158 @@
+{
+  "id": "LIT02",
+  "title": "Bản đồ quan hệ trong Lão Hạc",
+  "description": "Sáu điểm nhìn về quan hệ người, vật nuôi và tài sản; đường nối luôn có căn cứ tóm lược và giới hạn diễn giải.",
+  "work": "Lão Hạc — hồ sơ sự việc tóm lược",
+  "author": "Nam Cao; phần tóm lược do Bộ học liệu biên soạn",
+  "sourceType": "paraphrase",
+  "sourceText": "Ông giáo kể chuyện lão Hạc. Con trai lão đi đồn điền cao su. Lão bán cậu Vàng trong đau xót, nhờ ông giáo giữ vườn cho con và tiền hậu sự. Tin từ Binh Tư khiến ông giáo tạm hiểu lầm; cái chết của lão làm cách hiểu thay đổi.",
+  "references": [
+    {
+      "id": "LAOHAC",
+      "title": "Nam Cao — Lão Hạc, bản chép trên Wikisource, revision206140",
+      "url": "https://vi.wikisource.org/w/index.php?title=L%C3%A3o_H%E1%BA%A1c&oldid=206140",
+      "publisher": "Wikisource tiếng Việt; người đóng góp chép văn bản Nam Cao",
+      "type": "Primary literary-text transcription, incomplete",
+      "verified": true,
+      "supports": [
+        "Người kể xưng tôi là ông giáo.",
+        "Con trai lão Hạc đi làm đồn điền cao su, lão sống với cậu Vàng.",
+        "Lão bán chó, đau xót, rồi nhờ ông giáo giữ vườn cho con và tiền lo hậu sự.",
+        "Thông tin của Binh Tư làm ông giáo tạm hiểu lầm; sau cái chết của lão, cách hiểu thay đổi."
+      ],
+      "limits": "Trang gắn mức hoàn thiện50% và có dấu[sót lời]. Chỉ dùng để đối chiếu trình tự sự việc/quan hệ cơ bản; không sao chép để làm văn bản chuẩn hoặc tạo câu trích giả. Đề nghị giáo viên đối chiếu ấn bản hợp pháp. Không tuyên bố tác phẩm tự do bản quyền ở mọi nước."
+    },
+    {
+      "id": "NAMCAO",
+      "title": "Bảo tàng Văn học Việt Nam — Nhà văn Nam Cao",
+      "url": "https://baotangvanhoc.vn/giai-thuong-ho-chi-minh/dot-1/nha-van-nam-cao-1917-1951/",
+      "publisher": "Bảo tàng Văn học Việt Nam",
+      "type": "Museum author record",
+      "verified": true,
+      "supports": [
+        "Nam Cao là tác giả được hồ sơ bảo tàng giới thiệu.",
+        "Hồ sơ tác phẩm liệt kê Lão Hạc."
+      ],
+      "limits": "Dùng cho quan hệ tác giả–tác phẩm, không suy từ hồ sơ sang chi tiết cốt truyện. Tránh đưa năm sinh vào giao diện vì tài liệu hiện hành có cách ghi khác nhau."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "network",
+    "title": "Quan hệ và trách nhiệm trong Lão Hạc",
+    "subtitle": "Tóm lược sự việc, không trích nguyên văn; các nhãn diễn giải cần giáo viên thẩm định.",
+    "nodes": [
+      {
+        "id": "hac",
+        "label": "Lão Hạc",
+        "detail": "Trung tâm của các sự việc: bán cậu Vàng, nhờ giữ vườn và tiền hậu sự.",
+        "evidence": "LAOHAC: chuỗi sự việc cơ bản.",
+        "group": "Nhân vật"
+      },
+      {
+        "id": "son",
+        "label": "Người con",
+        "detail": "Đi làm đồn điền cao su; người được lão hướng tới khi nhờ giữ mảnh vườn.",
+        "evidence": "LAOHAC: con trai đi xa; vườn giữ cho con.",
+        "group": "Gia đình"
+      },
+      {
+        "id": "vang",
+        "label": "Cậu Vàng",
+        "detail": "Vật nuôi gắn với lão; việc bán chó đi cùng đau xót trong hồ sơ sự việc.",
+        "evidence": "LAOHAC: bán chó trong đau xót.",
+        "group": "Gắn bó"
+      },
+      {
+        "id": "giao",
+        "label": "Ông giáo",
+        "detail": "Người kể xưng tôi, nhận lời nhờ giữ và có sự thay đổi cách hiểu về lão.",
+        "evidence": "LAOHAC: điểm nhìn người kể và thông tin sau cái chết.",
+        "group": "Điểm nhìn"
+      },
+      {
+        "id": "tu",
+        "label": "Binh Tư",
+        "detail": "Nguồn thông tin khiến ông giáo tạm hiểu lầm; không phải người kể toàn tri.",
+        "evidence": "LAOHAC: luồng thông tin của Binh Tư.",
+        "group": "Thông tin"
+      },
+      {
+        "id": "garden",
+        "label": "Mảnh vườn",
+        "detail": "Tài sản được nhờ giữ cho người con; có thể được đọc như một điểm tựa trách nhiệm, nhưng đó là diễn giải.",
+        "evidence": "LAOHAC: nhờ ông giáo giữ vườn cho con.",
+        "group": "Tài sản"
+      }
+    ],
+    "edges": [
+      {
+        "from": "hac",
+        "to": "son",
+        "label": "Cha–con; hướng việc giữ vườn về người con",
+        "evidence": "LAOHAC: nhờ giữ vườn cho con."
+      },
+      {
+        "from": "hac",
+        "to": "vang",
+        "label": "Gắn bó rồi phải bán; đau xót",
+        "evidence": "LAOHAC: bán cậu Vàng trong đau xót."
+      },
+      {
+        "from": "hac",
+        "to": "giao",
+        "label": "Nhờ giữ vườn và tiền hậu sự",
+        "evidence": "LAOHAC: lời nhờ được tóm lược, không trích nguyên văn."
+      },
+      {
+        "from": "giao",
+        "to": "garden",
+        "label": "Người được nhờ giữ, không phải người được cho vườn",
+        "evidence": "LAOHAC: giữ vườn cho con trai lão."
+      },
+      {
+        "from": "tu",
+        "to": "giao",
+        "label": "Thông tin gây hiểu lầm tạm thời",
+        "evidence": "LAOHAC: ông giáo thay đổi cách hiểu sau cái chết."
+      },
+      {
+        "from": "garden",
+        "to": "son",
+        "label": "Đối tượng được hướng tới trong sự nhờ giữ",
+        "evidence": "LAOHAC: quan hệ tài sản–người con trong sự việc."
+      }
+    ]
+  }
+}

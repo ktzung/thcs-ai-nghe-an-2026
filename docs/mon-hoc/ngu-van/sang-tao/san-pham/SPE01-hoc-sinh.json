@@ -1,0 +1,91 @@
+{
+  "id": "SPE01",
+  "title": "Bộ thẻ tranh biện",
+  "description": "Sáu thẻ giúp tranh biện về một giờ đọc hạn chế màn hình, có phản biện và điều kiện tiếp cận.",
+  "work": "Sáng thứ Bảy không màn hình",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Sáng thứ Bảy, câu lạc bộ đọc thử một giờ không màn hình. Mỗi bạn mang một cuốn sách giấy và một câu hỏi muốn trao đổi. Linh lo rằng không có điện thoại sẽ khó tra nghĩa từ; Huy lại muốn tránh những thông báo làm mình mất tập trung. Mai đề nghị đặt một bàn tra cứu chung, chỉ mở thiết bị khi cả nhóm đã thử đoán nghĩa trong ngữ cảnh. Một bạn nhắc rằng có người cần phóng to chữ hoặc nghe văn bản để đọc thuận lợi hơn. Cả nhóm chưa chốt quy định. Họ quyết định thử hai cách tổ chức và ghi điều gì giúp mình đọc, thay vì thi xem ai có thể rời điện thoại lâu hơn.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Bộ thẻ tranh biện",
+    "subtitle": "Sáng thứ Bảy không màn hình · Ngữ liệu tự biên soạn",
+    "type": "debate",
+    "cards": [
+      {
+        "title": "Lập trường có điều kiện",
+        "prompt": "Có nên thử một giờ đọc hạn chế màn hình?",
+        "detail": "Nêu một lợi ích và một điều kiện để không biến thử nghiệm thành lệnh cấm cứng nhắc.",
+        "tag": "Mở lập trường"
+      },
+      {
+        "title": "Phản biện bằng nhu cầu",
+        "prompt": "Nếu cần tra nghĩa từ, việc hạn chế thiết bị có cản đọc không?",
+        "detail": "Đáp lại lí lẽ của Linh bằng một cách tổ chức cụ thể, không phủ nhận nhu cầu.",
+        "tag": "Phản biện"
+      },
+      {
+        "title": "Kiểm căn cứ",
+        "prompt": "Từ tình huống này, có thể kết luận đọc giấy luôn tốt hơn không?",
+        "detail": "Chỉ ra dữ kiện còn thiếu trước khi khái quát.",
+        "tag": "Giới hạn"
+      },
+      {
+        "title": "Tiếp cận công bằng",
+        "prompt": "Bạn cần phóng to chữ hoặc nghe văn bản sẽ tham gia thế nào?",
+        "detail": "Đưa một điều chỉnh giữ cùng mục tiêu đọc.",
+        "tag": "Bao gồm"
+      },
+      {
+        "title": "Lắng nghe để đáp",
+        "prompt": "Tóm tắt lập trường đối diện trước khi phản hồi.",
+        "detail": "Nói một câu bắt đầu bằng Tôi hiểu bạn đang lo..., rồi xin người nói xác nhận.",
+        "tag": "Nghe"
+      },
+      {
+        "title": "Chốt thử nghiệm",
+        "prompt": "Nếu thử hai buổi, nhóm sẽ ghi gì?",
+        "detail": "Đề xuất hai dấu hiệu quan sát và một câu hỏi tự phản hồi.",
+        "tag": "Quyết định"
+      }
+    ]
+  }
+}

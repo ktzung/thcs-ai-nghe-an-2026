@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Người thiết kế thẻ kích thích viết bằng ràng buộc tự sự
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Điểm nhìn thử nghiệm: {{narrative_view}}
+Hai chi tiết giữ: {{constraint_pair}}
+Độ dài lượt viết: {{creative_length}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo sáu thẻ viết cho Chuyến xe ngày mưa, mỗi thẻ thay một phương diện kể nhưng giữ ít nhất hai chi tiết xác định và yêu cầu giải thích phần thêm.
+Phiên bản: Nâng cao — Sáu thẻ, viết hai bản 80 từ khác điểm nhìn rồi kèm ghi chú biên tập về giới hạn hiểu biết.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Ràng buộc tạo lựa chọn có ý nghĩa, không thi viết lạ nhất.
+- Người học tự chọn thẻ và được điều chỉnh mức dài.
+- Đọc đồng đẳng kiểm tính nhất quán trước khi khen hình thức.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu thẻ khác nhau về điểm nhìn, đồ vật, âm thanh, nhịp, khoảng lặng hoặc phần tiếp.
+- Mỗi thẻ chỉ rõ hai chi tiết giữ và một giới hạn điều không được suy.
+- Gợi ý tham chiếu là phương án mở, không viết sẵn toàn đoạn cho học sinh chép.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML sáu thẻ chọn được, mỗi thẻ có nhiệm vụ, ràng buộc, gợi ý và câu hỏi tự kiểm; in thẻ hoặc xuất nội dung đang viết bằng định dạng hỗ trợ.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dùng tình tiết tự thêm để phân tích ý định của nguồn.
+- Không mặc định người giúp Mai thuộc giới, tuổi hoặc nghề nào.
+- Không đánh giá sáng tạo chỉ bằng độ dài, số tính từ hoặc tính gây sốc.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi thẻ giữ hai chi tiết xác định và thay đúng một trọng tâm.
+- Kiểm nhãn chuyển thể xuất hiện ở bản viết và bản xuất.
+- Thử một đoạn trái nguồn để thấy câu hỏi tự kiểm có giúp phát hiện không.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Viết lại cùng một cảnh với ràng buộc khác, so sánh phần ý nghĩa đổi đi và giải thích lựa chọn phù hợp người đọc.

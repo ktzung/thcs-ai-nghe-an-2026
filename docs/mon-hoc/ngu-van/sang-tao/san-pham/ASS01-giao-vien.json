@@ -1,0 +1,161 @@
+{
+  "id": "ASS01",
+  "title": "Ma trận và đặc tả: Mười phút đọc",
+  "description": "Sáu câu hỏi, đặc tả minh chứng và hướng dẫn chấm đủ 10 điểm cho ngữ liệu tự biên soạn.",
+  "work": "Mười phút đọc đầu giờ",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Tổ đọc sách đề nghị dành mười phút đầu giờ sinh hoạt cho một lượt đọc tự chọn. Một số bạn muốn được đọc truyện ngắn; vài bạn thích sách thông tin hoặc cần nghe bạn kể trước khi chọn. Có người lo rằng lịch mới làm mất thời gian trao đổi việc lớp.\nNhóm đề xuất thử trong hai buổi, giữ lại phần việc lớp cần thiết và mời mỗi bạn viết một dòng phản hồi không ghi tên. Sau lượt thử, nhóm sẽ xem điều gì thuận lợi, điều gì gây khó và có nên điều chỉnh. Nhóm chưa khẳng định mười phút đọc sẽ làm điểm số tăng; đó là điều cần bằng chứng khác, không thể suy từ hai buổi.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "matrix",
+    "title": "Mười phút đọc đầu giờ",
+    "subtitle": "Mẫu tự biên soạn; giáo viên đối chiếu mục tiêu và minh chứng trước khi dùng.",
+    "rows": [
+      {
+        "name": "Câu 1: nhận diện đề xuất",
+        "competency": "Đọc hiểu thông tin tường minh",
+        "level": "Nhận biết",
+        "format": "Chọn một phương án",
+        "points": 1,
+        "count": 1,
+        "evidence": "Nêu đúng mười phút đầu giờ sinh hoạt, không đổi thành mười phút mỗi tiết."
+      },
+      {
+        "name": "Câu 2: phân biệt nhu cầu",
+        "competency": "Đọc hiểu chi tiết",
+        "level": "Thông hiểu",
+        "format": "Trả lời ngắn",
+        "points": 1,
+        "count": 1,
+        "evidence": "Nêu hai nhu cầu đọc khác nhau có trong ngữ liệu."
+      },
+      {
+        "name": "Câu 3: đọc ý kiến phản biện",
+        "competency": "Tư duy phản biện",
+        "level": "Thông hiểu",
+        "format": "Trả lời có căn cứ",
+        "points": 2,
+        "count": 1,
+        "evidence": "Giải thích lo ngại về thời gian việc lớp và cách nhóm dự kiến xử lý."
+      },
+      {
+        "name": "Câu 4: đánh giá giới hạn kết luận",
+        "competency": "Đọc hiểu và đánh giá",
+        "level": "Vận dụng",
+        "format": "Trả lời 3–4 câu",
+        "points": 2,
+        "count": 1,
+        "evidence": "Không suy tăng điểm từ hai buổi; phân biệt thuận lợi quan sát với tác động chưa đo."
+      },
+      {
+        "name": "Câu 5: đề xuất điều chỉnh",
+        "competency": "Tạo lập văn bản",
+        "level": "Vận dụng",
+        "format": "Đoạn 80–100 chữ",
+        "points": 2,
+        "count": 1,
+        "evidence": "Có đề xuất khả thi, lí do, phương án giữ việc lớp và cách nhận phản hồi."
+      },
+      {
+        "name": "Câu 6: tự kiểm và sửa",
+        "competency": "Tự học",
+        "level": "Vận dụng",
+        "format": "Ghi một lần sửa",
+        "points": 2,
+        "count": 1,
+        "evidence": "Chỉ ra câu đã sửa, lí do và căn cứ/nguyên tắc giúp sửa."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Câu 1 · 1 điểm",
+        "body": "Nhóm đề nghị làm gì? A. Thay mọi giờ sinh hoạt bằng đọc sách. B. Thử mười phút đọc tự chọn ở đầu giờ sinh hoạt. C. Chỉ cho đọc truyện ngắn.",
+        "evidence": "Tham chiếu: B; văn bản không loại bỏ toàn bộ việc lớp.",
+        "question": "Phương án nào khớp cả hành động và phạm vi?",
+        "teacher": "1 điểm khi chọn B; không cộng điểm vì đoán điều có vẻ tốt.",
+        "tag": "Nhận biết"
+      },
+      {
+        "title": "Câu 2 · 1 điểm",
+        "body": "Nêu hai nhu cầu đọc khác nhau được nói tới trong văn bản.",
+        "evidence": "Có thể nêu đọc truyện ngắn, đọc sách thông tin, hoặc nghe kể trước khi chọn.",
+        "question": "Hai chi tiết có thật sự khác nhu cầu không?",
+        "teacher": "Mỗi nhu cầu đúng 0,5 điểm; không bắt đúng thứ tự.",
+        "tag": "Thông hiểu"
+      },
+      {
+        "title": "Câu 3 · 2 điểm",
+        "body": "Một số bạn lo việc đọc ảnh hưởng điều gì? Nhóm định giải quyết lo ngại ấy thế nào?",
+        "evidence": "Lo giảm thời gian trao đổi việc lớp; dự kiến thử hai buổi và giữ việc cần thiết.",
+        "question": "Câu trả lời có đủ lo ngại và cách xử lý không?",
+        "teacher": "Mỗi ý có căn cứ 1 điểm; chấp nhận diễn đạt tương đương.",
+        "tag": "Thông hiểu"
+      },
+      {
+        "title": "Câu 4 · 2 điểm",
+        "body": "Vì sao sau hai buổi thử chưa thể kết luận hoạt động làm điểm số tăng? Viết 3–4 câu.",
+        "evidence": "Hai buổi chỉ giúp nhận phản hồi trong phạm vi nhỏ; chưa có thiết kế và bằng chứng về điểm số.",
+        "question": "Em đang phân biệt trải nghiệm với quan hệ nhân quả như thế nào?",
+        "teacher": "1 điểm nêu giới hạn dữ liệu; 1 điểm giải thích không suy tác động nhân quả. Không đòi thuật ngữ nghiên cứu.",
+        "tag": "Vận dụng"
+      },
+      {
+        "title": "Câu 5 · 2 điểm",
+        "body": "Viết đoạn 80–100 chữ đề xuất một điều chỉnh để nhiều bạn tham gia và vẫn giữ được việc lớp.",
+        "evidence": "Ví dụ: luân phiên sách chữ lớn, thẻ giới thiệu ngắn hoặc nghe kể; nêu lịch và cách nhận góp ý.",
+        "question": "Điều chỉnh của em giải quyết nhu cầu nào?",
+        "teacher": "0,5 điểm mỗi mặt: đề xuất cụ thể, lí do, tính khả thi, diễn đạt mạch lạc. Không ép một giải pháp duy nhất.",
+        "tag": "Viết"
+      },
+      {
+        "title": "Câu 6 · 2 điểm",
+        "body": "Chọn một câu trong câu trả lời của em, ghi bản trước–sau và nêu lí do sửa.",
+        "evidence": "Ví dụ đổi câu “mọi người sẽ học tốt hơn” thành nhận định có giới hạn và có căn cứ.",
+        "question": "Lần sửa làm nhận định chính xác hơn ở đâu?",
+        "teacher": "1 điểm có hai bản và thay đổi cụ thể; 1 điểm lí do phù hợp. Không tính lỗi máy do nhập liệu thành lỗi tư duy.",
+        "tag": "Tự kiểm"
+      }
+    ],
+    "totalPoints": 10,
+    "minutes": 45
+  }
+}

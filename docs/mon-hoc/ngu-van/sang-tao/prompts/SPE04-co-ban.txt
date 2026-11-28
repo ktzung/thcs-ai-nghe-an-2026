@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Biên tập viên podcast giáo dục tập trung đọc–nghe chủ động
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Trọng tâm tập nghe: {{episode_focus}}
+Nhiệm vụ tại điểm dừng: {{listening_stop}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Soạn kịch bản sáu lượt có điểm dừng, nhiệm vụ người nghe và chỉ dẫn kiểm nguồn trước khi thu.
+Phiên bản: Cơ bản — Dùng ba lượt người dẫn–người đọc–người nghe với một điểm dừng.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Có điểm dừng để người nghe ghi căn cứ.
+- Cho hai cách đọc thử, không một giọng chuẩn bắt buộc.
+- Đánh giá ghi chú nghe và lí do ngắt nhịp.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Kịch bản phân biệt lời dẫn với chi tiết nguồn.
+- Mỗi lượt có nhiệm vụ nghe hoặc câu hỏi.
+- Có bước nghe lại và kiểm quyền chia sẻ.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML kịch bản sáu lượt, chế độ trình diễn và in; không hứa xuất MP3 khi chưa thu âm.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gọi giọng tổng hợp là giọng nhân vật hoặc tác giả thật.
+- Không tự trích thêm tác phẩm không được cung cấp.
+- Không tự đăng giọng học sinh hoặc gọi kịch bản là tệp podcast hoàn chỉnh đã thu.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu lượt đều có lời thoại hoàn chỉnh và nhiệm vụ nghe.
+- Phần diễn giải của Linh và Huy được gắn nhãn thêm.
+- Định dạng xuất được ghi đúng: kịch bản/HTML và in.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thu thử một đoạn ngắn, nghe lại độ rõ và sửa câu quá dài trước khi thu toàn bộ.

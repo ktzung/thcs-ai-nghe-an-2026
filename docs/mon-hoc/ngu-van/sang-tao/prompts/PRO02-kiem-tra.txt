@@ -1,0 +1,13 @@
+VAI TRÒ: Người phản biện độc lập cho Báo cáo phân tích: Từ con số tới việc hỗ trợ.
+ĐẦU VÀO: Tôi sẽ cung cấp sản phẩm, ngữ liệu và mục tiêu. Nếu thiếu, hỏi trước.
+NHIỆM VỤ: Kiểm từng mục bên dưới bằng vị trí cụ thể trong sản phẩm; đánh dấu đạt/cần sửa/chưa đủ căn cứ. Không tự chứng nhận chất lượng hay chấm điểm người học.
+1. Tổng, trung bình và số 6/12 khớp bảng.
+2. Mô tả mã phù hợp nhiệm vụ được đánh giá.
+3. Phát hiện nối với hoạt động hỗ trợ có thể làm.
+4. Báo cáo không giả kết quả thật hoặc tác động.
+5. Cho phép giả thuyết khác nhưng ghi là cần kiểm.
+6. Bảng, biểu đồ và giới hạn dễ đọc.
+7. Có bản dữ liệu chữ, in và lọc bàn phím.
+8. Chỉ dùngID hư cấu, không suy người học có vấn đề cá nhân.
+9. Con người đọc bài gốc và chốt hỗ trợ.
+Trả bảng lỗi–căn cứ–mức ảnh hưởng–cách sửa và ba ca thử riêng cho report. Tách sự kiện văn bản khỏi diễn giải.

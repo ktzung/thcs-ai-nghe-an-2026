@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Biên kịch tương tác giáo dục và người thiết kế tình huống công dân số.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Chỗ trống trên tờ giới thiệu
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Mai làm tờ giới thiệu góc đọc và được một bạn gửi ảnh buổi sinh hoạt. Trong ảnh có người đã đồng ý xuất hiện, nhưng cũng có bạn chưa được hỏi. Mai chỉ còn một giờ trước lúc in. Em có thể hỏi thêm, chọn ảnh khác hoặc đổi cách kể bằng hình vẽ.
+Một bạn giục Mai cứ đăng trước rồi xin phép sau. Người phụ trách góc đọc lại nhắc rằng câu chuyện hấp dẫn không nhất thiết phải có gương mặt của tất cả mọi người. Mai nhìn bản thiết kế còn trống ở giữa: chính chỗ trống ấy cho em cơ hội nghĩ lại cách giới thiệu một hoạt động chung.
+THAM SỐ RIÊNG:
+Thời hạn tình huống: Một giờ trước khi in
+Đánh đổi cần xem: Thời hạn; sự đồng ý; giá trị thông tin; lòng tin
+Số kết thúc: 3
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Dự đoán hậu quả của một lựa chọn trong tình huống kể.
+Giải thích quyết định bằng mục tiêu và giới hạn thông tin.
+So sánh hai kết thúc mà không quy người chọn thành nhãn đạo đức.
+
+5. TASK — NHIỆM VỤ
+Viết tám cảnh phân nhánh cho Mai thiết kế tờ giới thiệu, giữ ba kết thúc khác nhau và cơ hội sửa sau lựa chọn vội.
+Phiên bản: Cơ bản — Năm cảnh với hai kết thúc và lời nhắc quan sát hệ quả.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi nhánh thể hiện đánh đổi, không chỉ thưởng/phạt.
+- Cho người học quay lại thử đường khác rồi so sánh.
+- Đánh giá lí giải và cách sửa hơn là chọn nhãn tốt/xấu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ cảnh đầu có thời hạn một giờ và sự đồng ý chưa đầy đủ.
+- Mỗi lựa chọn có phản hồi, đích đến hợp lệ và hậu quả nối với cảnh trước.
+- Ba kết thúc thể hiện khắc phục, suy giảm lòng tin và hoàn thành mục tiêu có điều kiện.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Nhật kí thiết kế đỏ đất–giấy sáng; cảnh thư viện và poster thay đổi theo lựa chọn.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML truyện tám cảnh có nút chọn, quay lại, bắt đầu lại và bản đồ nhánh cho giáo viên.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không trình bày im lặng như đồng ý.
+- Không đòi người từ chối phải kể lí do riêng.
+- Không gán điểm phẩm chất hoặc kết luận pháp lý.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mọi đích đến đều là ID cảnh có thật.
+- Thử đường bat_dau→in_voi→mat_tin và đường bat_dau→kiem_tra→ban_moi→ket_noi.
+- Thử bắt đầu lại: không giữ một kết thúc cũ làm kết quả mới.
+Tiêu chí của tôi:
+Tám cảnh và mọi đích đến nhất quán.
+Ngôn ngữ tình huống phù hợp tuổi và mức đọc.
+Nhiệm vụ đo khả năng lí giải hệ quả.
+
+12. ITERATION — CẢI TIẾN
+Thêm một phương án hình ảnh không nhận diện và kiểm tra nó còn đạt mục tiêu lời mời hay không.

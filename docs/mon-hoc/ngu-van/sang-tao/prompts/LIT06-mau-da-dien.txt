@@ -1,0 +1,73 @@
+1. ROLE — VAI TRÒ
+Người thiết kế mạng mô-típ và hướng dẫn diễn giải thẩm mỹ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Chiếc lá ép trong sách
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Trong cuốn sổ cũ của mẹ, Linh tìm thấy một chiếc lá bàng đã ngả nâu. Trên trang giấy bên cạnh chỉ có một ngày tháng và nét gạch mảnh.
+Linh hỏi chiếc lá từ đâu tới. Mẹ nhìn ra cửa sổ, nói rằng năm ấy cây bàng trước lớp rụng lá rất sớm. Mẹ không kể thêm.
+Chiều hôm sau, Linh mang về một chiếc lá còn xanh. Em đặt nó cạnh chiếc lá nâu rồi ngập ngừng rút tay, sợ làm vỡ những đường gân đã khô.
+Mẹ lấy tờ giấy trắng lót giữa hai chiếc lá. Hai màu không còn chạm nhau, nhưng cùng hiện lên khi trang sổ được mở.
+Linh ghi ngày hôm ấy bằng bút chì. Em để dòng bên dưới trống, không hỏi mẹ nên viết điều gì.
+THAM SỐ RIÊNG:
+Cụm hình ảnh muốn khảo sát: Lá nâu — lá xanh — giấy lót — trang sổ — dòng bỏ trống
+Cách đọc thay thế cần thử: Dòng trống là quyền để dành lời kể, không nhất thiết là điều bị che giấu
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Chỉ ra năm hình ảnh lặp hoặc được đặt trong quan hệ có chủ ý.
+Giải thích hai đường nối giữa hình ảnh và chi tiết bằng ngữ liệu.
+Đề xuất một cách đọc khác về dòng bỏ trống mà không phủ nhận sự kiện.
+
+5. TASK — NHIỆM VỤ
+Tạo mạng năm hình ảnh của Chiếc lá ép trong sách; cạnh ghi kiểu quan hệ, căn cứ đoạn và một giới hạn để tránh bảng mã biểu tượng cứng.
+Phiên bản: Cơ bản — Ba hình ảnh chính với hai cạnh được giải thích bằng câu ngắn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Khởi đầu từ chi tiết nhìn thấy, không bắt học sinh đoán ý nghĩa bí mật.
+- Mỗi hình ảnh có thể tham gia nhiều quan hệ.
+- So sánh ít nhất hai cách đọc dòng cuối và tôn trọng phần chưa được nói.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ lá nâu, lá xanh, trang sổ, giấy lót và dòng bỏ trống.
+- Lá xanh và lá nâu không chạm nhau nhưng cùng hiện khi mở sổ.
+- Mẹ không kể thêm và Linh không hỏi phải viết gì là hai hành động riêng.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Mạng mô-típ như trang sổ ép lá; nét khắc mảnh, nâu đồng và xanh lá trầm; đường nối mang từ chỉ quan hệ thay vì biểu tượng huyền bí.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML/SVG năm nút, năm cạnh có nhãn; chọn nút đọc chi tiết, chọn cạnh đối chiếu cách hiểu; bảng mạng in được.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không công bố nghĩa duy nhất cho từng chiếc lá.
+- Không tạo quá khứ cụ thể của mẹ từ ngày tháng không được nêu.
+- Không biến khoảng trống thành bằng chứng về một biến cố ngoài truyện.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tất cả nhãn chỉ tới D1–D5 và không thêm nội dung ngày tháng.
+- Kiểm cạnh “cùng hiện” không bị đổi thành hai lá cùng nguồn gốc.
+- Yêu cầu một diễn giải khác giữ nguyên sự im lặng và việc để dòng trống.
+Tiêu chí của tôi:
+Chi tiết lá, giấy lót và dòng trống đúng ngữ liệu, không thêm biến cố đời mẹ.
+Yêu cầu suy luận phù hợp lớp đề xuất, có giàn đỡ cho người đọc cần hỗ trợ.
+Mạng biểu tượng phục vụ đọc quan hệ chi tiết, không thi đoán nghĩa.
+
+12. ITERATION — CẢI TIẾN
+Thay một nhãn quan hệ và giải thích mạng mới làm nổi giá trị gì; bỏ cạnh không có căn cứ.

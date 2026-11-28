@@ -1,0 +1,90 @@
+{
+  "id": "REA04",
+  "title": "Năm trạm đọc Cánh cửa thư viện",
+  "description": "Bộ trạm có nhiệm vụ, sản phẩm và phép kiểm cụ thể; cả lớp ghép các góc đọc để thấy thay đổi của Minh.",
+  "work": "Cánh cửa thư viện",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Giờ ra chơi, Minh đứng ở cửa thư viện. Bên trong, chiếc bàn gần cửa sổ đã kín người; em nghĩ phòng đọc không còn chỗ cho mình.\nCô thủ thư chỉ chiếc ghế dài sát giá sách. Minh ngồi xuống, đặt cặp lên đùi. Qua ô cửa sổ, em thấy đội bóng đang chia lại người.\nTrên bàn mượn sách có một tờ giấy: “Ai cũng có thể đề nghị một cuốn sách”. Minh viết tên một tập truyện tranh rồi gấp mép giấy lại.\nCuối buổi, bảng giới thiệu sách có thêm một ô trống mang tên “Bạn đọc chọn”. Cô thủ thư ghim mẩu giấy của Minh vào đó.\nLần sau, Minh đẩy cửa đi vào trước khi chuông hết giờ. Em kéo chiếc ghế dài ra một chút, chừa chỗ cho người đến sau.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "stations",
+    "title": "Năm bàn đọc trong thư viện",
+    "subtitle": "Mỗi nhóm làm sâu hai trạm; cả lớp chia sẻ để kết nối năm góc đọc.",
+    "sections": [
+      {
+        "title": "Trạm Trình tự",
+        "body": "Xếp các việc: đứng ở cửa; được chỉ ghế; đề nghị sách; mẩu giấy lên bảng; chừa chỗ. Viết một câu nêu chỗ thay đổi quan trọng.",
+        "evidence": "D1–D5.",
+        "question": "Nếu đổi vị trí hai việc, ý nghĩa nào bị sai?",
+        "tag": "Xếp sự việc"
+      },
+      {
+        "title": "Trạm Điểm nhìn",
+        "body": "Lập hai cột: Minh nghĩ và điều được kể. Đặt nhận xét không còn chỗ cạnh chiếc ghế dài được cô thủ thư chỉ.",
+        "evidence": "D1–D2.",
+        "question": "Điều Minh nghĩ có đồng nhất với điều người kể xác nhận không?",
+        "tag": "Phân biệt"
+      },
+      {
+        "title": "Trạm Lời mời",
+        "body": "Đọc tờ giấy đề nghị sách; viết một lời mời mới vẫn giữ quyền lựa chọn của người đọc. Ghi rõ câu mới là phần chuyển thể.",
+        "evidence": "D3.",
+        "question": "Lời mời khác một mệnh lệnh ở đâu?",
+        "tag": "Đọc ngôn ngữ"
+      },
+      {
+        "title": "Trạm Người làm gì",
+        "body": "Nối Minh viết tên truyện, cô thủ thư ghim giấy và Minh chừa chỗ với đúng chủ thể; nêu vì sao không thể đổi vai.",
+        "evidence": "D3–D5.",
+        "question": "Nhầm chủ thể sẽ làm lệch cách hiểu sự thay đổi như thế nào?",
+        "tag": "Kiểm chi tiết"
+      },
+      {
+        "title": "Trạm Kết thúc",
+        "body": "So sánh Minh đứng ở cửa và lần sau chủ động bước vào, rồi chừa chỗ. Chọn một cụm từ mô tả thay đổi và tự kiểm giới hạn.",
+        "evidence": "D1 và D5.",
+        "question": "Có thể gọi đó là thuộc về, chủ động hay quan tâm; em chọn cách nào vì sao?",
+        "tag": "Giải thích"
+      }
+    ]
+  }
+}

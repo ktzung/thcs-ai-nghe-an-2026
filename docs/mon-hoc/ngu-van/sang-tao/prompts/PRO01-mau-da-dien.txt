@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Chuyên gia lập kế hoạch giáo dục môn Ngữ văn theo mục tiêu và điều kiện triển khai.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Văn hóa đọc · kế hoạch4 tuần
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản thông tin
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Tổ Ngữ văn trong tình huống mô phỏng muốn xây một chủ đề văn hóa đọc kéo dài bốn tuần. Kế hoạch có tám tiết, mỗi tiết bốn mươi lăm phút, nối đọc truyện ngắn, viết lời giới thiệu, trao đổi với bạn đọc và tự sửa sản phẩm. Đây là một trích đoạn kế hoạch giáo dục chủ đề, không phải phân phối chương trình cả năm.
+Tổ cần đối chiếu yêu cầu cần đạt của lớp và bộ sách đang dùng trước khi chốt ngữ liệu. Mỗi tuần phải có minh chứng nhìn thấy được và một cách hỗ trợ khi thiếu thiết bị. Nếu lịch thay đổi, tổ ưu tiên giữ hoạt động đọc có căn cứ và lượt thử–sửa thay vì chỉ giữ số lượng sản phẩm trang trí.
+THAM SỐ RIÊNG:
+Số tuần chủ đề: 4
+Số tiết và thời lượng: 8 tiết, mỗi tiết 45 phút
+Trạng thái đối chiếu: Mẫu chưa thay xác nhận yêu cầu theo lớp/SGK của giáo viên
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nối mục tiêu chủ đề với minh chứng qua tám tiết.
+Phân bố đọc–viết–nói–nghe và lượt tự sửa hợp lý.
+Điều chỉnh điều kiện mà giữ mục tiêu cốt lõi.
+
+5. TASK — NHIỆM VỤ
+Lập trích kế hoạch4 tuần,8 tiết 45 phút về văn hóa đọc; mỗi tuần nối mục tiêu, hoạt động, minh chứng, hỗ trợ và điểm cần rà.
+Phiên bản: Cơ bản — Hai tuần, bốn tiết, một văn bản và một thẻ giới thiệu có lần sửa.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Phân bố đủ đọc, viết, nói, nghe và sửa.
+- Ngữ liệu phải phù hợp lớp sau khi giáo viên đối chiếu.
+- Điều chỉnh lịch phải nêu mục tiêu được giữ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có phạm vi minh họa và bảng tuần 1–4, mỗi tuần 2 tiết.
+- Mỗi tuần có một đầu ra nhìn thấy và tiêu chí.
+- Có phương án giấy và cách gộp khi thiếu một tiết.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bản đồ học kỳ thu nhỏ bốn dải tuần, navy–đồng và ghi chú bàn giao minh chứng.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Kế hoạch6 phần gồm phạm vi,4 tuần và điều chỉnh; bảng8 tiết có minh chứng và người rà.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không trình bày như kế hoạch năm học đã được duyệt.
+- Không gán tác phẩm vào lớp/SGK khi chưa có căn cứ.
+- Không bỏ lượt đọc và sửa để giữ số sản phẩm trang trí.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng4 tuần×2 tiết=8 tiết, tương đương360 phút.
+- Mọi mục tiêu đều có ít nhất một minh chứng.
+- Kịch bản thiếu thiết bị vẫn làm được bằng giấy.
+Tiêu chí của tôi:
+Số tuần, tiết và360 phút được cộng đúng.
+Yêu cầu và ngữ liệu được đối chiếu theo lớp thực tế.
+Mọi hoạt động có minh chứng gắn mục tiêu.
+
+12. ITERATION — CẢI TIẾN
+Sau thử một tuần, điều chỉnh tải lượng và ghi rõ tác động tới các tuần sau.

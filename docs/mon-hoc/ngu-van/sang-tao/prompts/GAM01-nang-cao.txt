@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Nhà thiết kế Escape Room đọc hiểu và chuyên gia riêng tư trong hoạt động lớp học.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Số khóa: {{lock_count}}
+Điểm cần suy nghĩ: {{privacy_focus}}
+Phân vai: {{group_roles}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Thiết kế bốn khóa nối tiếp cho truyện cuốn sổ, mỗi khóa kiểm tra một thao tác khác: nhận biết, nối chi tiết, kiểm chứng và diễn giải điểm nhìn.
+Phiên bản: Nâng cao — Bốn khóa và một nhiệm vụ tự viết khóa thứ năm; nhóm khác phản biện độ xác đáng của đáp án.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mọi khóa phải buộc người chơi quay lại văn bản.
+- Cho phép dùng gợi ý mà vẫn phải nêu căn cứ.
+- Bố trí thảo luận sau khi mở khóa để chuyển từ trò chơi sang đọc hiểu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Mỗi khóa có ba phương án, một phương án được văn bản hỗ trợ rõ nhất.
+- Viết phản hồi riêng cho từng phương án; chỉ ra lỗi thêm thông tin hoặc nhầm căn cứ.
+- Có luật, phân vai, thời gian, điều kiện hoàn thành và câu hỏi chuyển giao.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Một trò chơi HTML có bốn khóa, trạng thái tiến độ, gợi ý và bảng tổng kết căn cứ; kèm bản in bốn thẻ.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không yêu cầu nhập tên, ảnh hay câu chuyện riêng của người học.
+- Không dùng thời gian bấm làm điểm năng lực đọc.
+- Không thêm một đoạn truyện mới rồi coi đó là lời nguyên tác.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm tra bốn đáp án lần lượt là 0,1,2,0 trong mẫu; mỗi đáp án phải có căn cứ đi kèm.
+- Thử chọn sai rồi sửa: phản hồi vẫn cho cơ hội quay lại văn bản.
+- Thử bàn phím và bản in: có thể giải đủ bốn khóa không cần chuột.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thay khóa khó nhất bằng hai bước quan sát–suy luận; giữ nguyên mục tiêu, thử lại với một nhóm khác.

@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Chuyên gia viết thông điệp học đường theo ngữ cảnh giao tiếp
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Luyện tập
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Lời mời cho góc đọc
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Thông báo
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Sau buổi đọc cuối tuần, lớp chúng tôi muốn mời các gia đình góp sách cho góc đọc. Sách nhận được sẽ ghi vào sổ chung, phân loại theo tình trạng và để học sinh chọn theo nhu cầu. Nhóm tổ chức không yêu cầu mỗi người phải góp một số lượng cố định. Những cuốn sách cũ vẫn được đón nhận nếu còn đọc rõ và phù hợp với người học. Chiều thứ Sáu, đại diện nhóm có mặt ở cửa thư viện để nhận sách và ghi lời nhắn. Khi không thể gửi sách, mọi người có thể giới thiệu một tựa sách đáng đọc hoặc dành thời gian cùng học sinh sửa bìa, dán nhãn.
+THAM SỐ RIÊNG:
+Hai nhóm người nhận: Gia đình học sinh / bạn cùng lớp
+Thông tin không được đổi: Chiều thứ Sáu; cửa thư viện; góp tự nguyện
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nhận ra sự thay đổi giọng theo người nhận và mục đích.
+Kiểm thông tin cốt lõi được giữ giữa hai cách viết.
+Viết một lời mời phù hợp đối tượng do mình chọn.
+
+5. TASK — NHIỆM VỤ
+So sánh hai cách viết lời mời góp sách ở năm phương diện; đánh dấu thông tin giữ nguyên và phần giọng được chuyển thể.
+Phiên bản: Cơ bản — So sánh ba phương diện mở lời, thời gian, khép lời.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Xác định người gửi–người nhận trước khi sửa từ.
+- Không xếp giọng thân mật thấp hơn giọng trang trọng.
+- Kiểm nội dung và khả năng thực hiện độc lập của mỗi bản.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ chiều thứ Sáu và cửa thư viện.
+- Giữ việc không có chỉ tiêu sách bắt buộc.
+- Có năm hàng đối chiếu và lời giải thích khác biệt.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Hai trang thư song song, nhãn người nhận rõ; xanh navy và đỏ đất dịu.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML bảng so sánh năm phương diện, có câu hỏi kiểm thông tin; in A4 dễ đọc.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dựng yêu cầu quyên góp bắt buộc.
+- Không dùng từ lóng khó hiểu cho bản gửi gia đình.
+- Không gán hai bản là nguyên văn của người gửi thật.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Hai bản giữ đúng thông tin thời gian–địa điểm.
+- Khác biệt xưng hô phục vụ quan hệ giao tiếp.
+- Bản độc lập phải đủ điều kiện sách và cách tham gia khác.
+Tiêu chí của tôi:
+Hai bản giữ đúng thông tin thời gian–địa điểm.
+Khác biệt xưng hô phục vụ quan hệ giao tiếp.
+Bản độc lập phải đủ điều kiện sách và cách tham gia khác.
+
+12. ITERATION — CẢI TIẾN
+Đổi người nhận thành thư viện khác và soát lại lời xưng hô, kênh gửi.

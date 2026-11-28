@@ -1,0 +1,3786 @@
+[
+  {
+    "id": "VIE01",
+    "title": "Bản đồ từ vựng theo ngữ cảnh",
+    "englishTitle": "Contextual Vocabulary Map",
+    "description": "Khám phá sáu từ tả cảnh và nhịp sống; thử thay từ rồi nhận ra sắc thái bị đổi.",
+    "gradeLevels": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "competencies": [
+      "Ngôn ngữ",
+      "Đọc hiểu",
+      "Thẩm mỹ"
+    ],
+    "textGenres": [
+      "Văn bản miêu tả",
+      "Truyện ngắn"
+    ],
+    "difficulty": "Cơ bản",
+    "estimatedTime": 35,
+    "work": "Buổi sáng bên bến sông",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Buổi sáng, con đò khẽ chạm vào bậc đá. Một làn sương mỏng bảng lảng trên mặt sông, che nửa mái nhà bên kia bờ. Những giọt nước còn đọng trên dây neo. Bà lái đò thong thả cuộn sợi dây, chờ hai mẹ con bước xuống. Cậu bé định chạy, nhưng tiếng bà gọi nhỏ làm chân em chậm lại. Khi đò rời bến, khoảng nước trước mũi mở ra trong veo. Bờ tre lùi dần; tiếng chợ sớm chỉ còn lao xao. Cậu bé ngồi sát mẹ, nhìn vệt nắng đầu tiên lay động trên tay áo. Em không nói nữa, như sợ một lời vội vàng sẽ làm mặt sông thức giấc.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Giải thích nghĩa sáu từ trong câu cụ thể.",
+      "So sánh sắc thái của một cặp từ thay thế.",
+      "Viết hai câu bảo toàn không khí êm dịu của đoạn."
+    ],
+    "pedagogy": {
+      "problem": "Học sinh thuộc định nghĩa nhưng dùng từ gần nghĩa như những đơn vị có thể thay thế tùy ý.",
+      "stage": "Luyện tập",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không gọi mọi từ thay thế là sai ngữ pháp.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Giải thích nghĩa sáu từ trong câu cụ thể. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Biên tập viên từ điển ngữ cảnh cho học sinh THCS",
+      "task": "Tạo bản đồ sáu từ trong đoạn bến sông; mỗi từ có ngữ cảnh, nghĩa tại chỗ, phép thay từ và cảnh báo lệch sắc thái.",
+      "pedagogicalRequirements": [
+        "Cho học sinh dự đoán nghĩa trước khi mở lời giải.",
+        "Đặt nghĩa từ trong nhịp điệu và điểm nhìn của đoạn.",
+        "Yêu cầu nói điều mất đi sau khi thay từ."
+      ],
+      "contentRequirements": [
+        "Giữ nguyên câu chứa từ được chọn.",
+        "Phân biệt nghĩa cơ bản, sắc thái và hiệu quả trong đoạn.",
+        "Có ít nhất hai phép thay đúng cấu trúc nhưng đổi cảm giác."
+      ],
+      "creativeDirection": "Bản đồ dòng sông; mỗi mục từ như một điểm dừng; xanh ngọc và khoảng trắng rộng.",
+      "outputSpecification": "HTML tương tác sáu mục từ, nút mở nghĩa và so sánh; bản in A4 giữ đủ câu, nghĩa và cảnh báo.",
+      "constraints": [
+        "Không gọi mọi từ thay thế là sai ngữ pháp.",
+        "Không gán cảm giác của người đọc thành ý định chắc chắn của tác giả.",
+        "Không thay ngữ cảnh nguồn bằng câu tự tạo mà không ghi nhãn."
+      ],
+      "qualityAssurance": [
+        "Sáu từ và câu ngữ cảnh đều có trong đoạn nguồn.",
+        "Mỗi nghĩa giải thích được trong câu, không chỉ lặp lại từ.",
+        "So sánh chỉ rõ phần nghĩa giữ và phần sắc thái đổi."
+      ],
+      "iteration": "Cho học sinh thay thêm một từ rồi kiểm tra xem nhịp cảnh vẫn êm hay đã gấp.",
+      "basic": "Dùng ba từ khẽ, thong thả, lao xao và hai lựa chọn thay thế.",
+      "advanced": "So sánh hai bản đoạn văn có trường từ vựng khác nhau; lập luận bằng ba vị trí thay."
+    },
+    "fields": [
+      {
+        "key": "focus_words",
+        "label": "Các từ cần khảo sát",
+        "type": "text",
+        "default": "khẽ; bảng lảng; thong thả; trong veo; lao xao; lay động",
+        "help": "Mỗi từ phải tìm được trong nguồn."
+      },
+      {
+        "key": "tone_goal",
+        "label": "Không khí muốn giữ",
+        "type": "text",
+        "default": "Êm dịu và chậm rãi",
+        "help": "Dùng để kiểm tra tác động của phép thay từ."
+      }
+    ],
+    "showcase": {
+      "title": "Bản đồ từ vựng theo ngữ cảnh",
+      "subtitle": "Buổi sáng bên bến sông · Ngữ liệu tự biên soạn",
+      "type": "lexical",
+      "words": [
+        {
+          "term": "khẽ",
+          "context": "con đò khẽ chạm vào bậc đá",
+          "meaning": "Mức độ nhẹ, gợi chuyển động êm và âm thanh nhỏ.",
+          "alternative": "đập mạnh",
+          "warning": "Thay được về cấu trúc nhưng đổi hẳn cảm giác yên tĩnh."
+        },
+        {
+          "term": "bảng lảng",
+          "context": "làn sương mỏng bảng lảng trên mặt sông",
+          "meaning": "Sương hiện mờ và không có ranh giới sắc nét.",
+          "alternative": "dày đặc",
+          "warning": "Dày đặc tăng mức che phủ; không đồng nghĩa hoàn toàn."
+        },
+        {
+          "term": "thong thả",
+          "context": "Bà lái đò thong thả cuộn sợi dây",
+          "meaning": "Nhịp hành động không gấp gáp, cho người khác thời gian.",
+          "alternative": "chậm chạp",
+          "warning": "Chậm chạp có thể mang đánh giá bất lợi mà đoạn văn không nêu."
+        },
+        {
+          "term": "trong veo",
+          "context": "khoảng nước trước mũi mở ra trong veo",
+          "meaning": "Trong đến mức có thể hình dung nhìn xuyên, sắc thái tươi sáng.",
+          "alternative": "trong",
+          "warning": "Từ trong giữ nghĩa cơ bản nhưng giảm độ gợi hình."
+        },
+        {
+          "term": "lao xao",
+          "context": "tiếng chợ sớm chỉ còn lao xao",
+          "meaning": "Âm thanh nhiều tiếng nhỏ hòa lẫn, nghe từ xa.",
+          "alternative": "ồn ào",
+          "warning": "Ồn ào dễ gợi cường độ và sự khó chịu mạnh hơn."
+        },
+        {
+          "term": "lay động",
+          "context": "vệt nắng đầu tiên lay động trên tay áo",
+          "meaning": "Ánh sáng đổi vị trí nhẹ theo chuyển động của đò và người.",
+          "alternative": "rung chuyển",
+          "warning": "Rung chuyển mạnh và nặng hơn; làm lệch quy mô hình ảnh."
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc và khoanh từ",
+        "minutes": 6,
+        "teacher": "Đọc đoạn với nhịp chậm; chưa đưa định nghĩa.",
+        "student": "Khoanh hai từ làm mình dừng lại.",
+        "question": "Từ nào khiến em hình dung rõ nhất?",
+        "evidence": "Hai từ kèm câu chứa từ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Sáu từ và câu ngữ cảnh đều có trong đoạn nguồn.",
+        "support": "Cung cấp cặp từ và đọc lại cả câu; cho học sinh chỉ sắc thái bằng lời quen thuộc.",
+        "stretch": "Giữ sự việc nhưng chuyển trường từ vựng từ êm dịu sang náo nhiệt."
+      },
+      {
+        "phase": "Thử thay từ",
+        "minutes": 12,
+        "teacher": "Cho mỗi nhóm hai cặp gần nghĩa.",
+        "student": "Thay từ, đọc lại và ghi sự đổi cảm giác.",
+        "question": "Điều gì thay đổi dù cấu trúc câu vẫn đúng?",
+        "evidence": "Bảng từ gốc–từ thay–sắc thái.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mỗi nghĩa giải thích được trong câu, không chỉ lặp lại từ.",
+        "support": "Cung cấp cặp từ và đọc lại cả câu; cho học sinh chỉ sắc thái bằng lời quen thuộc.",
+        "stretch": "Giữ sự việc nhưng chuyển trường từ vựng từ êm dịu sang náo nhiệt."
+      },
+      {
+        "phase": "Đối thoại ngữ cảnh",
+        "minutes": 14,
+        "teacher": "Yêu cầu nhóm khác kiểm tra căn cứ.",
+        "student": "Bảo vệ một lựa chọn bằng chi tiết trong đoạn.",
+        "question": "Thay thong thả bằng chậm chạp có thêm đánh giá nào?",
+        "evidence": "Một lời giải thích có dẫn câu.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: So sánh chỉ rõ phần nghĩa giữ và phần sắc thái đổi.",
+        "support": "Cung cấp cặp từ và đọc lại cả câu; cho học sinh chỉ sắc thái bằng lời quen thuộc.",
+        "stretch": "Giữ sự việc nhưng chuyển trường từ vựng từ êm dịu sang náo nhiệt."
+      },
+      {
+        "phase": "Viết chuyển giao",
+        "minutes": 8,
+        "teacher": "Giao hai câu tả bến sông khi đông người.",
+        "student": "Chọn từ mới và giải thích khác biệt.",
+        "question": "Nếu không khí gấp hơn, em đổi từ nào trước?",
+        "evidence": "Hai câu và chú giải lựa chọn.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: So sánh chỉ rõ phần nghĩa giữ và phần sắc thái đổi.",
+        "support": "Cung cấp cặp từ và đọc lại cả câu; cho học sinh chỉ sắc thái bằng lời quen thuộc.",
+        "stretch": "Giữ sự việc nhưng chuyển trường từ vựng từ êm dịu sang náo nhiệt."
+      }
+    ],
+    "checklist": [
+      "Sáu từ và câu ngữ cảnh đều có trong đoạn nguồn.",
+      "Mỗi nghĩa giải thích được trong câu, không chỉ lặp lại từ.",
+      "So sánh chỉ rõ phần nghĩa giữ và phần sắc thái đổi.",
+      "Nhiệm vụ bản đồ từ vựng theo ngữ cảnh vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Giải thích nghĩa sáu từ trong câu cụ thể.",
+      "Dẫn chứng truy được về Buổi sáng bên bến sông; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "VIE02",
+    "title": "Infographic biện pháp tu từ",
+    "englishTitle": "Rhetorical Devices Infographic",
+    "description": "Đọc năm cách tổ chức hình ảnh trong một đoạn văn; nối tên gọi với bằng chứng và tác dụng có giới hạn.",
+    "gradeLevels": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "competencies": [
+      "Ngôn ngữ",
+      "Thẩm mỹ",
+      "Đọc hiểu"
+    ],
+    "textGenres": [
+      "Văn xuôi giàu hình ảnh"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 40,
+    "work": "Mầm xanh trong khe gạch",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Mầm xanh đứng giữa khe gạch, nhỏ như một dấu chấm than. Đêm qua, mưa gõ cửa mái hiên, còn viên gạch cũ lặng lẽ giữ một hạt nước. Ai bảo đá chỉ biết im lặng? Sáng nay, tôi thấy một chiếc lá nhô lên khỏi chỗ nứt. Tôi chờ một lá, chờ hai lá, chờ một khoảng trời đủ rộng cho màu xanh ấy. Bên ngoài, xe vẫn chạy qua, mang theo bụi và tiếng còi. Bên trong khe nhỏ, rễ chậm rãi tìm đường. Tôi không nhổ mầm lên để xem nó lớn ra sao. Tôi dời chiếc ghế, để nắng đi tới.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Chỉ đúng dấu hiệu của bốn biện pháp và một cách tổ chức đoạn.",
+      "Giải thích tác dụng qua câu và mạch đoạn.",
+      "Viết lại một hình ảnh rồi so sánh hiệu quả."
+    ],
+    "pedagogy": {
+      "problem": "Học sinh dừng ở gọi tên phép tu từ, không giải thích cách biểu đạt tạo nghĩa.",
+      "stage": "Luyện tập",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không xác nhận tác giả thật có dụng ý đã được phỏng vấn.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Chỉ đúng dấu hiệu của bốn biện pháp và một cách tổ chức đoạn. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Người thiết kế hoạt động phân tích ngôn ngữ giàu hình ảnh",
+      "task": "Làm infographic năm ô từ đoạn mầm xanh; phân biệt dấu hiệu, bằng chứng, tác dụng và giới hạn diễn giải.",
+      "pedagogicalRequirements": [
+        "Yêu cầu tìm dấu hiệu trước tên gọi.",
+        "Tách phép tu từ từ vựng khỏi tổ chức không gian đoạn.",
+        "Cho nhiều cách giải thích tác dụng nếu cùng dựa trên nguồn."
+      ],
+      "contentRequirements": [
+        "Mỗi ô có một trích đoạn ngắn chính xác.",
+        "Giải thích tác dụng bằng câu cụ thể, tránh công thức tăng sức gợi hình.",
+        "Liên kết hành động dời ghế với nhịp chờ."
+      ],
+      "creativeDirection": "Trang giấy có khe gạch và mầm; năm ô không đều theo nhịp từ ngữ, vàng đồng cho dấu hiệu.",
+      "outputSpecification": "Infographic SVG/HTML năm ô và bản in A4; chạm vào nhãn để đọc căn cứ và câu hỏi.",
+      "constraints": [
+        "Không xác nhận tác giả thật có dụng ý đã được phỏng vấn.",
+        "Không gọi đối sánh không gian là phép so sánh có từ như.",
+        "Không tô màu quá nhiều làm mất thứ tự đọc."
+      ],
+      "qualityAssurance": [
+        "Phân loại so sánh và nhân hóa có dấu hiệu kiểm được.",
+        "Câu hỏi tu từ được giải thích theo ngữ cảnh chứ không chỉ dấu hỏi.",
+        "Mỗi tác dụng liên hệ ít nhất một vị trí trong nguồn."
+      ],
+      "iteration": "Giảm tên thuật ngữ, yêu cầu giải thích bằng lời của học sinh trước khi bổ sung nhãn.",
+      "basic": "Làm ba ô so sánh, nhân hóa, điệp từ.",
+      "advanced": "Đề xuất hai cách diễn giải quan hệ giữa chờ đợi và hành động."
+    },
+    "fields": [
+      {
+        "key": "device_focus",
+        "label": "Biện pháp ưu tiên",
+        "type": "text",
+        "default": "So sánh; nhân hóa; điệp từ",
+        "help": "Phân tích từng dấu hiệu thay vì dò nhãn."
+      },
+      {
+        "key": "interpretive_question",
+        "label": "Câu hỏi dẫn",
+        "type": "text",
+        "default": "Chờ đợi trong đoạn có đi cùng hành động không?",
+        "help": "Giữ câu hỏi mở, có thể tranh luận bằng chứng."
+      }
+    ],
+    "showcase": {
+      "title": "Infographic biện pháp tu từ",
+      "subtitle": "Mầm xanh trong khe gạch · Ngữ liệu tự biên soạn",
+      "type": "rhetoric",
+      "sections": [
+        {
+          "title": "So sánh: dấu chấm than xanh",
+          "body": "Từ như nối hình dáng mầm với dấu chấm than; điểm nhìn nhấn sự nhỏ bé mà nổi bật.",
+          "evidence": "nhỏ như một dấu chấm than",
+          "question": "Sự liên tưởng làm em nhìn mầm xanh khác thế nào?",
+          "teacher": "Có thể nhấn sức sống hoặc sự ngạc nhiên; cần nêu căn cứ.",
+          "tag": "So sánh"
+        },
+        {
+          "title": "Nhân hóa: mưa gõ cửa",
+          "body": "Hoạt động gõ cửa của con người được dùng cho tiếng mưa trên mái hiên.",
+          "evidence": "mưa gõ cửa mái hiên",
+          "question": "Đọc thành mưa rơi trên mái hiên, sắc thái nào giảm?",
+          "teacher": "Không khẳng định mưa có chủ ý; đây là cách biểu đạt.",
+          "tag": "Nhân hóa"
+        },
+        {
+          "title": "Câu hỏi tu từ",
+          "body": "Câu hỏi không chỉ tìm người trả lời; nó gợi người đọc xét lại cách nhìn về đá và sự sống.",
+          "evidence": "Ai bảo đá chỉ biết im lặng?",
+          "question": "Em có cần trả lời tên một người cụ thể không?",
+          "teacher": "Giải thích chức năng trong đoạn, không gán mọi câu hỏi là tu từ.",
+          "tag": "Câu hỏi"
+        },
+        {
+          "title": "Điệp từ và nhịp chờ",
+          "body": "Ba lần chờ mở rộng mong muốn từ chiếc lá đến khoảng trời.",
+          "evidence": "chờ một lá, chờ hai lá, chờ một khoảng trời",
+          "question": "Nhịp lặp có khiến việc chờ trở nên thụ động hoàn toàn không?",
+          "teacher": "Nối với hành động dời ghế ở cuối để tránh kết luận đơn giản.",
+          "tag": "Điệp"
+        },
+        {
+          "title": "Đối sánh hai không gian",
+          "body": "Xe, bụi, còi bên ngoài đặt cạnh rễ tìm đường trong khe nhỏ; hai nhịp sống làm nổi sự bền bỉ.",
+          "evidence": "Bên ngoài, xe vẫn chạy qua / Bên trong khe nhỏ, rễ chậm rãi tìm đường",
+          "question": "Hai không gian đối sánh giúp em chú ý điều gì?",
+          "teacher": "Đối sánh là cách tổ chức đoạn; không ép gọi đây là một phép tu từ từ vựng.",
+          "tag": "Cấu trúc"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc hình ảnh",
+        "minutes": 6,
+        "teacher": "Cho đọc đoạn và khoanh cụm từ lạ.",
+        "student": "Chọn một hình ảnh và mô tả điều mình thấy.",
+        "question": "Mầm giống dấu chấm than ở điểm nào?",
+        "evidence": "Một cụm từ và lời diễn đạt.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Phân loại so sánh và nhân hóa có dấu hiệu kiểm được.",
+        "support": "Cho hai nhãn gợi ý và câu hỏi đơn giản về hình ảnh.",
+        "stretch": "Đọc sự đối sánh ngoài–trong như cấu trúc tạo nghĩa, không chỉ tìm từ đẹp."
+      },
+      {
+        "phase": "Ghép bằng chứng",
+        "minutes": 12,
+        "teacher": "Phát nhãn thuật ngữ sau khi tìm dấu hiệu.",
+        "student": "Đặt nhãn và ghi lý do.",
+        "question": "Dấu hiệu nào giúp em gọi đó là nhân hóa?",
+        "evidence": "Cặp nhãn–cụm từ có giải thích.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Câu hỏi tu từ được giải thích theo ngữ cảnh chứ không chỉ dấu hỏi.",
+        "support": "Cho hai nhãn gợi ý và câu hỏi đơn giản về hình ảnh.",
+        "stretch": "Đọc sự đối sánh ngoài–trong như cấu trúc tạo nghĩa, không chỉ tìm từ đẹp."
+      },
+      {
+        "phase": "So sánh cách viết",
+        "minutes": 14,
+        "teacher": "Đưa bản diễn đạt trực tiếp không dùng hình ảnh.",
+        "student": "Nêu ý còn giữ và sắc thái giảm.",
+        "question": "Hai bản làm người đọc dừng ở đâu khác nhau?",
+        "evidence": "Hai nhận xét đối chiếu.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mỗi tác dụng liên hệ ít nhất một vị trí trong nguồn.",
+        "support": "Cho hai nhãn gợi ý và câu hỏi đơn giản về hình ảnh.",
+        "stretch": "Đọc sự đối sánh ngoài–trong như cấu trúc tạo nghĩa, không chỉ tìm từ đẹp."
+      },
+      {
+        "phase": "Tạo và kiểm",
+        "minutes": 8,
+        "teacher": "Giao viết một hình ảnh mới về chiếc lá.",
+        "student": "Viết, trao đổi và sửa một điểm.",
+        "question": "Hình ảnh mới làm rõ ý hay chỉ trang trí?",
+        "evidence": "Câu mới kèm giải thích.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mỗi tác dụng liên hệ ít nhất một vị trí trong nguồn.",
+        "support": "Cho hai nhãn gợi ý và câu hỏi đơn giản về hình ảnh.",
+        "stretch": "Đọc sự đối sánh ngoài–trong như cấu trúc tạo nghĩa, không chỉ tìm từ đẹp."
+      }
+    ],
+    "checklist": [
+      "Phân loại so sánh và nhân hóa có dấu hiệu kiểm được.",
+      "Câu hỏi tu từ được giải thích theo ngữ cảnh chứ không chỉ dấu hỏi.",
+      "Mỗi tác dụng liên hệ ít nhất một vị trí trong nguồn.",
+      "Nhiệm vụ infographic biện pháp tu từ vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Chỉ đúng dấu hiệu của bốn biện pháp và một cách tổ chức đoạn.",
+      "Dẫn chứng truy được về Mầm xanh trong khe gạch; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "VIE03",
+    "title": "Trò chơi phân tích cấu trúc câu",
+    "englishTitle": "Sentence Structure Matching Lab",
+    "description": "Ghép sáu câu với bản phân tích chủ ngữ–vị ngữ–trạng ngữ, rồi bảo vệ ranh giới đã chọn.",
+    "gradeLevels": [
+      6,
+      7,
+      8
+    ],
+    "competencies": [
+      "Ngôn ngữ",
+      "Tư duy phản biện",
+      "Hợp tác"
+    ],
+    "textGenres": [
+      "Văn bản kể và miêu tả"
+    ],
+    "difficulty": "Cơ bản",
+    "estimatedTime": 30,
+    "work": "Giờ đọc ở sân trường",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Sau hồi trống, nhóm em bắt đầu giờ đọc ở sân trường. Chiếc bàn gỗ dưới gốc bàng đã được lau sạch. Mai đặt ba cuốn truyện lên bàn rồi lùi lại một bước. Một tấm biển nhỏ giới thiệu góc đọc mới của lớp. Những bạn đến sớm xếp ghế thành nửa vòng tròn. Ở cuối sân, cô thủ thư đang chọn thêm sách. Tiếng lá khô dưới chân làm cả nhóm cùng nhìn xuống. Huy nhặt chiếc lá có hình giống con thuyền và đặt nó cạnh cuốn sách đang mở. Buổi đọc chưa bắt đầu bằng một lời giới thiệu; nó bắt đầu bằng một việc rất nhỏ mà ai cũng nhìn thấy.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Xác định ranh giới chủ ngữ và vị ngữ trong sáu câu.",
+      "Nhận ra trạng ngữ thời gian và nơi chốn ở hai câu.",
+      "Giải thích vì sao một cụm dài vẫn làm một thành phần câu."
+    ],
+    "pedagogy": {
+      "problem": "Học sinh đoán chủ ngữ bằng từ đứng đầu, dễ bỏ sót thành phần bổ sung trong cụm danh từ.",
+      "stage": "Luyện tập",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không bảo đảm mọi câu ở mọi ngữ cảnh chỉ có một cách phân tích.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Xác định ranh giới chủ ngữ và vị ngữ trong sáu câu. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Giáo viên tiếng Việt thiết kế trò ghép cấu trúc câu có giải thích",
+      "task": "Tạo sáu cặp câu–phân tích và phản hồi theo lỗi: tách cụm danh từ, nhầm trạng ngữ, bỏ vị ngữ chính.",
+      "pedagogicalRequirements": [
+        "Ghép xong phải chỉ ranh giới bằng lời.",
+        "Không dùng thời gian bấm làm điểm năng lực.",
+        "Cho trao đổi khi một cụm có thể được đọc theo cách khác."
+      ],
+      "contentRequirements": [
+        "Giữ câu nguồn và dấu câu.",
+        "Phân tích cả cụm, không chỉ gạch từ hạt nhân.",
+        "Mỗi đáp án có lí do về cấu trúc và nghĩa."
+      ],
+      "creativeDirection": "Bàn ghép thẻ; phần câu màu navy, nhãn chức năng xanh ngọc, không tô toàn bộ mỗi từ.",
+      "outputSpecification": "HTML ghép sáu cặp bằng bàn phím/select; phản hồi lí do; phiếu in hai cột.",
+      "constraints": [
+        "Không bảo đảm mọi câu ở mọi ngữ cảnh chỉ có một cách phân tích.",
+        "Không chấm đúng dựa vào vị trí từ đầu câu.",
+        "Không chỉ dựa màu để nhận thành phần."
+      ],
+      "qualityAssurance": [
+        "Sáu câu đều có nguyên văn trong đoạn nguồn.",
+        "Chủ ngữ dài được giữ trọn trong cách phân tích tham chiếu.",
+        "Hai trạng ngữ có chức năng và ranh giới được nêu rõ."
+      ],
+      "iteration": "Cho học sinh đặt câu hỏi sự vật nào–làm gì trước khi thêm thuật ngữ.",
+      "basic": "Ghép ba câu có chủ ngữ ngắn, sau đó một chủ ngữ có phần bổ sung.",
+      "advanced": "Chuyển trạng ngữ lên/xuống cuối câu và giải thích đổi nhấn mạnh."
+    },
+    "fields": [
+      {
+        "key": "sentence_count",
+        "label": "Số câu trong lượt chơi",
+        "type": "text",
+        "default": "6",
+        "help": "Giảm số câu khi học sinh cần giàn đỡ."
+      },
+      {
+        "key": "analysis_scope",
+        "label": "Thành phần cần tìm",
+        "type": "text",
+        "default": "Chủ ngữ, vị ngữ và trạng ngữ",
+        "help": "Chưa mở rộng sang mọi kiểu cụm C–V."
+      }
+    ],
+    "showcase": {
+      "title": "Trò chơi phân tích cấu trúc câu",
+      "subtitle": "Giờ đọc ở sân trường · Ngữ liệu tự biên soạn",
+      "type": "syntax",
+      "pairs": [
+        {
+          "left": "Sau hồi trống, nhóm em bắt đầu giờ đọc ở sân trường.",
+          "right": "Trạng ngữ: Sau hồi trống; chủ ngữ: nhóm em; vị ngữ: bắt đầu giờ đọc ở sân trường.",
+          "reason": "Cụm thời gian đứng đầu; nhóm em là đối tượng được nói đến."
+        },
+        {
+          "left": "Chiếc bàn gỗ dưới gốc bàng đã được lau sạch.",
+          "right": "Chủ ngữ: Chiếc bàn gỗ dưới gốc bàng; vị ngữ: đã được lau sạch.",
+          "reason": "Dưới gốc bàng bổ sung vị trí cho chiếc bàn trong cụm danh từ ở cách đọc này."
+        },
+        {
+          "left": "Một tấm biển nhỏ giới thiệu góc đọc mới của lớp.",
+          "right": "Chủ ngữ: Một tấm biển nhỏ; vị ngữ: giới thiệu góc đọc mới của lớp.",
+          "reason": "Không tách nhỏ ra khỏi cụm chủ ngữ một tấm biển nhỏ."
+        },
+        {
+          "left": "Những bạn đến sớm xếp ghế thành nửa vòng tròn.",
+          "right": "Chủ ngữ: Những bạn đến sớm; vị ngữ: xếp ghế thành nửa vòng tròn.",
+          "reason": "Đến sớm giới hạn nhóm bạn; vị ngữ chính nêu việc xếp ghế."
+        },
+        {
+          "left": "Ở cuối sân, cô thủ thư đang chọn thêm sách.",
+          "right": "Trạng ngữ: Ở cuối sân; chủ ngữ: cô thủ thư; vị ngữ: đang chọn thêm sách.",
+          "reason": "Vị trí đặt trước dấu phẩy làm nền cho sự việc chính."
+        },
+        {
+          "left": "Tiếng lá khô dưới chân làm cả nhóm cùng nhìn xuống.",
+          "right": "Chủ ngữ: Tiếng lá khô dưới chân; vị ngữ: làm cả nhóm cùng nhìn xuống.",
+          "reason": "Cụm danh từ dài vẫn có thể làm chủ ngữ; không lấy từ đầu làm cả chủ ngữ."
+        }
+      ],
+      "teacherNotes": "Các đáp án là cách phân tích cho ngữ cảnh đã chọn. Nếu học sinh đề xuất cách ngắt khác, yêu cầu giải thích cấu trúc và nghĩa trước khi quyết định."
+    },
+    "workflow": [
+      {
+        "phase": "Tìm nòng cốt",
+        "minutes": 6,
+        "teacher": "Đọc một câu và hỏi sự vật nào–làm gì.",
+        "student": "Đánh dấu hai phần chính bằng lời.",
+        "question": "Đang nói đến đối tượng nào?",
+        "evidence": "Một câu chia hai phần.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Sáu câu đều có nguyên văn trong đoạn nguồn.",
+        "support": "Gạch cụm danh từ dài thành một khối trước khi tìm vị ngữ.",
+        "stretch": "Viết hai câu cùng nội dung nhưng khác vị trí trạng ngữ."
+      },
+      {
+        "phase": "Ghép thẻ",
+        "minutes": 12,
+        "teacher": "Phát sáu cặp, không đưa lí do trước.",
+        "student": "Ghép và đánh dấu cặp còn phân vân.",
+        "question": "Phần dưới gốc bàng bổ sung cho đối tượng nào?",
+        "evidence": "Sáu cặp và dấu hỏi.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Chủ ngữ dài được giữ trọn trong cách phân tích tham chiếu.",
+        "support": "Gạch cụm danh từ dài thành một khối trước khi tìm vị ngữ.",
+        "stretch": "Viết hai câu cùng nội dung nhưng khác vị trí trạng ngữ."
+      },
+      {
+        "phase": "Giải thích lỗi",
+        "minutes": 14,
+        "teacher": "Mời nhóm khác kiểm một ranh giới.",
+        "student": "Bảo vệ hoặc sửa một cặp bằng cấu trúc.",
+        "question": "Vì sao không dừng chủ ngữ ở từ bạn?",
+        "evidence": "Một giải thích đã sửa.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Hai trạng ngữ có chức năng và ranh giới được nêu rõ.",
+        "support": "Gạch cụm danh từ dài thành một khối trước khi tìm vị ngữ.",
+        "stretch": "Viết hai câu cùng nội dung nhưng khác vị trí trạng ngữ."
+      },
+      {
+        "phase": "Chuyển giao",
+        "minutes": 8,
+        "teacher": "Giao câu mới do học sinh tự viết.",
+        "student": "Viết và nhờ bạn phân tích.",
+        "question": "Câu của em có tạo hai cách đọc không?",
+        "evidence": "Câu mới và phản hồi.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Hai trạng ngữ có chức năng và ranh giới được nêu rõ.",
+        "support": "Gạch cụm danh từ dài thành một khối trước khi tìm vị ngữ.",
+        "stretch": "Viết hai câu cùng nội dung nhưng khác vị trí trạng ngữ."
+      }
+    ],
+    "checklist": [
+      "Sáu câu đều có nguyên văn trong đoạn nguồn.",
+      "Chủ ngữ dài được giữ trọn trong cách phân tích tham chiếu.",
+      "Hai trạng ngữ có chức năng và ranh giới được nêu rõ.",
+      "Nhiệm vụ trò chơi phân tích cấu trúc câu vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Xác định ranh giới chủ ngữ và vị ngữ trong sáu câu.",
+      "Dẫn chứng truy được về Giờ đọc ở sân trường; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "VIE04",
+    "title": "Phòng thí nghiệm biến đổi câu",
+    "englishTitle": "Sentence Transformation Studio",
+    "description": "Tách, nối và sắp lại câu để đoạn kể rõ quan hệ thời gian–nguyên nhân mà không thêm sự việc.",
+    "gradeLevels": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "competencies": [
+      "Ngôn ngữ",
+      "Tạo lập văn bản",
+      "Tự học"
+    ],
+    "textGenres": [
+      "Văn bản tự sự"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 40,
+    "work": "Tin nhắn sau cơn mưa",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Lớp tôi hẹn dọn góc đọc vào chiều thứ Sáu nhưng cơn mưa đến sớm làm những tấm bìa ngoài hành lang bị ướt và chúng tôi phải mang sách vào phòng học rồi nhận ra chưa ai giữ bản danh sách các việc cần làm. Mai quay lại lấy chiếc sổ cũ, Huy tìm khăn lau, còn tôi đứng nhìn chồng sách lộn xộn và nghĩ mọi chuyện đã hỏng. Cô giáo không làm thay. Cô hỏi việc nào còn làm được khi trời mưa. Chúng tôi chia lại công việc, chuyển phần trang trí sang hôm sau và dành buổi chiều để bọc những cuốn sách đang cần sửa.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Nhận ra câu đầu chứa nhiều sự việc và quan hệ.",
+      "Sửa cấu trúc câu nhưng giữ thông tin nguồn.",
+      "Giải thích một lựa chọn tách hoặc nối bằng tác động đến người đọc."
+    ],
+    "pedagogy": {
+      "problem": "Học sinh sửa câu bằng cách chia đều độ dài, làm mất quan hệ ý hoặc thêm lí do không có trong nguồn.",
+      "stage": "Luyện tập",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không gọi mọi câu dài là câu sai.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Nhận ra câu đầu chứa nhiều sự việc và quan hệ. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Biên tập viên hướng dẫn sửa câu giữ nguyên thông tin",
+      "task": "Tạo hai bản đoạn kể và bốn chú giải sửa câu, tập trung tải thông tin và quan hệ mưa–đổi kế hoạch.",
+      "pedagogicalRequirements": [
+        "Soát danh sách sự việc trước và sau.",
+        "Mỗi thay đổi có một mục đích đọc hiểu.",
+        "Cho giữ một câu dài nếu nhịp và nghĩa vẫn rõ."
+      ],
+      "contentRequirements": [
+        "Giữ các nhân vật Mai, Huy, tôi và cô giáo.",
+        "Không thêm giờ, mức hư hỏng hay kết quả ngoài nguồn.",
+        "Có bốn thay đổi chỉ rõ phần trước–sau."
+      ],
+      "creativeDirection": "Bàn biên tập hai cột, nối thay đổi bằng chỉ dẫn mảnh; giấy trắng, xanh ngọc cho phần liên kết.",
+      "outputSpecification": "HTML so sánh bản trước–sau, bốn thẻ giải thích; bản in có đủ hai đoạn và nhiệm vụ tự sửa.",
+      "constraints": [
+        "Không gọi mọi câu dài là câu sai.",
+        "Không đổi việc cô giáo đặt câu hỏi thành cô giáo làm thay.",
+        "Không khẳng định nhờ là quan hệ duy nhất có thể diễn giải."
+      ],
+      "qualityAssurance": [
+        "Danh sách sự việc hai bản tương ứng.",
+        "Mỗi từ nối bổ sung phù hợp mạch nguồn.",
+        "Bốn lí do sửa liên quan rõ nghĩa, không chỉ làm câu ngắn."
+      ],
+      "iteration": "Bỏ lần lượt một từ nối để kiểm tra quan hệ có còn đọc được không.",
+      "basic": "Chỉ tách câu đầu và giải thích hai quan hệ.",
+      "advanced": "Viết hai bản: nhịp bình tĩnh và nhịp gấp, vẫn giữ sự việc."
+    },
+    "fields": [
+      {
+        "key": "revision_goal",
+        "label": "Đích sửa",
+        "type": "text",
+        "default": "Rõ thời gian và nguyên nhân",
+        "help": "Không chọn đẹp hơn nếu chưa nói đẹp ở điểm nào."
+      },
+      {
+        "key": "information_lock",
+        "label": "Thông tin phải giữ",
+        "type": "text",
+        "default": "Mưa làm bìa ướt; chuyển sách; cô hỏi; nhóm chia lại việc",
+        "help": "Dùng như danh sách đối chiếu trước–sau."
+      }
+    ],
+    "showcase": {
+      "title": "Phòng thí nghiệm biến đổi câu",
+      "subtitle": "Tin nhắn sau cơn mưa · Ngữ liệu tự biên soạn",
+      "type": "transform",
+      "before": "Lớp tôi hẹn dọn góc đọc vào chiều thứ Sáu nhưng cơn mưa đến sớm làm những tấm bìa ngoài hành lang bị ướt và chúng tôi phải mang sách vào phòng học rồi nhận ra chưa ai giữ bản danh sách các việc cần làm. Mai quay lại lấy chiếc sổ cũ, Huy tìm khăn lau, còn tôi đứng nhìn chồng sách lộn xộn và nghĩ mọi chuyện đã hỏng. Cô giáo không làm thay. Cô hỏi việc nào còn làm được khi trời mưa. Chúng tôi chia lại công việc, chuyển phần trang trí sang hôm sau và dành buổi chiều để bọc những cuốn sách đang cần sửa.",
+      "after": "Lớp tôi hẹn dọn góc đọc vào chiều thứ Sáu. Cơn mưa đến sớm khiến những tấm bìa ngoài hành lang bị ướt, nên chúng tôi chuyển sách vào phòng học. Lúc ấy, cả nhóm mới nhận ra chưa ai giữ danh sách công việc. Mai quay lại lấy chiếc sổ cũ; Huy tìm khăn lau. Tôi nhìn chồng sách lộn xộn và nghĩ mọi chuyện đã hỏng. Cô giáo không làm thay mà hỏi việc nào còn làm được khi trời mưa. Nhờ câu hỏi ấy, chúng tôi chia lại việc, chuyển trang trí sang hôm sau và dành buổi chiều bọc những cuốn sách cần sửa.",
+      "task": "Giữ đủ các sự việc, tách câu quá tải và làm rõ vì sao nhóm đổi kế hoạch.",
+      "changes": [
+        {
+          "label": "Tách câu mở đầu",
+          "from": "Lớp tôi hẹn ... rồi nhận ra chưa ai giữ bản danh sách",
+          "to": "Lớp tôi hẹn dọn góc đọc vào chiều thứ Sáu. ... Lúc ấy, cả nhóm mới nhận ra ...",
+          "reason": "Tách ba chặng: hẹn, mưa và phát hiện thiếu danh sách.",
+          "evidence": "Các sự việc đều có trong bản trước."
+        },
+        {
+          "label": "Làm rõ quan hệ nguyên nhân",
+          "from": "cơn mưa đến sớm làm ... và chúng tôi phải mang sách",
+          "to": "Cơn mưa ... khiến ... nên chúng tôi chuyển sách",
+          "reason": "Cặp khiến–nên giúp đọc rõ mưa làm bìa ướt và nhóm chuyển sách.",
+          "evidence": "Không thay địa điểm hay nguyên nhân."
+        },
+        {
+          "label": "Phân nhóm hành động song song",
+          "from": "Mai quay lại ... Huy tìm ... còn tôi đứng nhìn",
+          "to": "Mai quay lại ...; Huy tìm khăn lau. Tôi nhìn ...",
+          "reason": "Tách cảm giác của người kể khỏi hai việc nhóm đang làm.",
+          "evidence": "Mai lấy sổ, Huy tìm khăn và tôi nghĩ mọi chuyện hỏng vẫn được giữ."
+        },
+        {
+          "label": "Nối ý chuyển biến",
+          "from": "Cô hỏi ... Chúng tôi chia lại công việc",
+          "to": "Nhờ câu hỏi ấy, chúng tôi chia lại việc",
+          "reason": "Nêu mối liên hệ được mạch đoạn gợi, không biến thành sự kiện mới.",
+          "evidence": "Câu hỏi đứng trước việc chia lại kế hoạch."
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Khoanh sự việc",
+        "minutes": 6,
+        "teacher": "Cho đọc bản trước và đánh dấu các sự việc.",
+        "student": "Lập danh sách ngắn, chưa sửa câu.",
+        "question": "Câu đầu đang gánh bao nhiêu việc?",
+        "evidence": "Danh sách sự việc.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Danh sách sự việc hai bản tương ứng.",
+        "support": "Dùng thẻ sự việc và hai từ nối gợi ý trước khi sửa.",
+        "stretch": "Thử biến đổi chủ động–bị động ở một vị trí và đánh giá điểm nhìn."
+      },
+      {
+        "phase": "Thử tách nối",
+        "minutes": 12,
+        "teacher": "Nêu hai thao tác, không đưa bản sau ngay.",
+        "student": "Sửa một câu bằng một thao tác đã chọn.",
+        "question": "Em muốn người đọc nhận ra quan hệ nào?",
+        "evidence": "Câu đã sửa và mục đích.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mỗi từ nối bổ sung phù hợp mạch nguồn.",
+        "support": "Dùng thẻ sự việc và hai từ nối gợi ý trước khi sửa.",
+        "stretch": "Thử biến đổi chủ động–bị động ở một vị trí và đánh giá điểm nhìn."
+      },
+      {
+        "phase": "Đối chiếu",
+        "minutes": 14,
+        "teacher": "Cho xem bản tham chiếu và kiểm thông tin.",
+        "student": "Tìm một chỗ thích và một chỗ có thể viết khác.",
+        "question": "Bản nào làm rõ bước chuyển của nhóm hơn?",
+        "evidence": "Nhận xét dựa trên hai đoạn.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Bốn lí do sửa liên quan rõ nghĩa, không chỉ làm câu ngắn.",
+        "support": "Dùng thẻ sự việc và hai từ nối gợi ý trước khi sửa.",
+        "stretch": "Thử biến đổi chủ động–bị động ở một vị trí và đánh giá điểm nhìn."
+      },
+      {
+        "phase": "Tự biên tập",
+        "minutes": 8,
+        "teacher": "Giao một câu dài trong bài của học sinh.",
+        "student": "Sửa rồi viết lời giải thích.",
+        "question": "Điều gì được giữ, điều gì đổi nhấn mạnh?",
+        "evidence": "Cặp câu và lí do.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Bốn lí do sửa liên quan rõ nghĩa, không chỉ làm câu ngắn.",
+        "support": "Dùng thẻ sự việc và hai từ nối gợi ý trước khi sửa.",
+        "stretch": "Thử biến đổi chủ động–bị động ở một vị trí và đánh giá điểm nhìn."
+      }
+    ],
+    "checklist": [
+      "Danh sách sự việc hai bản tương ứng.",
+      "Mỗi từ nối bổ sung phù hợp mạch nguồn.",
+      "Bốn lí do sửa liên quan rõ nghĩa, không chỉ làm câu ngắn.",
+      "Nhiệm vụ phòng thí nghiệm biến đổi câu vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Nhận ra câu đầu chứa nhiều sự việc và quan hệ.",
+      "Dẫn chứng truy được về Tin nhắn sau cơn mưa; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "VIE05",
+    "title": "Bộ thẻ sửa lỗi dùng từ",
+    "englishTitle": "Word Choice Repair Cards",
+    "description": "Sáu cách dùng lệch ngữ cảnh trong bản tin có chủ đích; sửa từ và nêu phần nghĩa gây vướng.",
+    "gradeLevels": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "competencies": [
+      "Ngôn ngữ",
+      "Tạo lập văn bản",
+      "Tư duy phản biện"
+    ],
+    "textGenres": [
+      "Bản tin học đường"
+    ],
+    "difficulty": "Cơ bản",
+    "estimatedTime": 30,
+    "work": "Bản tin cần biên tập — ngữ liệu có lỗi chủ đích",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Bản tin đầu tiên của nhóm em được viết rất nhanh. Người biên tập đã đề bạt ba cách bảo quản sách cho mùa mưa. Mai rất kiên cố khi nhắc mọi người kiểm tra nguồn ảnh. Huy cấp phát cho nhóm một lời khuyên về cách đặt tiêu đề. Trong phần giới thiệu, người viết nói rằng nhân vật tự thú cảm xúc qua cái nhìn ra cửa. Đến cuối buổi, nhóm thống kê một cuộc họp để nghe góp ý. Một bạn nhận xét lập luận đã khá phổ cập vì có dẫn chứng rõ. Cả nhóm quyết định đọc lại từng câu trước khi đăng bản tin lên bảng lớp.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Nhận diện sáu chỗ dùng từ lệch ngữ cảnh.",
+      "Giải thích phần nghĩa không phù hợp của từ đã chọn.",
+      "Đề xuất cách sửa bảo toàn ý định của bản tin."
+    ],
+    "pedagogy": {
+      "problem": "Học sinh sửa theo trực giác nhưng không nêu được vì sao từ chưa hợp với đối tượng và hành động.",
+      "stage": "Luyện tập",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không nói một từ luôn sai trong mọi văn cảnh.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Nhận diện sáu chỗ dùng từ lệch ngữ cảnh. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Biên tập viên tiếng Việt xây dựng thẻ chẩn đoán lỗi dùng từ",
+      "task": "Tạo sáu thẻ sửa từ của bản tin; mỗi thẻ yêu cầu nêu đối tượng, nghĩa của từ và phương án thay.",
+      "pedagogicalRequirements": [
+        "Đọc cả câu trước khi kết luận.",
+        "Phân biệt nghĩa từ với một cách dùng ẩn dụ có chủ đích.",
+        "Cho nhiều phương án sửa hợp lí."
+      ],
+      "contentRequirements": [
+        "Ghi rõ đoạn có lỗi chủ đích.",
+        "Giữ nguyên ý định bản tin khi thay từ.",
+        "Tách cặp lỗi–sửa và giải thích nghĩa."
+      ],
+      "creativeDirection": "Thẻ biên tập có dấu bút đỏ đất vừa đủ; từ sửa màu xanh, phần giải thích bằng chữ.",
+      "outputSpecification": "Sáu cặp ghép HTML và bản in thẻ; mở lời giải sau lượt chọn.",
+      "constraints": [
+        "Không nói một từ luôn sai trong mọi văn cảnh.",
+        "Không tự bổ sung hành vi phạm lỗi cho nhân vật để hợp từ tự thú.",
+        "Không công khai tên người viết thật."
+      ],
+      "qualityAssurance": [
+        "Sáu cụm lỗi tìm được trong nguồn có nhãn lỗi chủ đích.",
+        "Mỗi phương án sửa giữ thông tin và hợp đối tượng.",
+        "Lí do giải thích nghĩa, không chỉ khẳng định nghe hay hơn."
+      ],
+      "iteration": "Cho học sinh thử một từ sửa khác rồi kiểm xem có làm đổi thông tin.",
+      "basic": "Làm ba cặp đề bạt, kiên cố, cấp phát.",
+      "advanced": "Tạo một câu dùng đúng từ bị loại và phân biệt hai văn cảnh."
+    },
+    "fields": [
+      {
+        "key": "repair_policy",
+        "label": "Nguyên tắc sửa",
+        "type": "text",
+        "default": "Thay ít nhất có thể, giữ ý người viết",
+        "help": "Sửa từ gây lệch nghĩa, không viết lại toàn bộ giọng."
+      },
+      {
+        "key": "alternative_count",
+        "label": "Số phương án được cân nhắc",
+        "type": "text",
+        "default": "2 phương án cho mỗi lỗi",
+        "help": "Đối chiếu bằng nghĩa trong câu, không biểu quyết theo số đông."
+      }
+    ],
+    "showcase": {
+      "title": "Bộ thẻ sửa lỗi dùng từ",
+      "subtitle": "Bản tin cần biên tập — ngữ liệu có lỗi chủ đích · Ngữ liệu tự biên soạn",
+      "type": "word-repair",
+      "pairs": [
+        {
+          "left": "đề bạt ba cách bảo quản sách",
+          "right": "đề xuất ba cách bảo quản sách",
+          "reason": "Đề bạt thường gắn việc đưa người lên vị trí; đề xuất phù hợp nêu giải pháp."
+        },
+        {
+          "left": "Mai rất kiên cố khi nhắc kiểm tra nguồn ảnh",
+          "right": "Mai rất kiên định khi nhắc kiểm tra nguồn ảnh",
+          "reason": "Trong ngữ cảnh thông thường, kiên định diễn tả giữ quan điểm; kiên cố thường nói kết cấu vững."
+        },
+        {
+          "left": "Huy cấp phát cho nhóm một lời khuyên",
+          "right": "Huy đưa ra cho nhóm một lời khuyên",
+          "reason": "Cấp phát thường dùng với vật, kinh phí hoặc phương tiện; lời khuyên là hành vi góp ý."
+        },
+        {
+          "left": "nhân vật tự thú cảm xúc qua cái nhìn",
+          "right": "nhân vật bộc lộ cảm xúc qua cái nhìn",
+          "reason": "Tự thú gắn với nhận điều lỗi/tội; nguồn chỉ nói thể hiện cảm xúc."
+        },
+        {
+          "left": "nhóm thống kê một cuộc họp để nghe góp ý",
+          "right": "nhóm tổ chức một cuộc họp để nghe góp ý",
+          "reason": "Thống kê là tập hợp và xử lí dữ liệu; ở đây nhóm thực hiện việc họp."
+        },
+        {
+          "left": "lập luận khá phổ cập vì có dẫn chứng rõ",
+          "right": "lập luận khá thuyết phục vì có dẫn chứng rõ",
+          "reason": "Thuyết phục phù hợp đánh giá sức nặng lập luận; phổ cập nói tính được phổ biến rộng."
+        }
+      ],
+      "teacherNotes": "Đoạn văn cố ý chứa sáu cách dùng chưa phù hợp để luyện biên tập. Đây không phải bản tin chuẩn. Có thể chấp nhận cách sửa khác nếu giữ đúng ý và giải thích được ngữ cảnh."
+    },
+    "workflow": [
+      {
+        "phase": "Đọc phát hiện",
+        "minutes": 6,
+        "teacher": "Thông báo rõ đây là văn bản có lỗi chủ đích.",
+        "student": "Đánh dấu từ làm nghĩa vướng.",
+        "question": "Đối tượng nào không đi hợp với động từ?",
+        "evidence": "Ba vị trí còn phân vân.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Sáu cụm lỗi tìm được trong nguồn có nhãn lỗi chủ đích.",
+        "support": "Cung cấp nghĩa ngắn của hai từ và gợi đối tượng đi kèm.",
+        "stretch": "Phân biệt sửa lỗi ngữ nghĩa và chỉnh giọng điệu trong bản tin."
+      },
+      {
+        "phase": "Ghép cách sửa",
+        "minutes": 12,
+        "teacher": "Phát thẻ từ gốc và phương án sửa.",
+        "student": "Ghép, nêu nghĩa từ gốc.",
+        "question": "Vì sao lời khuyên không được cấp phát ở đây?",
+        "evidence": "Cặp sửa kèm lí do.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mỗi phương án sửa giữ thông tin và hợp đối tượng.",
+        "support": "Cung cấp nghĩa ngắn của hai từ và gợi đối tượng đi kèm.",
+        "stretch": "Phân biệt sửa lỗi ngữ nghĩa và chỉnh giọng điệu trong bản tin."
+      },
+      {
+        "phase": "Kiểm phương án khác",
+        "minutes": 14,
+        "teacher": "Mời nhóm đưa một từ thay khác.",
+        "student": "So sánh hai cách sửa và chọn cách ít làm đổi ý.",
+        "question": "Cách sửa nào thêm nghĩa mà nguồn chưa có?",
+        "evidence": "Một quyết định đã đối chiếu.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Lí do giải thích nghĩa, không chỉ khẳng định nghe hay hơn.",
+        "support": "Cung cấp nghĩa ngắn của hai từ và gợi đối tượng đi kèm.",
+        "stretch": "Phân biệt sửa lỗi ngữ nghĩa và chỉnh giọng điệu trong bản tin."
+      },
+      {
+        "phase": "Chuyển giao",
+        "minutes": 8,
+        "teacher": "Yêu cầu viết câu dùng đúng một từ bị loại.",
+        "student": "Viết và giải thích văn cảnh mới.",
+        "question": "Khi nào kiên cố dùng phù hợp?",
+        "evidence": "Câu mới có chú giải.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Lí do giải thích nghĩa, không chỉ khẳng định nghe hay hơn.",
+        "support": "Cung cấp nghĩa ngắn của hai từ và gợi đối tượng đi kèm.",
+        "stretch": "Phân biệt sửa lỗi ngữ nghĩa và chỉnh giọng điệu trong bản tin."
+      }
+    ],
+    "checklist": [
+      "Sáu cụm lỗi tìm được trong nguồn có nhãn lỗi chủ đích.",
+      "Mỗi phương án sửa giữ thông tin và hợp đối tượng.",
+      "Lí do giải thích nghĩa, không chỉ khẳng định nghe hay hơn.",
+      "Nhiệm vụ bộ thẻ sửa lỗi dùng từ vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Nhận diện sáu chỗ dùng từ lệch ngữ cảnh.",
+      "Dẫn chứng truy được về Bản tin cần biên tập — ngữ liệu có lỗi chủ đích; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "VIE06",
+    "title": "Công cụ so sánh phong cách ngôn ngữ",
+    "englishTitle": "Language Register Comparison",
+    "description": "Cùng một lời mời góp sách được diễn đạt theo giọng thông báo và giọng thư gửi bạn; đối chiếu mục đích, xưng hô và sắc thái.",
+    "gradeLevels": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "competencies": [
+      "Ngôn ngữ",
+      "Tạo lập văn bản",
+      "Nói và nghe"
+    ],
+    "textGenres": [
+      "Thông báo",
+      "Thư trao đổi"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 35,
+    "work": "Lời mời cho góc đọc",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Sau buổi đọc cuối tuần, lớp chúng tôi muốn mời các gia đình góp sách cho góc đọc. Sách nhận được sẽ ghi vào sổ chung, phân loại theo tình trạng và để học sinh chọn theo nhu cầu. Nhóm tổ chức không yêu cầu mỗi người phải góp một số lượng cố định. Những cuốn sách cũ vẫn được đón nhận nếu còn đọc rõ và phù hợp với người học. Chiều thứ Sáu, đại diện nhóm có mặt ở cửa thư viện để nhận sách và ghi lời nhắn. Khi không thể gửi sách, mọi người có thể giới thiệu một tựa sách đáng đọc hoặc dành thời gian cùng học sinh sửa bìa, dán nhãn.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Nhận ra sự thay đổi giọng theo người nhận và mục đích.",
+      "Kiểm thông tin cốt lõi được giữ giữa hai cách viết.",
+      "Viết một lời mời phù hợp đối tượng do mình chọn."
+    ],
+    "pedagogy": {
+      "problem": "Học sinh coi phong cách như lớp từ trang trí, bỏ qua quan hệ giao tiếp và độ đầy đủ thông tin.",
+      "stage": "Luyện tập",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không dựng yêu cầu quyên góp bắt buộc.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Nhận ra sự thay đổi giọng theo người nhận và mục đích. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Chuyên gia viết thông điệp học đường theo ngữ cảnh giao tiếp",
+      "task": "So sánh hai cách viết lời mời góp sách ở năm phương diện; đánh dấu thông tin giữ nguyên và phần giọng được chuyển thể.",
+      "pedagogicalRequirements": [
+        "Xác định người gửi–người nhận trước khi sửa từ.",
+        "Không xếp giọng thân mật thấp hơn giọng trang trọng.",
+        "Kiểm nội dung và khả năng thực hiện độc lập của mỗi bản."
+      ],
+      "contentRequirements": [
+        "Giữ chiều thứ Sáu và cửa thư viện.",
+        "Giữ việc không có chỉ tiêu sách bắt buộc.",
+        "Có năm hàng đối chiếu và lời giải thích khác biệt."
+      ],
+      "creativeDirection": "Hai trang thư song song, nhãn người nhận rõ; xanh navy và đỏ đất dịu.",
+      "outputSpecification": "HTML bảng so sánh năm phương diện, có câu hỏi kiểm thông tin; in A4 dễ đọc.",
+      "constraints": [
+        "Không dựng yêu cầu quyên góp bắt buộc.",
+        "Không dùng từ lóng khó hiểu cho bản gửi gia đình.",
+        "Không gán hai bản là nguyên văn của người gửi thật."
+      ],
+      "qualityAssurance": [
+        "Hai bản giữ đúng thông tin thời gian–địa điểm.",
+        "Khác biệt xưng hô phục vụ quan hệ giao tiếp.",
+        "Bản độc lập phải đủ điều kiện sách và cách tham gia khác."
+      ],
+      "iteration": "Đổi người nhận thành thư viện khác và soát lại lời xưng hô, kênh gửi.",
+      "basic": "So sánh ba phương diện mở lời, thời gian, khép lời.",
+      "advanced": "Viết bản đọc trên loa và bản tin nhắn, giải thích giới hạn của từng kênh."
+    },
+    "fields": [
+      {
+        "key": "audience_pair",
+        "label": "Hai nhóm người nhận",
+        "type": "text",
+        "default": "Gia đình học sinh / bạn cùng lớp",
+        "help": "Chọn quan hệ giao tiếp thật rõ."
+      },
+      {
+        "key": "fixed_information",
+        "label": "Thông tin không được đổi",
+        "type": "text",
+        "default": "Chiều thứ Sáu; cửa thư viện; góp tự nguyện",
+        "help": "Đánh dấu trước khi chuyển giọng."
+      }
+    ],
+    "showcase": {
+      "title": "Công cụ so sánh phong cách ngôn ngữ",
+      "subtitle": "Lời mời cho góc đọc · Ngữ liệu tự biên soạn",
+      "type": "style",
+      "leftTitle": "Thông báo gửi các gia đình",
+      "rightTitle": "Tin nhắn gửi bạn cùng lớp",
+      "rows": [
+        {
+          "aspect": "Mở lời và đối tượng",
+          "left": "Kính gửi các gia đình học sinh, nhóm tổ chức xin mời cùng góp sách cho góc đọc.",
+          "right": "Các bạn ơi, góc đọc của lớp đang chờ thêm những cuốn sách mới và cũ còn đọc rõ.",
+          "evidence": "Đều mời góp sách cho góc đọc; đổi quan hệ người nhận.",
+          "teacher": "Không coi trang trọng luôn hay hơn thân mật."
+        },
+        {
+          "aspect": "Thông tin tiếp nhận",
+          "left": "Thời gian tiếp nhận: chiều thứ Sáu tại cửa thư viện; đại diện nhóm ghi sách vào sổ chung.",
+          "right": "Chiều thứ Sáu, nhóm mình đợi ở cửa thư viện và ghi lại từng cuốn các bạn gửi.",
+          "evidence": "Thời gian, địa điểm và việc ghi sổ được giữ.",
+          "teacher": "Độ thân mật không cho phép mất thông tin thực hiện."
+        },
+        {
+          "aspect": "Điều kiện của sách",
+          "left": "Tiếp nhận sách còn đọc rõ, có nội dung phù hợp với người học; không quy định số lượng bắt buộc.",
+          "right": "Bạn có thể gửi một cuốn còn đọc rõ; không cần cố góp cho đủ số lượng nào cả.",
+          "evidence": "Không đặt chỉ tiêu; sách cần đọc rõ và phù hợp.",
+          "teacher": "Bản thân mật cần bổ sung điều kiện nội dung nếu dùng độc lập."
+        },
+        {
+          "aspect": "Cách tham gia khác",
+          "left": "Các gia đình có thể giới thiệu tựa sách hoặc tham gia sửa bìa, dán nhãn.",
+          "right": "Chưa có sách để gửi cũng được: kể cho nhóm một tựa đáng đọc hoặc cùng sửa bìa nhé.",
+          "evidence": "Đều giữ quyền tham gia không bằng vật phẩm.",
+          "teacher": "Lời mời không gây áp lực tài chính hoặc xếp hạng người góp."
+        },
+        {
+          "aspect": "Khép lời và giọng",
+          "left": "Trân trọng cảm ơn sự đồng hành của các gia đình.",
+          "right": "Hẹn gặp bạn ở góc đọc; mỗi cách góp sức đều giúp một cuốn sách có thêm người đọc.",
+          "evidence": "Lời kết là phần biên soạn theo người nhận, không thêm nghĩa vụ.",
+          "teacher": "Yêu cầu học sinh nói rõ mình đã thêm lời kết để chuyển thể thông điệp."
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Xác định ngữ cảnh",
+        "minutes": 6,
+        "teacher": "Nêu người nhận của hai bản.",
+        "student": "Dự đoán lời xưng hô và mức chi tiết.",
+        "question": "Người nhận cần biết gì để thực hiện?",
+        "evidence": "Ba thông tin cốt lõi.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Hai bản giữ đúng thông tin thời gian–địa điểm.",
+        "support": "Dùng mẫu người gửi–người nhận–việc cần làm trước khi chọn từ.",
+        "stretch": "Xét xem cùng một thông điệp có nên dùng nguyên văn trên mọi kênh."
+      },
+      {
+        "phase": "Đối chiếu",
+        "minutes": 12,
+        "teacher": "Cho đọc năm hàng, chưa xếp hạng hay dở.",
+        "student": "Khoanh từ đổi giọng và kiểm nội dung.",
+        "question": "Giọng khác có làm mất điều kiện nào?",
+        "evidence": "Bảng ghi giữ–đổi.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Khác biệt xưng hô phục vụ quan hệ giao tiếp.",
+        "support": "Dùng mẫu người gửi–người nhận–việc cần làm trước khi chọn từ.",
+        "stretch": "Xét xem cùng một thông điệp có nên dùng nguyên văn trên mọi kênh."
+      },
+      {
+        "phase": "Thử độc lập",
+        "minutes": 14,
+        "teacher": "Che cột còn lại khi đọc từng bản.",
+        "student": "Đề xuất bổ sung thông tin thiếu.",
+        "question": "Chỉ nhận bản này, em có biết cần làm gì không?",
+        "evidence": "Một đề nghị sửa có lí do.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Bản độc lập phải đủ điều kiện sách và cách tham gia khác.",
+        "support": "Dùng mẫu người gửi–người nhận–việc cần làm trước khi chọn từ.",
+        "stretch": "Xét xem cùng một thông điệp có nên dùng nguyên văn trên mọi kênh."
+      },
+      {
+        "phase": "Viết mới",
+        "minutes": 8,
+        "teacher": "Giao lời mời cho đối tượng khác.",
+        "student": "Viết và chú giải ba quyết định.",
+        "question": "Giọng của em phù hợp vì điều gì?",
+        "evidence": "Lời mời và căn cứ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Bản độc lập phải đủ điều kiện sách và cách tham gia khác.",
+        "support": "Dùng mẫu người gửi–người nhận–việc cần làm trước khi chọn từ.",
+        "stretch": "Xét xem cùng một thông điệp có nên dùng nguyên văn trên mọi kênh."
+      }
+    ],
+    "checklist": [
+      "Hai bản giữ đúng thông tin thời gian–địa điểm.",
+      "Khác biệt xưng hô phục vụ quan hệ giao tiếp.",
+      "Bản độc lập phải đủ điều kiện sách và cách tham gia khác.",
+      "Nhiệm vụ công cụ so sánh phong cách ngôn ngữ vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Nhận ra sự thay đổi giọng theo người nhận và mục đích.",
+      "Dẫn chứng truy được về Lời mời cho góc đọc; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "SPE01",
+    "title": "Bộ thẻ tranh biện",
+    "englishTitle": "Evidence-based Debate Cards",
+    "description": "Sáu thẻ giúp tranh biện về một giờ đọc hạn chế màn hình, có phản biện và điều kiện tiếp cận.",
+    "gradeLevels": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "competencies": [
+      "Nói và nghe",
+      "Tư duy phản biện",
+      "Hợp tác"
+    ],
+    "textGenres": [
+      "Văn bản nghị luận",
+      "Tình huống học đường"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 40,
+    "work": "Sáng thứ Bảy không màn hình",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Sáng thứ Bảy, câu lạc bộ đọc thử một giờ không màn hình. Mỗi bạn mang một cuốn sách giấy và một câu hỏi muốn trao đổi. Linh lo rằng không có điện thoại sẽ khó tra nghĩa từ; Huy lại muốn tránh những thông báo làm mình mất tập trung. Mai đề nghị đặt một bàn tra cứu chung, chỉ mở thiết bị khi cả nhóm đã thử đoán nghĩa trong ngữ cảnh. Một bạn nhắc rằng có người cần phóng to chữ hoặc nghe văn bản để đọc thuận lợi hơn. Cả nhóm chưa chốt quy định. Họ quyết định thử hai cách tổ chức và ghi điều gì giúp mình đọc, thay vì thi xem ai có thể rời điện thoại lâu hơn.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Nêu một lập trường có điều kiện và căn cứ.",
+      "Tóm tắt đúng ý của người nói khác trước khi đáp.",
+      "Phân biệt đề xuất thử nghiệm với kết quả đã đo."
+    ],
+    "pedagogy": {
+      "problem": "Tranh biện dễ thành bảo vệ phe bằng khẩu hiệu, không nghe nhu cầu và giới hạn bằng chứng.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không bịa nghiên cứu hay tỉ lệ lợi ích đọc giấy.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Nêu một lập trường có điều kiện và căn cứ. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Người điều phối tranh biện học đường có căn cứ",
+      "task": "Tạo sáu thẻ để tranh biện về giờ đọc hạn chế màn hình, có vai nghe, kiểm căn cứ và điều chỉnh tiếp cận.",
+      "pedagogicalRequirements": [
+        "Yêu cầu nhắc lại ý đối diện trước phản biện.",
+        "Không biến nhu cầu hỗ trợ đọc thành ngoại lệ bị xem nhẹ.",
+        "Đích là quyết định có điều kiện chứ không thắng bằng số phiếu."
+      ],
+      "contentRequirements": [
+        "Mỗi thẻ có nhiệm vụ nói và căn cứ nghe.",
+        "Có một thẻ phản biện sự khái quát thiếu dữ liệu.",
+        "Có thẻ đưa ra kế hoạch thử có thể quan sát."
+      ],
+      "creativeDirection": "Thẻ tranh biện hai mặt; mặt hỏi ngắn, mặt hướng dẫn nghe và lí lẽ; điểm nhấn đồng và xanh ngọc.",
+      "outputSpecification": "Sáu thẻ HTML/in, mở tham chiếu sau lượt nói; có phiếu ghi ý đối diện.",
+      "constraints": [
+        "Không bịa nghiên cứu hay tỉ lệ lợi ích đọc giấy.",
+        "Không cấm phương tiện hỗ trợ tiếp cận.",
+        "Không lấy âm lượng hoặc sự nhanh miệng làm điểm lập luận."
+      ],
+      "qualityAssurance": [
+        "Căn cứ của sáu thẻ truy được về tình huống.",
+        "Ít nhất một nhiệm vụ buộc tóm tắt ý đối diện.",
+        "Kết luận thử nghiệm không được trình bày như kết quả đã đo."
+      ],
+      "iteration": "Đổi quy định từ cấm thành điều kiện sử dụng và kiểm xem còn mục tiêu chung không.",
+      "basic": "Chọn ba thẻ lập trường, tiếp cận, chốt thử nghiệm.",
+      "advanced": "Bổ sung một nguồn được kiểm chứng do giáo viên cung cấp và cân trọng lượng với tình huống."
+    },
+    "fields": [
+      {
+        "key": "motion",
+        "label": "Mệnh đề tranh biện",
+        "type": "text",
+        "default": "Lớp nên thử một giờ đọc hạn chế màn hình có điều chỉnh tiếp cận",
+        "help": "Tránh mệnh đề tuyệt đối hóa mọi người đọc."
+      },
+      {
+        "key": "listening_rule",
+        "label": "Quy tắc nghe",
+        "type": "text",
+        "default": "Nhắc đúng ý đối diện rồi mới phản hồi",
+        "help": "Người nói có quyền sửa cách được tóm tắt."
+      }
+    ],
+    "showcase": {
+      "title": "Bộ thẻ tranh biện",
+      "subtitle": "Sáng thứ Bảy không màn hình · Ngữ liệu tự biên soạn",
+      "type": "debate",
+      "cards": [
+        {
+          "title": "Lập trường có điều kiện",
+          "prompt": "Có nên thử một giờ đọc hạn chế màn hình?",
+          "detail": "Nêu một lợi ích và một điều kiện để không biến thử nghiệm thành lệnh cấm cứng nhắc.",
+          "reference": "Huy muốn tránh thông báo; đề xuất phải tính tới nhu cầu khác nhau.",
+          "tag": "Mở lập trường"
+        },
+        {
+          "title": "Phản biện bằng nhu cầu",
+          "prompt": "Nếu cần tra nghĩa từ, việc hạn chế thiết bị có cản đọc không?",
+          "detail": "Đáp lại lí lẽ của Linh bằng một cách tổ chức cụ thể, không phủ nhận nhu cầu.",
+          "reference": "Bàn tra cứu chung được Mai đề xuất, chưa phải kết quả đã chứng minh.",
+          "tag": "Phản biện"
+        },
+        {
+          "title": "Kiểm căn cứ",
+          "prompt": "Từ tình huống này, có thể kết luận đọc giấy luôn tốt hơn không?",
+          "detail": "Chỉ ra dữ kiện còn thiếu trước khi khái quát.",
+          "reference": "Đây mới là kế hoạch thử hai cách; chưa có số liệu hiệu quả.",
+          "tag": "Giới hạn"
+        },
+        {
+          "title": "Tiếp cận công bằng",
+          "prompt": "Bạn cần phóng to chữ hoặc nghe văn bản sẽ tham gia thế nào?",
+          "detail": "Đưa một điều chỉnh giữ cùng mục tiêu đọc.",
+          "reference": "Không đồng nhất phương tiện đọc với năng lực hay ý chí.",
+          "tag": "Bao gồm"
+        },
+        {
+          "title": "Lắng nghe để đáp",
+          "prompt": "Tóm tắt lập trường đối diện trước khi phản hồi.",
+          "detail": "Nói một câu bắt đầu bằng Tôi hiểu bạn đang lo..., rồi xin người nói xác nhận.",
+          "reference": "Tóm tắt đúng khác với đồng ý; cần để đối diện sửa cách hiểu.",
+          "tag": "Nghe"
+        },
+        {
+          "title": "Chốt thử nghiệm",
+          "prompt": "Nếu thử hai buổi, nhóm sẽ ghi gì?",
+          "detail": "Đề xuất hai dấu hiệu quan sát và một câu hỏi tự phản hồi.",
+          "reference": "Có thể ghi số lần cần tra cứu và lí do bị ngắt mạch; không dùng thời gian xa điện thoại để xếp loại.",
+          "tag": "Quyết định"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Chuẩn bị lập trường",
+        "minutes": 6,
+        "teacher": "Cho đọc tình huống, phân biệt lo ngại và đề xuất.",
+        "student": "Ghi một ý đồng tình và một điều kiện.",
+        "question": "Điều kiện nào không thể bỏ qua?",
+        "evidence": "Tấm ghi lập trường.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Căn cứ của sáu thẻ truy được về tình huống.",
+        "support": "Cho mẫu câu tóm tắt và cho thêm thời gian chuẩn bị trước lượt nói.",
+        "stretch": "Theo dõi xem lập trường thay đổi vì bằng chứng hay vì áp lực đồng thuận."
+      },
+      {
+        "phase": "Lượt nói có nghe",
+        "minutes": 12,
+        "teacher": "Phân vai nói, phản biện và ghi ý.",
+        "student": "Tóm tắt ý bạn rồi đưa căn cứ.",
+        "question": "Bạn đã tóm tắt đúng điều mình lo chưa?",
+        "evidence": "Phiếu ý đối diện và đáp.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Ít nhất một nhiệm vụ buộc tóm tắt ý đối diện.",
+        "support": "Cho mẫu câu tóm tắt và cho thêm thời gian chuẩn bị trước lượt nói.",
+        "stretch": "Theo dõi xem lập trường thay đổi vì bằng chứng hay vì áp lực đồng thuận."
+      },
+      {
+        "phase": "Đổi vai",
+        "minutes": 14,
+        "teacher": "Yêu cầu bảo vệ một điều kiện của phía khác.",
+        "student": "Điều chỉnh lập trường khi nghe nhu cầu mới.",
+        "question": "Ý nào làm em cần sửa đề xuất?",
+        "evidence": "Một câu sửa lập trường.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Kết luận thử nghiệm không được trình bày như kết quả đã đo.",
+        "support": "Cho mẫu câu tóm tắt và cho thêm thời gian chuẩn bị trước lượt nói.",
+        "stretch": "Theo dõi xem lập trường thay đổi vì bằng chứng hay vì áp lực đồng thuận."
+      },
+      {
+        "phase": "Chốt kế hoạch",
+        "minutes": 8,
+        "teacher": "Giao đề xuất thử hai buổi.",
+        "student": "Chọn dấu hiệu quan sát và giới hạn kết luận.",
+        "question": "Dữ liệu nào mới cho phép khái quát?",
+        "evidence": "Kế hoạch thử và câu hỏi phản hồi.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Kết luận thử nghiệm không được trình bày như kết quả đã đo.",
+        "support": "Cho mẫu câu tóm tắt và cho thêm thời gian chuẩn bị trước lượt nói.",
+        "stretch": "Theo dõi xem lập trường thay đổi vì bằng chứng hay vì áp lực đồng thuận."
+      }
+    ],
+    "checklist": [
+      "Căn cứ của sáu thẻ truy được về tình huống.",
+      "Ít nhất một nhiệm vụ buộc tóm tắt ý đối diện.",
+      "Kết luận thử nghiệm không được trình bày như kết quả đã đo.",
+      "Nhiệm vụ bộ thẻ tranh biện vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Nêu một lập trường có điều kiện và căn cứ.",
+      "Dẫn chứng truy được về Sáng thứ Bảy không màn hình; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "SPE02",
+    "title": "Phiên tòa văn học",
+    "englishTitle": "Literary Hearing: Evidence and Fairness",
+    "description": "Một phiên điều trần trên truyện tự biên soạn: tách quan sát, suy đoán và trách nhiệm sửa thông tin.",
+    "gradeLevels": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "competencies": [
+      "Nói và nghe",
+      "Văn học",
+      "Tư duy phản biện",
+      "Hợp tác"
+    ],
+    "textGenres": [
+      "Truyện ngắn",
+      "Tình huống đạo đức"
+    ],
+    "difficulty": "Nâng cao",
+    "estimatedTime": 65,
+    "work": "Chuyện chiếc cặp ở thư viện",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Giờ trả sách, Linh thấy chiếc cặp của Huy dưới bàn. Một quyển truyện thư viện nằm bên trong. Huy vắng mặt; tờ giấy mượn sách trên bàn chưa ghi tên. Linh nói với lớp rằng Huy đã lấy sách không phép. Mai nhắc rằng cô thủ thư thường nhờ Huy gom sách cuối buổi. Chiều ấy, Huy trở lại cùng cô thủ thư; quyển truyện đã được ghi vào sổ mượn trước giờ học. Linh muốn xóa lời nhắn đã gửi trong nhóm. Mai đề nghị Linh sửa thông tin ngay ở chính nơi đã viết, rồi hỏi Huy muốn được giải thích như thế nào. Huy im lặng một lúc và gật đầu.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Phân biệt quan sát, suy đoán và thông tin đã kiểm chứng.",
+      "Phản hồi một lập trường bằng căn cứ và cách nghe công bằng.",
+      "Đề xuất cách sửa thông tin tôn trọng người bị ảnh hưởng."
+    ],
+    "pedagogy": {
+      "problem": "Hoạt động phiên tòa có thể biến thành kết tội hoặc phân vai đúng–sai cứng, làm mất tính đa chiều của truyện.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Đóng vai có thể khơi lại trải nghiệm bị đồn đoán; dùng nhân vật hư cấu, cho quyền không nhập vai.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Phân biệt quan sát, suy đoán và thông tin đã kiểm chứng. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Điều phối viên đối thoại văn học và nhà thiết kế phiên điều trần",
+      "task": "Soạn phiên điều trần bốn vai, tám lượt trên Chuyện chiếc cặp; giữ rõ dữ kiện nguồn và lời thoại chuyển thể, kết luận dựa trên ba cột căn cứ–diễn giải–hành động.",
+      "pedagogicalRequirements": [
+        "Mỗi vai có quyền được nghe và chỉnh cách được tóm tắt.",
+        "Cho xem lại kết luận khi có thông tin mới.",
+        "Không đóng phiên bằng phán quyết pháp luật hoặc buộc tha thứ."
+      ],
+      "contentRequirements": [
+        "Bảo toàn trình tự thấy cặp–kết luận–thông tin sổ mượn–sửa lời nhắn.",
+        "Gắn nhãn lời thoại được thêm.",
+        "Có hai cách hiểu về sự im lặng cuối truyện và giới hạn của chúng."
+      ],
+      "creativeDirection": "Bàn điều trần hình bán nguyệt, thẻ vai khác hình và nhãn chữ; một dải bằng chứng ở bên dưới.",
+      "outputSpecification": "HTML trình diễn tám lượt với bốn vai; bản giáo viên có chú thích, bản học sinh có câu hỏi; phiếu ba cột và bản in.",
+      "constraints": [
+        "Không áp dụng cho vụ việc thật có người nhận diện được.",
+        "Không biến lời thoại Huy thành nguyên văn truyện.",
+        "Không coi im lặng hoặc gật đầu là bằng chứng đã tha thứ hoàn toàn."
+      ],
+      "qualityAssurance": [
+        "Từng nhận định gắn đúng dữ kiện nguồn hoặc nhãn lời thoại thêm.",
+        "Không có vai nào bị loại quyền phản hồi hay ép nhận lỗi.",
+        "Kết luận giữ phần chưa biết về cảm xúc và ý định."
+      ],
+      "iteration": "Đổi người điều phối và yêu cầu viết lại một câu hỏi đang dẫn dắt thành câu hỏi mở.",
+      "basic": "Dùng bốn lượt: quan sát, khả năng khác, thông tin mới, cách sửa.",
+      "advanced": "Thêm vai người đọc trong nhóm nhận tin; đối thoại về trách nhiệm lan truyền mà không dựng dữ kiện mới."
+    },
+    "fields": [
+      {
+        "key": "hearing_question",
+        "label": "Vấn đề cần điều trần",
+        "type": "text",
+        "default": "Khi nào một suy đoán trở thành lời khẳng định gây hại?",
+        "help": "Nêu vấn đề đọc hiểu và đối thoại, không đặt tội danh."
+      },
+      {
+        "key": "evidence_columns",
+        "label": "Ba cột ghi nhận",
+        "type": "text",
+        "default": "Nguồn xác nhận / cách hiểu / hành động sửa",
+        "help": "Giữ phân biệt trong từng lượt."
+      },
+      {
+        "key": "role_rule",
+        "label": "Quyền của người được nhắc tới",
+        "type": "text",
+        "default": "Được sửa cách người khác tóm tắt ý mình và được từ chối kể đời tư",
+        "help": "Không biến vai diễn thành ép trải nghiệm thật."
+      }
+    ],
+    "showcase": {
+      "title": "Phiên tòa văn học",
+      "subtitle": "Chuyện chiếc cặp ở thư viện · Ngữ liệu tự biên soạn",
+      "type": "trial",
+      "roles": [
+        {
+          "name": "Điều phối",
+          "mission": "Giữ lượt nói công bằng; yêu cầu chỉ căn cứ, không tuyên án pháp luật."
+        },
+        {
+          "name": "Linh",
+          "mission": "Giải thích vì sao đã kết luận và xem lại phần suy đoán."
+        },
+        {
+          "name": "Huy",
+          "mission": "Nói rõ điều mình muốn được lắng nghe; có quyền từ chối chia sẻ thêm."
+        },
+        {
+          "name": "Mai",
+          "mission": "Đưa tình tiết giúp kiểm chứng và nhắc trách nhiệm sửa thông tin."
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Điều phối",
+          "text": "Chúng ta xét cách thông tin được hiểu và sửa trong câu chuyện, không xét tội một bạn thật. Linh đã trực tiếp thấy điều gì?",
+          "evidence": "Nguồn kể Linh thấy quyển truyện trong cặp, Huy vắng mặt và giấy mượn chưa ghi tên.",
+          "question": "Điều nào là quan sát, điều nào chưa được xác nhận?"
+        },
+        {
+          "speaker": "Linh",
+          "text": "Em thấy cuốn truyện ở trong cặp và giấy trên bàn còn trống. Em muốn giữ sách của thư viện, nhưng đã nói như thể việc lấy không phép là chắc chắn.",
+          "evidence": "Linh nói với lớp rằng Huy đã lấy sách không phép.",
+          "question": "Một ý định bảo vệ tài sản có làm suy đoán thành sự thật không?"
+        },
+        {
+          "speaker": "Mai",
+          "text": "Em nhớ cô thủ thư thường nhờ Huy gom sách. Chi tiết ấy không tự chứng minh Huy đã mượn, nhưng cho thấy còn cách giải thích khác cần hỏi.",
+          "evidence": "Mai nhắc việc cô thường nhờ Huy gom sách.",
+          "question": "Vì sao một khả năng khác đủ để yêu cầu kiểm tra thêm?"
+        },
+        {
+          "speaker": "Huy",
+          "text": "Em muốn được hỏi trước khi mọi người nói về mình trong nhóm. Em không cần kể thêm mọi việc riêng để chứng minh mình đáng được nghe.",
+          "evidence": "Đây là lời thoại chuyển thể do bộ học liệu thêm, không phải câu trích từ nguồn.",
+          "question": "Chúng ta đang thêm tiếng nói nào, và cần ghi nhãn ra sao?"
+        },
+        {
+          "speaker": "Điều phối",
+          "text": "Câu chuyện cho biết sổ mượn đã ghi trước giờ học. Thông tin mới thay đổi kết luận nào và chưa cho phép biết điều gì?",
+          "evidence": "Quyển truyện đã được ghi vào sổ mượn trước giờ học.",
+          "question": "Có thể suy ra toàn bộ suy nghĩ của Huy từ việc gật đầu không?"
+        },
+        {
+          "speaker": "Linh",
+          "text": "Em sẽ sửa lời nhắn ngay trong nhóm đã nhận thông tin, nêu rõ em kết luận khi chưa kiểm chứng. Xóa tin nhắn riêng lẻ có thể chưa đến được những người đã đọc.",
+          "evidence": "Linh muốn xóa lời nhắn; Mai đề nghị sửa ở chính nơi đã viết.",
+          "question": "Cách sửa nào có thể tiếp cận đúng người đã nhận thông tin sai?"
+        },
+        {
+          "speaker": "Mai",
+          "text": "Em sẽ hỏi Huy muốn giải thích ở mức nào. Một lời xin lỗi không cho chúng ta quyền kể lại chuyện của bạn mãi hoặc buộc bạn phải tha thứ ngay.",
+          "evidence": "Mai đề nghị hỏi Huy muốn được giải thích như thế nào.",
+          "question": "Làm sao sửa thông tin mà vẫn tôn trọng người bị ảnh hưởng?"
+        },
+        {
+          "speaker": "Điều phối",
+          "text": "Kết luận của nhóm cần có ba cột: điều nguồn xác nhận, cách hiểu đang đề xuất và việc sửa có thể làm. Nhóm khác được bổ sung cách đọc nếu nêu căn cứ.",
+          "evidence": "Lượt kết do bộ học liệu biên soạn để tổ chức đối thoại.",
+          "question": "Cách hiểu nào bảo toàn cả trách nhiệm của Linh và quyền lên tiếng của Huy?"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Quy tắc phiên điều trần",
+          "body": "Không diễn vai học sinh thật. Không truy hỏi đời tư. Mỗi lượt nói tối đa một phút; người nghe nhắc lại ý trước khi đáp. Điều phối có thể dừng khi người nói cần nghỉ.",
+          "evidence": "Truyện và nhân vật là hư cấu của bộ học liệu.",
+          "question": "Quy tắc nào giúp một bạn ít nói vẫn có quyền tham gia?",
+          "teacher": "Không dùng phiên tòa này làm hoạt động xử lí vụ việc thật của lớp.",
+          "tag": "An toàn đối thoại"
+        },
+        {
+          "title": "Kết luận mở",
+          "body": "Tham chiếu: Linh đã chuyển quan sát thành khẳng định chưa đủ căn cứ; việc sửa thông tin cần đến đúng người nhận và tôn trọng Huy. Còn có thể bàn về trách nhiệm người nghe, cách giữ sách và việc chưa biết cảm xúc cuối truyện.",
+          "evidence": "Các chi tiết được giữ riêng với lời thoại thêm.",
+          "question": "Người đọc cần giữ điều gì chưa biết thay vì lấp bằng suy đoán?",
+          "teacher": "Đánh giá căn cứ và năng lực nghe, không chấm mức tha thứ của nhân vật.",
+          "tag": "Diễn giải"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc hồ sơ",
+        "minutes": 8,
+        "teacher": "Đọc truyện, phân biệt phần nguồn và thoại chuyển thể.",
+        "student": "Gạch ba dữ kiện, khoanh hai điều chưa biết.",
+        "question": "Nguồn có kể Huy nghĩ gì khi im lặng không?",
+        "evidence": "Phiếu điều biết–chưa biết.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Từng nhận định gắn đúng dữ kiện nguồn hoặc nhãn lời thoại thêm.",
+        "support": "Cho vai thư ký, thẻ dẫn câu và thời gian viết trước khi nói.",
+        "stretch": "Đối chiếu trách nhiệm của người khởi phát và người tiếp nhận thông tin."
+      },
+      {
+        "phase": "Chuẩn bị vai",
+        "minutes": 15,
+        "teacher": "Phân bốn vai và cho quyền đổi vai hoặc làm thư ký.",
+        "student": "Chọn căn cứ cho vai, viết một câu hỏi không dẫn dắt.",
+        "question": "Câu hỏi có mở đường cho cách giải thích khác không?",
+        "evidence": "Thẻ vai và căn cứ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Không có vai nào bị loại quyền phản hồi hay ép nhận lỗi.",
+        "support": "Cho vai thư ký, thẻ dẫn câu và thời gian viết trước khi nói.",
+        "stretch": "Đối chiếu trách nhiệm của người khởi phát và người tiếp nhận thông tin."
+      },
+      {
+        "phase": "Điều trần",
+        "minutes": 17,
+        "teacher": "Giữ thời lượng, yêu cầu nhắc lại ý trước khi đáp.",
+        "student": "Thực hiện lượt nói, sửa lập trường nếu cần.",
+        "question": "Thông tin sổ mượn làm đổi kết luận nào?",
+        "evidence": "Biên bản ba cột và một lần sửa ý.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Kết luận giữ phần chưa biết về cảm xúc và ý định.",
+        "support": "Cho vai thư ký, thẻ dẫn câu và thời gian viết trước khi nói.",
+        "stretch": "Đối chiếu trách nhiệm của người khởi phát và người tiếp nhận thông tin."
+      },
+      {
+        "phase": "Phản tư",
+        "minutes": 10,
+        "teacher": "Mời viết kết luận riêng sau thảo luận.",
+        "student": "Nêu cách sửa thông tin cùng điều còn chưa biết.",
+        "question": "Sửa thông tin khác với buộc người khác tha thứ thế nào?",
+        "evidence": "Đoạn kết luận có hai căn cứ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Kết luận giữ phần chưa biết về cảm xúc và ý định.",
+        "support": "Cho vai thư ký, thẻ dẫn câu và thời gian viết trước khi nói.",
+        "stretch": "Đối chiếu trách nhiệm của người khởi phát và người tiếp nhận thông tin."
+      }
+    ],
+    "checklist": [
+      "Từng nhận định gắn đúng dữ kiện nguồn hoặc nhãn lời thoại thêm.",
+      "Không có vai nào bị loại quyền phản hồi hay ép nhận lỗi.",
+      "Kết luận giữ phần chưa biết về cảm xúc và ý định.",
+      "Nhiệm vụ phiên tòa văn học vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Phân biệt quan sát, suy đoán và thông tin đã kiểm chứng.",
+      "Dẫn chứng truy được về Chuyện chiếc cặp ở thư viện; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "SPE03",
+    "title": "Talkshow cùng nhân vật",
+    "englishTitle": "Character Talk Show",
+    "description": "Phỏng vấn Lan và bà Tư để kiểm cách hiểu chiếc đèn; lời thoại phỏng vấn được ghi là chuyển thể.",
+    "gradeLevels": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "competencies": [
+      "Nói và nghe",
+      "Văn học",
+      "Tư duy phản biện"
+    ],
+    "textGenres": [
+      "Truyện ngắn"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 45,
+    "work": "Người giữ chiếc đèn",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Trong ngõ nhỏ, bà Tư giữ một chiếc đèn ở cửa sổ mỗi tối. Lan tưởng bà chờ người thân đi xa trở về. Một hôm mất điện, Lan sang hỏi mượn đèn pin và thấy trên bàn bà có những cuốn sách chữ lớn. Bà nói mấy người hàng xóm thường ghé đọc cùng vì trong nhà họ không đủ ánh sáng. Chiếc đèn ngoài cửa là dấu hiệu buổi đọc còn mở. Lan muốn làm một tấm biển thật đẹp, nhưng bà hỏi trước: người đi qua cần nhìn thấy điều gì từ xa? Tối hôm sau, Lan treo một tấm biển ít chữ, đặt thấp vừa tầm nhìn. Chiếc đèn vẫn ở đó; Lan không còn nghĩ nó chỉ dành cho một người.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Đặt câu hỏi phỏng vấn đi từ chi tiết đến diễn giải.",
+      "Nhận ra sự thay đổi điểm nhìn của nhân vật.",
+      "Lắng nghe và phân biệt lời thoại thêm với lời nguồn."
+    ],
+    "pedagogy": {
+      "problem": "Talkshow nhân vật dễ trở thành kể thêm tiểu sử và ý định không có căn cứ.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không tự biến suy đoán ban đầu thành sự thật về đời bà.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Đặt câu hỏi phỏng vấn đi từ chi tiết đến diễn giải. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Biên kịch talkshow văn học chú trọng điểm nhìn",
+      "task": "Viết talkshow sáu lượt về cách Lan đọc chiếc đèn, có căn cứ cho mỗi câu hỏi và nhãn thoại chuyển thể.",
+      "pedagogicalRequirements": [
+        "Câu hỏi mở phải có điểm tựa văn bản.",
+        "Cho nhân vật nói chưa biết thay vì bắt trả lời mọi chuyện.",
+        "Người nghe ghi mức chắc chắn của thông tin."
+      ],
+      "contentRequirements": [
+        "Giữ chi tiết đèn, sách chữ lớn và tấm biển.",
+        "Không thêm người thân hay quá khứ của bà Tư.",
+        "Có một lượt phân biệt nghĩa trực tiếp và nghĩa gợi."
+      ],
+      "creativeDirection": "Sân khấu trò chuyện ấm, nền giấy và quầng đèn SVG; mỗi vai có nhãn chữ rõ.",
+      "outputSpecification": "Sáu lượt trình diễn HTML, thẻ vai và phiếu người nghe; in kịch bản.",
+      "constraints": [
+        "Không tự biến suy đoán ban đầu thành sự thật về đời bà.",
+        "Không gọi thoại phỏng vấn là nguyên văn.",
+        "Không đánh giá học sinh theo khả năng diễn xuất giống nhân vật."
+      ],
+      "qualityAssurance": [
+        "Mỗi câu hỏi dựa vào một chi tiết có trong nguồn.",
+        "Sự đổi cách hiểu của Lan được nêu bằng trình tự.",
+        "Lời bình biểu tượng có nhãn diễn giải."
+      ],
+      "iteration": "Thay một câu hỏi áp đặt bằng câu hỏi gợi bằng chứng và thử lại lượt đáp.",
+      "basic": "Phỏng vấn Lan qua ba câu hỏi về trước–sau–lí do đổi.",
+      "advanced": "Đổi vai người dẫn và phân tích câu hỏi nào đang dẫn dắt nhân vật."
+    },
+    "fields": [
+      {
+        "key": "interview_focus",
+        "label": "Điểm nhìn cần khám phá",
+        "type": "text",
+        "default": "Lan trước và sau khi vào nhà bà Tư",
+        "help": "Tránh phỏng vấn lan sang tiểu sử không có nguồn."
+      },
+      {
+        "key": "listener_note",
+        "label": "Việc người nghe ghi",
+        "type": "text",
+        "default": "Chi tiết / lời chuyển thể / cách hiểu",
+        "help": "Tách ba loại thông tin."
+      }
+    ],
+    "showcase": {
+      "title": "Talkshow cùng nhân vật",
+      "subtitle": "Người giữ chiếc đèn · Ngữ liệu tự biên soạn",
+      "type": "talkshow",
+      "roles": [
+        {
+          "name": "Người dẫn",
+          "mission": "Hỏi từ dữ kiện và cho nhân vật sửa câu hỏi."
+        },
+        {
+          "name": "Lan",
+          "mission": "Giải thích cách hiểu thay đổi sau khi sang nhà bà."
+        },
+        {
+          "name": "Bà Tư",
+          "mission": "Nói về cách tổ chức buổi đọc; không được gán mọi bí mật ngoài nguồn."
+        },
+        {
+          "name": "Người nghe",
+          "mission": "Ghi một câu được căn cứ hỗ trợ và một câu còn cần hỏi."
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Người dẫn",
+          "text": "Lan từng nghĩ chiếc đèn có nghĩa gì, và em đã biết điều đó bằng cách nào?",
+          "evidence": "Lan tưởng bà chờ người thân đi xa trở về.",
+          "question": "Từ tưởng cho thấy mức chắc chắn ra sao?"
+        },
+        {
+          "speaker": "Lan",
+          "text": "Em nhìn ánh đèn rồi tự ghép nó với chuyện chờ đợi. Em chưa sang hỏi bà nên cách hiểu ấy còn là suy đoán.",
+          "evidence": "Lời thoại chuyển thể dựa trên trình tự truyện.",
+          "question": "Điểm nhìn ban đầu của Lan có phải thông tin toàn tri không?"
+        },
+        {
+          "speaker": "Bà Tư",
+          "text": "Người trong ngõ ghé đọc cùng. Chiếc đèn giúp họ biết buổi đọc còn mở; sách chữ lớn trên bàn là một phần của việc chuẩn bị.",
+          "evidence": "Truyện nêu buổi đọc chung và sách chữ lớn.",
+          "question": "Chi tiết nào khiến chiếc đèn có thêm nghĩa cộng đồng?"
+        },
+        {
+          "speaker": "Người dẫn",
+          "text": "Vì sao bà không chọn ngay tấm biển nhiều chữ và nhiều màu mà Lan hình dung?",
+          "evidence": "Bà hỏi người đi qua cần thấy điều gì từ xa.",
+          "question": "Câu hỏi này hướng sự chú ý từ trang trí sang nhu cầu nào?"
+        },
+        {
+          "speaker": "Lan",
+          "text": "Em đổi từ việc làm đẹp theo ý mình sang hỏi người đọc nhìn có rõ không. Tấm biển ít chữ và đặt thấp là lựa chọn em thử.",
+          "evidence": "Tối hôm sau, Lan treo biển ít chữ, đặt thấp vừa tầm nhìn.",
+          "question": "Một chi tiết hình thức có thể mang ý nghĩa sư phạm nào?"
+        },
+        {
+          "speaker": "Người nghe",
+          "text": "Tôi thấy ánh đèn vừa chỉ một buổi đọc cụ thể vừa có thể gợi sự chào đón. Đó là cách hiểu của tôi, không phải lời truyện xác nhận mọi người đều nghĩ vậy.",
+          "evidence": "Lời bình được bộ học liệu thêm để mẫu hóa diễn giải có giới hạn.",
+          "question": "Làm sao nêu ý nghĩa biểu tượng mà vẫn giữ căn cứ?"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc chọn chi tiết",
+        "minutes": 6,
+        "teacher": "Cho gạch ba vật xuất hiện trong truyện.",
+        "student": "Ghi cách hiểu ban đầu về chiếc đèn.",
+        "question": "Nguồn nào đã làm Lan đổi ý?",
+        "evidence": "Ba chi tiết và dự đoán.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mỗi câu hỏi dựa vào một chi tiết có trong nguồn.",
+        "support": "Cho thẻ vật thể đèn–sách–biển và mẫu câu hỏi Vì chi tiết nào.",
+        "stretch": "Phân tích quyền lực của người dẫn khi định hướng cách nhân vật được hiểu."
+      },
+      {
+        "phase": "Soạn câu hỏi",
+        "minutes": 12,
+        "teacher": "Giới hạn mỗi nhóm ba câu hỏi có căn cứ.",
+        "student": "Viết câu hỏi và gắn câu nguồn.",
+        "question": "Câu này có ép nhân vật đồng ý không?",
+        "evidence": "Phiếu câu hỏi có nguồn.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Sự đổi cách hiểu của Lan được nêu bằng trình tự.",
+        "support": "Cho thẻ vật thể đèn–sách–biển và mẫu câu hỏi Vì chi tiết nào.",
+        "stretch": "Phân tích quyền lực của người dẫn khi định hướng cách nhân vật được hiểu."
+      },
+      {
+        "phase": "Thực hiện talkshow",
+        "minutes": 14,
+        "teacher": "Nhắc người nghe ghi mức chắc chắn.",
+        "student": "Đối thoại và ghi một lời thêm cần nhãn.",
+        "question": "Lời nào là chuyển thể, lời nào giữ sự việc?",
+        "evidence": "Kịch bản đã chú thích.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Lời bình biểu tượng có nhãn diễn giải.",
+        "support": "Cho thẻ vật thể đèn–sách–biển và mẫu câu hỏi Vì chi tiết nào.",
+        "stretch": "Phân tích quyền lực của người dẫn khi định hướng cách nhân vật được hiểu."
+      },
+      {
+        "phase": "Phản tư",
+        "minutes": 8,
+        "teacher": "Yêu cầu sửa một câu hỏi sau khi nghe.",
+        "student": "Nêu điều mình biết thêm và điều chưa biết.",
+        "question": "Có thể giữ hai cách hiểu của ánh đèn không?",
+        "evidence": "Câu hỏi sửa và lí do.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Lời bình biểu tượng có nhãn diễn giải.",
+        "support": "Cho thẻ vật thể đèn–sách–biển và mẫu câu hỏi Vì chi tiết nào.",
+        "stretch": "Phân tích quyền lực của người dẫn khi định hướng cách nhân vật được hiểu."
+      }
+    ],
+    "checklist": [
+      "Mỗi câu hỏi dựa vào một chi tiết có trong nguồn.",
+      "Sự đổi cách hiểu của Lan được nêu bằng trình tự.",
+      "Lời bình biểu tượng có nhãn diễn giải.",
+      "Nhiệm vụ talkshow cùng nhân vật vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Đặt câu hỏi phỏng vấn đi từ chi tiết đến diễn giải.",
+      "Dẫn chứng truy được về Người giữ chiếc đèn; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "SPE04",
+    "title": "Podcast văn học",
+    "englishTitle": "Literary Podcast Script and Listening Studio",
+    "description": "Kịch bản nghe sáu lượt về việc đọc chậm; có chỉ dẫn giọng, khoảng lặng và phân biệt lời dẫn với nguồn.",
+    "gradeLevels": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "competencies": [
+      "Nói và nghe",
+      "Thẩm mỹ",
+      "Tự học"
+    ],
+    "textGenres": [
+      "Kịch bản âm thanh",
+      "Văn bản tự sự"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 50,
+    "work": "Lắng nghe một trang sách",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Chiều nay, câu lạc bộ đọc chọn một trang sách thay vì chọn người đọc nhanh nhất. Mỗi bạn tìm một câu khiến mình dừng lại và ghi một câu hỏi ở mép giấy. Linh chọn câu miêu tả khoảng sân vắng, còn Huy chọn lời một nhân vật chưa nói hết. Khi đọc thành tiếng, cả hai nhận ra dấu phẩy làm nhịp chậm và chỗ xuống dòng mở một khoảng im lặng. Nhóm không thống nhất được một cách đọc duy nhất. Họ thu một bản thử bằng lời của mình, nghe lại, rồi ghi rõ đâu là câu nguồn, đâu là lời dẫn. Bản chia sẻ chỉ được đăng sau khi người tham gia đồng ý và nguồn trích được kiểm tra.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Nghe và ghi được chi tiết cùng câu hỏi cần làm rõ.",
+      "Thử hai cách ngắt nhịp và giải thích tác động.",
+      "Phân biệt nguồn trích, lời dẫn và điều kiện chia sẻ bản thu."
+    ],
+    "pedagogy": {
+      "problem": "Học sinh nghe để chép hoặc diễn giọng cảm tính, thiếu câu hỏi và kiểm nguồn khi làm âm thanh.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Kịch bản không phải bản thu; không tự công bố giọng đọc hoặc dùng giọng giả danh.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Nghe và ghi được chi tiết cùng câu hỏi cần làm rõ. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Biên tập viên podcast giáo dục tập trung đọc–nghe chủ động",
+      "task": "Soạn kịch bản sáu lượt có điểm dừng, nhiệm vụ người nghe và chỉ dẫn kiểm nguồn trước khi thu.",
+      "pedagogicalRequirements": [
+        "Có điểm dừng để người nghe ghi căn cứ.",
+        "Cho hai cách đọc thử, không một giọng chuẩn bắt buộc.",
+        "Đánh giá ghi chú nghe và lí do ngắt nhịp."
+      ],
+      "contentRequirements": [
+        "Kịch bản phân biệt lời dẫn với chi tiết nguồn.",
+        "Mỗi lượt có nhiệm vụ nghe hoặc câu hỏi.",
+        "Có bước nghe lại và kiểm quyền chia sẻ."
+      ],
+      "creativeDirection": "Phòng nghe tối giản với đường nhịp SVG và khoảng trắng; các lượt như bản ghi biên tập.",
+      "outputSpecification": "HTML kịch bản sáu lượt, chế độ trình diễn và in; không hứa xuất MP3 khi chưa thu âm.",
+      "constraints": [
+        "Không gọi giọng tổng hợp là giọng nhân vật hoặc tác giả thật.",
+        "Không tự trích thêm tác phẩm không được cung cấp.",
+        "Không tự đăng giọng học sinh hoặc gọi kịch bản là tệp podcast hoàn chỉnh đã thu."
+      ],
+      "qualityAssurance": [
+        "Sáu lượt đều có lời thoại hoàn chỉnh và nhiệm vụ nghe.",
+        "Phần diễn giải của Linh và Huy được gắn nhãn thêm.",
+        "Định dạng xuất được ghi đúng: kịch bản/HTML và in."
+      ],
+      "iteration": "Thu thử một đoạn ngắn, nghe lại độ rõ và sửa câu quá dài trước khi thu toàn bộ.",
+      "basic": "Dùng ba lượt người dẫn–người đọc–người nghe với một điểm dừng.",
+      "advanced": "Tạo hai bản ngắt nhịp và để nhóm nghe giải thích bằng dấu câu."
+    },
+    "fields": [
+      {
+        "key": "episode_focus",
+        "label": "Trọng tâm tập nghe",
+        "type": "text",
+        "default": "Ngắt nhịp và giữ câu hỏi khi đọc",
+        "help": "Một tập chỉ theo một vấn đề đọc rõ."
+      },
+      {
+        "key": "listening_stop",
+        "label": "Nhiệm vụ tại điểm dừng",
+        "type": "text",
+        "default": "Ghi một chi tiết và một điều cần hỏi lại",
+        "help": "Tạo việc nghe có thể quan sát."
+      }
+    ],
+    "showcase": {
+      "title": "Podcast văn học",
+      "subtitle": "Lắng nghe một trang sách · Ngữ liệu tự biên soạn",
+      "type": "podcast",
+      "roles": [
+        {
+          "name": "Người dẫn",
+          "mission": "Giới thiệu mục tiêu và điều phối nhịp nghe."
+        },
+        {
+          "name": "Linh",
+          "mission": "Chia sẻ lí do dừng ở hình ảnh sân vắng."
+        },
+        {
+          "name": "Huy",
+          "mission": "Nêu câu hỏi về lời nói chưa hết."
+        },
+        {
+          "name": "Biên tập âm thanh",
+          "mission": "Kiểm mức nghe, khoảng lặng, nguồn và sự đồng ý trước chia sẻ."
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "Người dẫn",
+          "text": "Chào mừng bạn đến với Lắng nghe một trang sách. Hôm nay, chúng ta thử dừng ở một câu, không thi đọc nhanh. Sau lời mời này, hãy dành ba nhịp thở để nhớ một câu mình muốn đọc lại.",
+          "evidence": "Lời dẫn tự biên soạn; gợi hoạt động chọn câu trong nguồn.",
+          "question": "Vì sao một khoảng dừng có thể giúp nghe chủ động?"
+        },
+        {
+          "speaker": "Linh",
+          "text": "Tôi chọn hình ảnh khoảng sân vắng. Khi đọc, tôi để chậm ở dấu phẩy. Tôi chưa chắc sân vắng chỉ gợi buồn; nó còn có thể mở chỗ cho một điều sắp đến.",
+          "evidence": "Nguồn nói Linh chọn câu miêu tả khoảng sân vắng; phần diễn giải được thêm.",
+          "question": "Hai cách hiểu cần được kiểm bằng phần nào của bản văn đầy đủ?"
+        },
+        {
+          "speaker": "Huy",
+          "text": "Tôi chú ý lời nhân vật chưa nói hết. Tôi muốn nghe khoảng im lặng sau câu, nhưng không tự điền lời bí mật vào chỗ trống ấy.",
+          "evidence": "Nguồn nói Huy chọn lời một nhân vật chưa nói hết.",
+          "question": "Im lặng cho phép hỏi gì và chưa cho phép kết luận gì?"
+        },
+        {
+          "speaker": "Người dẫn",
+          "text": "Bây giờ hãy dừng bản nghe. Ghi một chi tiết bạn đã nghe được và một điều bạn muốn người đọc làm rõ. Khi nghe lại, xem câu hỏi của mình còn đứng vững không.",
+          "evidence": "Đây là chỉ dẫn tương tác tự biên soạn.",
+          "question": "Câu hỏi của em thay đổi ra sao ở lần nghe thứ hai?"
+        },
+        {
+          "speaker": "Biên tập âm thanh",
+          "text": "Trước khi chia sẻ, nhóm kiểm câu nguồn, tên bản văn, lời dẫn thêm và mức âm lượng. Người đọc có quyền nghe lại và yêu cầu bỏ phần ghi âm của mình.",
+          "evidence": "Nguồn nêu kiểm nguồn và sự đồng ý trước khi đăng.",
+          "question": "Sự đồng ý tham gia thu có đồng nghĩa đồng ý đăng công khai không?"
+        },
+        {
+          "speaker": "Người dẫn",
+          "text": "Phiên hôm nay kết bằng một câu hỏi, không bằng một đáp án chung: cách đọc nào giúp bạn chỉ ra được điều văn bản thực sự nói? Hãy giữ ghi chú để so sánh với lần đọc sau.",
+          "evidence": "Lời kết do bộ học liệu tự biên soạn.",
+          "question": "Minh chứng nào cho thấy em đã nghe để hiểu, thay vì chỉ nghe hết?"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Định dạng thực tế",
+          "body": "Sản phẩm ở đây là kịch bản và phòng đọc HTML. Có thể in hoặc tải văn bản để thu âm bằng công cụ giáo viên chọn; không có tệp MP3 được tạo sẵn trong dữ liệu này.",
+          "evidence": "Nội dung lời dẫn đã biên soạn đầy đủ.",
+          "question": "Bản thu cần thêm điều kiện nào ngoài kịch bản?",
+          "teacher": "Chỉ công bố bản ghi âm sau khi kiểm quyền và sự đồng ý.",
+          "tag": "Sản phẩm"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đặt mục tiêu nghe",
+        "minutes": 6,
+        "teacher": "Cho xem nhiệm vụ trước khi nghe/đọc kịch bản.",
+        "student": "Dự đoán một điều cần chú ý.",
+        "question": "Nghe xong em phải giữ được dấu vết nào?",
+        "evidence": "Ô ghi chi tiết–câu hỏi.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Sáu lượt đều có lời thoại hoàn chỉnh và nhiệm vụ nghe.",
+        "support": "Cho bản chép lời, đọc thành tiếng chậm và quyền trả lời bằng chữ.",
+        "stretch": "Đối chiếu tác dụng của hai giọng đọc mà không xếp giọng theo cảm giác hay–dở."
+      },
+      {
+        "phase": "Thử đọc",
+        "minutes": 12,
+        "teacher": "Phân vai và cho hai cách ngắt nhịp.",
+        "student": "Đọc thử, người nghe ghi căn cứ.",
+        "question": "Dấu phẩy hay khoảng im lặng làm nghĩa rõ hơn?",
+        "evidence": "Hai bản đọc thử có ghi chú.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Phần diễn giải của Linh và Huy được gắn nhãn thêm.",
+        "support": "Cho bản chép lời, đọc thành tiếng chậm và quyền trả lời bằng chữ.",
+        "stretch": "Đối chiếu tác dụng của hai giọng đọc mà không xếp giọng theo cảm giác hay–dở."
+      },
+      {
+        "phase": "Nghe lại biên tập",
+        "minutes": 14,
+        "teacher": "Yêu cầu nhóm phân biệt câu nguồn và lời thêm.",
+        "student": "Sửa một lượt quá dài hoặc dẫn dắt.",
+        "question": "Ý nào người nghe khó kiểm bằng nguồn?",
+        "evidence": "Kịch bản đã chú thích và sửa.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Định dạng xuất được ghi đúng: kịch bản/HTML và in.",
+        "support": "Cho bản chép lời, đọc thành tiếng chậm và quyền trả lời bằng chữ.",
+        "stretch": "Đối chiếu tác dụng của hai giọng đọc mà không xếp giọng theo cảm giác hay–dở."
+      },
+      {
+        "phase": "Lập kế hoạch thu",
+        "minutes": 8,
+        "teacher": "Cho nhóm chọn công cụ thu phù hợp điều kiện.",
+        "student": "Viết bước kiểm âm, quyền và người duyệt.",
+        "question": "Ai cần đồng ý trước khi đăng?",
+        "evidence": "Phiếu chuẩn bị thu và giới hạn chia sẻ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Định dạng xuất được ghi đúng: kịch bản/HTML và in.",
+        "support": "Cho bản chép lời, đọc thành tiếng chậm và quyền trả lời bằng chữ.",
+        "stretch": "Đối chiếu tác dụng của hai giọng đọc mà không xếp giọng theo cảm giác hay–dở."
+      }
+    ],
+    "checklist": [
+      "Sáu lượt đều có lời thoại hoàn chỉnh và nhiệm vụ nghe.",
+      "Phần diễn giải của Linh và Huy được gắn nhãn thêm.",
+      "Định dạng xuất được ghi đúng: kịch bản/HTML và in.",
+      "Nhiệm vụ podcast văn học vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Nghe và ghi được chi tiết cùng câu hỏi cần làm rõ.",
+      "Dẫn chứng truy được về Lắng nghe một trang sách; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "SPE05",
+    "title": "Phiếu đánh giá thuyết trình",
+    "englishTitle": "Presentation Observation Rubric",
+    "description": "Bốn tiêu chí quan sát bài giới thiệu sổ hành trình; tách đánh giá nội dung với quan sát nói–nghe thực tế.",
+    "gradeLevels": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "competencies": [
+      "Nói và nghe",
+      "Tự học",
+      "Tư duy phản biện"
+    ],
+    "textGenres": [
+      "Bài thuyết trình"
+    ],
+    "difficulty": "Cơ bản",
+    "estimatedTime": 35,
+    "work": "Giới thiệu cuốn sổ hành trình của lớp",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Em muốn giới thiệu cuốn sổ hành trình do lớp tự làm sau chuyến đi bộ quanh khu phố. Trong sổ, mỗi trang ghi một nơi chúng em dừng lại, một điều đã quan sát và một câu hỏi chưa trả lời. Em thích trang về gốc cây bị bó bằng dây vì nó khiến nhóm nhận ra nhìn thấy một dấu vết chưa đủ để biết nguyên nhân. Chúng em không ghi đó là hành vi phá cây khi chưa hỏi người chăm sóc. Cuốn sổ còn thiếu ngày chụp ở hai bức ảnh; nhóm đã đánh dấu để bổ sung trước khi chia sẻ. Nếu đọc sổ, em mong các bạn chọn một câu hỏi và đề xuất cách kiểm chứng thay vì chỉ nhận xét hình đẹp.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Dùng bốn tiêu chí mô tả hành vi để tự kiểm bài nói.",
+      "Tách điều có thể nhận xét từ văn bản với điều cần nghe trực tiếp.",
+      "Chọn một việc sửa sau phản hồi của người nghe."
+    ],
+    "pedagogy": {
+      "problem": "Phiếu đánh giá hay dùng từ hay, tự tin, hấp dẫn mà không mô tả hành vi quan sát được.",
+      "stage": "Đánh giá",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không suy âm lượng hoặc sự tự tin từ bản chép lời.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Dùng bốn tiêu chí mô tả hành vi để tự kiểm bài nói. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Chuyên gia đánh giá quá trình nói và nghe bằng hành vi",
+      "task": "Tạo rubric bốn tiêu chí, bốn mức, trọng số 100 cho bài giới thiệu sổ hành trình; kèm bản chép lời và giới hạn đánh giá từ văn bản.",
+      "pedagogicalRequirements": [
+        "Mô tả hành vi thay vì tính cách học sinh.",
+        "Tách chứng cứ văn bản và quan sát biểu đạt.",
+        "Kết quả dùng chọn việc sửa, không xếp nhãn năng lực cố định."
+      ],
+      "contentRequirements": [
+        "Bốn trọng số 30–25–25–20.",
+        "Bốn mức tăng chất lượng theo căn cứ và điều chỉnh.",
+        "Có chỗ ghi minh chứng thay vì chỉ chọn mức."
+      ],
+      "creativeDirection": "Phiếu quan sát rõ hàng và cột; màu chỉ trợ giúp, mức độ có mô tả bằng chữ.",
+      "outputSpecification": "Rubric HTML bốn tiêu chí có lựa chọn mức và tham chiếu giáo viên; in A4; không tự chấm điểm chính thức.",
+      "constraints": [
+        "Không suy âm lượng hoặc sự tự tin từ bản chép lời.",
+        "Không chấm ngoại hình, vùng giọng hoặc điều kiện thiết bị.",
+        "Không gọi trọng số minh họa là thang đánh giá bắt buộc."
+      ],
+      "qualityAssurance": [
+        "Bốn trọng số cộng thành 100.",
+        "Mỗi tiêu chí có bốn mức quan sát được và phân biệt được.",
+        "Nhận xét từ bản chép lời không lấn sang âm lượng/tốc độ chưa quan sát."
+      ],
+      "iteration": "Sau một lượt nói, chọn tiêu chí ít đủ minh chứng và thiết kế lượt nói lại.",
+      "basic": "Dùng hai tiêu chí nội dung và lắng nghe, chưa quy trọng số.",
+      "advanced": "So sánh tự đánh giá, đánh giá bạn và quan sát giáo viên bằng cùng minh chứng."
+    },
+    "fields": [
+      {
+        "key": "presentation_length",
+        "label": "Thời lượng lượt nói",
+        "type": "text",
+        "default": "2 phút nói, 1 phút hỏi–đáp",
+        "help": "Cần có lượt hỏi–đáp mới quan sát nghe."
+      },
+      {
+        "key": "evidence_note",
+        "label": "Cách ghi minh chứng",
+        "type": "text",
+        "default": "Ghi câu nói, chi tiết hoặc hành động; không ghi nhãn tính cách",
+        "help": "Dùng minh chứng để chọn một việc sửa."
+      }
+    ],
+    "showcase": {
+      "title": "Phiếu đánh giá thuyết trình",
+      "subtitle": "Giới thiệu cuốn sổ hành trình của lớp · Ngữ liệu tự biên soạn",
+      "type": "rubric",
+      "criteria": [
+        {
+          "name": "Nội dung có mục đích và trọng tâm",
+          "weight": 30,
+          "levels": [
+            "Nêu rời rạc vài chi tiết, người nghe chưa rõ vì sao giới thiệu sổ.",
+            "Nêu được mục đích nhưng chi tiết chưa nối rõ với trọng tâm.",
+            "Giới thiệu mục đích, chọn hai chi tiết giúp hiểu giá trị của sổ.",
+            "Chọn chi tiết có chủ đích và giải thích vì sao chúng đáng để người nghe tiếp tục khám phá."
+          ]
+        },
+        {
+          "name": "Căn cứ và giới hạn thông tin",
+          "weight": 25,
+          "levels": [
+            "Khẳng định nguyên nhân hoặc dùng ảnh không rõ nguồn mà chưa nhận ra giới hạn.",
+            "Có dẫn chi tiết nhưng còn một suy đoán nói như sự thật.",
+            "Nêu được điều quan sát, điều chưa biết và thông tin cần bổ sung.",
+            "Giải thích cách kiểm chứng và chủ động sửa chỗ thiếu căn cứ khi được hỏi."
+          ]
+        },
+        {
+          "name": "Diễn đạt và phương tiện hỗ trợ",
+          "weight": 25,
+          "levels": [
+            "Người nghe khó theo dõi; phương tiện chưa giúp nhận ra nội dung chính.",
+            "Cấu trúc có thể theo dõi nhưng còn đoạn quá dài hoặc chữ khó đọc.",
+            "Lời nói có mở–thân–kết, tốc độ/âm lượng phù hợp và minh họa dễ đọc.",
+            "Điều chỉnh nhịp, cách diễn đạt và phương tiện theo phản hồi thực tế của người nghe."
+          ]
+        },
+        {
+          "name": "Lắng nghe và phản hồi câu hỏi",
+          "weight": 20,
+          "levels": [
+            "Chưa nhắc đúng câu hỏi hoặc bỏ qua ý người nghe.",
+            "Hiểu một phần câu hỏi, đáp còn vòng hoặc thiếu liên hệ.",
+            "Nhắc đúng câu hỏi và trả lời dựa vào chi tiết trong sổ.",
+            "Hỏi lại khi chưa rõ, nhận phần chưa biết và đề xuất cách bổ sung có căn cứ."
+          ]
+        }
+      ],
+      "sampleResponse": "Em muốn giới thiệu cuốn sổ hành trình do lớp tự làm sau chuyến đi bộ quanh khu phố. Trong sổ, mỗi trang ghi một nơi chúng em dừng lại, một điều đã quan sát và một câu hỏi chưa trả lời. Em thích trang về gốc cây bị bó bằng dây vì nó khiến nhóm nhận ra nhìn thấy một dấu vết chưa đủ để biết nguyên nhân. Chúng em không ghi đó là hành vi phá cây khi chưa hỏi người chăm sóc. Cuốn sổ còn thiếu ngày chụp ở hai bức ảnh; nhóm đã đánh dấu để bổ sung trước khi chia sẻ. Nếu đọc sổ, em mong các bạn chọn một câu hỏi và đề xuất cách kiểm chứng thay vì chỉ nhận xét hình đẹp.",
+      "teacherReference": "Bản chép lời cho thấy có trọng tâm, chi tiết gốc cây và nhận giới hạn ảnh thiếu ngày. Không thể suy ra âm lượng, tốc độ, giao tiếp với người nghe hoặc chất lượng phản hồi từ văn bản này; cần quan sát lượt nói và phần hỏi–đáp. Trọng số chỉ là minh họa, giáo viên điều chỉnh trước khi sử dụng."
+    },
+    "workflow": [
+      {
+        "phase": "Đọc tiêu chí",
+        "minutes": 6,
+        "teacher": "Giải thích một tiêu chí qua bản chép lời.",
+        "student": "Tìm dấu vết của nội dung và giới hạn.",
+        "question": "Điều gì chưa thể nhận xét từ chữ?",
+        "evidence": "Hai nhận xét và một điều chưa biết.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Bốn trọng số cộng thành 100.",
+        "support": "Cho đọc hỗ trợ bằng bản ghi và cho chuẩn bị câu đáp trước lượt hỏi.",
+        "stretch": "Thiết kế một cách quan sát công bằng cho người cần phương tiện hỗ trợ nói."
+      },
+      {
+        "phase": "Trình bày thử",
+        "minutes": 12,
+        "teacher": "Cho lượt nói và hỏi–đáp đúng thời lượng.",
+        "student": "Nói, nghe và ghi một minh chứng cho bạn.",
+        "question": "Bạn đã trả lời đúng câu hỏi chưa?",
+        "evidence": "Phiếu quan sát có dẫn chứng.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mỗi tiêu chí có bốn mức quan sát được và phân biệt được.",
+        "support": "Cho đọc hỗ trợ bằng bản ghi và cho chuẩn bị câu đáp trước lượt hỏi.",
+        "stretch": "Thiết kế một cách quan sát công bằng cho người cần phương tiện hỗ trợ nói."
+      },
+      {
+        "phase": "Đối chiếu mức",
+        "minutes": 14,
+        "teacher": "Mời người nói tự chọn mức trước.",
+        "student": "So sánh mức chọn qua cùng minh chứng.",
+        "question": "Khác mức do khác tiêu chí hay thiếu quan sát?",
+        "evidence": "Một điểm thống nhất và một điểm cần xem lại.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Nhận xét từ bản chép lời không lấn sang âm lượng/tốc độ chưa quan sát.",
+        "support": "Cho đọc hỗ trợ bằng bản ghi và cho chuẩn bị câu đáp trước lượt hỏi.",
+        "stretch": "Thiết kế một cách quan sát công bằng cho người cần phương tiện hỗ trợ nói."
+      },
+      {
+        "phase": "Sửa và nói lại",
+        "minutes": 8,
+        "teacher": "Giới hạn sửa một hành vi.",
+        "student": "Thực hiện lượt nói ngắn đã điều chỉnh.",
+        "question": "Việc sửa có giúp người nghe hiểu hơn không?",
+        "evidence": "Cặp quan sát trước–sau.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Nhận xét từ bản chép lời không lấn sang âm lượng/tốc độ chưa quan sát.",
+        "support": "Cho đọc hỗ trợ bằng bản ghi và cho chuẩn bị câu đáp trước lượt hỏi.",
+        "stretch": "Thiết kế một cách quan sát công bằng cho người cần phương tiện hỗ trợ nói."
+      }
+    ],
+    "checklist": [
+      "Bốn trọng số cộng thành 100.",
+      "Mỗi tiêu chí có bốn mức quan sát được và phân biệt được.",
+      "Nhận xét từ bản chép lời không lấn sang âm lượng/tốc độ chưa quan sát.",
+      "Nhiệm vụ phiếu đánh giá thuyết trình vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Dùng bốn tiêu chí mô tả hành vi để tự kiểm bài nói.",
+      "Dẫn chứng truy được về Giới thiệu cuốn sổ hành trình của lớp; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "SPE06",
+    "title": "Mô phỏng tình huống giao tiếp",
+    "englishTitle": "Collaborative Communication Simulation",
+    "description": "Bốn vai và sáu lượt thương lượng vị trí bảng đọc; luyện hỏi lại, kiểm nhu cầu và nêu lí do đổi ý.",
+    "gradeLevels": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "competencies": [
+      "Nói và nghe",
+      "Hợp tác",
+      "Tư duy phản biện"
+    ],
+    "textGenres": [
+      "Hội thoại",
+      "Tình huống học đường"
+    ],
+    "difficulty": "Cơ bản",
+    "estimatedTime": 35,
+    "work": "Lời mời bên hàng rào",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Sau giờ học, nhóm của An muốn dựng bảng giới thiệu góc đọc sát hàng rào. Minh lo tấm bảng có thể chắn lối đi của lớp nhỏ; An nói vị trí ấy dễ nhìn thấy nhất. Cô phụ trách không chọn hộ mà yêu cầu nhóm quan sát lối đi trước khi quyết định. Hôm sau, các bạn nhận ra có hai chiều di chuyển và một đoạn thường dừng lại đợi người nhà. Nhóm thử đặt bảng bằng giấy ở ba vị trí, nhờ bạn đứng xa đọc và hỏi người đi qua có bị vướng không. Cuối buổi, An đề nghị một vị trí khác và nói rõ mình đã đổi ý vì điều gì.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Nhắc lại nhu cầu của người khác trước khi đề xuất.",
+      "Hỏi câu làm rõ và đưa phép thử nhỏ.",
+      "Giải thích đổi ý bằng điều quan sát được."
+    ],
+    "pedagogy": {
+      "problem": "Học sinh tranh vị trí theo sở thích mà chưa diễn đạt nhu cầu và điều kiện kiểm chung.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không đưa tình huống thật có tên học sinh cần xử lí.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Nhắc lại nhu cầu của người khác trước khi đề xuất. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Chuyên gia thiết kế tình huống giao tiếp hợp tác",
+      "task": "Soạn sáu lượt giao tiếp về bảng góc đọc, có nhắc ý, câu hỏi làm rõ, thử phương án và đổi ý có căn cứ.",
+      "pedagogicalRequirements": [
+        "Đánh giá cách nghe và thương lượng, không chỉ đáp án cuối.",
+        "Cho người nói quyền sửa cách được nhắc lại.",
+        "Tách nhu cầu khỏi một vị trí duy nhất."
+      ],
+      "contentRequirements": [
+        "Giữ hai nhu cầu dễ nhìn và không vướng lối.",
+        "Ghi nhãn điều kiện giữ kích thước bảng là đề xuất thêm.",
+        "Có một lượt giải thích đổi ý."
+      ],
+      "creativeDirection": "Hội thoại dạng thẻ lời nói cạnh sơ đồ ba vị trí; nhãn vai bằng chữ và màu nhẹ.",
+      "outputSpecification": "HTML sáu lượt, phiếu người ghi và bản in đóng vai; không thu âm hay nhận diện giọng.",
+      "constraints": [
+        "Không đưa tình huống thật có tên học sinh cần xử lí.",
+        "Không khẳng định vị trí an toàn thực tế từ mô phỏng.",
+        "Không chấm giọng vùng miền hoặc tốc độ phản hồi."
+      ],
+      "qualityAssurance": [
+        "Các lượt đáp có liên hệ nhu cầu ở lượt trước.",
+        "Phép thử phân biệt quan sát và đề xuất thêm.",
+        "Đổi ý có lí do, không bị mô tả là thua tranh luận."
+      ],
+      "iteration": "Thay một lời phủ định bằng câu nhắc nhu cầu rồi hỏi điều kiện.",
+      "basic": "Thực hiện ba lượt nêu nhu cầu–hỏi lại–đề xuất thử.",
+      "advanced": "Thêm nhu cầu của người dùng xe lăn và kiểm lại lối đi bằng chuyên môn phù hợp."
+    },
+    "fields": [
+      {
+        "key": "shared_needs",
+        "label": "Nhu cầu cần giữ",
+        "type": "text",
+        "default": "Dễ đọc từ xa và không cản lối",
+        "help": "Phương án có thể đổi, nhu cầu cần được kiểm."
+      },
+      {
+        "key": "repair_phrase",
+        "label": "Câu sửa hiểu lầm",
+        "type": "text",
+        "default": "Mình hiểu bạn đang cần..., mình lo..., chúng ta thử...",
+        "help": "Không bắt học sinh học thuộc nguyên câu."
+      }
+    ],
+    "showcase": {
+      "title": "Mô phỏng tình huống giao tiếp",
+      "subtitle": "Lời mời bên hàng rào · Ngữ liệu tự biên soạn",
+      "type": "dialogue",
+      "roles": [
+        {
+          "name": "An",
+          "mission": "Nêu mục tiêu dễ nhìn và có thể đổi phương án."
+        },
+        {
+          "name": "Minh",
+          "mission": "Nêu nhu cầu đi lại mà không phủ nhận ý của An."
+        },
+        {
+          "name": "Cô phụ trách",
+          "mission": "Yêu cầu quan sát, không quyết định thay."
+        },
+        {
+          "name": "Người ghi",
+          "mission": "Giữ các nhu cầu, phương án và lí do thay đổi."
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "An",
+          "text": "Mình muốn bảng được nhìn thấy từ xa, nên đang nghĩ tới hàng rào. Mọi người thấy có điểm nào cần kiểm trước không?",
+          "evidence": "Nguồn nêu An chọn nơi dễ nhìn.",
+          "question": "Nêu ý kiến và mời kiểm khác với chốt quyết định thế nào?"
+        },
+        {
+          "speaker": "Minh",
+          "text": "Mình hiểu bạn muốn người đi qua thấy bảng. Mình lo lớp nhỏ sẽ bị chắn lối; chúng ta quan sát hai chiều đi lại được không?",
+          "evidence": "Minh lo bảng chắn lối; nhóm sau đó thấy hai chiều di chuyển.",
+          "question": "Minh đã nhắc lại đúng nhu cầu của An chưa?"
+        },
+        {
+          "speaker": "Cô phụ trách",
+          "text": "Các em thử bảng giấy trước. Ghi vị trí người thường dừng và nhờ bạn đứng xa đọc, rồi mới quyết định.",
+          "evidence": "Cô yêu cầu quan sát; nhóm thử ba vị trí bằng bảng giấy.",
+          "question": "Phép thử này cần ghi những gì để so sánh?"
+        },
+        {
+          "speaker": "Người ghi",
+          "text": "Nhóm đang có hai nhu cầu: dễ nhìn và không vướng lối. Chúng ta thử ba chỗ cùng một kích thước bảng để tránh so sánh lệch.",
+          "evidence": "Hai nhu cầu có trong nguồn; giữ kích thước là đề xuất thử được thêm.",
+          "question": "Điều kiện nào đang được bổ sung để kiểm công bằng?"
+        },
+        {
+          "speaker": "An",
+          "text": "Sau lượt thử, mình đề nghị chuyển bảng sang chỗ khác. Mình đổi ý vì bạn đi qua có thể đọc mà không cần tránh bảng, không phải vì ý đầu bị chê.",
+          "evidence": "Nguồn nêu An đổi vị trí và giải thích; lời cụ thể là chuyển thể.",
+          "question": "Lí do đổi ý có tôn trọng cả hai nhu cầu không?"
+        },
+        {
+          "speaker": "Minh",
+          "text": "Mình đồng ý thử vị trí mới thêm một buổi rồi hỏi lại người đi qua. Nếu vẫn vướng, nhóm sửa tiếp thay vì coi đây là phương án cuối mãi mãi.",
+          "evidence": "Lời kết là phần tự biên soạn để giữ vòng phản hồi.",
+          "question": "Một thỏa thuận có thể có điều kiện kiểm lại ra sao?"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Nêu nhu cầu",
+        "minutes": 6,
+        "teacher": "Cho đọc tình huống, hỏi hai phía muốn gì.",
+        "student": "Tách nhu cầu khỏi vị trí cụ thể.",
+        "question": "Dễ nhìn có nhất thiết đồng nghĩa sát hàng rào không?",
+        "evidence": "Hai nhu cầu chung.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Các lượt đáp có liên hệ nhu cầu ở lượt trước.",
+        "support": "Cho thời gian viết ý trước và người ghi thay người nói khi cần.",
+        "stretch": "Thử một lượt có hiểu lầm, dừng lại sửa rồi mới tiếp tục."
+      },
+      {
+        "phase": "Tập hỏi lại",
+        "minutes": 12,
+        "teacher": "Phát thẻ vai và quy tắc nhắc ý trước.",
+        "student": "Thực hiện hai lượt rồi xin xác nhận.",
+        "question": "Bạn có muốn sửa cách mình hiểu không?",
+        "evidence": "Một lượt hỏi lại.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Phép thử phân biệt quan sát và đề xuất thêm.",
+        "support": "Cho thời gian viết ý trước và người ghi thay người nói khi cần.",
+        "stretch": "Thử một lượt có hiểu lầm, dừng lại sửa rồi mới tiếp tục."
+      },
+      {
+        "phase": "Thương lượng thử",
+        "minutes": 14,
+        "teacher": "Yêu cầu cùng điều kiện khi so ba phương án.",
+        "student": "Đề xuất phép thử nhỏ và cách ghi.",
+        "question": "Điều gì khiến so sánh công bằng?",
+        "evidence": "Bảng phương án–quan sát.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Đổi ý có lí do, không bị mô tả là thua tranh luận.",
+        "support": "Cho thời gian viết ý trước và người ghi thay người nói khi cần.",
+        "stretch": "Thử một lượt có hiểu lầm, dừng lại sửa rồi mới tiếp tục."
+      },
+      {
+        "phase": "Phản tư đổi ý",
+        "minutes": 8,
+        "teacher": "Mời viết một câu chốt có điều kiện.",
+        "student": "Nêu mình đổi hoặc giữ ý vì bằng chứng nào.",
+        "question": "Thay đổi nào đến từ việc nghe?",
+        "evidence": "Câu chốt có căn cứ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Đổi ý có lí do, không bị mô tả là thua tranh luận.",
+        "support": "Cho thời gian viết ý trước và người ghi thay người nói khi cần.",
+        "stretch": "Thử một lượt có hiểu lầm, dừng lại sửa rồi mới tiếp tục."
+      }
+    ],
+    "checklist": [
+      "Các lượt đáp có liên hệ nhu cầu ở lượt trước.",
+      "Phép thử phân biệt quan sát và đề xuất thêm.",
+      "Đổi ý có lí do, không bị mô tả là thua tranh luận.",
+      "Nhiệm vụ mô phỏng tình huống giao tiếp vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Nhắc lại nhu cầu của người khác trước khi đề xuất.",
+      "Dẫn chứng truy được về Lời mời bên hàng rào; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "MED01",
+    "title": "Truyện tranh văn học",
+    "englishTitle": "Literary Graphic Narrative",
+    "description": "Sáu khung kể Chiếc ô trên cầu gỗ; giữ mạch chuyện, đánh dấu lời thoại thêm và trao đổi lựa chọn chuyển thể.",
+    "gradeLevels": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "competencies": [
+      "Văn học",
+      "Thẩm mỹ",
+      "Sáng tạo",
+      "Tạo lập văn bản"
+    ],
+    "textGenres": [
+      "Truyện ngắn",
+      "Truyện tranh"
+    ],
+    "difficulty": "Nâng cao",
+    "estimatedTime": 75,
+    "work": "Chiếc ô trên cầu gỗ",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Cơn mưa bất ngờ đổ xuống khi Bình và chị đi qua chiếc cầu gỗ. Trước mặt họ, một bà cụ đang dừng bên chiếc giỏ được phủ bằng áo mưa. Bình đưa chiếc ô cho bà, rồi định chạy thật nhanh về nhà. Chị giữ tay em lại, chỉ vào tấm ván trơn. Ba người cùng đi chậm, bà cụ ở giữa, chiếc ô nghiêng về phía giỏ. Sang bờ bên kia, Bình mới biết trong giỏ là mấy cuốn sách bà mang tới góc đọc của xóm. Bà hỏi tên em để viết lời cảm ơn. Bình nhìn chiếc áo mình đã ướt và nói hãy ghi tên cả chị; chính chị đã nhắc em đừng giúp người khác bằng cách làm mình gặp nguy hiểm.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Kể đủ sáu chặng theo quan hệ nguyên nhân–kết quả.",
+      "Giải thích một quyết định khung hình hoặc lời thoại thêm.",
+      "Đối chiếu chuyển thể với nguồn để nhận ra điều đã giữ và điều đã sáng tạo."
+    ],
+    "pedagogy": {
+      "problem": "Truyện tranh dễ thành sáu tranh trang trí hoặc thêm cao trào làm lệch thông điệp văn bản.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Hình hấp dẫn có thể làm cao trào lấn ý đi chậm và an toàn; kiểm lại trình tự nguồn.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Kể đủ sáu chặng theo quan hệ nguyên nhân–kết quả. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Biên kịch truyện tranh giáo dục và giám sát nhất quán nhân vật",
+      "task": "Chuyển Chiếc ô trên cầu gỗ thành sáu khung có bố cục, cảnh, lời thoại thêm được ghi nhãn và nhật ký quyết định chuyển thể.",
+      "pedagogicalRequirements": [
+        "Giữ việc đọc nguồn trước khi xem tranh.",
+        "Mỗi khung phải làm rõ một bước truyện.",
+        "Học sinh giải thích lí do giữ, thêm hoặc lược chi tiết."
+      ],
+      "contentRequirements": [
+        "Bình, chị và bà cụ nhất quán qua sáu khung.",
+        "Không tiết lộ giỏ sách trước chặng phát hiện nếu giữ điểm nhìn Bình.",
+        "Có chú thích phân biệt sự việc nguồn và lời thoại thêm."
+      ],
+      "creativeDirection": "Graphic narrative mưa xanh xám, ô vàng, nét khắc mảnh; khung rộng ở cảnh qua cầu, khung cận ở cái giữ tay.",
+      "outputSpecification": "Sáu khung SVG/HTML trình chiếu, bản học sinh có ô ghi quyết định, bản giáo viên có chú thích; tải HTML/in PDF.",
+      "constraints": [
+        "Không dùng ảnh nhân vật thật hoặc logo không có quyền.",
+        "Không thêm tai nạn để gây kịch tính.",
+        "Không coi bất chấp nguy hiểm là biểu hiện cao hơn của giúp đỡ."
+      ],
+      "qualityAssurance": [
+        "Sáu khung giữ trình tự và quan hệ của nguồn.",
+        "Lời thoại thêm có nhãn chuyển thể.",
+        "Nhân vật, ô và chiếc giỏ nhất quán; ý an toàn không bị đảo."
+      ],
+      "iteration": "Đổi một góc nhìn hoặc độ lớn khung, rồi giải thích tác động trước khi sửa thoại.",
+      "basic": "Dùng bốn khung và lời kể ngắn, chưa thêm thoại.",
+      "advanced": "Tạo hai bản nhịp kể khác nhau và lập nhật ký so sánh việc lược chi tiết."
+    },
+    "fields": [
+      {
+        "key": "panel_rhythm",
+        "label": "Nhịp khung",
+        "type": "text",
+        "default": "6 khung; khung 4 rộng gấp đôi để nhấn đi chậm",
+        "help": "Kích thước khung phục vụ nhịp kể."
+      },
+      {
+        "key": "character_lock",
+        "label": "Chi tiết nhân vật giữ ổn định",
+        "type": "text",
+        "default": "Bình áo xanh; chị áo đỏ đất; bà cụ tóc bạc, giỏ nâu; một ô vàng",
+        "help": "Nhất quán hình để đọc mạch chuyện."
+      },
+      {
+        "key": "adaptation_note",
+        "label": "Nhãn chuyển thể",
+        "type": "text",
+        "default": "Lời thoại được biên soạn thêm từ truyện gốc của bộ học liệu",
+        "help": "Không gọi lời thêm là câu nguyên tác."
+      }
+    ],
+    "showcase": {
+      "title": "Truyện tranh văn học",
+      "subtitle": "Chiếc ô trên cầu gỗ · Ngữ liệu tự biên soạn",
+      "type": "comic",
+      "panels": [
+        {
+          "title": "Mưa trên cầu",
+          "caption": "Bình và chị đang qua chiếc cầu gỗ thì mưa bất ngờ đổ xuống.",
+          "dialogue": "Chị ơi, mưa tới rồi!",
+          "scene": "river",
+          "speaker": "Bình",
+          "mood": "bất ngờ",
+          "teacher": "Lời thoại được thêm để chuyển thể; giữ đúng không gian cầu và mưa."
+        },
+        {
+          "title": "Chiếc giỏ được che",
+          "caption": "Bà cụ dừng bên giỏ đã được phủ áo mưa. Bình nhìn chiếc ô của mình.",
+          "dialogue": "Bà đi cùng chúng cháu nhé.",
+          "scene": "river",
+          "speaker": "Bình",
+          "mood": "quan tâm",
+          "teacher": "Chưa cho người đọc biết trong giỏ là sách; giữ điểm phát hiện ở đoạn sau."
+        },
+        {
+          "title": "Một cái giữ tay",
+          "caption": "Bình định chạy, chị giữ tay em và chỉ tấm ván trơn.",
+          "dialogue": "Mình đi chậm cùng bà; ván đang trơn.",
+          "scene": "river",
+          "speaker": "Chị",
+          "mood": "thận trọng",
+          "teacher": "Không vẽ trẻ chạy hoặc làm hành vi nguy hiểm thành cảnh chiến thắng."
+        },
+        {
+          "title": "Ba người cùng bước",
+          "caption": "Bà cụ ở giữa, chiếc ô nghiêng về phía giỏ; cả ba qua cầu từng bước.",
+          "dialogue": "Chúng cháu đi cùng bà.",
+          "scene": "river",
+          "speaker": "Bình và chị",
+          "mood": "hợp tác",
+          "teacher": "Giữ thứ tự nhân vật nhất quán; khung rộng giúp thấy nhịp đi chậm."
+        },
+        {
+          "title": "Điều ở trong giỏ",
+          "caption": "Sang bờ bên kia, Bình biết trong giỏ là sách gửi tới góc đọc xóm.",
+          "dialogue": "Mấy cuốn sách này đang chờ thêm người đọc.",
+          "scene": "village",
+          "speaker": "Bà cụ",
+          "mood": "ấm áp",
+          "teacher": "Đây là lời thoại chuyển thể; sự việc giỏ sách có trong nguồn."
+        },
+        {
+          "title": "Tên trong lời cảm ơn",
+          "caption": "Bà hỏi tên Bình. Em nhìn áo ướt và muốn ghi tên cả chị.",
+          "dialogue": "Bà ghi tên cả chị nữa ạ; chị đã nhắc cháu giúp cho an toàn.",
+          "scene": "village",
+          "speaker": "Bình",
+          "mood": "nhận ra",
+          "teacher": "Kết thúc giữ ý nhận ra đóng góp khác nhau; không coi áo ướt là thước đo lòng tốt."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Nhật ký chuyển thể",
+          "body": "Các sự việc và ba nhân vật lấy từ truyện tự biên soạn. Toàn bộ lời thoại trong sáu khung được bộ học liệu thêm để kể bằng hình. Bảng màu mưa lạnh chuyển sang màu xóm ấm, không thêm một tai nạn hay sự cứu hộ kịch tính.",
+          "evidence": "Căn cứ nguồn: tấm ván trơn, ba người đi chậm, giỏ sách và việc ghi tên cả chị.",
+          "question": "Khung nào thay đổi nhịp kể nhiều nhất mà vẫn giữ ý truyện?",
+          "teacher": "Đánh giá quyết định chuyển thể có căn cứ, không yêu cầu mọi nhóm có cùng góc máy.",
+          "tag": "Chuyển thể có nhãn"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc và chia chặng",
+        "minutes": 8,
+        "teacher": "Cho đọc truyện trước khi mở comic.",
+        "student": "Chia sáu bước và nêu quan hệ.",
+        "question": "Vì sao cái giữ tay phải ở trước lúc qua cầu?",
+        "evidence": "Dàn chặng có căn cứ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Sáu khung giữ trình tự và quan hệ của nguồn.",
+        "support": "Cho sẵn thẻ sáu chặng và mẫu câu chú thích phần thêm.",
+        "stretch": "Đổi điểm nhìn sang chị và nêu những điều người kể mới không thể biết."
+      },
+      {
+        "phase": "Phân tích hình kể",
+        "minutes": 15,
+        "teacher": "Mở sáu khung và chỉ cảnh rộng/cận.",
+        "student": "Chọn một khung, ghi điều hình làm rõ.",
+        "question": "Khung 4 rộng giúp thấy nhịp đi thế nào?",
+        "evidence": "Một nhận xét về hình–nghĩa.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Lời thoại thêm có nhãn chuyển thể.",
+        "support": "Cho sẵn thẻ sáu chặng và mẫu câu chú thích phần thêm.",
+        "stretch": "Đổi điểm nhìn sang chị và nêu những điều người kể mới không thể biết."
+      },
+      {
+        "phase": "Thử chuyển thể",
+        "minutes": 17,
+        "teacher": "Yêu cầu sửa một thoại hoặc góc máy, giữ sự việc.",
+        "student": "Làm bản biến thể và gắn nhãn phần thêm.",
+        "question": "Lời mới có khiến nhân vật nghĩ điều nguồn chưa cho biết không?",
+        "evidence": "Khung sửa và nhật ký quyết định.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Nhân vật, ô và chiếc giỏ nhất quán; ý an toàn không bị đảo.",
+        "support": "Cho sẵn thẻ sáu chặng và mẫu câu chú thích phần thêm.",
+        "stretch": "Đổi điểm nhìn sang chị và nêu những điều người kể mới không thể biết."
+      },
+      {
+        "phase": "Đối chiếu và dùng",
+        "minutes": 10,
+        "teacher": "Tổ chức nhóm khác kiểm mạch và an toàn.",
+        "student": "Sửa một điểm từ phản hồi rồi giải thích.",
+        "question": "Bản tranh có làm người đọc hiểu khác thông điệp không?",
+        "evidence": "Bản chuyển thể có nguồn và một lần sửa.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Nhân vật, ô và chiếc giỏ nhất quán; ý an toàn không bị đảo.",
+        "support": "Cho sẵn thẻ sáu chặng và mẫu câu chú thích phần thêm.",
+        "stretch": "Đổi điểm nhìn sang chị và nêu những điều người kể mới không thể biết."
+      }
+    ],
+    "checklist": [
+      "Sáu khung giữ trình tự và quan hệ của nguồn.",
+      "Lời thoại thêm có nhãn chuyển thể.",
+      "Nhân vật, ô và chiếc giỏ nhất quán; ý an toàn không bị đảo.",
+      "Nhiệm vụ truyện tranh văn học vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Kể đủ sáu chặng theo quan hệ nguyên nhân–kết quả.",
+      "Dẫn chứng truy được về Chiếc ô trên cầu gỗ; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "MED02",
+    "title": "Storyboard phim ngắn",
+    "englishTitle": "Short Film Storyboard",
+    "description": "Sáu cảnh từ hạt trong hộp thiếc tới câu hỏi quan sát; có khung hình, nhịp và lời dẫn để nhóm tự dựng.",
+    "gradeLevels": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "competencies": [
+      "Sáng tạo",
+      "Tạo lập văn bản",
+      "Thẩm mỹ",
+      "Đọc hiểu"
+    ],
+    "textGenres": [
+      "Truyện ngắn",
+      "Kịch bản hình ảnh"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 50,
+    "work": "Hạt giống trong hộp thiếc",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Nam cất một hạt đậu trong chiếc hộp thiếc rồi quên nó ở bậu cửa. Một buổi sáng, em mở nắp và thấy hạt đã nứt vì chiếc khăn lót còn ẩm. Nam muốn nhổ mầm lên để đo rễ, nhưng bà đề nghị em quan sát qua thành cốc trong. Hai bà cháu chuyển hạt sang cốc và đặt bên cửa có ánh sáng. Mỗi ngày, Nam ghi một điều nhìn thấy và một điều còn đoán. Có hôm lá nghiêng về phía cửa, em viết cây đang tìm nắng, rồi thêm rằng đó là cách nói của mình. Khi bạn đến xem, Nam không đưa ngay lời giải; em hỏi bạn muốn quan sát điều gì trước.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Chuyển sự việc thành sáu cảnh có chức năng kể.",
+      "Phân biệt chỉ dẫn hình, âm thanh và thoại thêm.",
+      "Giải thích quan hệ giữa khung cận và điều cần người xem chú ý."
+    ],
+    "pedagogy": {
+      "problem": "Học sinh viết kịch bản như tóm tắt dài, thiếu quyết định khung hình và trọng tâm quan sát.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không dựng dữ liệu thực nghiệm tăng trưởng từ vài hình vẽ.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Chuyển sự việc thành sáu cảnh có chức năng kể. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Đạo diễn học đường thiết kế storyboard tiết kiệm phương tiện",
+      "task": "Tạo storyboard sáu cảnh về hạt giống trong hộp thiếc, ghi thời lượng, khung hình, lời dẫn và mục đích sư phạm.",
+      "pedagogicalRequirements": [
+        "Mỗi cảnh chỉ làm rõ một bước.",
+        "Giữ học sinh nêu điều thấy và điều đoán.",
+        "Cho phương án dựng bằng tranh hoặc vật thật có sẵn."
+      ],
+      "contentRequirements": [
+        "Sáu cảnh có caption, thoại và góc máy.",
+        "Nhật ký hai cột xuất hiện như vật kể.",
+        "Có nhãn thoại thêm và hình minh họa, không dữ liệu tăng trưởng thật."
+      ],
+      "creativeDirection": "Storyboard điện ảnh ít màu, cảnh phòng và cửa sổ; chuyển cận–trung có chủ đích.",
+      "outputSpecification": "HTML sáu cảnh có nhịp trình chiếu và bản in bảng quay; xuất kịch bản, không hứa tệp phim đã quay.",
+      "constraints": [
+        "Không dựng dữ liệu thực nghiệm tăng trưởng từ vài hình vẽ.",
+        "Không ép nhổ mầm để quay cảnh đẹp.",
+        "Không nhầm câu cây tìm nắng với phát biểu khoa học đủ điều kiện."
+      ],
+      "qualityAssurance": [
+        "Cảnh nối đúng trình tự và giữ nhân quả truyện.",
+        "Mỗi góc máy có trọng tâm quan sát rõ.",
+        "Tổng thời lượng sáu cảnh được cộng và có thể điều chỉnh."
+      ],
+      "iteration": "Cắt một cảnh thử nghiệm rồi xem bước nhận ra của Nam còn được hiểu không.",
+      "basic": "Dùng bốn cảnh với tranh tĩnh và lời dẫn.",
+      "advanced": "Tạo phiên bản kể không thoại và giải thích điều phải bổ sung bằng hình."
+    },
+    "fields": [
+      {
+        "key": "duration_goal",
+        "label": "Độ dài dự kiến",
+        "type": "text",
+        "default": "55 giây cho sáu cảnh",
+        "help": "Thời lượng là kế hoạch quay, không phải kết quả phim đã dựng."
+      },
+      {
+        "key": "available_props",
+        "label": "Đạo cụ hiện có",
+        "type": "text",
+        "default": "Hộp thiếc, hạt đậu, khăn, cốc trong, sổ",
+        "help": "Ưu tiên dựng trong điều kiện lớp."
+      }
+    ],
+    "showcase": {
+      "title": "Storyboard phim ngắn",
+      "subtitle": "Hạt giống trong hộp thiếc · Ngữ liệu tự biên soạn",
+      "type": "storyboard",
+      "panels": [
+        {
+          "title": "Hộp bị quên",
+          "caption": "Cận chiếc hộp thiếc trên bậu cửa, ánh sáng đầu ngày.",
+          "dialogue": "Lời dẫn: Nam đã quên một hạt đậu trong chiếc hộp này.",
+          "scene": "room",
+          "speaker": "Người kể",
+          "mood": "tĩnh",
+          "duration": 8,
+          "camera": "Cận tĩnh",
+          "teacher": "Giới thiệu vật và nơi; không thêm chi tiết lịch ngày không có trong nguồn."
+        },
+        {
+          "title": "Nắp mở",
+          "caption": "Tay Nam mở nắp, khung hình tập trung hạt nứt trên khăn ẩm.",
+          "dialogue": "Nam: Có điều gì đã xảy ra khi mình không nhìn?",
+          "scene": "room",
+          "speaker": "Nam",
+          "mood": "ngạc nhiên",
+          "duration": 8,
+          "camera": "Cận tay và hạt",
+          "teacher": "Câu hỏi là thoại thêm; không dùng tua nhanh giả dữ liệu tăng trưởng thật."
+        },
+        {
+          "title": "Một lựa chọn quan sát",
+          "caption": "Nam định chạm mầm; bà đưa chiếc cốc trong vào khung.",
+          "dialogue": "Bà: Hay mình giữ rễ nguyên và nhìn qua thành cốc?",
+          "scene": "room",
+          "speaker": "Bà",
+          "mood": "cân nhắc",
+          "duration": 10,
+          "camera": "Trung cảnh hai người",
+          "teacher": "Giữ ý chuyển cách quan sát thay vì nhổ cây."
+        },
+        {
+          "title": "Sổ hai cột",
+          "caption": "Khung nhìn từ trên xuống trang ghi Điều thấy / Điều đoán.",
+          "dialogue": "Lời dẫn: Mỗi ngày, Nam giữ riêng điều nhìn được và cách hiểu.",
+          "scene": "room",
+          "speaker": "Người kể",
+          "mood": "chăm chú",
+          "duration": 10,
+          "camera": "Cận trang sổ",
+          "teacher": "Bảng trên phim là dụng cụ học tập, không phải kết quả thí nghiệm thật."
+        },
+        {
+          "title": "Lá hướng cửa",
+          "caption": "Cốc cạnh cửa, lá nghiêng; câu cây đang tìm nắng được ghi kèm nhãn cách nói.",
+          "dialogue": "Nam: Mình cần phân biệt hình ảnh gợi nghĩa với điều đã quan sát.",
+          "scene": "room",
+          "speaker": "Nam",
+          "mood": "nhận ra",
+          "duration": 9,
+          "camera": "Cận lá rồi chuyển nét sang chữ",
+          "teacher": "Không dùng một hình lá nghiêng để khẳng định quy luật sinh học cho mọi cây."
+        },
+        {
+          "title": "Câu hỏi mời bạn",
+          "caption": "Nam lùi một bước để bạn nhìn cốc, khung mở rộng.",
+          "dialogue": "Nam: Bạn muốn quan sát điều gì trước?",
+          "scene": "room",
+          "speaker": "Nam",
+          "mood": "chia sẻ",
+          "duration": 10,
+          "camera": "Trung cảnh mở",
+          "teacher": "Giữ kết mở khuyến khích quan sát, không kết bằng lời giải giảng hộ."
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc chia cảnh",
+        "minutes": 6,
+        "teacher": "Cho chọn sáu điểm chuyển trong truyện.",
+        "student": "Nêu chức năng mỗi điểm.",
+        "question": "Điểm nào làm cách quan sát thay đổi?",
+        "evidence": "Dàn cảnh có chức năng.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Cảnh nối đúng trình tự và giữ nhân quả truyện.",
+        "support": "Cho mẫu bảng cảnh–điều thấy–lời dẫn; chưa cần thuật ngữ quay phim.",
+        "stretch": "Thử dựng bằng âm thanh và vật thể mà không lộ mặt học sinh."
+      },
+      {
+        "phase": "Phân tích góc máy",
+        "minutes": 12,
+        "teacher": "Đưa mẫu cận và trung cảnh.",
+        "student": "Chọn khung giúp thấy đúng điều cần kể.",
+        "question": "Vì sao nhật ký cần khung cận?",
+        "evidence": "Một quyết định khung hình.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mỗi góc máy có trọng tâm quan sát rõ.",
+        "support": "Cho mẫu bảng cảnh–điều thấy–lời dẫn; chưa cần thuật ngữ quay phim.",
+        "stretch": "Thử dựng bằng âm thanh và vật thể mà không lộ mặt học sinh."
+      },
+      {
+        "phase": "Dựng thử",
+        "minutes": 14,
+        "teacher": "Cho trình diễn bằng sáu tranh chưa quay.",
+        "student": "Đọc lời và bấm cảnh theo nhịp dự kiến.",
+        "question": "Cảnh nào đang gánh quá nhiều thông tin?",
+        "evidence": "Storyboard có ghi thời gian thử.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Tổng thời lượng sáu cảnh được cộng và có thể điều chỉnh.",
+        "support": "Cho mẫu bảng cảnh–điều thấy–lời dẫn; chưa cần thuật ngữ quay phim.",
+        "stretch": "Thử dựng bằng âm thanh và vật thể mà không lộ mặt học sinh."
+      },
+      {
+        "phase": "Sửa và chia sẻ",
+        "minutes": 8,
+        "teacher": "Mời nhóm khác nói lại mạch truyện.",
+        "student": "Sửa một chỗ gây hiểu nhầm.",
+        "question": "Người xem có phân biệt thấy và đoán không?",
+        "evidence": "Kịch bản sửa và lí do.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Tổng thời lượng sáu cảnh được cộng và có thể điều chỉnh.",
+        "support": "Cho mẫu bảng cảnh–điều thấy–lời dẫn; chưa cần thuật ngữ quay phim.",
+        "stretch": "Thử dựng bằng âm thanh và vật thể mà không lộ mặt học sinh."
+      }
+    ],
+    "checklist": [
+      "Cảnh nối đúng trình tự và giữ nhân quả truyện.",
+      "Mỗi góc máy có trọng tâm quan sát rõ.",
+      "Tổng thời lượng sáu cảnh được cộng và có thể điều chỉnh.",
+      "Nhiệm vụ storyboard phim ngắn vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Chuyển sự việc thành sáu cảnh có chức năng kể.",
+      "Dẫn chứng truy được về Hạt giống trong hộp thiếc; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "MED03",
+    "title": "Video trailer tác phẩm",
+    "englishTitle": "Timed Literary Trailer",
+    "description": "Một trailer HTML sáu cảnh có thời lượng và lời dẫn, giữ kết mở của truyện thay vì hứa bản MP4.",
+    "gradeLevels": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "competencies": [
+      "Thẩm mỹ",
+      "Sáng tạo",
+      "Đọc hiểu"
+    ],
+    "textGenres": [
+      "Truyện ngắn",
+      "Kịch bản truyền thông"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 55,
+    "work": "Chiếc thẻ chưa gửi",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Vy giữ trong túi áo một tấm thẻ mời chưa gửi. Câu lạc bộ sách sắp mở buổi đọc đầu tiên ở chiếc sân nhỏ sau trường. Vy muốn mời người bạn đã lâu không nói chuyện cùng, nhưng viết rồi xóa vì sợ lời mời nghe như một yêu cầu phải hòa giải ngay. Trong buổi chuẩn bị, em thấy trên ghế có một tấm thẻ khác chỉ ghi rằng người đọc có thể đến, ngồi yên và chưa cần nói. Vy viết lại lời mời của mình, giữ chỗ trống để bạn tự quyết định. Sáng hôm sau, chiếc ghế vẫn trống. Vy đặt cuốn sách xuống ghế bên cạnh, mở trang đầu và bắt đầu đọc với những người đã tới.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Chọn hình ảnh khơi câu hỏi mà không bịa cao trào.",
+      "Giải thích khác biệt giữa trailer và tóm tắt toàn truyện.",
+      "Nhận ra kết mở cho phép nhiều cách hiểu có căn cứ."
+    ],
+    "pedagogy": {
+      "problem": "Trailer thường quảng cáo bằng giật gân hoặc hứa một kết thúc nguyên tác không có.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không dùng âm thanh hoặc hình của người thật khi chưa có quyền.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Chọn hình ảnh khơi câu hỏi mà không bịa cao trào. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Biên tập viên trailer văn học trung thực với nguồn",
+      "task": "Tạo chuỗi trailer HTML sáu cảnh, tổng 42 giây, dùng lời dẫn và hình tượng để mời đọc Chiếc thẻ chưa gửi.",
+      "pedagogicalRequirements": [
+        "Đặt câu hỏi đọc thay vì tiết lộ một đáp án chung.",
+        "Phân biệt lời dẫn chuyển thể với nguồn.",
+        "Giữ quyền không xuất hiện hoặc đáp lời của người nhận."
+      ],
+      "contentRequirements": [
+        "Sáu cảnh có thời lượng và chuyển động nhẹ.",
+        "Không thêm cảnh bạn đến để khép kết mở.",
+        "Có tên truyện, nguồn tự biên soạn và lời mời đọc."
+      ],
+      "creativeDirection": "Cinematic tối giản, khung ghế trống và tấm thẻ; xanh navy, giấy vàng nhạt, chuyển cảnh ít hiệu ứng.",
+      "outputSpecification": "Trailer chạy theo thời gian trong HTML, có điều khiển trình chiếu và bản in storyboard; không có tệp MP4 nếu chưa render.",
+      "constraints": [
+        "Không dùng âm thanh hoặc hình của người thật khi chưa có quyền.",
+        "Không giả tệp MP4 bằng một liên kết HTML.",
+        "Không thêm cảnh hòa giải chắc chắn hoặc ép tha thứ."
+      ],
+      "qualityAssurance": [
+        "Thời lượng sáu cảnh cộng thành 42 giây.",
+        "Mọi sự việc đều từ nguồn; lời dẫn có nhãn chuyển thể.",
+        "Kết mở và câu hỏi của truyện được bảo toàn."
+      ],
+      "iteration": "Rút còn 30 giây bằng lược lời, không thêm kịch tính; kiểm khán giả nhớ câu hỏi nào.",
+      "basic": "Dùng bốn cảnh tĩnh, tên truyện và một câu hỏi.",
+      "advanced": "Làm hai trailer theo hình tượng thẻ hoặc ghế; so sánh cách định hướng người đọc."
+    },
+    "fields": [
+      {
+        "key": "trailer_duration",
+        "label": "Thời lượng chuỗi HTML",
+        "type": "text",
+        "default": "42 giây",
+        "help": "Sáu thời lượng phải cộng đúng."
+      },
+      {
+        "key": "spoiler_boundary",
+        "label": "Điều không được khép hộ",
+        "type": "text",
+        "default": "Không cho người bạn xuất hiện và không kết luận đã hòa giải",
+        "help": "Giữ kết mở của nguồn."
+      }
+    ],
+    "showcase": {
+      "title": "Video trailer tác phẩm",
+      "subtitle": "Chiếc thẻ chưa gửi · Ngữ liệu tự biên soạn",
+      "type": "trailer",
+      "panels": [
+        {
+          "title": "Một tấm thẻ",
+          "caption": "Cận mép thẻ trong túi áo; chưa thấy tên người nhận.",
+          "dialogue": "Có lời mời nào khó viết hơn một lời giải thích?",
+          "scene": "room",
+          "speaker": "Lời dẫn",
+          "mood": "băn khoăn",
+          "duration": 6,
+          "camera": "Cận vật"
+        },
+        {
+          "title": "Chiếc sân sắp mở",
+          "caption": "Ghế được đặt dưới bóng cây, vài cuốn sách trên bàn.",
+          "dialogue": "Một buổi đọc đầu tiên. Một chỗ ngồi chưa có người.",
+          "scene": "school",
+          "speaker": "Lời dẫn",
+          "mood": "chờ đợi",
+          "duration": 7,
+          "camera": "Toàn cảnh"
+        },
+        {
+          "title": "Viết rồi xóa",
+          "caption": "Vy gạch một câu trong thẻ, không lộ nội dung riêng tư.",
+          "dialogue": "Một lời mời có cần buộc người kia phải trả lời ngay?",
+          "scene": "room",
+          "speaker": "Lời dẫn",
+          "mood": "do dự",
+          "duration": 8,
+          "camera": "Cận tay"
+        },
+        {
+          "title": "Thẻ trên ghế",
+          "caption": "Một tấm thẻ cho phép đến, ngồi yên và chưa cần nói.",
+          "dialogue": "Có thể chỉ cần một nơi để bắt đầu lại việc đọc.",
+          "scene": "school",
+          "speaker": "Lời dẫn",
+          "mood": "dịu lại",
+          "duration": 8,
+          "camera": "Cận ghế và thẻ"
+        },
+        {
+          "title": "Khoảng trống được giữ",
+          "caption": "Vy đặt cuốn sách cạnh chiếc ghế còn trống.",
+          "dialogue": "Khoảng trống ấy là thất bại, hay là quyền tự quyết của một người?",
+          "scene": "school",
+          "speaker": "Lời dẫn",
+          "mood": "mở",
+          "duration": 7,
+          "camera": "Trung cảnh"
+        },
+        {
+          "title": "Mời đọc truyện",
+          "caption": "Tên truyện xuất hiện trên nền sân và cuốn sách đang mở.",
+          "dialogue": "Chiếc thẻ chưa gửi — đọc câu chuyện, giữ câu hỏi của riêng bạn.",
+          "scene": "school",
+          "speaker": "Lời dẫn",
+          "mood": "gợi mở",
+          "duration": 6,
+          "camera": "Khung tên tác phẩm"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc xác định lời mời",
+        "minutes": 6,
+        "teacher": "Cho đọc truyện và nêu câu hỏi còn lại.",
+        "student": "Chọn hình tượng phù hợp lời mời đọc.",
+        "question": "Ghế trống buộc em nghĩ điều gì?",
+        "evidence": "Một câu hỏi và hình tượng.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Thời lượng sáu cảnh cộng thành 42 giây.",
+        "support": "Cho bốn hình tượng có sẵn và mẫu câu hỏi mở, chưa cần thu âm.",
+        "stretch": "So sánh trailer gợi mở với trailer kể sai để phân tích trách nhiệm chuyển thể."
+      },
+      {
+        "phase": "Xem trailer",
+        "minutes": 12,
+        "teacher": "Mở sáu cảnh theo thời lượng.",
+        "student": "Ghi sự việc nguồn và lời dẫn thêm.",
+        "question": "Trailer đang hỏi hay đang trả lời hộ?",
+        "evidence": "Phiếu nguồn–chuyển thể.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mọi sự việc đều từ nguồn; lời dẫn có nhãn chuyển thể.",
+        "support": "Cho bốn hình tượng có sẵn và mẫu câu hỏi mở, chưa cần thu âm.",
+        "stretch": "So sánh trailer gợi mở với trailer kể sai để phân tích trách nhiệm chuyển thể."
+      },
+      {
+        "phase": "Biên tập",
+        "minutes": 14,
+        "teacher": "Giới hạn sửa một lời dẫn hoặc thời lượng.",
+        "student": "Làm bản rút mà giữ câu hỏi.",
+        "question": "Cảnh nào có thể lược mà không làm sai truyện?",
+        "evidence": "Chuỗi cảnh sửa và tổng giây.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Kết mở và câu hỏi của truyện được bảo toàn.",
+        "support": "Cho bốn hình tượng có sẵn và mẫu câu hỏi mở, chưa cần thu âm.",
+        "stretch": "So sánh trailer gợi mở với trailer kể sai để phân tích trách nhiệm chuyển thể."
+      },
+      {
+        "phase": "Kiểm người xem",
+        "minutes": 8,
+        "teacher": "Cho nhóm khác xem trước khi đọc nguồn.",
+        "student": "Nêu dự đoán và kiểm sau khi đọc.",
+        "question": "Lời dẫn nào làm người xem tưởng có chi tiết không tồn tại?",
+        "evidence": "Một lần sửa để trung thực hơn.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Kết mở và câu hỏi của truyện được bảo toàn.",
+        "support": "Cho bốn hình tượng có sẵn và mẫu câu hỏi mở, chưa cần thu âm.",
+        "stretch": "So sánh trailer gợi mở với trailer kể sai để phân tích trách nhiệm chuyển thể."
+      }
+    ],
+    "checklist": [
+      "Thời lượng sáu cảnh cộng thành 42 giây.",
+      "Mọi sự việc đều từ nguồn; lời dẫn có nhãn chuyển thể.",
+      "Kết mở và câu hỏi của truyện được bảo toàn.",
+      "Nhiệm vụ video trailer tác phẩm vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Chọn hình ảnh khơi câu hỏi mà không bịa cao trào.",
+      "Dẫn chứng truy được về Chiếc thẻ chưa gửi; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "MED04",
+    "title": "Bảo tàng văn học số",
+    "englishTitle": "Digital Literary Museum",
+    "description": "Sáu trạm giám tuyển về Truyện Kiều: thông tin có nguồn, hình tượng tự dựng và câu hỏi đọc bản văn được phép.",
+    "gradeLevels": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "competencies": [
+      "Văn học",
+      "Thẩm mỹ",
+      "Đọc hiểu",
+      "Tự học"
+    ],
+    "textGenres": [
+      "Truyện thơ",
+      "Văn bản thông tin"
+    ],
+    "difficulty": "Nâng cao",
+    "estimatedTime": 75,
+    "work": "Phòng đọc Truyện Kiều",
+    "author": "Nguyễn Du; thiết kế giám tuyển: Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "paraphrase",
+    "sourceText": "Truyện Kiều của Nguyễn Du là truyện thơ viết bằng chữ Nôm, theo thể lục bát. Bảo tàng Văn học Việt Nam ghi tác phẩm có 3254 câu và giới thiệu các ấn bản thuộc bộ sưu tập. Sáu trạm dưới đây là thiết kế giám tuyển của bộ học liệu, không phải bản sao hiện vật bảo tàng.",
+    "sourceReferences": [
+      "KIEU",
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Phân biệt thông tin nguồn, hiện vật và thiết kế diễn giải.",
+      "Đặt câu hỏi đọc từ thể loại và bản văn có nguồn.",
+      "Viết nhãn trưng bày có căn cứ cùng giới hạn diễn giải."
+    ],
+    "pedagogy": {
+      "problem": "Bảo tàng số dễ trộn ảnh minh họa với hiện vật và truyền thông tin chưa có nguồn như lịch sử chắc chắn.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Hình đẹp có thể bị hiểu là ảnh hiện vật hoặc nguồn gốc; nhãn SELF phải luôn đi cùng hình.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Phân biệt thông tin nguồn, hiện vật và thiết kế diễn giải. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Giám tuyển bảo tàng văn học số và người hướng dẫn kiểm nguồn",
+      "task": "Thiết kế sáu trạm Phòng đọc Truyện Kiều, chỉ dùng sự kiện được nguồn KIEU hỗ trợ; tách hình tượng mới, tư liệu và nhiệm vụ người đọc.",
+      "pedagogicalRequirements": [
+        "Mỗi trạm phải buộc người xem đặt hoặc giải một câu hỏi.",
+        "Giữ nguồn cạnh thông tin thực chứng.",
+        "Đọc bản văn thật là bước tiếp theo bắt buộc trước phân tích đoạn."
+      ],
+      "contentRequirements": [
+        "Có sáu nhãn trưng bày hoàn chỉnh.",
+        "Thông tin chữ Nôm, lục bát và 3254 câu ghi đúng phạm vi nguồn.",
+        "Hình tự dựng và cặp lục bát minh họa có nhãn SELF."
+      ],
+      "creativeDirection": "Museum exhibition với sáu gian, giấy ngà, navy và đồng; hình SVG tự dựng, không mô phỏng cổ vật giả.",
+      "outputSpecification": "Bảo tàng HTML sáu trạm có mở chú giải, trình chiếu và phiếu giám tuyển; tải HTML/in; mọi nguồn truy được.",
+      "constraints": [
+        "Không dùng ảnh bảo tàng khi chưa có quyền.",
+        "Không dựng một trang Nôm hay một ấn bản giả rồi gọi là hiện vật.",
+        "Không trích đoạn Kiều chưa có bản văn xác định hoặc gán hai câu SELF cho Nguyễn Du."
+      ],
+      "qualityAssurance": [
+        "Các sự kiện chỉ nằm trong phạm vi nguồn KIEU xác nhận.",
+        "Sáu trạm phân biệt rõ SELF và tư liệu.",
+        "Hai câu minh họa có đủ 6–8 tiếng và không được ghi là nguyên tác."
+      ],
+      "iteration": "Thêm một đoạn giáo viên cung cấp, cập nhật nhãn ấn bản–trang–diễn giải, rồi kiểm lại mọi chú giải phụ thuộc.",
+      "basic": "Dùng ba trạm tác giả–thể thơ–nguồn, với một phiếu kiểm.",
+      "advanced": "Đối chiếu hai ấn bản thật có trong lớp và lập hồ sơ khác biệt, không kết luận từ ảnh bìa."
+    },
+    "fields": [
+      {
+        "key": "curatorial_question",
+        "label": "Câu hỏi giám tuyển",
+        "type": "text",
+        "default": "Người đọc cần biết gì để phân biệt tác phẩm, bản văn và lời diễn giải?",
+        "help": "Giữ từng trạm trả lời một phần câu hỏi."
+      },
+      {
+        "key": "edition_record",
+        "label": "Thông tin bản văn sẽ bổ sung",
+        "type": "text",
+        "default": "Chưa bổ sung đoạn trích; chỉ sử dụng hồ sơ bảo tàng đã dẫn",
+        "help": "Khi có bản văn hợp pháp, ghi ấn bản và trang trước khi chú giải."
+      },
+      {
+        "key": "self_art_label",
+        "label": "Nhãn hình tự dựng",
+        "type": "text",
+        "default": "Minh họa học tập của bộ học liệu; không phải ảnh hiện vật",
+        "help": "Đặt cạnh các hình có thể gây nhầm là tư liệu."
+      }
+    ],
+    "showcase": {
+      "title": "Bảo tàng văn học số",
+      "subtitle": "Phòng đọc Truyện Kiều · Thông tin giám tuyển có nguồn",
+      "type": "museum",
+      "exhibits": [
+        {
+          "title": "Tác giả và tác phẩm",
+          "caption": "Nguyễn Du — Truyện Kiều",
+          "detail": "Hồ sơ mở đầu giữ một quan hệ đã được nguồn bảo tàng xác nhận. Từ quan hệ ấy, người đọc đặt câu hỏi về tác phẩm; chưa suy ra hoàn cảnh sáng tác hoặc ý định tác giả khi chưa có nguồn bổ sung.",
+          "source": "KIEU — quan hệ tác giả–tác phẩm; hình trưng bày do bộ học liệu dựng.",
+          "scene": "room",
+          "question": "Thông tin nào đã có nguồn, thông tin nào em muốn tìm tiếp?"
+        },
+        {
+          "title": "Chữ Nôm và việc đọc bản văn",
+          "caption": "Tác phẩm được viết bằng chữ Nôm.",
+          "detail": "Tấm trưng bày dùng đường nét chữ tượng trưng do bộ học liệu thiết kế, không giả làm một trang Nôm thật. Khi đọc một đoạn cụ thể, cần ghi rõ ấn bản, người phiên âm/chú giải và trang dùng.",
+          "source": "KIEU — thông tin chữ Nôm; thiết kế và hướng dẫn đọc: SELF.",
+          "scene": "library",
+          "question": "Vì sao một hình giống chữ cổ chưa đủ là tư liệu văn bản?"
+        },
+        {
+          "title": "Nhịp lục bát",
+          "caption": "Một cặp câu tự viết để nhìn nhịp 6–8, không trích Kiều.",
+          "detail": "Sân trường còn một nhành hoa / Bạn về giữ lại lời ca trong chiều. Hai câu do bộ học liệu viết: sáu rồi tám tiếng; hoa nối vần với ca. Dùng để thử nhịp trước khi đối chiếu một đoạn Kiều được giáo viên cung cấp.",
+          "source": "KIEU — thể lục bát; hai câu minh họa và hình nhịp: SELF.",
+          "scene": "school",
+          "question": "Vần nối ở đâu và nhịp em đọc có thể thay đổi thế nào?"
+        },
+        {
+          "title": "Con số và giới hạn",
+          "caption": "3254 câu theo bài giới thiệu của Bảo tàng Văn học Việt Nam.",
+          "detail": "Con số hỗ trợ hình dung quy mô tác phẩm, không thay việc đọc một đoạn. Không suy rằng mọi ấn bản có cùng số trang, cách chia đoạn hay cách trình bày. Ghi nguồn cạnh con số để người đọc kiểm lại.",
+          "source": "KIEU — số câu; nhận xét về cách dùng con số do bộ học liệu biên soạn.",
+          "scene": "room",
+          "question": "Con số này cho biết điều gì và chưa cho biết điều gì về trải nghiệm đọc?"
+        },
+        {
+          "title": "Bàn kiểm ấn bản",
+          "caption": "Phiếu đọc tư liệu — không phải bìa sách lịch sử được sao chép.",
+          "detail": "Trước khi trích, ghi tên bản, đơn vị xuất bản, người phiên âm/chú giải và số trang. So hai bản chỉ khi thực sự có trong tay; nếu chưa có, giữ câu hỏi để kiểm chứ không dựng dị bản. Bảng này là công cụ học tập, không phải danh mục hiện vật.",
+          "source": "KIEU — bảo tàng có giới thiệu các ấn bản; phiếu và bố cục: SELF.",
+          "scene": "library",
+          "question": "Một khác biệt chữ dùng cần được ghi nguồn tới mức nào để người khác kiểm?"
+        },
+        {
+          "title": "Phòng đáp lời hôm nay",
+          "caption": "Trạm sáng tạo của người đọc",
+          "detail": "Chọn một đoạn được phép dùng, ghi một hình ảnh khiến mình dừng lại và thử hai cách diễn giải. Sau đó làm một nhãn trưng bày gồm chi tiết, câu hỏi và giới hạn của cách đọc. Không lấy hình tự vẽ làm bằng chứng về đồ vật lịch sử.",
+          "source": "SELF — nhiệm vụ do bộ học liệu thiết kế, không phải thông tin hiện vật.",
+          "scene": "room",
+          "question": "Nếu bỏ nhãn nguồn và nhãn diễn giải, người xem có thể hiểu nhầm điều gì?"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Quy tắc giám tuyển",
+          "body": "Các thông tin ở phần nguồn được xác nhận từ bài bảo tàng: tác giả, chữ Nôm, thể lục bát, số câu và việc bảo tàng giới thiệu các ấn bản. Mọi cảnh, phiếu và lời mời đọc là thiết kế học tập mới. Không dùng ảnh hiện vật hoặc bìa sách của bảo tàng.",
+          "evidence": "Nguồn KIEU; thiết kế SELF.",
+          "question": "Nhãn nào giúp người xem phân biệt tư liệu và thiết kế?",
+          "teacher": "Giáo viên đối chiếu bản văn hợp pháp trước khi bổ sung đoạn trích.",
+          "tag": "Nguồn và quyền"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc nhãn nguồn",
+        "minutes": 8,
+        "teacher": "Giới thiệu nguồn KIEU và phạm vi các thông tin đã dẫn.",
+        "student": "Phân thẻ thông tin–câu hỏi–thiết kế.",
+        "question": "Hình giống cổ vật có đủ chứng minh nó là tư liệu không?",
+        "evidence": "Ba loại nhãn có ví dụ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Các sự kiện chỉ nằm trong phạm vi nguồn KIEU xác nhận.",
+        "support": "Dùng thẻ phân biệt thông tin–diễn giải–hình tượng và cho đọc bằng chữ thay hình.",
+        "stretch": "Mang hai ấn bản hợp pháp tới lớp, kiểm nguồn tới số trang và ghi khác biệt."
+      },
+      {
+        "phase": "Tham quan có nhiệm vụ",
+        "minutes": 15,
+        "teacher": "Phân sáu trạm và phiếu kiểm nguồn.",
+        "student": "Chọn hai trạm, ghi điều đã kiểm và điều cần tìm.",
+        "question": "Trạm nào yêu cầu có bản văn thật mới làm tiếp được?",
+        "evidence": "Phiếu tham quan có giới hạn.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Sáu trạm phân biệt rõ SELF và tư liệu.",
+        "support": "Dùng thẻ phân biệt thông tin–diễn giải–hình tượng và cho đọc bằng chữ thay hình.",
+        "stretch": "Mang hai ấn bản hợp pháp tới lớp, kiểm nguồn tới số trang và ghi khác biệt."
+      },
+      {
+        "phase": "Giám tuyển lại",
+        "minutes": 17,
+        "teacher": "Giao viết nhãn cho cặp lục bát SELF.",
+        "student": "Ghi nguồn, điều quan sát và câu hỏi cho người xem.",
+        "question": "Làm sao tránh gán câu tự viết cho Nguyễn Du?",
+        "evidence": "Nhãn trưng bày đã ghi quyền và nguồn.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Hai câu minh họa có đủ 6–8 tiếng và không được ghi là nguyên tác.",
+        "support": "Dùng thẻ phân biệt thông tin–diễn giải–hình tượng và cho đọc bằng chữ thay hình.",
+        "stretch": "Mang hai ấn bản hợp pháp tới lớp, kiểm nguồn tới số trang và ghi khác biệt."
+      },
+      {
+        "phase": "Đối chiếu và chia sẻ",
+        "minutes": 10,
+        "teacher": "Cho nhóm khác kiểm nhãn có thể gây hiểu nhầm.",
+        "student": "Sửa một nhãn và nêu lí do.",
+        "question": "Nếu người xem chỉ đọc nhãn này, họ sẽ biết chắc điều gì?",
+        "evidence": "Một bản giám tuyển sửa có căn cứ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Hai câu minh họa có đủ 6–8 tiếng và không được ghi là nguyên tác.",
+        "support": "Dùng thẻ phân biệt thông tin–diễn giải–hình tượng và cho đọc bằng chữ thay hình.",
+        "stretch": "Mang hai ấn bản hợp pháp tới lớp, kiểm nguồn tới số trang và ghi khác biệt."
+      }
+    ],
+    "checklist": [
+      "Các sự kiện chỉ nằm trong phạm vi nguồn KIEU xác nhận.",
+      "Sáu trạm phân biệt rõ SELF và tư liệu.",
+      "Hai câu minh họa có đủ 6–8 tiếng và không được ghi là nguyên tác.",
+      "Nhiệm vụ bảo tàng văn học số vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Phân biệt thông tin nguồn, hiện vật và thiết kế diễn giải.",
+      "Dẫn chứng truy được về Phòng đọc Truyện Kiều; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "MED05",
+    "title": "Triển lãm tranh minh họa",
+    "englishTitle": "Literary Illustration Exhibition",
+    "description": "Sáu tranh SVG diễn giải một truyện ngắn, với nhãn chi tiết–góc nhìn và câu hỏi để người xem kiểm căn cứ.",
+    "gradeLevels": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "competencies": [
+      "Thẩm mỹ",
+      "Văn học",
+      "Sáng tạo"
+    ],
+    "textGenres": [
+      "Truyện ngắn",
+      "Minh họa văn học"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 55,
+    "work": "Bậc thềm sau mưa",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Sau cơn mưa, bậc thềm trường giữ lại một vệt nước. Một chiếc lá mắc ở mép gạch, nghiêng như chiếc thuyền chưa chọn hướng. Em định gạt lá đi để lối bước sạch hơn, nhưng dừng lại khi thấy bóng cửa sổ trong vũng nhỏ. Bên trong, người bạn đang ngồi một mình với cuốn vở khép. Em không đoán ngay bạn buồn vì điều gì. Em nhấc chiếc lá khỏi lối đi, đặt nó dưới gốc cây rồi ngồi cách bạn một chỗ ghế. Ngoài kia, nắng trở lại chậm. Hai đứa chưa nói chuyện; khoảng ngồi trống giữa chúng em vẫn đủ cho một lời hỏi khi bạn muốn.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Nối quyết định minh họa với chi tiết nguồn.",
+      "Phân biệt điều quan sát với hình thêm làm áp đặt tâm trạng.",
+      "Viết nhãn tranh cho phép người xem diễn giải có căn cứ."
+    ],
+    "pedagogy": {
+      "problem": "Minh họa thường vẽ tâm trạng thành khuôn mặt có sẵn, lấp mọi khoảng trống của văn bản.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không vẽ một chiếc thuyền thật thay so sánh rồi gọi là sự việc nguồn.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Nối quyết định minh họa với chi tiết nguồn. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Giám tuyển minh họa văn học và người thiết kế nhãn tranh",
+      "task": "Tạo triển lãm sáu tranh SVG từ Bậc thềm sau mưa, mỗi tranh có chi tiết nguồn, quyết định thị giác và câu hỏi diễn giải.",
+      "pedagogicalRequirements": [
+        "Giữ khoảng chưa biết trong văn bản.",
+        "Cho giải thích bố cục, không chỉ đánh giá đẹp.",
+        "Người xem có thể nêu cách hiểu khác kèm căn cứ."
+      ],
+      "contentRequirements": [
+        "Có sáu nhãn tranh hoàn chỉnh.",
+        "Không thêm nước mắt, cái ôm hay lí do buồn chưa được kể.",
+        "Có ít nhất một nhãn nêu giới hạn diễn giải."
+      ],
+      "creativeDirection": "Sáu minh họa đa chất liệu vector: phẳng, đường nét, khoảng trắng, khung cận; cùng một bảng sắc sau mưa, không sáu bố cục giống nhau.",
+      "outputSpecification": "Triển lãm HTML/SVG sáu tranh, chú giải và câu hỏi; trình chiếu và bản in nhãn tranh.",
+      "constraints": [
+        "Không vẽ một chiếc thuyền thật thay so sánh rồi gọi là sự việc nguồn.",
+        "Không suy tâm trạng duy nhất qua cuốn vở khép.",
+        "Không dùng tranh của nghệ sĩ khi chưa có quyền."
+      ],
+      "qualityAssurance": [
+        "Mỗi tranh nêu được chi tiết nguồn trực tiếp.",
+        "Phần thêm bằng hình được ghi là quyết định minh họa.",
+        "Kết mở không bị đổi thành hòa giải chắc chắn."
+      ],
+      "iteration": "Thử bỏ nét mặt và dùng vị trí/khoảng trắng; xem ý nào còn được kể bằng hình.",
+      "basic": "Chọn ba tranh vệt nước, bàn tay, chỗ ghế và viết nhãn ngắn.",
+      "advanced": "Làm hai triển lãm cùng nguồn theo hai điểm nhìn rồi đối chiếu cách dẫn người xem."
+    },
+    "fields": [
+      {
+        "key": "visual_focus",
+        "label": "Điểm tựa thị giác",
+        "type": "text",
+        "default": "Vệt nước; bàn tay dừng; chỗ ghế trống",
+        "help": "Mỗi hình cần trở lại chi tiết nguồn."
+      },
+      {
+        "key": "ambiguity_rule",
+        "label": "Điều cần để mở",
+        "type": "text",
+        "default": "Không xác nhận lí do buồn hoặc kết thúc hòa giải",
+        "help": "Khoảng trống là một phần việc đọc."
+      }
+    ],
+    "showcase": {
+      "title": "Triển lãm tranh minh họa",
+      "subtitle": "Bậc thềm sau mưa · Ngữ liệu tự biên soạn",
+      "type": "exhibition",
+      "exhibits": [
+        {
+          "title": "Vệt nước giữ trời",
+          "caption": "Góc nhìn thấp, nền sân rộng; một mảng nước nhỏ phản chiếu cửa sổ.",
+          "detail": "Tranh làm nổi tương quan nhỏ–rộng: một chi tiết ít được chú ý mở một cách nhìn khác. Không biến vệt nước thành biểu tượng có một đáp án bắt buộc.",
+          "source": "SELF — chi tiết vệt nước và bóng cửa sổ trong nguồn.",
+          "scene": "school",
+          "question": "Vì sao hạ điểm nhìn có thể làm đổi điều người xem chú ý?"
+        },
+        {
+          "title": "Chiếc thuyền chưa đi",
+          "caption": "Lá ở mép gạch, hình nghiêng trên nền nước.",
+          "detail": "Hình lá như thuyền bám so sánh của nguồn. Góc tranh giữ lại cảm giác chưa chọn hướng, thay vì vẽ một chiếc thuyền thật không có trong truyện.",
+          "source": "SELF — hình so sánh chiếc lá và thuyền.",
+          "scene": "river",
+          "question": "Nếu vẽ thành thuyền thật, người xem có thể nhầm điều gì?"
+        },
+        {
+          "title": "Bàn tay dừng lại",
+          "caption": "Khung cận bàn tay và lá, không hoàn tất hành động gạt đi.",
+          "detail": "Khoảnh khắc dừng cho thấy nhân vật chuyển từ làm sạch lối bước sang nhìn thêm. Tranh không cần vẽ nét mặt bi kịch để người xem nhận ra thay đổi.",
+          "source": "SELF — nhân vật định gạt lá nhưng dừng lại.",
+          "scene": "school",
+          "question": "Một hành động chưa làm có thể kể điều gì?"
+        },
+        {
+          "title": "Cuốn vở khép",
+          "caption": "Người bạn và cuốn vở, gương mặt giản lược để giữ điều chưa biết.",
+          "detail": "Nguồn chỉ cho biết bạn ngồi một mình với vở khép. Tranh giữ tư thế và đồ vật, không thêm nước mắt hay lí do buồn khi chưa được kể.",
+          "source": "SELF — không suy đoán nguyên nhân tâm trạng.",
+          "scene": "room",
+          "question": "Chi tiết nào là quan sát và chi tiết nào dễ bị người vẽ thêm?"
+        },
+        {
+          "title": "Một chỗ ghế",
+          "caption": "Hai người ngồi cách nhau một chỗ; nhịp khoảng trắng lớn hơn nét mặt.",
+          "detail": "Khoảng trống không tự động là xa cách; có thể được đọc như chỗ dành cho quyền lựa chọn. Đây là gợi ý diễn giải, cần nối với câu khi bạn muốn.",
+          "source": "SELF — khoảng ghế và lời kể cuối nguồn.",
+          "scene": "room",
+          "question": "Em có thể đề xuất một cách hiểu khác của khoảng trống không?"
+        },
+        {
+          "title": "Nắng trở lại chậm",
+          "caption": "Ánh sáng đi từ sân vào phòng, hai nhân vật chưa đối thoại.",
+          "detail": "Kết tranh giữ trạng thái chưa nói chuyện. Một lời hỏi chưa xuất hiện vẫn có thể hiện diện như khả năng; không vẽ một cái ôm để kết thay nguồn.",
+          "source": "SELF — nắng trở lại và lời hỏi khi bạn muốn.",
+          "scene": "school",
+          "question": "Vì sao giữ kết mở có thể quan trọng hơn kết vui ngay?"
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc và giới hạn",
+        "minutes": 6,
+        "teacher": "Cho đánh dấu điều được kể và điều chưa biết.",
+        "student": "Chọn ba chi tiết để minh họa.",
+        "question": "Nguồn có nói bạn đang khóc không?",
+        "evidence": "Bảng chi tiết–giới hạn.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Mỗi tranh nêu được chi tiết nguồn trực tiếp.",
+        "support": "Cho mẫu nhãn gồm Tôi thấy–Tôi hiểu–Tôi còn hỏi.",
+        "stretch": "So sánh tác dụng của hai khoảng trống trong cùng tranh."
+      },
+      {
+        "phase": "Tham quan tranh",
+        "minutes": 12,
+        "teacher": "Giao mỗi nhóm hai nhãn để kiểm.",
+        "student": "Nối hình với bằng chứng, đánh dấu phần thêm.",
+        "question": "Hình nào đang dẫn người xem tới một cách hiểu?",
+        "evidence": "Phiếu xem tranh có căn cứ.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Phần thêm bằng hình được ghi là quyết định minh họa.",
+        "support": "Cho mẫu nhãn gồm Tôi thấy–Tôi hiểu–Tôi còn hỏi.",
+        "stretch": "So sánh tác dụng của hai khoảng trống trong cùng tranh."
+      },
+      {
+        "phase": "Viết nhãn mới",
+        "minutes": 14,
+        "teacher": "Yêu cầu nhãn chứa câu hỏi, không áp đáp án.",
+        "student": "Viết và trao đổi một nhãn diễn giải.",
+        "question": "Nếu người xem hiểu khác, nhãn có mở chỗ cho họ không?",
+        "evidence": "Nhãn tranh có câu hỏi.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Kết mở không bị đổi thành hòa giải chắc chắn.",
+        "support": "Cho mẫu nhãn gồm Tôi thấy–Tôi hiểu–Tôi còn hỏi.",
+        "stretch": "So sánh tác dụng của hai khoảng trống trong cùng tranh."
+      },
+      {
+        "phase": "Sửa minh họa",
+        "minutes": 8,
+        "teacher": "Mời nhóm khác chỉ một chi tiết áp đặt.",
+        "student": "Sửa hoặc bảo vệ bằng nguồn.",
+        "question": "Có cách nào kể ý bằng bố cục thay vì nét mặt?",
+        "evidence": "Bản minh họa và giải thích sửa.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Kết mở không bị đổi thành hòa giải chắc chắn.",
+        "support": "Cho mẫu nhãn gồm Tôi thấy–Tôi hiểu–Tôi còn hỏi.",
+        "stretch": "So sánh tác dụng của hai khoảng trống trong cùng tranh."
+      }
+    ],
+    "checklist": [
+      "Mỗi tranh nêu được chi tiết nguồn trực tiếp.",
+      "Phần thêm bằng hình được ghi là quyết định minh họa.",
+      "Kết mở không bị đổi thành hòa giải chắc chắn.",
+      "Nhiệm vụ triển lãm tranh minh họa vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Nối quyết định minh họa với chi tiết nguồn.",
+      "Dẫn chứng truy được về Bậc thềm sau mưa; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  },
+  {
+    "id": "MED06",
+    "title": "Sách tương tác đa phương tiện",
+    "englishTitle": "Interactive Literary Book",
+    "description": "Sáu trang đọc–xem–ghi câu hỏi về lá thư trạm gác rừng; hình tự dựng và lựa chọn có căn cứ.",
+    "gradeLevels": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "competencies": [
+      "Đọc hiểu",
+      "Tạo lập văn bản",
+      "Sáng tạo",
+      "Tự học"
+    ],
+    "textGenres": [
+      "Truyện ngắn",
+      "Thư"
+    ],
+    "difficulty": "Phát triển",
+    "estimatedTime": 50,
+    "work": "Lá thư từ trạm gác rừng",
+    "author": "Bộ học liệu Ngữ văn, 2026",
+    "sourceType": "original",
+    "sourceText": "Ở trạm gác rừng, bố gửi cho An một lá thư không có ảnh chụp. Bố kể tiếng mưa trên mái tôn, con đường đất sau đêm nước lên và chiếc cầu nhỏ phải chờ kiểm tra trước khi qua. An muốn vẽ ngay một chuyến phiêu lưu thật hào hứng. Đọc tới cuối, em thấy bố chỉ hỏi ở nhà cây mới trồng đã có lá chưa. An mang thư ra cửa sổ, nhìn chậu cây và viết câu trả lời đầu tiên. Trong tranh, em giữ những việc bố đã kể, đặt dấu hỏi ở điều mình chỉ tưởng tượng. Lá thư hồi âm không còn là một câu chuyện về người hùng đi qua mọi trở ngại; nó kể việc hai người ở xa cùng học cách chăm một nơi mình đang sống.",
+    "sourceReferences": [
+      "SELF",
+      "CT2018"
+    ],
+    "objectives": [
+      "Theo dõi mạch thay đổi của người đọc lá thư.",
+      "Phân biệt việc nguồn kể với tưởng tượng khi minh họa.",
+      "Viết hồi âm ngắn giữ điều biết và điều muốn hỏi."
+    ],
+    "pedagogy": {
+      "problem": "Sách đa phương tiện dễ dùng hình như bằng chứng thật và làm học sinh xem thay đọc.",
+      "stage": "Vận dụng",
+      "organization": "Nhóm ba học sinh, sau đó chia sẻ cặp đôi",
+      "aiValue": "Chuẩn bị các phương án và câu hỏi để giáo viên đối chiếu; học sinh vẫn phải đọc nguồn và giải thích lựa chọn.",
+      "risk": "Không thay nguồn bằng ảnh giả được gọi là ảnh trạm gác thật.",
+      "reference": "Yêu cầu thiết kế tham chiếu mạch đọc, viết, nói và nghe: Theo dõi mạch thay đổi của người đọc lá thư. Đây là đề xuất hoạt động, không phải mã yêu cầu cần đạt hay phân phối một bộ SGK."
+    },
+    "prompt": {
+      "role": "Biên tập viên sách tương tác cho người đọc trẻ",
+      "task": "Làm sách HTML sáu trang từ Lá thư từ trạm gác rừng; mỗi trang có hình tự dựng, câu hỏi và việc ghi lại bằng chứng.",
+      "pedagogicalRequirements": [
+        "Đọc chữ trước khi suy từ hình.",
+        "Cho người đọc giữ câu hỏi chưa trả lời.",
+        "Một tương tác phải dẫn tới ghi điều hiểu hoặc chỉnh điều đoán."
+      ],
+      "contentRequirements": [
+        "Sáu trang nối đúng mạch lá thư–bản vẽ–hồi âm.",
+        "Hình minh họa có nhãn tự dựng.",
+        "Trang cuối có nhiệm vụ viết hồi âm hữu hạn."
+      ],
+      "creativeDirection": "Sách giấy khổ ngang, các cửa sổ cảnh rừng và phòng đọc; navy, xanh lá trầm, điểm vàng thư.",
+      "outputSpecification": "Sách HTML sáu trang có điều khiển trước–sau, trình chiếu, câu hỏi và bản in; xuất HTML kèm nội dung đầy đủ.",
+      "constraints": [
+        "Không thay nguồn bằng ảnh giả được gọi là ảnh trạm gác thật.",
+        "Không đưa khuyến nghị di chuyển qua cầu sau mưa từ câu chuyện.",
+        "Không tự thêm chiến công, loài cây hay địa danh chưa có nguồn."
+      ],
+      "qualityAssurance": [
+        "Sáu trang bảo toàn mạch nguồn.",
+        "Câu hỏi buộc phân biệt kể và tưởng tượng.",
+        "Hồi âm sáng tạo được tách khỏi câu nguồn."
+      ],
+      "iteration": "Đọc thử không hình rồi mở hình, so sánh chi tiết nào được hỗ trợ và chi tiết nào bị dẫn sai.",
+      "basic": "Dùng ba trang thư–dấu hỏi–hồi âm với một câu hỏi mỗi trang.",
+      "advanced": "Thêm trang chú giải nguồn hình và đề nghị người đọc sửa một suy đoán."
+    },
+    "fields": [
+      {
+        "key": "reading_stop",
+        "label": "Điểm dừng đọc",
+        "type": "text",
+        "default": "Cuối thư: cây mới trồng đã có lá chưa",
+        "help": "Đặt điểm dừng ở chỗ làm đổi cách hiểu."
+      },
+      {
+        "key": "response_length",
+        "label": "Độ dài hồi âm",
+        "type": "text",
+        "default": "3 câu: điều quan sát, cảm nghĩ có căn cứ, câu hỏi",
+        "help": "Không yêu cầu AI viết thay lá thư của học sinh."
+      }
+    ],
+    "showcase": {
+      "title": "Sách tương tác đa phương tiện",
+      "subtitle": "Lá thư từ trạm gác rừng · Ngữ liệu tự biên soạn",
+      "type": "book",
+      "panels": [
+        {
+          "title": "Lá thư không ảnh",
+          "caption": "An nhận thư từ trạm gác rừng. Trang chỉ có chữ kể, chưa có hình chứng thực.",
+          "dialogue": "Câu hỏi đọc: em biết điều gì qua lời kể, chưa biết điều gì bằng mắt?",
+          "scene": "room",
+          "speaker": "Người hướng dẫn đọc",
+          "mood": "tò mò",
+          "teacher": "Giữ phân biệt nguồn chữ và hình do người đọc tưởng tượng."
+        },
+        {
+          "title": "Ba chi tiết ở nơi xa",
+          "caption": "Mưa trên mái tôn, đường đất sau đêm nước lên, cầu nhỏ chờ kiểm tra.",
+          "dialogue": "Câu hỏi đọc: chi tiết nào cho thấy cần chờ thay vì vội đi?",
+          "scene": "forest",
+          "speaker": "Người hướng dẫn đọc",
+          "mood": "thận trọng",
+          "teacher": "Không đưa chỉ dẫn vượt lũ hay khảo sát cầu thực tế từ tranh."
+        },
+        {
+          "title": "Bản vẽ đầu tiên",
+          "caption": "An định kể một chuyến phiêu lưu, nhưng dừng lại ở câu cuối thư.",
+          "dialogue": "Câu hỏi đọc: mong muốn của An có thể làm lệch lời bố thế nào?",
+          "scene": "room",
+          "speaker": "Người hướng dẫn đọc",
+          "mood": "cân nhắc",
+          "teacher": "Hình phiêu lưu là ý định của nhân vật, không phải sự việc người bố đã trải qua."
+        },
+        {
+          "title": "Cây ở cửa sổ",
+          "caption": "Bố hỏi cây mới trồng đã có lá chưa. An bước tới cửa sổ để nhìn.",
+          "dialogue": "Câu hỏi đọc: vì sao việc chăm cây nối được hai nơi xa nhau?",
+          "scene": "room",
+          "speaker": "Người hướng dẫn đọc",
+          "mood": "gần gũi",
+          "teacher": "Đây là câu hỏi diễn giải; chấp nhận ý khác có căn cứ."
+        },
+        {
+          "title": "Dấu hỏi trên tranh",
+          "caption": "An giữ việc bố kể và đánh dấu nơi mình chỉ tưởng tượng.",
+          "dialogue": "Câu hỏi đọc: em sẽ đặt dấu hỏi ở đâu nếu làm người minh họa?",
+          "scene": "forest",
+          "speaker": "Người hướng dẫn đọc",
+          "mood": "tự kiểm",
+          "teacher": "Cho học sinh bổ sung nhãn Từ thư / Tưởng tượng, không chỉ dấu màu."
+        },
+        {
+          "title": "Lá thư hồi âm",
+          "caption": "An viết về cây ở nhà; hai người cùng chăm nơi mình sống, không cần biến ai thành người hùng toàn năng.",
+          "dialogue": "Nhiệm vụ: viết ba câu hồi âm, một điều em biết và một câu muốn hỏi.",
+          "scene": "room",
+          "speaker": "Người hướng dẫn đọc",
+          "mood": "kết nối",
+          "teacher": "Phần viết mới phải ghi là hồi âm sáng tạo, không câu nguồn."
+        }
+      ]
+    },
+    "workflow": [
+      {
+        "phase": "Đọc nguồn chữ",
+        "minutes": 6,
+        "teacher": "Cho học sinh đọc đoạn chưa xem hình.",
+        "student": "Ghi ba việc bố kể và một điều muốn hỏi.",
+        "question": "Chi tiết nào em chỉ đang hình dung?",
+        "evidence": "Phiếu biết–đoán–hỏi.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Sáu trang bảo toàn mạch nguồn.",
+        "support": "Cho bảng Từ thư/Tưởng tượng và cho trả lời bằng gạch đầu dòng trước khi viết câu.",
+        "stretch": "Thiết kế một trang để người đọc lựa chọn cách diễn giải rồi phải nêu căn cứ."
+      },
+      {
+        "phase": "Đọc sách tương tác",
+        "minutes": 12,
+        "teacher": "Mở từng trang và yêu cầu dừng ghi.",
+        "student": "Đối chiếu hình với câu nguồn.",
+        "question": "Hình có làm em tưởng một việc đã xảy ra không?",
+        "evidence": "Một nhãn hình có nguồn.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Câu hỏi buộc phân biệt kể và tưởng tượng.",
+        "support": "Cho bảng Từ thư/Tưởng tượng và cho trả lời bằng gạch đầu dòng trước khi viết câu.",
+        "stretch": "Thiết kế một trang để người đọc lựa chọn cách diễn giải rồi phải nêu căn cứ."
+      },
+      {
+        "phase": "Viết hồi âm",
+        "minutes": 14,
+        "teacher": "Giữ nhiệm vụ ba câu và đọc lại câu cuối thư.",
+        "student": "Viết bằng điều mình quan sát hoặc trải nghiệm phù hợp.",
+        "question": "Câu nào cần được ghi là sáng tạo?",
+        "evidence": "Ba câu hồi âm và chú thích.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Hồi âm sáng tạo được tách khỏi câu nguồn.",
+        "support": "Cho bảng Từ thư/Tưởng tượng và cho trả lời bằng gạch đầu dòng trước khi viết câu.",
+        "stretch": "Thiết kế một trang để người đọc lựa chọn cách diễn giải rồi phải nêu căn cứ."
+      },
+      {
+        "phase": "Trao đổi sửa",
+        "minutes": 8,
+        "teacher": "Cho bạn đọc chỉ một chỗ suy quá nguồn.",
+        "student": "Sửa câu hoặc thêm nhãn giới hạn.",
+        "question": "Để một câu hỏi mở có làm lá thư yếu đi không?",
+        "evidence": "Bản hồi âm sau phản hồi.",
+        "assessment": "Đối chiếu minh chứng với yêu cầu: Hồi âm sáng tạo được tách khỏi câu nguồn.",
+        "support": "Cho bảng Từ thư/Tưởng tượng và cho trả lời bằng gạch đầu dòng trước khi viết câu.",
+        "stretch": "Thiết kế một trang để người đọc lựa chọn cách diễn giải rồi phải nêu căn cứ."
+      }
+    ],
+    "checklist": [
+      "Sáu trang bảo toàn mạch nguồn.",
+      "Câu hỏi buộc phân biệt kể và tưởng tượng.",
+      "Hồi âm sáng tạo được tách khỏi câu nguồn.",
+      "Nhiệm vụ sách tương tác đa phương tiện vừa sức với khối đề xuất; đã đối chiếu chương trình và sách đang dùng.",
+      "Mỗi quyết định phục vụ mục tiêu: Theo dõi mạch thay đổi của người đọc lá thư.",
+      "Dẫn chứng truy được về Lá thư từ trạm gác rừng; lời thoại thêm hoặc hình diễn giải có nhãn riêng.",
+      "Chấp nhận cách diễn giải khác khi giải thích được bằng chứng; không lấy thẩm mỹ làm đáp án duy nhất.",
+      "Chữ, tương phản, thứ tự đọc và bàn phím giúp đọc được nội dung; có bản in thay thế.",
+      "Ngữ liệu có nguồn/quyền sử dụng rõ; không nhập thông tin nhận diện học sinh; học sinh tự nêu lý do và sửa sản phẩm."
+    ],
+    "tools": [
+      "Công cụ hội thoại AI do giáo viên lựa chọn",
+      "Trình duyệt có hỗ trợ HTML và SVG",
+      "Trình soạn thảo văn bản"
+    ]
+  }
+]

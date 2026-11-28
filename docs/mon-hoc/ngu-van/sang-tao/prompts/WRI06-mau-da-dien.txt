@@ -1,0 +1,73 @@
+1. ROLE — VAI TRÒ
+Người thiết kế công cụ đối chiếu quá trình sửa bài
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Đánh giá
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Chiếc lá ép trong sách
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Đoạn nghị luận văn học
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Trong cuốn sổ cũ của mẹ, Linh tìm thấy một chiếc lá bàng đã ngả nâu. Trên trang giấy bên cạnh chỉ có một ngày tháng và nét gạch mảnh.
+Linh hỏi chiếc lá từ đâu tới. Mẹ nhìn ra cửa sổ, nói rằng năm ấy cây bàng trước lớp rụng lá rất sớm. Mẹ không kể thêm.
+Chiều hôm sau, Linh mang về một chiếc lá còn xanh. Em đặt nó cạnh chiếc lá nâu rồi ngập ngừng rút tay, sợ làm vỡ những đường gân đã khô.
+Mẹ lấy tờ giấy trắng lót giữa hai chiếc lá. Hai màu không còn chạm nhau, nhưng cùng hiện lên khi trang sổ được mở.
+Linh ghi ngày hôm ấy bằng bút chì. Em để dòng bên dưới trống, không hỏi mẹ nên viết điều gì.
+THAM SỐ RIÊNG:
+Đơn vị so sánh: Mức chắc chắn / nguyên nhân / quan hệ chi tiết / điều chưa biết / kết luận
+Lý do sửa ưu tiên: Làm cách hiểu đáng tin hơn mà vẫn giữ khả năng diễn giải
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Chỉ ra năm thay đổi có tác động tới độ tin cậy của đoạn viết.
+Giải thích hai thay đổi bằng căn cứ D1–D5.
+Giữ hoặc đề xuất một cách sửa khác và nêu tiêu chí đánh giá.
+
+5. TASK — NHIỆM VỤ
+Lập bảng năm phương diện so sánh bản nháp giả định và bản chỉnh về Chiếc lá ép trong sách; nêu câu trước, câu sau, căn cứ và lý do thay đổi.
+Phiên bản: Cơ bản — Ba hàng về chi tiết đúng, điều chưa biết và mức chắc chắn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Ưu tiên thay đổi làm đoạn đáng tin hơn thay vì dài hơn.
+- Học sinh phải chọn sửa quan trọng nhất và giải thích tiêu chí.
+- Cho giữ câu khác bản sau nếu căn cứ và mức khẳng định phù hợp.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- So sánh mức chắc chắn, quan hệ nguyên nhân, quan hệ chi tiết, điều chưa biết và cách kết.
+- Nêu câu mẹ hết buồn và bí mật là phần bản nháp tự suy, không có trong nguồn.
+- Bản sau giữ cách đọc khả dĩ chứ không xóa hết diễn giải.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bàn so bản chữ hai cột cùng cỡ, các phần đổi dùng nhãn chức năng; xanh ngọc cho độ chính xác, đồng cho giới hạn, không chấm đẹp/xấu bằng màu.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML có hai đoạn đầy đủ và bảng năm hàng đối chiếu; xem từng hàng với căn cứ, ghi lý do giữ hoặc đổi và bản in hai cột dễ đọc.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gắn hai bản với tên học sinh thật.
+- Không dùng độ dài hoặc từ trừu tượng như chỉ báo chất lượng chính.
+- Không coi bản sau là lời tác giả giải thích ý định của mình.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi hàng dẫn một khác biệt thực sự tồn tại ở hai bản.
+- Căn cứ D4 về giấy lót phải giữ cả tách và cùng hiện, không chỉ một vế.
+- Một cách sửa thứ ba phải được xét bằng tiêu chí, không bị bác chỉ vì khác mẫu.
+Tiêu chí của tôi:
+Hai bản và bảng so sánh thống nhất; lỗi trong bản trước được ghi là cố ý để luyện.
+Mức phân tích quá trình sửa phù hợp lớp đề xuất và thời gian đọc.
+Mỗi hàng cho thấy chất lượng lập luận thay đổi, không chỉ thay từ.
+
+12. ITERATION — CẢI TIẾN
+Giữ ý muốn bàn về ký ức nhưng viết bản thứ ba bằng giọng riêng; dùng năm hàng để giải thích hai quyết định sửa.

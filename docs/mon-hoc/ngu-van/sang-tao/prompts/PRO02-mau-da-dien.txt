@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Chuyên viên phân tích minh chứng đánh giá Ngữ văn và biên tập báo cáo có giới hạn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Đánh giá
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Đọc minh chứng trước khi kết luận
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản thông tin
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Báo cáo này dùng mười hai hồ sơ hư cấu để tập phân tích minh chứng sau một nhiệm vụ đọc–viết–trao đổi. Mã 0–3 là quy ước mức thể hiện trong nhiệm vụ đã quan sát, không phải điểm thi chính thức hay hồ sơ năng lực toàn diện. Hai nhóm A/Bchỉ giúp minh họa bộ lọc, không đại diện hai lớp thật.
+Người viết báo cáo phải kiểm tổng, mẫu số và giới hạn trước khi đề xuất hỗ trợ. Khi thấy nhiều bản viết cần đọc thêm, việc tiếp theo là xem bài gốc và điều kiện làm bài, chứ không suy ngay nguyên nhân ở người học hoặc phương pháp. Mọi kết luận về tác động đều cần thiết kế và minh chứng khác.
+THAM SỐ RIÊNG:
+Phạm vi báo cáo: 12 hồ sơ hư cấu của một nhiệm vụ
+Khoảng hỗ trợ dự kiến: 7 ngày sau khi đọc lại bài gốc
+Giới hạn bắt buộc: Không suy nguyên nhân hoặc thành tích từ chênh lệch nhóm
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Kiểm đúng phép cộng và mẫu số của thống kê.
+Viết phát hiện có phạm vi thay vì suy nguyên nhân.
+Đề xuất việc đọc bài gốc và hỗ trợ có thể theo dõi.
+
+5. TASK — NHIỆM VỤ
+Tạo báo cáo từ12 bản ghi mô phỏng, kiểm phép tính, phát hiện nhu cầu đọc thêm và lập kế hoạch hỗ trợ7 ngày.
+Phiên bản: Cơ bản — Một bảng và hai phát hiện có phạm vi, không so nhóm.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Bắt đầu bằng phạm vi và chú giải dữ liệu.
+- Mọi phát hiện nối với việc đọc minh chứng gốc.
+- Tách mô tả, giả thuyết nguyên nhân và quyết định hỗ trợ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có tổng24/18/21/23 và trung bình bốn mã.
+- Liệt kê6 ID có mã viết<=1, không nêu tên.
+- Có kế hoạch7 ngày, người phụ trách và dấu hiệu theo dõi.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Báo cáo editorial với một biểu đồ gọn, bảng dữ liệu kiểm được và ô giới hạn nổi rõ.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Báo cáo5 phần, bảng12 hàng, ba phát hiện và kế hoạch hỗ trợ; xuất theo định dạng thực tế triển khai.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không viết đã cải thiện khi chưa có dữ liệu sau.
+- Không suy người học lười hoặc giáo viên dạy kém.
+- Không chuyển mã 0–3 thành điểm thi chính thức.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Cộng đúng tổng24,18,21,23.
+- Đếm đúng6/12 bản viết<=1 và nhómA2, nhómB4.
+- Mỗi câu kết luận có nhãn phạm vi và không gán quan hệ nhân quả.
+Tiêu chí của tôi:
+Tổng, trung bình và số 6/12 khớp bảng.
+Mô tả mã phù hợp nhiệm vụ được đánh giá.
+Phát hiện nối với hoạt động hỗ trợ có thể làm.
+
+12. ITERATION — CẢI TIẾN
+Rà một câu suy diễn trong báo cáo, viết lại thành phát hiện và câu hỏi cần kiểm.

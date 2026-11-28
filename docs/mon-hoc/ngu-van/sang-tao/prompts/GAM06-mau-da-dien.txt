@@ -1,0 +1,70 @@
+1. ROLE — VAI TRÒ
+Nhà thiết kế trò chơi ngôn ngữ và người hướng dẫn đọc hình ảnh văn học.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 7
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 35 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Bến đọc sau cơn mưa
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Sau cơn mưa, thư viện như một bến nhỏ. Những chiếc ghế chờ người đọc ghé vào, còn trang sách mở thành những ô cửa. Lan nói em tìm thấy một con đường trong câu chuyện về người biết nhận lỗi. Minh lại bảo con đường ấy không nằm sẵn trên giấy; người đọc phải bước bằng câu hỏi của mình.
+Cô thủ thư đặt một chậu cây ở cửa sổ. Ánh sáng đi qua lá, rơi lên cuốn sách chưa ai mượn. Không có chuyến tàu nào chạy qua sân trường, nhưng khi chuông reo, hai bạn mang theo một câu hỏi mới. Thư viện vẫn ở đó, còn cuộc trò chuyện có thể đi rất xa.
+THAM SỐ RIÊNG:
+Hình ảnh trọng tâm: Bến nhỏ; ô cửa; con đường
+Điều kiện diễn giải: Nêu chi tiết, giải thích mối nối và chấp nhận phản biện
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nêu được nét tương đồng làm cơ sở cho một hình ảnh.
+Phân biệt nghĩa tả thực với gợi nghĩa trong ngữ cảnh.
+Đề xuất cách hiểu khác kèm chi tiết hỗ trợ.
+
+5. TASK — NHIỆM VỤ
+Tạo bốn thử thách về bến nhỏ, ô cửa, con đường và điều kiện của cách hiểu khác trong văn bản Bến đọc sau cơn mưa.
+Phiên bản: Cơ bản — Hai hình ảnh và khung “Giống nhau ở… nên gợi…”.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đi từ hình ảnh cụ thể tới nét tương đồng và tác dụng.
+- Phân biệt lựa chọn được hỗ trợ rõ nhất với đáp án duy nhất cho mọi người.
+- Kết thúc phải có lượt học sinh đề xuất cách đọc mới.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Mỗi câu có phương án đọc literal và phương án khẳng định tuyệt đối để phản biện.
+- Phản hồi chỉ ra chi tiết gợi nghĩa, không chỉ gọi tên ẩn dụ.
+- Có ô ghi cách hiểu khác và hai căn cứ.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Minh họa bến–cửa sổ bằng nét mực xanh và vàng sáng; không vẽ thư viện thành bến tàu như sự kiện thật.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML bốn câu có phản hồi ngữ cảnh, thẻ hình ảnh và bản in; phần mở cho diễn giải cá nhân.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán văn bản này cho tác giả có thật.
+- Không khẳng định một biểu tượng luôn có cùng nghĩa.
+- Không chấm cảm thụ bằng số lần đoán.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Các đáp án mẫu là 0,1,2,1; giải thích đều nối về ngữ cảnh.
+- Cách hiểu khác có thể được thảo luận nếu nêu chi tiết.
+- Kiểm tra hình minh họa không gây nhầm sự kiện tả thực.
+Tiêu chí của tôi:
+Phản hồi giải thích tác dụng, không chỉ nêu tên tu từ.
+Ngữ liệu và câu hỏi vừa mức ngôn ngữ đề xuất.
+Mục tiêu đọc gợi nghĩa được thể hiện trong mỗi thử thách.
+
+12. ITERATION — CẢI TIẾN
+Đổi một hình ảnh, viết lại hai câu văn và kiểm tra tác dụng biểu cảm mới.

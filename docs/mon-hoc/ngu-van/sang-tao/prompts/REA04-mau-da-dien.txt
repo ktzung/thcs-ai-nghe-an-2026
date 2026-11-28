@@ -1,0 +1,73 @@
+1. ROLE — VAI TRÒ
+Nhà thiết kế trạm học tập đọc hiểu có trách nhiệm cá nhân
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Cánh cửa thư viện
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Giờ ra chơi, Minh đứng ở cửa thư viện. Bên trong, chiếc bàn gần cửa sổ đã kín người; em nghĩ phòng đọc không còn chỗ cho mình.
+Cô thủ thư chỉ chiếc ghế dài sát giá sách. Minh ngồi xuống, đặt cặp lên đùi. Qua ô cửa sổ, em thấy đội bóng đang chia lại người.
+Trên bàn mượn sách có một tờ giấy: “Ai cũng có thể đề nghị một cuốn sách”. Minh viết tên một tập truyện tranh rồi gấp mép giấy lại.
+Cuối buổi, bảng giới thiệu sách có thêm một ô trống mang tên “Bạn đọc chọn”. Cô thủ thư ghim mẩu giấy của Minh vào đó.
+Lần sau, Minh đẩy cửa đi vào trước khi chuông hết giờ. Em kéo chiếc ghế dài ra một chút, chừa chỗ cho người đến sau.
+THAM SỐ RIÊNG:
+Cách đi trạm: Mỗi nhóm làm hai trạm trong 12 phút, sau đó ghép kết quả cả lớp
+Dấu vết cá nhân: Mỗi người ghi một chi tiết và một câu hỏi trước khi nhóm thống nhất
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Hoàn thành hai trạm bằng chi tiết đúng đoạn.
+Giải thích mối liên hệ giữa một hành động và sự thay đổi của Minh.
+Góp một căn cứ để cả lớp sửa nhận xét chung về thư viện.
+
+5. TASK — NHIỆM VỤ
+Tạo năm trạm cho Cánh cửa thư viện, mỗi trạm tập trung một thao tác khác nhau: trình tự, điểm nhìn, lời mời, hành động và cách viết kết thúc.
+Phiên bản: Cơ bản — Ba trạm: sự việc, chi tiết và câu hỏi; mỗi cặp chọn hai.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi nhóm chỉ làm sâu hai trạm, có nhiệm vụ cá nhân trước khi ghép.
+- Sản phẩm của trạm trước hỗ trợ trao đổi nhưng không khóa cơ hội học của nhóm khác.
+- Phản hồi dựa vào chứng cứ, không đua tốc độ đi hết trạm.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Năm trạm đều có câu giao việc, đoạn cần đọc và sản phẩm quan sát được.
+- Trạm điểm nhìn phân biệt Minh nghĩ hết chỗ với sự thật có ghế dài.
+- Trạm kết thúc giữ hành động chừa chỗ cho người sau, không suy số người đến thư viện tăng.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bản đồ trạm như các bàn đọc trong thư viện, mỗi bàn có chữ nhãn và dấu hình riêng; xanh ngọc, navy, giấy sáng; không dùng cùng một icon cho cả năm trạm.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML năm trạm chọn được, hộ chiếu ghi tiến độ và bản in; mỗi trạm có nhiệm vụ, căn cứ, câu hỏi và hướng dẫn giáo viên; không cần kéo thả bắt buộc.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không biến hoạt động thành cuộc thi hoàn tất nhanh.
+- Không giao năm bài tóm tắt giống nhau dưới tên khác.
+- Không ghi trường hoặc lớp thật nếu chỉ minh họa lịch luân chuyển.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm năm trạm có năm thao tác phân biệt được.
+- Thử lịch hai trạm/nhóm trong 40 phút; phần chia sẻ phải lấp được góc đọc còn thiếu.
+- Mỗi trạm có một minh chứng nhỏ đủ để giáo viên phản hồi.
+Tiêu chí của tôi:
+Câu giao việc và tham chiếu giữ đúng chủ thể, sự việc của truyện.
+Hai trạm/nhóm và độ dài sản phẩm phù hợp lớp đề xuất.
+Mỗi trạm có thao tác và minh chứng riêng, không lặp năm phiếu tóm tắt.
+
+12. ITERATION — CẢI TIẾN
+Đổi một trạm thành bàn hỗ trợ đọc; giữ cùng mục tiêu nhưng giảm độ dài sản phẩm, không giảm yêu cầu có căn cứ.

@@ -1,0 +1,129 @@
+{
+  "id": "LIT05",
+  "title": "Bản đồ không gian: từ cửa vào chỗ ngồi",
+  "description": "Sáu vị trí trong thư viện nối bằng hành động và ý nghĩa gợi mở, giúp đọc không gian như một thành phần của truyện.",
+  "work": "Cánh cửa thư viện",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Giờ ra chơi, Minh đứng ở cửa thư viện. Bên trong, chiếc bàn gần cửa sổ đã kín người; em nghĩ phòng đọc không còn chỗ cho mình.\nCô thủ thư chỉ chiếc ghế dài sát giá sách. Minh ngồi xuống, đặt cặp lên đùi. Qua ô cửa sổ, em thấy đội bóng đang chia lại người.\nTrên bàn mượn sách có một tờ giấy: “Ai cũng có thể đề nghị một cuốn sách”. Minh viết tên một tập truyện tranh rồi gấp mép giấy lại.\nCuối buổi, bảng giới thiệu sách có thêm một ô trống mang tên “Bạn đọc chọn”. Cô thủ thư ghim mẩu giấy của Minh vào đó.\nLần sau, Minh đẩy cửa đi vào trước khi chuông hết giờ. Em kéo chiếc ghế dài ra một chút, chừa chỗ cho người đến sau.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "space",
+    "title": "Một thư viện, nhiều cách có mặt",
+    "subtitle": "Sơ đồ đọc không gian, không phải mặt bằng hoặc bản đồ theo tỷ lệ.",
+    "nodes": [
+      {
+        "id": "threshold",
+        "label": "Cánh cửa",
+        "detail": "Ban đầu Minh đứng ở cửa; lần sau em chủ động đẩy cửa vào.",
+        "evidence": "D1 và D5.",
+        "group": "Ngưỡng"
+      },
+      {
+        "id": "window",
+        "label": "Bàn cửa sổ",
+        "detail": "Bàn đã kín người khiến Minh nghĩ không còn chỗ.",
+        "evidence": "D1: suy nghĩ của Minh, không phải quy định cấm vào.",
+        "group": "Quan sát"
+      },
+      {
+        "id": "bench",
+        "label": "Ghế dài",
+        "detail": "Cô thủ thư chỉ một chỗ ngồi sát giá sách.",
+        "evidence": "D2: Minh ngồi xuống và đặt cặp lên đùi.",
+        "group": "Chỗ ngồi"
+      },
+      {
+        "id": "desk",
+        "label": "Bàn mượn sách",
+        "detail": "Một lời mời đề nghị sách cho Minh cơ hội viết tên tập truyện.",
+        "evidence": "D3: tờ giấy và hành động viết.",
+        "group": "Tiếng nói"
+      },
+      {
+        "id": "board",
+        "label": "Bạn đọc chọn",
+        "detail": "Mẩu đề nghị được cô thủ thư ghim lên ô mới của bảng.",
+        "evidence": "D4: chủ thể ghim giấy là cô thủ thư.",
+        "group": "Được ghi nhận"
+      },
+      {
+        "id": "room",
+        "label": "Chỗ chừa lại",
+        "detail": "Minh kéo ghế ra để người đến sau có chỗ.",
+        "evidence": "D5: hành động mới của Minh.",
+        "group": "Chủ động"
+      }
+    ],
+    "edges": [
+      {
+        "from": "threshold",
+        "to": "window",
+        "label": "Nhìn từ cửa rồi nghĩ mình không có chỗ",
+        "evidence": "D1."
+      },
+      {
+        "from": "threshold",
+        "to": "bench",
+        "label": "Lời chỉ chỗ của cô mở một khả năng tham gia",
+        "evidence": "D2."
+      },
+      {
+        "from": "bench",
+        "to": "desk",
+        "label": "Từ chỗ ngồi đến việc đề nghị sách",
+        "evidence": "D2–D3; đường nối hành trình đọc, không suy vị trí vật lý."
+      },
+      {
+        "from": "desk",
+        "to": "board",
+        "label": "Đề nghị của bạn đọc được hiển thị",
+        "evidence": "D3–D4."
+      },
+      {
+        "from": "bench",
+        "to": "room",
+        "label": "Một chỗ được nhận trở thành chỗ được chia sẻ",
+        "evidence": "D2 và D5; đây là gợi ý diễn giải."
+      }
+    ]
+  }
+}

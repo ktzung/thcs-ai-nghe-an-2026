@@ -1,0 +1,97 @@
+{
+  "id": "REA03",
+  "title": "Bộ thẻ câu hỏi: mở nhiều đường đọc một chiếc lá",
+  "description": "Sáu thẻ từ nhớ chi tiết tới thử chuyển thể; giáo viên chọn đường hỏi theo mục tiêu, không bắt mọi tiết chạy đủ một thang.",
+  "work": "Chiếc lá ép trong sách",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Trong cuốn sổ cũ của mẹ, Linh tìm thấy một chiếc lá bàng đã ngả nâu. Trên trang giấy bên cạnh chỉ có một ngày tháng và nét gạch mảnh.\nLinh hỏi chiếc lá từ đâu tới. Mẹ nhìn ra cửa sổ, nói rằng năm ấy cây bàng trước lớp rụng lá rất sớm. Mẹ không kể thêm.\nChiều hôm sau, Linh mang về một chiếc lá còn xanh. Em đặt nó cạnh chiếc lá nâu rồi ngập ngừng rút tay, sợ làm vỡ những đường gân đã khô.\nMẹ lấy tờ giấy trắng lót giữa hai chiếc lá. Hai màu không còn chạm nhau, nhưng cùng hiện lên khi trang sổ được mở.\nLinh ghi ngày hôm ấy bằng bút chì. Em để dòng bên dưới trống, không hỏi mẹ nên viết điều gì.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "questions",
+    "title": "Một chiếc lá, sáu việc người đọc có thể làm",
+    "subtitle": "Các thao tác là lựa chọn thiết kế câu hỏi, không phải thang xếp loại học sinh.",
+    "cards": [
+      {
+        "title": "Tìm thông tin",
+        "prompt": "Linh tìm thấy những gì trên trang sổ đầu tiên?",
+        "detail": "Đọc D1, liệt kê điều có thể chỉ ngay vào câu chữ.",
+        "reference": "Lá bàng ngả nâu, ngày tháng và nét gạch mảnh. Không tự thêm nội dung ngày tháng.",
+        "tag": "Nhớ"
+      },
+      {
+        "title": "Giải thích bằng chi tiết",
+        "prompt": "Vì sao Linh ngập ngừng rút tay khi đặt lá xanh?",
+        "detail": "Nối hành động với điều được kể về lá cũ ở D3.",
+        "reference": "Linh sợ làm vỡ gân lá đã khô. Có thể bàn sự cẩn trọng nhưng không suy thành mọi tính cách của em.",
+        "tag": "Hiểu"
+      },
+      {
+        "title": "Dùng quy tắc “chưa đủ căn cứ”",
+        "prompt": "Nếu một bạn nói mẹ giấu một bí mật buồn, em sẽ đặt câu hỏi kiểm tra nào?",
+        "detail": "Vận dụng quy tắc phân biệt lời nguồn với phỏng đoán.",
+        "reference": "Hỏi chi tiết nào cho biết bí mật hoặc cảm xúc buồn; D2 không kể thêm nhưng chưa xác nhận nguyên nhân.",
+        "tag": "Vận dụng"
+      },
+      {
+        "title": "Đọc quan hệ",
+        "prompt": "Giấy lót vừa tách vừa nối hai chiếc lá như thế nào?",
+        "detail": "Đối chiếu D3 và D4, không chỉ gọi giấy là vật giữ lá.",
+        "reference": "Hai lá không chạm nhau nhưng cùng hiện khi mở sổ; có thể giải thích khác biệt và cùng tồn tại.",
+        "tag": "Phân tích"
+      },
+      {
+        "title": "Cân nhắc một cách hiểu",
+        "prompt": "Em đồng ý đến mức nào với nhận xét dòng trống là một chỗ để người khác tự kể?",
+        "detail": "Nêu căn cứ D2,D5 và một giới hạn của cách hiểu.",
+        "reference": "Có thể đồng ý hoặc phản biện nếu giữ việc mẹ không kể thêm, Linh không hỏi phải viết gì; đây là diễn giải.",
+        "tag": "Đánh giá"
+      },
+      {
+        "title": "Thử một lựa chọn viết",
+        "prompt": "Viết tối đa 60 từ từ góc nhìn chiếc lá xanh, đánh dấu phần mình thêm.",
+        "detail": "Giữ hai chi tiết của D3–D4; giải thích một quyết định chuyển thể.",
+        "reference": "Đánh giá độ bám chi tiết và ý thức phần thêm, không tìm một bản kể chuẩn duy nhất.",
+        "tag": "Sáng tạo"
+      }
+    ]
+  }
+}

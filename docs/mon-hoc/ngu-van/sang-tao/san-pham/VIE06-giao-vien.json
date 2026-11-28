@@ -1,0 +1,92 @@
+{
+  "id": "VIE06",
+  "title": "Công cụ so sánh phong cách ngôn ngữ",
+  "description": "Cùng một lời mời góp sách được diễn đạt theo giọng thông báo và giọng thư gửi bạn; đối chiếu mục đích, xưng hô và sắc thái.",
+  "work": "Lời mời cho góc đọc",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Sau buổi đọc cuối tuần, lớp chúng tôi muốn mời các gia đình góp sách cho góc đọc. Sách nhận được sẽ ghi vào sổ chung, phân loại theo tình trạng và để học sinh chọn theo nhu cầu. Nhóm tổ chức không yêu cầu mỗi người phải góp một số lượng cố định. Những cuốn sách cũ vẫn được đón nhận nếu còn đọc rõ và phù hợp với người học. Chiều thứ Sáu, đại diện nhóm có mặt ở cửa thư viện để nhận sách và ghi lời nhắn. Khi không thể gửi sách, mọi người có thể giới thiệu một tựa sách đáng đọc hoặc dành thời gian cùng học sinh sửa bìa, dán nhãn.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Công cụ so sánh phong cách ngôn ngữ",
+    "subtitle": "Lời mời cho góc đọc · Ngữ liệu tự biên soạn",
+    "type": "style",
+    "leftTitle": "Thông báo gửi các gia đình",
+    "rightTitle": "Tin nhắn gửi bạn cùng lớp",
+    "rows": [
+      {
+        "aspect": "Mở lời và đối tượng",
+        "left": "Kính gửi các gia đình học sinh, nhóm tổ chức xin mời cùng góp sách cho góc đọc.",
+        "right": "Các bạn ơi, góc đọc của lớp đang chờ thêm những cuốn sách mới và cũ còn đọc rõ.",
+        "evidence": "Đều mời góp sách cho góc đọc; đổi quan hệ người nhận.",
+        "teacher": "Không coi trang trọng luôn hay hơn thân mật."
+      },
+      {
+        "aspect": "Thông tin tiếp nhận",
+        "left": "Thời gian tiếp nhận: chiều thứ Sáu tại cửa thư viện; đại diện nhóm ghi sách vào sổ chung.",
+        "right": "Chiều thứ Sáu, nhóm mình đợi ở cửa thư viện và ghi lại từng cuốn các bạn gửi.",
+        "evidence": "Thời gian, địa điểm và việc ghi sổ được giữ.",
+        "teacher": "Độ thân mật không cho phép mất thông tin thực hiện."
+      },
+      {
+        "aspect": "Điều kiện của sách",
+        "left": "Tiếp nhận sách còn đọc rõ, có nội dung phù hợp với người học; không quy định số lượng bắt buộc.",
+        "right": "Bạn có thể gửi một cuốn còn đọc rõ; không cần cố góp cho đủ số lượng nào cả.",
+        "evidence": "Không đặt chỉ tiêu; sách cần đọc rõ và phù hợp.",
+        "teacher": "Bản thân mật cần bổ sung điều kiện nội dung nếu dùng độc lập."
+      },
+      {
+        "aspect": "Cách tham gia khác",
+        "left": "Các gia đình có thể giới thiệu tựa sách hoặc tham gia sửa bìa, dán nhãn.",
+        "right": "Chưa có sách để gửi cũng được: kể cho nhóm một tựa đáng đọc hoặc cùng sửa bìa nhé.",
+        "evidence": "Đều giữ quyền tham gia không bằng vật phẩm.",
+        "teacher": "Lời mời không gây áp lực tài chính hoặc xếp hạng người góp."
+      },
+      {
+        "aspect": "Khép lời và giọng",
+        "left": "Trân trọng cảm ơn sự đồng hành của các gia đình.",
+        "right": "Hẹn gặp bạn ở góc đọc; mỗi cách góp sức đều giúp một cuốn sách có thêm người đọc.",
+        "evidence": "Lời kết là phần biên soạn theo người nhận, không thêm nghĩa vụ.",
+        "teacher": "Yêu cầu học sinh nói rõ mình đã thêm lời kết để chuyển thể thông điệp."
+      }
+    ]
+  }
+}

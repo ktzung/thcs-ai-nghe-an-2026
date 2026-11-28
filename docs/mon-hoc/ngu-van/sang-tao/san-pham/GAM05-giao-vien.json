@@ -1,0 +1,129 @@
+{
+  "id": "GAM05",
+  "title": "Literary Quest: Mở một góc đọc",
+  "description": "Bốn nhiệm vụ về người đọc, lời mời, minh chứng và báo cáo; mỗi chặng gắn một việc thiết kế có thể thực hiện.",
+  "work": "Hành trình mở góc đọc",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Trước ngày mở góc đọc, nhóm nhận ba nhiệm vụ: chọn sách, viết lời mời và chuẩn bị cách mượn. Các bạn ban đầu chỉ chọn những cuốn mình thích. Khi thử giới thiệu cho lớp bên cạnh, nhóm nhận ra có người cần chữ lớn, có người thích nghe kể trước khi đọc, có người chỉ có mười phút giờ ra chơi.\nNhóm thay ba việc làm theo sở thích bằng ba câu hỏi: ai sẽ dùng, họ cần gì, làm sao biết việc này có ích? Cuối tuần, nhóm chưa công bố thành tích. Các bạn giữ lại những phiếu góp ý ngắn để sửa cách giới thiệu trong lượt mở cửa tiếp theo.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "quest",
+    "title": "Hành trình mở góc đọc",
+    "subtitle": "Ngữ liệu tự biên soạn; câu trả lời cần có căn cứ trong văn bản.",
+    "puzzles": [
+      {
+        "question": "Nhiệm vụ đầu tiên của đoàn thám hiểm đọc nên là gì?",
+        "options": [
+          "Chọn tất cả sách mình thích.",
+          "Tìm hiểu người dùng và điều kiện đọc.",
+          "Công bố góc đọc đã thành công."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Sở thích nhóm thiết kế chỉ là một nguồn, chưa đại diện mọi người.",
+          "Đúng: thử giới thiệu cho lớp khác giúp lộ nhu cầu chưa được nghĩ tới.",
+          "Văn bản nói nhóm chưa công bố thành tích vì còn cần góp ý."
+        ],
+        "hint": "Tìm thay đổi sau lần giới thiệu thử.",
+        "evidence": "Nhóm nhận ra nhu cầu chữ lớn, nghe kể và thời gian ngắn."
+      },
+      {
+        "question": "Một lời mời phù hợp hơn với người chỉ có mười phút là gì?",
+        "options": [
+          "Đến đọc một truyện ngắn trong giờ ra chơi; có thẻ gợi ý chọn sách.",
+          "Chỉ người đọc hết sách mới được tham gia.",
+          "Phải ở lại cả buổi mới có ý nghĩa."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Đúng: lời mời cụ thể, vừa điều kiện thời gian và có hỗ trợ chọn sách.",
+          "Điều kiện này loại trừ người có ít thời gian.",
+          "Không có căn cứ nói chỉ một thời lượng mới có ý nghĩa."
+        ],
+        "hint": "Ghép điều kiện thời gian với một hành động có thể làm.",
+        "evidence": "Có người chỉ có mười phút giờ ra chơi."
+      },
+      {
+        "question": "Dữ liệu nào giúp nhóm sửa cách giới thiệu?",
+        "options": [
+          "Số lời khen do nhóm tự viết.",
+          "Phỏng đoán mọi người đều hài lòng.",
+          "Phiếu góp ý ngắn từ lượt thử."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Lời khen tự viết không phải phản hồi người dùng.",
+          "Phỏng đoán bỏ qua những nhu cầu khác nhau.",
+          "Đúng: phiếu phản hồi cho biết điều cần sửa; vẫn cần đọc nội dung, không chỉ đếm phiếu."
+        ],
+        "hint": "Xem vật nhóm giữ lại cuối tuần.",
+        "evidence": "Nhóm giữ phiếu góp ý để sửa lượt mở cửa tiếp theo."
+      },
+      {
+        "question": "Báo cáo sau lượt thử nên viết thế nào?",
+        "options": [
+          "Góc đọc chắc chắn làm mọi người yêu sách hơn.",
+          "Đã thử lời mời với một nhóm; góp ý cho thấy cần thêm cách chọn sách nhanh.",
+          "Không có số liệu lớn thì mọi góp ý đều vô ích."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Đây là khẳng định hiệu quả chưa được chứng minh.",
+          "Đúng: câu mô tả phạm vi việc đã làm và một nhu cầu cải tiến, không phóng đại.",
+          "Góp ý nhỏ vẫn có ích để sửa thiết kế nếu nêu rõ phạm vi."
+        ],
+        "hint": "Phân biệt việc đã làm với tác động chưa đo.",
+        "evidence": "Nhóm chưa công bố thành tích và tiếp tục sửa từ góp ý."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Bản đồ hành trình",
+        "body": "Chặng 1: xác định người đọc. Chặng 2: viết lời mời phù hợp. Chặng 3: chọn minh chứng. Chặng 4: báo cáo giới hạn và việc sửa. Nhóm hoàn thành khi có bốn quyết định có căn cứ và một lời mời hai câu.",
+        "evidence": "Ba câu hỏi mới của nhóm: ai dùng, cần gì, làm sao biết có ích.",
+        "question": "Sau mỗi chặng, sản phẩm của nhóm thay đổi điều gì?",
+        "teacher": "Không biến quest thành cuộc thi đọc nhanh hay đếm số sách.",
+        "tag": "Nhiệm vụ"
+      }
+    ]
+  }
+}

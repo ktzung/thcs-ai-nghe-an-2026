@@ -1,0 +1,137 @@
+{
+  "id": "SPE02",
+  "title": "Phiên tòa văn học",
+  "description": "Một phiên điều trần trên truyện tự biên soạn: tách quan sát, suy đoán và trách nhiệm sửa thông tin.",
+  "work": "Chuyện chiếc cặp ở thư viện",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Giờ trả sách, Linh thấy chiếc cặp của Huy dưới bàn. Một quyển truyện thư viện nằm bên trong. Huy vắng mặt; tờ giấy mượn sách trên bàn chưa ghi tên. Linh nói với lớp rằng Huy đã lấy sách không phép. Mai nhắc rằng cô thủ thư thường nhờ Huy gom sách cuối buổi. Chiều ấy, Huy trở lại cùng cô thủ thư; quyển truyện đã được ghi vào sổ mượn trước giờ học. Linh muốn xóa lời nhắn đã gửi trong nhóm. Mai đề nghị Linh sửa thông tin ngay ở chính nơi đã viết, rồi hỏi Huy muốn được giải thích như thế nào. Huy im lặng một lúc và gật đầu.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Phiên tòa văn học",
+    "subtitle": "Chuyện chiếc cặp ở thư viện · Ngữ liệu tự biên soạn",
+    "type": "trial",
+    "roles": [
+      {
+        "name": "Điều phối",
+        "mission": "Giữ lượt nói công bằng; yêu cầu chỉ căn cứ, không tuyên án pháp luật."
+      },
+      {
+        "name": "Linh",
+        "mission": "Giải thích vì sao đã kết luận và xem lại phần suy đoán."
+      },
+      {
+        "name": "Huy",
+        "mission": "Nói rõ điều mình muốn được lắng nghe; có quyền từ chối chia sẻ thêm."
+      },
+      {
+        "name": "Mai",
+        "mission": "Đưa tình tiết giúp kiểm chứng và nhắc trách nhiệm sửa thông tin."
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "Điều phối",
+        "text": "Chúng ta xét cách thông tin được hiểu và sửa trong câu chuyện, không xét tội một bạn thật. Linh đã trực tiếp thấy điều gì?",
+        "evidence": "Nguồn kể Linh thấy quyển truyện trong cặp, Huy vắng mặt và giấy mượn chưa ghi tên.",
+        "question": "Điều nào là quan sát, điều nào chưa được xác nhận?"
+      },
+      {
+        "speaker": "Linh",
+        "text": "Em thấy cuốn truyện ở trong cặp và giấy trên bàn còn trống. Em muốn giữ sách của thư viện, nhưng đã nói như thể việc lấy không phép là chắc chắn.",
+        "evidence": "Linh nói với lớp rằng Huy đã lấy sách không phép.",
+        "question": "Một ý định bảo vệ tài sản có làm suy đoán thành sự thật không?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "Em nhớ cô thủ thư thường nhờ Huy gom sách. Chi tiết ấy không tự chứng minh Huy đã mượn, nhưng cho thấy còn cách giải thích khác cần hỏi.",
+        "evidence": "Mai nhắc việc cô thường nhờ Huy gom sách.",
+        "question": "Vì sao một khả năng khác đủ để yêu cầu kiểm tra thêm?"
+      },
+      {
+        "speaker": "Huy",
+        "text": "Em muốn được hỏi trước khi mọi người nói về mình trong nhóm. Em không cần kể thêm mọi việc riêng để chứng minh mình đáng được nghe.",
+        "evidence": "Đây là lời thoại chuyển thể do bộ học liệu thêm, không phải câu trích từ nguồn.",
+        "question": "Chúng ta đang thêm tiếng nói nào, và cần ghi nhãn ra sao?"
+      },
+      {
+        "speaker": "Điều phối",
+        "text": "Câu chuyện cho biết sổ mượn đã ghi trước giờ học. Thông tin mới thay đổi kết luận nào và chưa cho phép biết điều gì?",
+        "evidence": "Quyển truyện đã được ghi vào sổ mượn trước giờ học.",
+        "question": "Có thể suy ra toàn bộ suy nghĩ của Huy từ việc gật đầu không?"
+      },
+      {
+        "speaker": "Linh",
+        "text": "Em sẽ sửa lời nhắn ngay trong nhóm đã nhận thông tin, nêu rõ em kết luận khi chưa kiểm chứng. Xóa tin nhắn riêng lẻ có thể chưa đến được những người đã đọc.",
+        "evidence": "Linh muốn xóa lời nhắn; Mai đề nghị sửa ở chính nơi đã viết.",
+        "question": "Cách sửa nào có thể tiếp cận đúng người đã nhận thông tin sai?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "Em sẽ hỏi Huy muốn giải thích ở mức nào. Một lời xin lỗi không cho chúng ta quyền kể lại chuyện của bạn mãi hoặc buộc bạn phải tha thứ ngay.",
+        "evidence": "Mai đề nghị hỏi Huy muốn được giải thích như thế nào.",
+        "question": "Làm sao sửa thông tin mà vẫn tôn trọng người bị ảnh hưởng?"
+      },
+      {
+        "speaker": "Điều phối",
+        "text": "Kết luận của nhóm cần có ba cột: điều nguồn xác nhận, cách hiểu đang đề xuất và việc sửa có thể làm. Nhóm khác được bổ sung cách đọc nếu nêu căn cứ.",
+        "evidence": "Lượt kết do bộ học liệu biên soạn để tổ chức đối thoại.",
+        "question": "Cách hiểu nào bảo toàn cả trách nhiệm của Linh và quyền lên tiếng của Huy?"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Quy tắc phiên điều trần",
+        "body": "Không diễn vai học sinh thật. Không truy hỏi đời tư. Mỗi lượt nói tối đa một phút; người nghe nhắc lại ý trước khi đáp. Điều phối có thể dừng khi người nói cần nghỉ.",
+        "evidence": "Truyện và nhân vật là hư cấu của bộ học liệu.",
+        "question": "Quy tắc nào giúp một bạn ít nói vẫn có quyền tham gia?",
+        "tag": "An toàn đối thoại"
+      },
+      {
+        "title": "Kết luận mở",
+        "body": "Tham chiếu: Linh đã chuyển quan sát thành khẳng định chưa đủ căn cứ; việc sửa thông tin cần đến đúng người nhận và tôn trọng Huy. Còn có thể bàn về trách nhiệm người nghe, cách giữ sách và việc chưa biết cảm xúc cuối truyện.",
+        "evidence": "Các chi tiết được giữ riêng với lời thoại thêm.",
+        "question": "Người đọc cần giữ điều gì chưa biết thay vì lấp bằng suy đoán?",
+        "tag": "Diễn giải"
+      }
+    ]
+  }
+}

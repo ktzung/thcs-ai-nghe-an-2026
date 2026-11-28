@@ -1,0 +1,103 @@
+{
+  "id": "MED06",
+  "title": "Sách tương tác đa phương tiện",
+  "description": "Sáu trang đọc–xem–ghi câu hỏi về lá thư trạm gác rừng; hình tự dựng và lựa chọn có căn cứ.",
+  "work": "Lá thư từ trạm gác rừng",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Ở trạm gác rừng, bố gửi cho An một lá thư không có ảnh chụp. Bố kể tiếng mưa trên mái tôn, con đường đất sau đêm nước lên và chiếc cầu nhỏ phải chờ kiểm tra trước khi qua. An muốn vẽ ngay một chuyến phiêu lưu thật hào hứng. Đọc tới cuối, em thấy bố chỉ hỏi ở nhà cây mới trồng đã có lá chưa. An mang thư ra cửa sổ, nhìn chậu cây và viết câu trả lời đầu tiên. Trong tranh, em giữ những việc bố đã kể, đặt dấu hỏi ở điều mình chỉ tưởng tượng. Lá thư hồi âm không còn là một câu chuyện về người hùng đi qua mọi trở ngại; nó kể việc hai người ở xa cùng học cách chăm một nơi mình đang sống.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Sách tương tác đa phương tiện",
+    "subtitle": "Lá thư từ trạm gác rừng · Ngữ liệu tự biên soạn",
+    "type": "book",
+    "panels": [
+      {
+        "title": "Lá thư không ảnh",
+        "caption": "An nhận thư từ trạm gác rừng. Trang chỉ có chữ kể, chưa có hình chứng thực.",
+        "dialogue": "Câu hỏi đọc: em biết điều gì qua lời kể, chưa biết điều gì bằng mắt?",
+        "scene": "room",
+        "speaker": "Người hướng dẫn đọc",
+        "mood": "tò mò"
+      },
+      {
+        "title": "Ba chi tiết ở nơi xa",
+        "caption": "Mưa trên mái tôn, đường đất sau đêm nước lên, cầu nhỏ chờ kiểm tra.",
+        "dialogue": "Câu hỏi đọc: chi tiết nào cho thấy cần chờ thay vì vội đi?",
+        "scene": "forest",
+        "speaker": "Người hướng dẫn đọc",
+        "mood": "thận trọng"
+      },
+      {
+        "title": "Bản vẽ đầu tiên",
+        "caption": "An định kể một chuyến phiêu lưu, nhưng dừng lại ở câu cuối thư.",
+        "dialogue": "Câu hỏi đọc: mong muốn của An có thể làm lệch lời bố thế nào?",
+        "scene": "room",
+        "speaker": "Người hướng dẫn đọc",
+        "mood": "cân nhắc"
+      },
+      {
+        "title": "Cây ở cửa sổ",
+        "caption": "Bố hỏi cây mới trồng đã có lá chưa. An bước tới cửa sổ để nhìn.",
+        "dialogue": "Câu hỏi đọc: vì sao việc chăm cây nối được hai nơi xa nhau?",
+        "scene": "room",
+        "speaker": "Người hướng dẫn đọc",
+        "mood": "gần gũi"
+      },
+      {
+        "title": "Dấu hỏi trên tranh",
+        "caption": "An giữ việc bố kể và đánh dấu nơi mình chỉ tưởng tượng.",
+        "dialogue": "Câu hỏi đọc: em sẽ đặt dấu hỏi ở đâu nếu làm người minh họa?",
+        "scene": "forest",
+        "speaker": "Người hướng dẫn đọc",
+        "mood": "tự kiểm"
+      },
+      {
+        "title": "Lá thư hồi âm",
+        "caption": "An viết về cây ở nhà; hai người cùng chăm nơi mình sống, không cần biến ai thành người hùng toàn năng.",
+        "dialogue": "Nhiệm vụ: viết ba câu hồi âm, một điều em biết và một câu muốn hỏi.",
+        "scene": "room",
+        "speaker": "Người hướng dẫn đọc",
+        "mood": "kết nối"
+      }
+    ]
+  }
+}

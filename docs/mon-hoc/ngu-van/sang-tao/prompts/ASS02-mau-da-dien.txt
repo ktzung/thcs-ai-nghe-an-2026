@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Chuyên gia đánh giá bài viết và điều phối hiệu chuẩn rubric Ngữ văn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Đánh giá
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Một đề xuất cần có giới hạn
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản nghị luận
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Tổ đọc sách đề nghị dành mười phút đầu giờ sinh hoạt cho một lượt đọc tự chọn. Một số bạn muốn được đọc truyện ngắn; vài bạn thích sách thông tin hoặc cần nghe bạn kể trước khi chọn. Có người lo rằng lịch mới làm mất thời gian trao đổi việc lớp.
+Nhóm đề xuất thử trong hai buổi, giữ lại phần việc lớp cần thiết và mời mỗi bạn viết một dòng phản hồi không ghi tên. Sau lượt thử, nhóm sẽ xem điều gì thuận lợi, điều gì gây khó và có nên điều chỉnh. Nhóm chưa khẳng định mười phút đọc sẽ làm điểm số tăng; đó là điều cần bằng chứng khác, không thể suy từ hai buổi.
+THAM SỐ RIÊNG:
+Kiểu bài viết: Đoạn nghị luận đề xuất một điều chỉnh hoạt động đọc
+Trọng số bốn tiêu chí: 30;25;25;20
+Trọng tâm lần sửa: Thu hẹp khẳng định và giải thích căn cứ
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Tự đối chiếu bài viết với tiêu chí quan sát được.
+Giải thích một nhận xét bằng chi tiết của bài.
+Chọn một việc sửa có tác động tới lập luận.
+
+5. TASK — NHIỆM VỤ
+Tạo rubric bốn tiêu chí cho đoạn nghị luận về mười phút đọc; viết bốn mức hành vi quan sát được, trọng số 30–25–25–20 và một bài neo có chú giải.
+Phiên bản: Cơ bản — Ba tiêu chí với mô tả ngắn, không quy điểm; tập chọn một việc sửa.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Tiêu chí phải hướng tới hành động sửa được.
+- Tách chất lượng bản cuối khỏi minh chứng quá trình sửa.
+- Cho người học tự đánh giá trước phản hồi của bạn và giáo viên.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Bốn tiêu chí là luận điểm/phạm vi, lí lẽ/căn cứ, đối thoại và tổ chức/tự sửa.
+- Mỗi mức mô tả điều nhìn thấy trong bài, tránh nhãn thông minh/yếu kém.
+- Bài neo có phạm vi thử, hai nhu cầu, lo ngại và giới hạn kết luận.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bảng biên tập bốn cột rộng, navy–đồng; mức độ có nhãn chữ, không chỉ màu nóng/lạnh.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Rubric4 ×4, trọng số tổng100, bài neo khoảng100 chữ và ghi chú phần chưa đủ minh chứng; kèm phiếu một việc sửa.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không tự chấm điểm chính thức bằngAI.
+- Không suy mức cao về tự sửa khi chỉ có bản cuối.
+- Không lấy lỗi gõ máy đơn lẻ làm bằng chứng phủ định toàn bộ lập luận.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng trọng số 30+25+25+20=100.
+- Mỗi tiêu chí phân biệt được ít nhất một hành vi giữa hai mức liền nhau.
+- Hai người thử rubric trên bài neo phải nêu căn cứ và chỗ còn bất đồng, không tự tuyên bố độ tin cậy.
+Tiêu chí của tôi:
+Bốn tiêu chí đo bốn mặt có thể phân biệt.
+Mô tả mức phù hợp độ dài và khối hoạt động.
+Rubric dẫn tới hành động sửa cụ thể.
+
+12. ITERATION — CẢI TIẾN
+Thử hai bài viết có cùng ý nhưng mức bằng chứng khác nhau; sửa mô tả mức dễ bị hiểu trùng.

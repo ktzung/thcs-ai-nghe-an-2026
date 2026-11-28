@@ -1,0 +1,73 @@
+1. ROLE — VAI TRÒ
+Chuyên gia thiết kế câu hỏi đọc hiểu theo thao tác nhận thức
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Luyện tập
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Chiếc lá ép trong sách
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Trong cuốn sổ cũ của mẹ, Linh tìm thấy một chiếc lá bàng đã ngả nâu. Trên trang giấy bên cạnh chỉ có một ngày tháng và nét gạch mảnh.
+Linh hỏi chiếc lá từ đâu tới. Mẹ nhìn ra cửa sổ, nói rằng năm ấy cây bàng trước lớp rụng lá rất sớm. Mẹ không kể thêm.
+Chiều hôm sau, Linh mang về một chiếc lá còn xanh. Em đặt nó cạnh chiếc lá nâu rồi ngập ngừng rút tay, sợ làm vỡ những đường gân đã khô.
+Mẹ lấy tờ giấy trắng lót giữa hai chiếc lá. Hai màu không còn chạm nhau, nhưng cùng hiện lên khi trang sổ được mở.
+Linh ghi ngày hôm ấy bằng bút chì. Em để dòng bên dưới trống, không hỏi mẹ nên viết điều gì.
+THAM SỐ RIÊNG:
+Đường hỏi cho tiết này: Tìm chi tiết → Phân tích quan hệ → Đánh giá cách hiểu
+Giới hạn chuyển thể: Tối đa 60 từ, đánh dấu phần thêm và giữ hai chi tiết nguồn
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Phân biệt câu hỏi tìm thông tin với câu hỏi cần suy luận.
+Trả lời ít nhất hai thẻ bằng vị trí cụ thể trong nguồn.
+Tạo một biến thể ngắn và ghi rõ phần do mình thêm.
+
+5. TASK — NHIỆM VỤ
+Tạo sáu thẻ khác chức năng trên Chiếc lá ép trong sách, từ tìm chi tiết tới thử một đoạn chuyển thể có chú thích; mỗi thẻ có gợi ý căn cứ và giới hạn đánh giá.
+Phiên bản: Cơ bản — Ba thẻ tìm, giải thích và đặt câu hỏi, cho sẵn đoạn nguồn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Học sinh được chọn đường ba thẻ theo mục tiêu và mức sẵn sàng.
+- Câu hỏi mở phải nêu loại căn cứ chứ không giấu một từ khóa đáp án.
+- Sáng tạo cần bám ít nhất hai chi tiết và đánh dấu phần thêm.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Một thẻ tìm thông tin, một giải thích, một vận dụng quy tắc đọc, một phân tích quan hệ, một đánh giá diễn giải và một sáng tạo.
+- Câu hỏi không mặc định biết quá khứ của mẹ.
+- Tham chiếu giáo viên ngắn, mô tả cách lập luận thay vì bài văn để chép.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Thẻ như dấu trang, mỗi thao tác có góc cắt và nhãn chữ; màu nâu lá–xanh trầm, không dùng biểu tượng xếp hạng học sinh.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu thẻ lật/xem gợi ý, có thể chọn một đường ba thẻ; in thành thẻ giấy, tham chiếu giáo viên tách khỏi mặt câu hỏi.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không coi trả lời thẻ cao hơn là chứng minh năng lực cao hơn.
+- Không yêu cầu đoán bí mật gia đình không có trong nguồn.
+- Không trình bày đoạn sáng tác thêm như phần bị thiếu của nguyên tác.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi thẻ có thao tác thật khác nhau, không chỉ đổi động từ mở đầu.
+- Thẻ phân tích dùng ít nhất hai chi tiết; thẻ đánh giá cho phép bác bỏ có căn cứ.
+- Kiểm bản học sinh không hiện câu trả lời tham chiếu ngay từ đầu.
+Tiêu chí của tôi:
+Thẻ bám đúng chi tiết lá, giấy lót và dòng trống, không tạo quá khứ cho mẹ.
+Đường thẻ phù hợp lớp đề xuất và thời lượng; không ép đủ sáu thao tác.
+Mỗi thẻ có mục tiêu và minh chứng nhận thức cụ thể.
+
+12. ITERATION — CẢI TIẾN
+Thử đường Nhớ–Phân tích–Đánh giá, rồi đổi sang Hiểu–Vận dụng–Sáng tạo và giải thích lý do chọn cho lớp.

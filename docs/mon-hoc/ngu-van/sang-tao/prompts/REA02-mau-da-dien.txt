@@ -1,0 +1,74 @@
+1. ROLE — VAI TRÒ
+Biên tập viên chú giải văn bản đa tầng
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 7
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Ngọn đèn bên bến
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Mưa ngớt, An vẫn đứng trong hiên nhìn con đường ra bến. Em đã hứa mang chiếc đèn pin cho bà Tư, nhưng vừa nghe bạn gọi sang xem trận bóng.
+An cho chiếc đèn vào túi rồi lại đặt lên bàn. Ngoài ngõ, nước đọng phản chiếu một khoảng trời sáng; em nghĩ có lẽ bà chưa cần đèn ngay.
+Bà Tư đi ngang cửa, tay lần mép chiếc áo mưa. Bà chỉ hỏi: “Đường xuống bến còn trơn không cháu?” An nhìn đôi dép dính bùn của bà, không đáp.
+Em cầm đèn chạy theo. Suốt quãng đường, An soi xuống chân bà. Khi tới bến, em không nhắc lời hứa ban chiều.
+Bà Tư trả đèn. An lắc đầu, đặt nó vào túi áo mưa của bà rồi chạy về phía nhà.
+THAM SỐ RIÊNG:
+Tầng đọc ưu tiên: Từ ngữ → nghệ thuật → diễn giải
+Quy tắc neo: Mỗi chú giải chỉ tới một cụm có thật và một đoạn D1–D5
+Giới hạn diễn giải: Mọi nhận định nội tâm có từ mức độ và ít nhất một khả năng khác
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Phân loại ít nhất sáu chú giải vào từ ngữ, nghệ thuật hoặc diễn giải.
+Chỉ ra một cách dựng tình huống qua động tác và sự im lặng.
+Viết chú giải mới có căn cứ và nêu mức độ chắc chắn.
+
+5. TASK — NHIỆM VỤ
+Biên soạn chín chú giải cho Ngọn đèn bên bến, phân bố trên năm đoạn và ba lớp: từ ngữ, nghệ thuật, diễn giải; mỗi chú giải có cụm neo nguyên vẹn, câu hỏi và ghi chú giáo viên.
+Phiên bản: Cơ bản — Năm chú giải, ưu tiên nghĩa từ và hành động; dùng ba nhãn rõ ràng.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Ẩn lớp diễn giải trong lượt đọc đầu để học sinh tự nhận xét.
+- Cho học sinh so sánh một chú giải nghệ thuật với một chú giải suy luận cùng vị trí.
+- Để học sinh phản biện nhãn chú giải bằng chi tiết, không xem chú giải là lời giải cuối.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giải thích tác dụng mức chắc chắn của “có lẽ”.
+- Phân tích chuỗi động tác với chiếc đèn và sự im lặng mà không viết hộ nội tâm.
+- Có chú giải cho cả kết thúc và khoảng thiếu lời nói của An.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bàn đọc nền giấy với ba nhãn lớp có chữ và nét riêng; lề chú giải navy–đồng–xanh ngọc, không tô kín cả đoạn.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML văn bản năm đoạn, chín neo tương tác; bộ lọc ba tầng, bảng chú giải tuyến tính, chế độ học sinh và bản in có thể giữ riêng câu hỏi.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không sửa chữ nguồn để khớp chú giải.
+- Không dùng “chắc chắn” cho cảm xúc chỉ được suy từ cử chỉ.
+- Không lấy chú giải từ một tác phẩm khác ghép vào truyện này.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Từng phrase phải tìm thấy trong đúng D1–D5.
+- Thử tắt lớp diễn giải: văn bản và câu hỏi quan sát vẫn dùng được.
+- Kiểm có ít nhất một chú giải nêu cách hiểu thay thế và một điều chưa biết.
+Tiêu chí của tôi:
+Chín cụm neo tìm thấy ở đúng đoạn, câu chữ không bị sửa để hợp đáp án.
+Số tầng và số neo được giảm khi lớp cần hỗ trợ, không hạ chuẩn căn cứ.
+Bật từng tầng giúp đọc sâu chứ không thay thế lần đọc độc lập.
+
+12. ITERATION — CẢI TIẾN
+Chọn một chú giải quá dài, rút thành câu hỏi; yêu cầu học sinh viết và bảo vệ chú giải của mình.

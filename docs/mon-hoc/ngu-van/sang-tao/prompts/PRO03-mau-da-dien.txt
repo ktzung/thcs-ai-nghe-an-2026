@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Chuyên gia phản hồi sư phạm và biên tập phiếu nhận xét học sinh.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Đánh giá
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Phiếu nhận xét M04 · dữ liệu hư cấu
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản thông tin
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Phiếu nhận xét dùng hồ sơ hư cấu M04 trong một nhiệm vụ đọc hình ảnh. Bài viết của M04 đã chọn hình ảnh bến nhỏ và nêu chi tiết ghế chờ người đọc, nhưng chưa giải thích mối nối với ý nghĩa của việc đọc. Người học có một lần sửa được ghi lại, chưa đủ dữ liệu để nhận xét toàn bộ quá trình học tập.
+Mục đích tập huấn là thay lời phán xét chung bằng mô tả minh chứng, câu hỏi giúp tự sửa và việc hỗ trợ tiếp theo. Bản trước là ví dụ cần tránh, không phải cách nhận xét được khuyến nghị. Bản sau là một phương án minh họa, có thể điều chỉnh theo bài gốc và lời giải thích của người học.
+THAM SỐ RIÊNG:
+Phạm vi minh chứng: Một bài viết và một lần sửa hư cấu
+Việc tiếp theo: Thêm câu giải thích “Hình ảnh này gợi… vì…”
+Điều không được suy: Động cơ, năng khiếu hoặc toàn bộ tiến bộ từ một nhiệm vụ
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nhận ra lời nhận xét thiếu căn cứ và gán nhãn.
+Viết nhận xét dựa một sản phẩm cụ thể.
+Giao việc sửa vừa sức và giữ cách hiểu có căn cứ.
+
+5. TASK — NHIỆM VỤ
+Sửa phiếu nhận xétM04 từ phán xét người sang mô tả việc đã thấy, chỗ cần hỗ trợ và một hành động tiếp theo.
+Phiên bản: Cơ bản — Ba câu nhận xét theo khung đã thấy–cần làm rõ–việc tiếp.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Nhận xét có phạm vi nhiệm vụ rõ.
+- Tôn trọng cách hiểu khác nếu có căn cứ.
+- Giao một việc vừa sức, không viết thay bài.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ minh chứng đã chọn hình ảnh bến và chi tiết ghế.
+- Nêu phần thiếu là lời giải thích mối nối.
+- Chỉ ghi một lần sửa đã thấy, không kết luận cả quá trình.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Phiếu phản hồi màu giấy–xanh, ba khối đã thấy/cần hỗ trợ/bước tiếp thay ô xếp loại.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Phiếu nhận xét trước–sau, bảng4 thay đổi và mẫu3 câu có thể điều chỉnh theo bài gốc.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán nhãn lười hoặc thiếu năng khiếu.
+- Không suy chưa đọc chỉ vì bài ngắn.
+- Không đòi giống ý giáo viên mới được ghi nhận.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi nhận xét chỉ về minh chứng được cung cấp.
+- Có một hành động cụ thể thay từ cố gắng chung chung.
+- Không khẳng định tiến bộ hoặc không tiến bộ toàn diện từ một bài.
+Tiêu chí của tôi:
+Nhận xét chỉ dựa hồ sơ đã cung cấp.
+Ngôn ngữ và việc sửa phù hợp đối tượng.
+Phiếu giúp người học biết việc tiếp theo.
+
+12. ITERATION — CẢI TIẾN
+Rút phiếu còn ba câu nhưng giữ phạm vi, căn cứ và hành động; nhờ đồng nghiệp rà giọng điệu.

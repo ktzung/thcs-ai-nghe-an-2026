@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Biên tập viên lập luận và người kiểm tra tư cách bằng chứng
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Tư cách bằng chứng: {{evidence_status}}
+Ý kiến khác cần phản hồi: {{counterargument_focus}}
+Mức khẳng định: {{claim_strength}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Chuyển đề xuất Một giờ đọc không màn hình thành bảy nút có vai trò rõ, nối bằng quan hệ lý giải, giới hạn hoặc kiểm chứng; chỉ ra nơi chưa có bằng chứng hiệu quả.
+Phiên bản: Cơ bản — Năm nút: đề xuất, lý do, phản biện, phản hồi, điều cần kiểm; không dùng số liệu.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Cho người học gán vai trò nút trước khi xem tham chiếu.
+- Tách mục tiêu mong muốn khỏi kết quả đã đo.
+- Phản biện về đọc điện thoại phải được thể hiện công bằng trước khi phản hồi.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có đề xuất thử, mục tiêu tập trung, điều kiện sách, hỗ trợ tiếp cận, phản biện, phản hồi và kế hoạch kiểm tra.
+- Quan sát về góc đọc chỉ thuộc tình huống tự biên soạn, không là thống kê trường thật.
+- Nút thử hai buổi ghi rõ dữ liệu chưa có; không thêm phần trăm hoặc nghiên cứu giả.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML/SVG bảy nút với bảy cạnh, chọn để đọc vai trò và căn cứ; bảng lập luận in được, có chỗ ghi điều phải kiểm trước khi sử dụng.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không bịa số liệu về thành tích đọc hoặc tác hại màn hình.
+- Không đồng nhất không màn hình với chất lượng đọc cao hơn.
+- Không dùng nguồn AI sinh như bằng chứng nếu chưa kiểm tài liệu thật.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Đếm đủ vai trò và kiểm mỗi cạnh nói đúng quan hệ, không chỉ nối gần nhau.
+- Nút kế hoạch thử không được xuất hiện trong nhóm kết quả đã đo.
+- Thử thay câu kết thành “đã chứng minh hiệu quả”, yêu cầu phát hiện và sửa bằng ngôn ngữ dự kiến.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Chọn một nút còn thiếu căn cứ, lập kế hoạch thu dữ liệu phù hợp; chỉ sau khi có minh chứng mới sửa mức khẳng định.

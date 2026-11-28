@@ -1,0 +1,94 @@
+{
+  "id": "WRI06",
+  "title": "So sánh bản nháp: sửa độ chắc của một cách đọc",
+  "description": "Hai bản viết giả định được so trên năm phương diện để thấy sửa tốt không đồng nghĩa viết dài hay dùng từ cầu kỳ hơn.",
+  "work": "Chiếc lá ép trong sách",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Trong cuốn sổ cũ của mẹ, Linh tìm thấy một chiếc lá bàng đã ngả nâu. Trên trang giấy bên cạnh chỉ có một ngày tháng và nét gạch mảnh.\nLinh hỏi chiếc lá từ đâu tới. Mẹ nhìn ra cửa sổ, nói rằng năm ấy cây bàng trước lớp rụng lá rất sớm. Mẹ không kể thêm.\nChiều hôm sau, Linh mang về một chiếc lá còn xanh. Em đặt nó cạnh chiếc lá nâu rồi ngập ngừng rút tay, sợ làm vỡ những đường gân đã khô.\nMẹ lấy tờ giấy trắng lót giữa hai chiếc lá. Hai màu không còn chạm nhau, nhưng cùng hiện lên khi trang sổ được mở.\nLinh ghi ngày hôm ấy bằng bút chì. Em để dòng bên dưới trống, không hỏi mẹ nên viết điều gì.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "comparison",
+    "title": "Bản sau tốt hơn ở đâu?",
+    "subtitle": "Hai bản tự biên soạn cho luyện đánh giá sửa bài; bản trước cố ý có suy diễn, bản sau là một phương án.",
+    "leftTitle": "Bản nháp chưa kiểm căn cứ",
+    "rightTitle": "Bản chỉnh có giới hạn",
+    "before": "Chiếc lá nâu chắc chắn là nỗi buồn của mẹ. Linh mang lá xanh về nên đã làm mẹ hết buồn. Tờ giấy trắng chia hai chiếc lá ra vì chúng không thể ở cùng nhau. Cuối truyện, dòng bỏ trống chứng minh mẹ có một bí mật. Tác giả muốn mọi người phải kể hết chuyện cũ cho con.",
+    "after": "Hai chiếc lá có màu và thời điểm xuất hiện khác nhau; có thể đọc chúng như những dấu của quá khứ và hiện tại. Tuy vậy, truyện không nói mẹ đã hết buồn hay đang giấu một bí mật. Tờ giấy tách hai lá nhưng vẫn để chúng cùng hiện khi mở sổ ở D4. Việc Linh để dòng dưới trống ở D5 có thể gợi sự để dành lời kể, không nhất thiết đòi ai phải nói hết. Đây là một cách hiểu cần đối chiếu thêm chi tiết.",
+    "rows": [
+      {
+        "aspect": "Mức chắc chắn",
+        "left": "Chiếc lá nâu chắc chắn là nỗi buồn của mẹ.",
+        "right": "Có thể đọc hai chiếc lá như dấu của quá khứ và hiện tại.",
+        "evidence": "D1–D3 không gọi tên nỗi buồn hoặc khẳng định một nghĩa biểu tượng.",
+        "teacher": "Từ mức độ không tự bảo đảm đúng; người viết vẫn cần giải thích quan hệ chi tiết."
+      },
+      {
+        "aspect": "Quan hệ nguyên nhân",
+        "left": "Lá xanh làm mẹ hết buồn.",
+        "right": "Truyện không nói mẹ đã hết buồn.",
+        "evidence": "D3–D4 chỉ kể đặt lá và lót giấy, không xác nhận biến đổi cảm xúc của mẹ.",
+        "teacher": "Không đổi một suy đoán nhân quả thành dữ kiện chỉ vì câu viết mạch lạc."
+      },
+      {
+        "aspect": "Quan hệ giữa chi tiết",
+        "left": "Giấy trắng chia hai lá vì chúng không thể ở cùng nhau.",
+        "right": "Giấy tách hai lá nhưng vẫn để chúng cùng hiện khi mở sổ.",
+        "evidence": "D4 có cả hai vế tách và cùng hiện.",
+        "teacher": "Sửa bằng cách giữ đầy đủ quan hệ, không chỉ thay một tính từ."
+      },
+      {
+        "aspect": "Điều chưa được kể",
+        "left": "Dòng trống chứng minh mẹ có bí mật.",
+        "right": "Dòng trống có thể gợi để dành lời kể.",
+        "evidence": "D2 và D5 giữ khoảng không kể và không hỏi; không xác nhận bí mật cụ thể.",
+        "teacher": "Chấp nhận cách đọc khác nhưng phải nhận rõ điều nguồn chưa cho biết."
+      },
+      {
+        "aspect": "Kết và quyền diễn giải",
+        "left": "Tác giả muốn mọi người phải kể hết chuyện cũ cho con.",
+        "right": "Đây là một cách hiểu cần đối chiếu thêm chi tiết, không đòi ai nói hết.",
+        "evidence": "D5: Linh không hỏi mẹ nên viết gì.",
+        "teacher": "Không gán một mệnh lệnh phổ quát hoặc ý định ngoài văn bản cho tác giả."
+      }
+    ]
+  }
+}

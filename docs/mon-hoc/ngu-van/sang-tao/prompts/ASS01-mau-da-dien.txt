@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Chuyên gia xây dựng ma trận và đặc tả kiểm tra Ngữ văn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Đánh giá
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Mười phút đọc đầu giờ
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản nghị luận
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Tổ đọc sách đề nghị dành mười phút đầu giờ sinh hoạt cho một lượt đọc tự chọn. Một số bạn muốn được đọc truyện ngắn; vài bạn thích sách thông tin hoặc cần nghe bạn kể trước khi chọn. Có người lo rằng lịch mới làm mất thời gian trao đổi việc lớp.
+Nhóm đề xuất thử trong hai buổi, giữ lại phần việc lớp cần thiết và mời mỗi bạn viết một dòng phản hồi không ghi tên. Sau lượt thử, nhóm sẽ xem điều gì thuận lợi, điều gì gây khó và có nên điều chỉnh. Nhóm chưa khẳng định mười phút đọc sẽ làm điểm số tăng; đó là điều cần bằng chứng khác, không thể suy từ hai buổi.
+THAM SỐ RIÊNG:
+Thời lượng làm bài: 45
+Số câu: 6
+Tổng điểm: 10
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Đọc đúng một đề xuất và các điều kiện thực hiện.
+Đánh giá giới hạn của kết luận từ dữ liệu nhỏ.
+Viết và tự sửa một đề xuất có lí do.
+
+5. TASK — NHIỆM VỤ
+Thiết kế một đề sáu câu cho ngữ liệu Mười phút đọc với tổng10 điểm, câu hỏi thực tế và đáp án/thang chấm tách khỏi bản học sinh.
+Phiên bản: Cơ bản — Bốn câu tổng10 điểm, có hai câu đọc và một đoạn viết ngắn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Gắn từng câu với minh chứng cần quan sát.
+- Đánh giá cả đọc điều kiện và giới hạn suy luận.
+- Dành một câu để học sinh tự sửa, không chỉ tái hiện đáp án.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu hàng ma trận có năng lực, mức độ, dạng, số câu và tổng điểm hàng.
+- Sáu câu hỏi đầy đủ; câu 5 là đoạn80–100 chữ.
+- Có đáp án mở và hướng dẫn phân điểm không ép một giải pháp duy nhất.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bảng kiểm định navy–xanh ngọc, cột tổng điểm nổi rõ; bản học sinh thoáng để viết.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Ma trận6 hàng tổng10 điểm, đề học sinh6 câu 45 phút và bản giáo viên có thang chấm từng ý.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không trình bày mẫu như đề thi chính thức.
+- Không gán mã yêu cầu cần đạt chưa kiểm chứng.
+- Không đưa lời giải vào bản học sinh.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Cộng điểm1+1+2+2+2+2=10.
+- Mỗi câu trong đề xuất hiện đúng một hàng ma trận.
+- Câu 4 không buộc học sinh khẳng định hiệu quả chưa đo.
+Tiêu chí của tôi:
+Tổng sáu hàng và thang chấm đều bằng10 điểm.
+Độ dài văn bản, câu 5 và45 phút được thử với đối tượng phù hợp.
+Mỗi câu có mục tiêu và minh chứng rõ.
+
+12. ITERATION — CẢI TIẾN
+Nếu câu 5 quá tải thời gian, giảm dung lượng nhưng giữ bằng chứng về đề xuất–lí do–khả thi.

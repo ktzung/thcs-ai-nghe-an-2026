@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Biên kịch truyện tranh giáo dục và giám sát nhất quán nhân vật
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Nhịp khung: {{panel_rhythm}}
+Chi tiết nhân vật giữ ổn định: {{character_lock}}
+Nhãn chuyển thể: {{adaptation_note}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Chuyển Chiếc ô trên cầu gỗ thành sáu khung có bố cục, cảnh, lời thoại thêm được ghi nhãn và nhật ký quyết định chuyển thể.
+Phiên bản: Nâng cao — Tạo hai bản nhịp kể khác nhau và lập nhật ký so sánh việc lược chi tiết.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Giữ việc đọc nguồn trước khi xem tranh.
+- Mỗi khung phải làm rõ một bước truyện.
+- Học sinh giải thích lí do giữ, thêm hoặc lược chi tiết.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Bình, chị và bà cụ nhất quán qua sáu khung.
+- Không tiết lộ giỏ sách trước chặng phát hiện nếu giữ điểm nhìn Bình.
+- Có chú thích phân biệt sự việc nguồn và lời thoại thêm.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu khung SVG/HTML trình chiếu, bản học sinh có ô ghi quyết định, bản giáo viên có chú thích; tải HTML/in PDF.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dùng ảnh nhân vật thật hoặc logo không có quyền.
+- Không thêm tai nạn để gây kịch tính.
+- Không coi bất chấp nguy hiểm là biểu hiện cao hơn của giúp đỡ.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu khung giữ trình tự và quan hệ của nguồn.
+- Lời thoại thêm có nhãn chuyển thể.
+- Nhân vật, ô và chiếc giỏ nhất quán; ý an toàn không bị đảo.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Đổi một góc nhìn hoặc độ lớn khung, rồi giải thích tác động trước khi sửa thoại.

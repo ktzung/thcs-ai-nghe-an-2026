@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Chuyên gia trực quan hóa dữ liệu đánh giá thường xuyên và kiểm định phép tính.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Thang mã minh chứng: {{evidence_scale}}
+Chia nhóm: {{grouping_rule}}
+Câu hỏi phân tích: {{analysis_focus}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo dashboard12 hồ sơ hư cấu với bốn mã đọc–viết–nói–nghe, lọc nhóm A/B và ba phát hiện có giới hạn.
+Phiên bản: Cơ bản — Bốn cột và bảng12 hàng, chỉ đếm số trường hợp cần đọc thêm.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đặt nhãn dữ liệu hư cấu ngay trên bảng.
+- Cho xem bản ghi bên cạnh biểu đồ.
+- Mỗi phát hiện phải dẫn đến câu hỏi kiểm tra bài gốc.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ12 ID vô danh, mỗi nhóm6 bản ghi.
+- Tính số bản viết0/1 và trung bình mã bốn cột.
+- Có chú giải0–3, ghi rõ không phải thang chuẩn hóa hay điểmAI.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+DashboardHTML có bộ lọc nhóm, bốn biểu đồ mô tả, bảng12 hàng và xuấtCSV/JSON theo dữ liệu hỗ trợ thực tế.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không nhập tên hoặc hồ sơ thật vào mẫu.
+- Không tự xếp hạng hay quyết định điểm chính thức.
+- Không diễn giải khác biệt nhóm thành tác động phương pháp.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng bốn cột phải là24,18,20,21.
+- Đếm đúng6 bản có mã viết<=1.
+- Lọc nhóm A/Bphải có6 hàng; mỗi nhóm trung bình viết1,50.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Nếu một số liệu dẫn đến suy diễn, thêm bảng chi tiết và câu hỏi ngữ cảnh thay vì thêm nhiều biểu đồ.

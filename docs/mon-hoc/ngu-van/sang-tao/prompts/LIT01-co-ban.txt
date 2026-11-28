@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Biên tập viên infographic văn học kiêm người kiểm chứng hồ sơ di sản
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Lớp thông tin cần phân biệt: {{information_layers}}
+Độ dài chú thích: {{caption_limit}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo infographic năm bảng về Thánh Gióng từ hai hồ sơ đã cung cấp; chia rõ lớp huyền thoại, thực hành lễ hội và diễn giải của người đọc.
+Phiên bản: Cơ bản — Ba bảng: anh hùng huyền thoại, hai địa điểm lễ hội, ghi danh di sản; học sinh gắn nhãn căn cứ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi bảng đặt một câu hỏi để học sinh phân loại thông tin trước khi đọc gợi ý.
+- Không lấy mốc kiểm kê hay công nhận của di sản làm mốc xảy ra sự kiện trong tác phẩm.
+- Cho người đọc đánh dấu thông tin nguồn có và điều còn phải tìm trong bản kể.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Nêu Thánh Gióng là anh hùng huyền thoại, không phải nhân vật lịch sử đã được xác nhận.
+- Chỉ dùng Phù Đổng, Sóc, mô-típ về trời, hoa tre và ghi danh 2010 trong phạm vi nguồn.
+- Đặt chú thích nguồn ngay cạnh bảng, dùng diễn giải ngắn thay lời trích tự tạo.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML/SVG rộng 960px thích ứng điện thoại: năm bảng có tiêu đề, nội dung, căn cứ và câu hỏi; chế độ trình chiếu từng bảng; bản in giữ chú thích nguồn.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không thêm sự kiện chiến trận, tuổi nhân vật hoặc lời thoại khi nguồn không nêu.
+- Không lấy ảnh từ UNESCO hay bảo tàng nếu chưa rõ quyền sử dụng.
+- Không gắn tác phẩm vào một bộ SGK hay một lớp bắt buộc.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Đối chiếu 2010 với nguồn GIONG và GIONG_DSVH.
+- Tìm và sửa mọi câu biến huyền thoại thành biên niên sử.
+- Tắt màu vẫn nhận ra ba lớp thông tin bằng chữ và đường viền.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Đổi trọng tâm từ di sản sang biểu tượng; giữ bảng nguồn, yêu cầu giáo viên bổ sung bản kể trước khi phân tích chi tiết truyện.

@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Biên tập viên hồ sơ suy luận cho người đọc trẻ.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Cột phân loại: {{evidence_columns}}
+Quy tắc kết luận: {{uncertainty_rule}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo ba thử thách về hộp hạt giống, lần lượt nhận diện quan sát, đánh giá giới hạn chứng cứ và chọn bước kiểm chứng.
+Phiên bản: Cơ bản — Hai thử thách với quan sát được tô màu.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Tách lời đoán của Bình khỏi lời kể.
+- Phản hồi phải nói rõ bằng chứng chưa đủ ở đâu.
+- Giữ nhiệm vụ cuối gắn với bảo vệ vật chung.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Mỗi thử thách có ba phương án có vẻ hợp lí.
+- Gợi ý chỉ vị trí cần đọc lại, không nêu luôn đáp án.
+- Có bảng quan sát–giả thuyết–cần kiểm tra để in.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML ba thử thách có phản hồi theo lựa chọn và phiếu ba cột dùng được trên giấy.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không khẳng định mưa là nguyên nhân duy nhất.
+- Không dùng từ phạm tội hoặc kết tội cho nhân vật.
+- Không tạo thông tin về tình cảm Bình–Hà.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Đối chiếu các đáp án 1,2,0 với từng đoạn.
+- Thử người học chọn mưa: phản hồi phải nêu giới hạn suy luận.
+- Bản in giữ đủ dữ kiện để giải độc lập.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thay một manh mối và yêu cầu nhóm giải thích phần kết luận nào phải đổi.

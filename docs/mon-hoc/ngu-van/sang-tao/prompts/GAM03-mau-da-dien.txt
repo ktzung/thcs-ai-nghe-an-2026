@@ -1,0 +1,70 @@
+1. ROLE — VAI TRÒ
+Chuyên gia thiết kế thẻ đọc truyện và học tập hợp tác.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 35 phút
+Giai đoạn: Luyện tập
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Một góc đọc nhiều người tham gia
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Lớp chuẩn bị một góc đọc chung trong hành lang. An chọn tấm bảng cũ để ghi lịch mượn sách. Bình đo khoảng trống rồi đề nghị đặt kệ thấp để người ngồi xe lăn vẫn tới được. Chi kiểm tra từng cuốn, tách sách rách cần sửa. Dũng vẽ nhãn thể loại bằng chữ và hình đơn giản. Hà hỏi các bạn về giờ đọc yên tĩnh. Minh ghi lại ý kiến chưa thống nhất để cả lớp bàn tiếp.
+Cuối buổi, mỗi bạn trình bày một quyết định của mình và nghe một câu hỏi từ nhóm khác. Góc đọc chưa hoàn thành ngay, nhưng lớp đã có một kế hoạch mà nhiều người có thể tham gia.
+THAM SỐ RIÊNG:
+Số cặp: 6
+Nhiệm vụ sau ghép: Chọn hai hành động hỗ trợ nhau và giải thích bằng một câu
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Ghép chính xác nhân vật với hành động được kể.
+Giải thích ý nghĩa một hành động bằng chi tiết.
+Nhận ra hai đóng góp hỗ trợ nhau trong công việc chung.
+
+5. TASK — NHIỆM VỤ
+Tạo sáu cặp ghép nhân vật–hành động từ ngữ liệu góc đọc, rồi thêm lượt giải thích quan hệ giữa hai đóng góp.
+Phiên bản: Cơ bản — Bốn cặp, tên được tô trong ngữ liệu.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Sau ghép phải có câu hỏi vì sao.
+- Chấp nhận nhiều cặp bổ sung nhau nếu có căn cứ.
+- Cho thao tác bằng chọn lựa, không bắt buộc kéo thả.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ đúng sáu tên và sáu hành động.
+- Mỗi cặp có lời giải thích dựa vào câu kể.
+- Có một câu hỏi kết nối tiếp cận, vật liệu và nhu cầu.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Thẻ tên dạng phiếu thư viện, màu gỗ–xanh ngọc; kí hiệu đi cùng chữ.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu cặp tương tác có phản hồi và bộ thẻ in hai cột; cuối lượt có ô giải thích.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không tạo nhân vật mới.
+- Không diễn giải một hành động thành phẩm chất trọn đời.
+- Không giới hạn thao tác vào kéo thả chuột.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm tra mỗi tên xuất hiện đúng một lần ở cột trái.
+- Sáu hành động không trùng ý gây hai đáp án cùng đúng.
+- Thử ghép Bình với kệ thấp bằng bàn phím.
+Tiêu chí của tôi:
+Sáu cặp khớp đúng hành động trong văn bản.
+Số thẻ phù hợp mức đọc của lớp.
+Có nhiệm vụ giải thích sau ghép.
+
+12. ITERATION — CẢI TIẾN
+Thay hai cặp nhớ chi tiết bằng hai câu hỏi kết nối hành động để tăng chiều sâu.

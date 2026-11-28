@@ -1,0 +1,87 @@
+{
+  "id": "ASS05",
+  "title": "Hồ sơ học tập: Bốn dấu mốc có lời giải thích",
+  "description": "Bốn mục hồ sơ mẫu đầy đủ vật chứng, phản tư và bước tiếp theo; dữ liệu hư cấu được ghi rõ.",
+  "work": "Hồ sơ đọc–viết về một cuốn sổ",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Hồ sơ dưới đây mô phỏng một người học trong dự án góc đọc, gồm bốn dấu mốc từ lựa chọn sách tới sửa lời giới thiệu. Tất cả ngày, bản viết và nhận xét là dữ liệu hư cấu do bộ học liệu tạo để minh họa cách tổ chức hồ sơ. Các mục không chứng minh hiệu quả của một lớp thật.\nHồ sơ ưu tiên vật chứng nhỏ: một câu hỏi đọc, một đoạn có căn cứ, một lần phản hồi và một quyết định sửa. Người học giải thích vì sao chọn vật chứng và sẽ làm gì tiếp. Khi dùng với lớp, giáo viên thống nhất phạm vi lưu, người được xem và cách bỏ thông tin nhận diện trước khi chia sẻ.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "portfolio",
+    "title": "Hồ sơ đọc–viết về một cuốn sổ",
+    "subtitle": "Mẫu tự biên soạn; giáo viên đối chiếu mục tiêu và minh chứng trước khi dùng.",
+    "entries": [
+      {
+        "title": "Câu hỏi đầu tiên",
+        "date": "2026-11-02",
+        "label": "Mẫu hư cấu · đọc",
+        "evidence": "Tôi muốn biết vì sao thông báo tìm sổ không đăng các trang bên trong. Tôi gạch chi tiết Bình nhắc có chuyện riêng.",
+        "reflection": "Tôi đã bắt đầu bằng một câu hỏi có chỗ để tìm căn cứ, thay vì đoán người mất sổ là ai.",
+        "next": "Viết hai cách giải thích và xem chi tiết nào hỗ trợ mỗi cách."
+      },
+      {
+        "title": "Đoạn lập luận đầu",
+        "date": "2026-11-09",
+        "label": "Mẫu hư cấu · viết",
+        "evidence": "Thông báo nên giúp tìm chủ mà không công khai chuyện riêng. Hai bạn tả màu bìa và nơi nhặt; người nhận được kiểm tra ở bàn riêng.",
+        "reflection": "Đoạn có hai chi tiết nhưng phần giải thích giữa chúng còn ngắn.",
+        "next": "Thêm một câu nói rõ cách hai chi tiết cùng bảo vệ sự riêng tư."
+      },
+      {
+        "title": "Nhận phản hồi",
+        "date": "2026-11-16",
+        "label": "Mẫu hư cấu · trao đổi",
+        "evidence": "Bạn đọc hỏi: “Tại sao em nói mọi trường hợp đều không được chụp ảnh?” Tôi nhận ra mình đã mở rộng kết luận quá phạm vi truyện.",
+        "reflection": "Câu hỏi giúp tôi phân biệt việc chụp, lưu nháp và công bố; tôi cần nêu điều kiện rõ hơn.",
+        "next": "Sửa câu tuyệt đối thành một nhận định theo ngữ cảnh."
+      },
+      {
+        "title": "Bản đã điều chỉnh",
+        "date": "2026-11-23",
+        "label": "Mẫu hư cấu · tự sửa",
+        "evidence": "Trong tình huống chưa rõ sự đồng ý, nhóm có thể thông báo đặc điểm bìa và nơi nhặt thay vì công khai trang riêng. Cách này vẫn hướng tới tìm lại sổ.",
+        "reflection": "Tôi đã thu hẹp phạm vi và giữ mục tiêu giúp bạn. Vẫn cần nghe thêm cách xử lý khác có lí do.",
+        "next": "Chọn một tình huống mới và kiểm tra xem nguyên tắc nào còn phù hợp."
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "GAM06",
+  "title": "Giải mã hình ảnh: Bến đọc và ô cửa",
+  "description": "Bốn thử thách đọc hình ảnh và phản biện cách hiểu tuyệt đối; câu cuối mở chỗ cho diễn giải khác có căn cứ.",
+  "work": "Bến đọc sau cơn mưa",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Sau cơn mưa, thư viện như một bến nhỏ. Những chiếc ghế chờ người đọc ghé vào, còn trang sách mở thành những ô cửa. Lan nói em tìm thấy một con đường trong câu chuyện về người biết nhận lỗi. Minh lại bảo con đường ấy không nằm sẵn trên giấy; người đọc phải bước bằng câu hỏi của mình.\nCô thủ thư đặt một chậu cây ở cửa sổ. Ánh sáng đi qua lá, rơi lên cuốn sách chưa ai mượn. Không có chuyến tàu nào chạy qua sân trường, nhưng khi chuông reo, hai bạn mang theo một câu hỏi mới. Thư viện vẫn ở đó, còn cuộc trò chuyện có thể đi rất xa.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "metaphor-game",
+    "title": "Bến đọc sau cơn mưa",
+    "subtitle": "Ngữ liệu tự biên soạn; câu trả lời cần có căn cứ trong văn bản.",
+    "puzzles": [
+      {
+        "question": "Cách đọc nào phù hợp với hình ảnh “bến nhỏ”?",
+        "options": [
+          "Thư viện là nơi dừng lại, gặp gỡ và bắt đầu một hành trình đọc.",
+          "Thư viện thật sự là bến tàu thủy.",
+          "Mọi thư viện đều được xây sát sông."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Đúng: đây là một cách diễn giải nối với ghé vào, hành trình và cuộc trò chuyện.",
+          "Văn bản dùng cách so sánh, không thông báo một công trình giao thông.",
+          "Đây là khẳng định ngoài văn bản."
+        ],
+        "hint": "Đọc các từ chỉ dừng lại và đi tiếp.",
+        "evidence": "Ghế chờ người đọc ghé vào; cuộc trò chuyện có thể đi xa."
+      },
+      {
+        "question": "“Trang sách mở thành những ô cửa” gợi điều gì có căn cứ hơn?",
+        "options": [
+          "Trang sách bị cắt thành cửa sổ thật.",
+          "Việc đọc có thể mở cách nhìn mới; cần nối với câu hỏi mới ở cuối.",
+          "Chỉ cần mở sách là hiểu mọi điều."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Đây là cách đọc hoàn toàn theo nghĩa vật chất, bỏ qua ngữ cảnh.",
+          "Đúng: ý mở cách nhìn được hỗ trợ bởi câu hỏi mới; không phải nghĩa duy nhất bắt buộc.",
+          "Không có căn cứ cho lời khẳng định tuyệt đối này."
+        ],
+        "hint": "Tìm điều hai bạn mang theo khi ra về.",
+        "evidence": "Hai bạn mang theo một câu hỏi mới."
+      },
+      {
+        "question": "Lời Minh bổ sung gì cho lời Lan về “con đường”?",
+        "options": [
+          "Phủ nhận giá trị của mọi cuốn sách.",
+          "Nói rằng hỏi là không cần đọc.",
+          "Nhấn mạnh sự chủ động đặt câu hỏi của người đọc."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Minh không phủ nhận sách; em nhắc cách người đọc tham gia.",
+          "Lời thoại không tách câu hỏi khỏi việc đọc.",
+          "Đúng: người đọc không chỉ nhận ý nghĩa có sẵn mà cần hỏi và lí giải bằng căn cứ."
+        ],
+        "hint": "Chú ý động từ “bước” và cụm “câu hỏi của mình”.",
+        "evidence": "Người đọc phải bước bằng câu hỏi của mình."
+      },
+      {
+        "question": "Khi đề xuất một cách hiểu khác về hình ảnh bến, nhóm cần gì?",
+        "options": [
+          "Tuyên bố cảm nhận cá nhân luôn đúng.",
+          "Chỉ ra chi tiết hỗ trợ và giải thích mối nối.",
+          "Tìm một đáp án duy nhất trên mạng."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Cảm nhận cần được trao đổi và có căn cứ, không tự miễn kiểm tra.",
+          "Đúng: có thể có nhiều cách hiểu nếu được lí giải từ văn bản.",
+          "Một đáp án sẵn không thay việc đọc và lập luận."
+        ],
+        "hint": "Phân biệt mở nhiều cách hiểu với tùy tiện.",
+        "evidence": "Cuộc đối thoại giữa Lan và Minh gợi hai góc nhìn có thể cùng trao đổi."
+      }
+    ]
+  }
+}

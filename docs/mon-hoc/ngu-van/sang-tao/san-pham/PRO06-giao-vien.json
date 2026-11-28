@@ -1,0 +1,103 @@
+{
+  "id": "PRO06",
+  "title": "Hồ sơ ngày hội đọc: Nhiều cách cùng tham gia",
+  "description": "Kịch bản 90 phút đầy đủ lịch, vai, khu hoạt động, tiếp cận, quyền dùng và cách ghi nhận có giới hạn.",
+  "work": "Ngày hội đọc · kế hoạch mô phỏng90 phút",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Ngày hội đọc mẫu được dự kiến tổ chức trong một thư viện mô phỏng vào chiều thứ sáu của tuần 4. Chương trình kéo dài chín mươi phút, ưu tiên việc đọc, đặt câu hỏi và giới thiệu có căn cứ. Nhóm tổ chức không dùng số ảnh chụp hoặc lượt thích làm thước đo duy nhất của thành công.\nKế hoạch có người phụ trách từng khu, phương án không dùng màn hình và cách tham gia cho người cần chữ lớn hoặc không muốn nói trước đám đông. Dữ liệu theo dõi chỉ gồm số lượt hoạt động và góp ý tự nguyện không ghi tên. Sau ngày hội, nhóm xem lại điều đã diễn ra, việc phải sửa và giới hạn của các nhận định về tác động.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "event",
+    "title": "Ngày hội đọc · kế hoạch mô phỏng90 phút",
+    "subtitle": "Mẫu tự biên soạn và dữ liệu hư cấu để tập huấn; không phải hồ sơ của trường hoặc học sinh thật.",
+    "sections": [
+      {
+        "title": "Mục đích và phạm vi",
+        "body": "Ngày hội mẫu90 phút tại thư viện mô phỏng, chiều thứ sáu tuần 4. Mục tiêu: người tham gia đọc một văn bản, đặt một câu hỏi và biết cách tìm nguồn. Không cam kết thay đổi thói quen dài hạn từ một sự kiện.",
+        "evidence": "Ba minh chứng: phiếu câu hỏi, thẻ giới thiệu và góp ý.",
+        "question": "Hoạt động nào giúp thấy mục tiêu được thực hiện?",
+        "teacher": "Đối chiếu lịch, địa điểm và quy trình của trường trước dùng thật.",
+        "tag": "Mục tiêu"
+      },
+      {
+        "title": "Lịch14:00–15:30",
+        "body": "14:00–14:10 mở và chọn khu;14:10–14:30 đọc theo trạm;14:30–14:50 giới thiệu sách;14:50–15:10 đối thoại câu hỏi;15:10–15:25 trao đổi thẻ đọc;15:25–15:30 phiếu ra về. Tổng10+20+20+20+15+5=90 phút.",
+        "evidence": "Có thời gian cho đọc, nói, nghe và phản hồi.",
+        "question": "Mốc nào cần rút khi bắt đầu muộn?",
+        "teacher": "Nếu muộn10 phút, rút lượt giới thiệu, giữ phần đọc và phiếu phản hồi.",
+        "tag": "Thời gian"
+      },
+      {
+        "title": "Nhân sự và bàn giao",
+        "body": "Điều phối viên giữ thời gian và xử lý thay đổi; phụ trách nguồn kiểm thẻ; phụ trách tiếp cận chuẩn bị chữ lớn và lối đi; phụ trách ghi nhận chỉ thu góp ý tự nguyện. Mỗi vai có một người dự phòng.",
+        "evidence": "Danh sách vai không yêu cầu tên thật trong mẫu công khai.",
+        "question": "Khi mất màn hình, ai bàn giao vật gì?",
+        "teacher": "Chuẩn bị bảng lịch in, thẻ giấy và bản văn đủ dùng.",
+        "tag": "Vận hành"
+      },
+      {
+        "title": "Ba khu hoạt động",
+        "body": "Khu đọc yên tĩnh: truyện tự biên soạn và phiếu chọn chi tiết. Khu giới thiệu: thẻ sách có nguồn và câu hỏi mời đọc. Khu đối thoại: người tham gia nêu ý kiến rồi hỏi căn cứ, không thi nói nhanh.",
+        "evidence": "Mỗi khu tạo một vật chứng nhỏ.",
+        "question": "Người ít nói có cách tham gia nào?",
+        "teacher": "Cho ghi câu hỏi hoặc trao đổi cặp đôi; không bắt mọi người lên sân khấu.",
+        "tag": "Hoạt động"
+      },
+      {
+        "title": "Tiếp cận và quyền dùng",
+        "body": "Kiểm lối đi, âm lượng, chữ lớn, độ tương phản. Có bản giấy khi không mạng. Chỉ chụp/công bố hình khi có quyền theo quy trình của cơ sở; không mặc định tới dự là đồng ý xuất hiện.",
+        "evidence": "Bảng kiểm nguồn hình, quyền dùng và phương án thay thế.",
+        "question": "Có thể kể ngày hội bằng hình đồ vật không nhận diện không?",
+        "teacher": "Không đòi người từ chối ảnh nêu lí do riêng.",
+        "tag": "Tiếp cận"
+      },
+      {
+        "title": "Ghi nhận và rà sau",
+        "body": "Đếm lượt hoạt động theo khu mà không nhận diện, đọc góp ý tự nguyện và ghi một quyết định sửa. Báo cáo nêu phạm vi90 phút và số phiếu thực thu; khi chưa tổ chức thật không điền số kết quả.",
+        "evidence": "Mẫu câu: Trong ngày hội đã…; góp ý cho thấy…; chưa thể kết luận…",
+        "question": "Điều gì cần theo dõi thêm thay vì khẳng định ngay?",
+        "teacher": "Không tạo kết quả giả cho ngày hội chưa diễn ra.",
+        "tag": "Đánh giá"
+      }
+    ]
+  }
+}

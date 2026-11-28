@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Nhà thiết kế đồ thị diễn giải tự sự và người hướng dẫn đọc đa chiều
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Trọng tâm diễn giải: {{interpretive_lens}}
+Bộ nhãn định tính: {{mood_labels}}
+Cách ghi điều chưa chắc: {{uncertainty_policy}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo đường chuyển tâm thế của An qua năm đoạn; mỗi chặng phải có hành động quan sát được, nhãn định tính, một diễn giải và giới hạn của nó.
+Phiên bản: Cơ bản — Ba chặng mở–giữa–kết; mỗi chặng chỉ có hành động và câu “có thể gợi…”.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Học sinh đặt nhãn sau khi ghi dấu hiệu, không làm ngược lại.
+- Cho phép hai nhãn cạnh tranh khi cùng được chứng minh.
+- Đánh giá cách viện dẫn và sửa nhãn, không chấm nhân vật là người tốt hay xấu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ năm chặng từ lời hứa bị trì hoãn tới việc để đèn lại cho bà.
+- Phân biệt An nghĩ bà chưa cần đèn với sự kiện bà thực sự không cần.
+- Nêu sự im lặng của An ở D3 và D4 nhưng không gán chắc chắn cảm giác hối hận.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML/SVG năm chặng chọn được; mỗi chặng hiện dấu hiệu, nhãn tâm thế và cách đọc khác; bảng đối chiếu đủ thông tin khi in và đọc màn hình.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán số đo lo âu, xấu hổ hay đạo đức.
+- Không sáng tạo độc thoại nội tâm rồi trình bày như nguyên tác.
+- Không biến trình tự hành động thành quan hệ nguyên nhân chắc chắn nếu truyện không nói.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mọi nhãn tâm thế đi cùng dấu hiệu D1–D5.
+- Đổi một nhãn và kiểm tra phần sự kiện vẫn không đổi.
+- Bản không màu vẫn phân biệt hành động với diễn giải bằng tiêu đề và biểu tượng đường nét.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Cho nhóm thay nhãn ở D3, bổ sung phản chứng rồi xem việc đổi nhãn ảnh hưởng thế nào đến cách đọc kết thúc.

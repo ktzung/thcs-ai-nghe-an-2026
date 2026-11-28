@@ -1,0 +1,90 @@
+{
+  "id": "PED01",
+  "title": "Bài giảng infographic: Một lựa chọn có căn cứ",
+  "description": "Năm bảng trực quan nối quan sát, điều kiện, phương án, căn cứ và lời giải thích từ một truyện ngắn.",
+  "work": "Một chỗ cho cây bàng",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chiều thứ sáu, nhóm của Linh muốn đặt một chậu bàng nhỏ ở hành lang. Mọi người chọn ngay chỗ có nắng cạnh cửa lớp. Bác bảo vệ đi qua, nhắc rằng lối ấy còn dùng để chuyển đồ và giúp người di chuyển khó khăn đi lại. Một bạn đề nghị bỏ chậu cây; Linh lại lấy giấy vẽ hai cách đặt khác.\nSáng hôm sau, nhóm mang bản vẽ hỏi người thường đi qua hành lang. Có người cần lối rộng, có người thích nhìn thấy cây từ trong lớp. Cuối cùng, nhóm chọn một góc không chắn đường và làm thẻ nhắc lịch chăm cây. Linh giữ cả bản vẽ bị bỏ: nhờ nó, nhóm hiểu rằng một chỗ đẹp còn phải là chỗ để nhiều người cùng sử dụng.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "infographic",
+    "title": "Một chỗ cho cây bàng",
+    "subtitle": "Ngữ liệu và tình huống tự biên soạn cho tập huấn; không phải văn bản SGK.",
+    "sections": [
+      {
+        "title": "Nhìn thấy",
+        "body": "Một chậu bàng và vị trí có nắng là điều nhóm quan sát; đây chưa phải phương án duy nhất.",
+        "evidence": "Nhóm chọn chỗ cạnh cửa lớp trước khi nghe lời nhắc.",
+        "question": "Điều gì được nhìn thấy trực tiếp?",
+        "tag": "Quan sát"
+      },
+      {
+        "title": "Nghe thêm",
+        "body": "Lời bác bảo vệ bổ sung nhu cầu đi lại mà bản chọn ban đầu chưa tính tới.",
+        "evidence": "Hành lang còn dùng chuyển đồ và hỗ trợ người di chuyển khó khăn.",
+        "question": "Thông tin mới làm thay đổi quyết định nào?",
+        "tag": "Điều kiện"
+      },
+      {
+        "title": "Thử cách khác",
+        "body": "Hai bản vẽ giúp biến tranh luận bỏ/giữ thành so sánh cách đặt.",
+        "evidence": "Linh vẽ hai cách đặt khác thay vì chỉ bỏ chậu cây.",
+        "question": "Có thể giữ mục tiêu mà đổi phương án không?",
+        "tag": "Phương án"
+      },
+      {
+        "title": "Lấy căn cứ",
+        "body": "Nhóm hỏi người thường đi qua để biết nhu cầu khác nhau trước khi chốt.",
+        "evidence": "Có người cần lối rộng, có người muốn thấy cây từ lớp.",
+        "question": "Hai nhu cầu có thể cùng được đáp ứng thế nào?",
+        "tag": "Đối thoại"
+      },
+      {
+        "title": "Giải thích lựa chọn",
+        "body": "Góc không chắn đường và lịch chăm cây nối vẻ đẹp với sử dụng chung; bản bỏ cũng là minh chứng học.",
+        "evidence": "Linh giữ bản vẽ bị bỏ và lí giải điều nhóm hiểu thêm.",
+        "question": "Vì sao bản không được chọn vẫn đáng giữ?",
+        "tag": "Tự sửa"
+      }
+    ]
+  }
+}

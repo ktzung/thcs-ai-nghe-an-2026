@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Chuyên gia lập kế hoạch giáo dục môn Ngữ văn theo mục tiêu và điều kiện triển khai.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Số tuần chủ đề: {{unit_weeks}}
+Số tiết và thời lượng: {{unit_periods}}
+Trạng thái đối chiếu: {{alignment_status}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Lập trích kế hoạch4 tuần,8 tiết 45 phút về văn hóa đọc; mỗi tuần nối mục tiêu, hoạt động, minh chứng, hỗ trợ và điểm cần rà.
+Phiên bản: Nâng cao — Bốn tuần, tám tiết và bảng đối chiếu yêu cầu đã được giáo viên xác nhận với nhiều nhu cầu người học.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Phân bố đủ đọc, viết, nói, nghe và sửa.
+- Ngữ liệu phải phù hợp lớp sau khi giáo viên đối chiếu.
+- Điều chỉnh lịch phải nêu mục tiêu được giữ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có phạm vi minh họa và bảng tuần 1–4, mỗi tuần 2 tiết.
+- Mỗi tuần có một đầu ra nhìn thấy và tiêu chí.
+- Có phương án giấy và cách gộp khi thiếu một tiết.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Kế hoạch6 phần gồm phạm vi,4 tuần và điều chỉnh; bảng8 tiết có minh chứng và người rà.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không trình bày như kế hoạch năm học đã được duyệt.
+- Không gán tác phẩm vào lớp/SGK khi chưa có căn cứ.
+- Không bỏ lượt đọc và sửa để giữ số sản phẩm trang trí.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng4 tuần×2 tiết=8 tiết, tương đương360 phút.
+- Mọi mục tiêu đều có ít nhất một minh chứng.
+- Kịch bản thiếu thiết bị vẫn làm được bằng giấy.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Sau thử một tuần, điều chỉnh tải lượng và ghi rõ tác động tới các tuần sau.

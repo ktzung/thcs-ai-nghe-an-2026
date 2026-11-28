@@ -1,0 +1,187 @@
+{
+  "reviewedAt": "2026-11-28",
+  "method": "Đọc tài liệu gốc/chủ thể quản lý; chỉ ghi tóm lược và phạm vi hỗ trợ. Không lưu toàn văn tác phẩm.",
+  "sources": [
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    },
+    {
+      "id": "GIONG",
+      "title": "UNESCO — Gióng festival of Phù Đổng and Sóc temples",
+      "url": "https://ich.unesco.org/en/RL/ging-festival-of-ph-ng-and-sc-temples-00443",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "type": "Primary heritage record",
+      "verified": true,
+      "supports": [
+        "Thánh Gióng được mô tả là anh hùng huyền thoại được tôn thờ.",
+        "Lễ hội tái hiện chiến công bảo vệ cộng đồng bằng biểu tượng nghi lễ.",
+        "Đền Sóc gắn với mô-típ Gióng về trời.",
+        "Hội Gióng được ghi danh năm2010."
+      ],
+      "limits": "Ghi rõ truyền thuyết/huyền thoại, không viết như biên niên sử hay chứng cứ khảo cổ. Nguồn này hỗ trợ hồ sơ di sản, không thay bản kể truyện cụ thể. Không tái sử dụng ảnh UNESCO nếu chưa xác định giấy phép."
+    },
+    {
+      "id": "GIONG_DSVH",
+      "title": "Cục Di sản văn hóa — Hội Gióng ở đền Phù Đổng và đền Sóc",
+      "url": "https://dsvh.gov.vn/hoi-giong-o-den-phu-dong-va-den-soc-486",
+      "publisher": "Cục Di sản văn hóa",
+      "type": "Primary heritage record",
+      "verified": true,
+      "supports": [
+        "Lễ hội thể hiện câu chuyện Gióng qua các biểu tượng, trong đó có hoa tre.",
+        "Hai địa điểm Phù Đổng và Sóc có sinh hoạt lễ hội riêng.",
+        "Nguồn xác nhận việc ghi danh UNESCO tháng11/2010."
+      ],
+      "limits": "Tách mô-típ truyện, thực hành lễ hội và diễn giải văn hóa. Không đồng nhất mọi dị bản."
+    },
+    {
+      "id": "SONTINH",
+      "title": "Bảo tàng Lịch sử Quốc gia — Vua Hùng trọng dụng hiền tài",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66895/vua-hung-trong-dung-hien-tai.html",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "type": "Museum exposition of legends",
+      "verified": true,
+      "supports": [
+        "Trong cách kể được nguồn giới thiệu, Sơn Tinh và Thủy Tinh cùng cầu hôn Mỵ Nương.",
+        "Sơn Tinh mang lễ vật tới trước và được gả Mỵ Nương.",
+        "Thủy Tinh đuổi đánh, dâng nước; Sơn Tinh nâng núi chống lại.",
+        "Cuộc giao tranh lặp lại hằng năm là mô-típ giải thích lũ trong truyền thuyết."
+      ],
+      "limits": "Đây là diễn giải truyện dân gian trong bài bảo tàng, không phải nguyên văn một bản SGK. Đánh dấu là tóm lược/biên soạn lại; không dùng để dự báo lũ hoặc khẳng định lịch sử có thật."
+    },
+    {
+      "id": "KIEU",
+      "title": "Bảo tàng Văn học Việt Nam — Truyện Kiều, một kiệt tác văn học",
+      "url": "https://baotangvanhoc.vn/hien-vat-hinh-anh/hien-vat-len-tieng/truyen-kieu-mot-kiet-tac-van-hoc/",
+      "publisher": "Bảo tàng Văn học Việt Nam",
+      "type": "Primary museum collection article",
+      "verified": true,
+      "supports": [
+        "Truyện Kiều là sáng tác của Nguyễn Du.",
+        "Tác phẩm được viết bằng chữ Nôm theo thể lục bát.",
+        "Bài bảo tàng ghi số lượng3254câu.",
+        "Bảo tàng giới thiệu các ấn bản Kiều thuộc bộ sưu tập của mình."
+      ],
+      "limits": "Không suy ra mọi cách chia đoạn hay chữ dùng giống nhau giữa các bản. Muốn chú giải một đoạn cụ thể phải chỉ rõ bản văn được cấp phép hoặc bản do giáo viên đưa vào. Không dùng tranh/ảnh bìa từ bảo tàng khi chưa có quyền sử dụng."
+    },
+    {
+      "id": "NAMCAO",
+      "title": "Bảo tàng Văn học Việt Nam — Nhà văn Nam Cao",
+      "url": "https://baotangvanhoc.vn/giai-thuong-ho-chi-minh/dot-1/nha-van-nam-cao-1917-1951/",
+      "publisher": "Bảo tàng Văn học Việt Nam",
+      "type": "Museum author record",
+      "verified": true,
+      "supports": [
+        "Nam Cao là tác giả được hồ sơ bảo tàng giới thiệu.",
+        "Hồ sơ tác phẩm liệt kê Lão Hạc."
+      ],
+      "limits": "Dùng cho quan hệ tác giả–tác phẩm, không suy từ hồ sơ sang chi tiết cốt truyện. Tránh đưa năm sinh vào giao diện vì tài liệu hiện hành có cách ghi khác nhau."
+    },
+    {
+      "id": "LAOHAC",
+      "title": "Nam Cao — Lão Hạc, bản chép trên Wikisource, revision206140",
+      "url": "https://vi.wikisource.org/w/index.php?title=L%C3%A3o_H%E1%BA%A1c&oldid=206140",
+      "publisher": "Wikisource tiếng Việt; người đóng góp chép văn bản Nam Cao",
+      "type": "Primary literary-text transcription, incomplete",
+      "verified": true,
+      "supports": [
+        "Người kể xưng tôi là ông giáo.",
+        "Con trai lão Hạc đi làm đồn điền cao su, lão sống với cậu Vàng.",
+        "Lão bán chó, đau xót, rồi nhờ ông giáo giữ vườn cho con và tiền lo hậu sự.",
+        "Thông tin của Binh Tư làm ông giáo tạm hiểu lầm; sau cái chết của lão, cách hiểu thay đổi."
+      ],
+      "limits": "Trang gắn mức hoàn thiện50% và có dấu[sót lời]. Chỉ dùng để đối chiếu trình tự sự việc/quan hệ cơ bản; không sao chép để làm văn bản chuẩn hoặc tạo câu trích giả. Đề nghị giáo viên đối chiếu ấn bản hợp pháp. Không tuyên bố tác phẩm tự do bản quyền ở mọi nước."
+    }
+  ],
+  "safeDesignRules": [
+    "Dùng văn bản tự biên soạn được gắn rõ tác giả Bộ học liệu cho các sản phẩm cần trích dẫn đầy đủ. Không gán văn bản tự viết cho nhà văn có thật.",
+    "Với tác phẩm đã xuất bản, nguồn tham khảo chỉ hỗ trợ các sự kiện đã ghi; phần phân tích phải đánh dấu là gợi ý diễn giải, chấp nhận cách hiểu khác có dẫn chứng.",
+    "Những nguồn trực tuyến không đồng nghĩa với giấy phép dùng ảnh hoặc toàn văn. Tự dựng hình SVG, chỉ diễn giải/tóm lược ngắn; không sao chép đoạn dài.",
+    "Prompt có trường source_text: nếu giáo viên thay tác phẩm nhưng chưa cung cấp bản văn, yêu cầu hỏi/báo thiếu căn cứ thay vì tạo dẫn chứng.",
+    "Không gắn mọi tác phẩm vào cùng lớp hoặc mọi bộ sách. Cho gradeLevels là khối đề xuất thiết kế hoạt động; thêm gradeBasis để người dùng hiểu đây không phải phân phối SGK.",
+    "Không gán điểm số đo tâm lý cho nhân vật. Biểu đồ cảm xúc dùng nhãn định tính, đánh dấu mô hình diễn giải; số trên trục chỉ là thứ bậc quy ước nếu có.",
+    "Dashboard dùng dữ liệu hư cấu gắn nhãn, không chứa tên học sinh thật. Rubric không tự đưa ra điểm chính thức thay giáo viên.",
+    "Không cam kết90/100 tự động. QA nội bộ cần ghi tiêu chí đã kiểm, người/thuật toán kiểm và phần cần giáo viên thẩm định."
+  ],
+  "gradeLabelRecommendation": {
+    "heading": "Khối đề xuất cho hoạt động",
+    "note": "Khối lớp là gợi ý về mức độ nhiệm vụ, không xác nhận tác phẩm thuộc một bộ SGK cụ thể. Giáo viên đối chiếu chương trình, sách đang dùng và kế hoạch giáo dục trước khi dạy.",
+    "gradeBasis": "Đề xuất thiết kế từ mạch năng lực và độ khó; không phải phân phối chương trình."
+  },
+  "recommendedInitialMappings": [
+    {
+      "activity": "Chọn chi tiết, phân biệt quan sát và suy luận trong truyện ngắn",
+      "suggestedGrades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "basis": "Đọc nội dung tường minh/hàm ẩn; yêu cầu tăng dần. Không xác nhận tên tác phẩm bắt buộc."
+    },
+    {
+      "activity": "Phân tích điểm nhìn và so sánh hai cách hiểu bằng chứng",
+      "suggestedGrades": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "basis": "Mức phân tích, đánh giá tăng dần từ THCS cuối cấp tới THPT."
+    },
+    {
+      "activity": "Nghị luận xã hội với luận điểm–lí lẽ–bằng chứng và phản hồi phản biện",
+      "suggestedGrades": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "basis": "Tùy chỉnh độ dài, số nguồn và mức phức tạp; lớp thấp có giàn đỡ."
+    },
+    {
+      "activity": "Kể chuyện sáng tạo hoặc chuyển thể tranh có ghi phần thêm",
+      "suggestedGrades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "basis": "Điều chỉnh quy mô; đánh giá cách giải thích quyết định chuyển thể, không chỉ trang trí."
+    }
+  ]
+}

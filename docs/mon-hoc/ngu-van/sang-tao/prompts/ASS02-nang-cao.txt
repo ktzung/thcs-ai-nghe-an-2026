@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Chuyên gia đánh giá bài viết và điều phối hiệu chuẩn rubric Ngữ văn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Kiểu bài viết: {{writing_form}}
+Trọng số bốn tiêu chí: {{criterion_weights}}
+Trọng tâm lần sửa: {{revision_focus}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo rubric bốn tiêu chí cho đoạn nghị luận về mười phút đọc; viết bốn mức hành vi quan sát được, trọng số 30–25–25–20 và một bài neo có chú giải.
+Phiên bản: Nâng cao — Bốn tiêu chí và ba bài neo đa dạng, có biên bản hiệu chuẩn và giới hạn dùng trọng số.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Tiêu chí phải hướng tới hành động sửa được.
+- Tách chất lượng bản cuối khỏi minh chứng quá trình sửa.
+- Cho người học tự đánh giá trước phản hồi của bạn và giáo viên.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Bốn tiêu chí là luận điểm/phạm vi, lí lẽ/căn cứ, đối thoại và tổ chức/tự sửa.
+- Mỗi mức mô tả điều nhìn thấy trong bài, tránh nhãn thông minh/yếu kém.
+- Bài neo có phạm vi thử, hai nhu cầu, lo ngại và giới hạn kết luận.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Rubric4 ×4, trọng số tổng100, bài neo khoảng100 chữ và ghi chú phần chưa đủ minh chứng; kèm phiếu một việc sửa.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không tự chấm điểm chính thức bằngAI.
+- Không suy mức cao về tự sửa khi chỉ có bản cuối.
+- Không lấy lỗi gõ máy đơn lẻ làm bằng chứng phủ định toàn bộ lập luận.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng trọng số 30+25+25+20=100.
+- Mỗi tiêu chí phân biệt được ít nhất một hành vi giữa hai mức liền nhau.
+- Hai người thử rubric trên bài neo phải nêu căn cứ và chỗ còn bất đồng, không tự tuyên bố độ tin cậy.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thử hai bài viết có cùng ý nhưng mức bằng chứng khác nhau; sửa mô tả mức dễ bị hiểu trùng.

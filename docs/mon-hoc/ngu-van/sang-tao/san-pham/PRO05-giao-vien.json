@@ -1,0 +1,103 @@
+{
+  "id": "PRO05",
+  "title": "Tạp chí học đường: Đọc chậm, hỏi thêm",
+  "description": "Một số tạp chí mẫu sáu mục có truyện, thơ, đối thoại và hộp thư; ghi rõ nguồn sáng tác và quy trình biên tập.",
+  "work": "Đọc chậm · số mẫu1",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Tạp chí mẫu “Đọc chậm” được nhóm học sinh hư cấu biên soạn như một sản phẩm tập huấn. Số đầu có thư biên tập, truyện cực ngắn, bài thơ nhỏ, một cuộc đối thoại và câu hỏi gửi bạn đọc. Tất cả nội dung sáng tác trong mẫu thuộc bộ học liệu, không gán cho nhà văn có thật và không đại diện phát biểu của học sinh thật.\nBan biên tập chọn chủ đề một lần đổi cách nhìn. Mỗi mục phải có điều để đọc và suy nghĩ, không chỉ trang trí. Trước khi chia sẻ, nhóm rà nguồn, quyền dùng hình, khả năng đọc trên điện thoại và cách ghi nhận đóng góp. Góp ý của bạn đọc được dùng để sửa số sau, không để xếp hạng tác giả nhỏ tuổi.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "magazine",
+    "title": "Đọc chậm · số mẫu1",
+    "subtitle": "Mẫu tự biên soạn và dữ liệu hư cấu để tập huấn; không phải hồ sơ của trường hoặc học sinh thật.",
+    "sections": [
+      {
+        "title": "Bìa số 1 · Đọc chậm",
+        "body": "Chủ đề: Một lần đổi cách nhìn. Lời mời: Mở một trang, giữ lại một câu hỏi. Ấn phẩm mẫu do Bộ học liệu Ngữ văn,2026 tự biên soạn; không phải tạp chí có hoạt động xuất bản thật.",
+        "evidence": "Các mục bên trong cùng nối chuyện đọc, chọn và sửa.",
+        "question": "Một bìa cần cho người đọc biết điều gì?",
+        "teacher": "Không dùng lời khen hoặc giải thưởng giả.",
+        "tag": "Bìa"
+      },
+      {
+        "title": "Thư biên tập",
+        "body": "Chúng tôi chọn những việc nhỏ: một tờ thông báo, một bản vẽ bỏ đi, một câu chưa kịp giải thích. Đọc chậm không phải đọc ít hơn người khác. Đó là dừng đủ lâu để hỏi mình đã hiểu điều gì từ đâu. Nếu bạn không đồng ý với một cách đọc, hãy gửi thêm chi tiết để cuộc trò chuyện đi tiếp.",
+        "evidence": "Thư mời phản hồi vào nội dung thay phán xét người viết.",
+        "question": "Lời mời nào khiến người đọc có chỗ tham gia?",
+        "teacher": "Đây là giọng biên tập tự viết, không mạo danh học sinh thật.",
+        "tag": "Biên tập"
+      },
+      {
+        "title": "Truyện cực ngắn · Chiếc ghế trống",
+        "body": "Trong giờ giới thiệu sách, Hoa để một chiếc ghế cạnh mình. Khi có bạn hỏi, em nói ghế dành cho người muốn hỏi mà chưa dám đứng lên. Đến cuối buổi, ghế vẫn trống. Nhưng dưới chân ghế có ba mảnh giấy nhỏ. Hoa đọc chúng rồi sửa câu hỏi mở đầu buổi sau.",
+        "evidence": "Ba mảnh giấy cho thấy tham gia không chỉ bằng nói trước đám đông.",
+        "question": "Chiếc ghế trống có thực sự không có ai sử dụng không?",
+        "teacher": "Truyện tự biên soạn; chấp nhận cách hiểu khác có căn cứ.",
+        "tag": "Sáng tác"
+      },
+      {
+        "title": "Bốn dòng thơ · Trang mở",
+        "body": "Trang sách mở bên thềm\nMột câu còn chưa hiểu\nTôi mang về khoảng lặng\nĐể ngày mai hỏi thêm.",
+        "evidence": "Bài thơ nhỏ do Bộ học liệu Ngữ văn,2026 sáng tác cho mẫu.",
+        "question": "Hình ảnh khoảng lặng gợi cách đọc nào?",
+        "teacher": "Không coi một cách cảm thụ là nghĩa duy nhất.",
+        "tag": "Thơ"
+      },
+      {
+        "title": "Đối thoại · Đọc bằng câu hỏi",
+        "body": "NgườiA: Tôi đọc xong nhưng chưa đồng ý với nhân vật. NgườiB: Bạn dựa chi tiết nào? NgườiA: Nhân vật giữ bản vẽ cũ dù đã chọn chỗ mới. NgườiB: Biết đâu bản cũ giữ lại một lần học. NgườiA: Vậy tôi cần đọc lại đoạn cuối trước khi kết luận.",
+        "evidence": "Lượt nói đổi từ ý kiến chung sang chi tiết và đọc lại.",
+        "question": "Câu hỏi nào làm cuộc đối thoại tiến lên?",
+        "teacher": "Lời đối thoại tự biên soạn, không phải phỏng vấn có thật.",
+        "tag": "Trao đổi"
+      },
+      {
+        "title": "Hộp thư bạn đọc",
+        "body": "Chọn một mục và viết: chi tiết khiến tôi dừng lại; cách tôi hiểu; câu hỏi tôi muốn gửi. Không cần ghi họ tên trong mẫu. Ban biên tập ghi việc đã sửa ở số tiếp theo và xin quyền trước khi dùng lại bài gửi.",
+        "evidence": "Mẫu phản hồi tập trung vào văn bản và quyết định sửa.",
+        "question": "Muốn đăng lại một góp ý, cần hỏi điều gì?",
+        "teacher": "Chỉ dùng phản hồi đã có quyền và bỏ thông tin không cần thiết.",
+        "tag": "Bạn đọc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Người thiết kế câu hỏi khởi động có giá trị nhận thức.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 35 phút
+Giai đoạn: Khởi động
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Mở câu hỏi từ một hành lang
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Chiều thứ sáu, nhóm của Linh muốn đặt một chậu bàng nhỏ ở hành lang. Mọi người chọn ngay chỗ có nắng cạnh cửa lớp. Bác bảo vệ đi qua, nhắc rằng lối ấy còn dùng để chuyển đồ và giúp người di chuyển khó khăn đi lại. Một bạn đề nghị bỏ chậu cây; Linh lại lấy giấy vẽ hai cách đặt khác.
+Sáng hôm sau, nhóm mang bản vẽ hỏi người thường đi qua hành lang. Có người cần lối rộng, có người thích nhìn thấy cây từ trong lớp. Cuối cùng, nhóm chọn một góc không chắn đường và làm thẻ nhắc lịch chăm cây. Linh giữ cả bản vẽ bị bỏ: nhờ nó, nhóm hiểu rằng một chỗ đẹp còn phải là chỗ để nhiều người cùng sử dụng.
+THAM SỐ RIÊNG:
+Thẻ được dùng: Đổi một điều kiện
+Thời gian khởi động: 5
+Câu nối vào đọc: Thông tin mới nào khiến nhóm phải sửa phương án?
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Đặt câu hỏi trước khi chốt một cách hiểu.
+Nêu dự đoán có điều kiện.
+Giải thích tác dụng của lựa chọn biểu đạt.
+
+5. TASK — NHIỆM VỤ
+Tạo sáu thẻ mở bài khác nhau từ truyện cây bàng, mỗi thẻ dẫn tới một thao tác đọc và có tham chiếu cho giáo viên.
+Phiên bản: Cơ bản — Một thẻ đổi điều kiện có khung câu hỏi.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi lượt chỉ chọn1–2 thẻ vừa mục tiêu.
+- Khởi động chưa đòi học sinh biết kết luận bài.
+- Cho trả lời bằng viết, nói hoặc nhãn hình.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu thẻ không trùng thao tác: điều kiện, điểm nhìn, căn cứ, phản biện, biểu diễn, nhan đề.
+- Mỗi thẻ ghi cách làm ngắn và điều giáo viên cần nghe.
+- Có câu nối vào hoạt động đọc sau khởi động.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bộ thẻ editorial sáu hình cắt khác nhau; navy, đồng, xanh và đỏ đất có tiết chế.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu thẻ HTML/in có câu hỏi, cách làm và tham chiếu giáo viên; phiên bản học sinh không lộ tham chiếu.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dùng toàn bộ sáu thẻ cho một khởi động5 phút.
+- Không lấy hình đẹp làm bằng chứng hiểu truyện.
+- Không biến lời tự viết thành trích nguyên tác.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi thẻ luyện thao tác khác và nối được ngữ liệu.
+- Thử một thẻ trong3 phút còn thời gian chuyển vào đọc.
+- Tham chiếu chấp nhận nhan đề khác nếu có lí do.
+Tiêu chí của tôi:
+Sáu thẻ có thao tác nhận thức khác nhau.
+Khởi động vừa3–5 phút cho thẻ được chọn.
+Mỗi thẻ dẫn vào một nhiệm vụ đọc.
+
+12. ITERATION — CẢI TIẾN
+Giữ thẻ tạo được câu hỏi tiếp, bỏ thẻ chỉ gây cười mà không phục vụ đọc.

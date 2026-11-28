@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Chuyên gia thiết kế bài học phân hóa theo mục tiêu và minh chứng.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Một chỗ cho cây bàng · kế hoạch45 phút
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Chiều thứ sáu, nhóm của Linh muốn đặt một chậu bàng nhỏ ở hành lang. Mọi người chọn ngay chỗ có nắng cạnh cửa lớp. Bác bảo vệ đi qua, nhắc rằng lối ấy còn dùng để chuyển đồ và giúp người di chuyển khó khăn đi lại. Một bạn đề nghị bỏ chậu cây; Linh lại lấy giấy vẽ hai cách đặt khác.
+Sáng hôm sau, nhóm mang bản vẽ hỏi người thường đi qua hành lang. Có người cần lối rộng, có người thích nhìn thấy cây từ trong lớp. Cuối cùng, nhóm chọn một góc không chắn đường và làm thẻ nhắc lịch chăm cây. Linh giữ cả bản vẽ bị bỏ: nhờ nó, nhóm hiểu rằng một chỗ đẹp còn phải là chỗ để nhiều người cùng sử dụng.
+THAM SỐ RIÊNG:
+Tổng thời lượng: 45
+Các mức giàn đỡ: Thẻ chi tiết; khung lập luận; câu hỏi mở rộng
+Minh chứng cá nhân: Đoạn4–5 câu trước–sau phản hồi
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Tách dữ kiện và suy luận về một quyết định.
+Giải thích một lần đổi phương án bằng chi tiết.
+Viết rồi sửa đoạn có căn cứ.
+
+5. TASK — NHIỆM VỤ
+Soạn kế hoạch45 phút đọc truyện cây bàng, giữ ba mục tiêu chung và thay mức giàn đỡ, độ mở, hình thức trả lời.
+Phiên bản: Cơ bản — Một khung vì–nên và hai chi tiết gợi ý cho toàn lớp.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Dùng mục tiêu chung cho mọi nhóm.
+- Cho thay nhóm theo nhu cầu, không nhãn cố định.
+- Thu được minh chứng cá nhân trước và sau phản hồi.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu phần gồm mục tiêu, khởi động5, đọc12, thảo luận10, viết8, tự kiểm10 phút.
+- Có thẻ chi tiết, khung vì–nên, nhiệm vụ mở rộng hai cách hiểu.
+- Nêu câu giao việc, sản phẩm và tiêu chí quan sát từng bước.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Sổ thiết kế giáo án màu giấy–navy, các dải giàn đỡ gắn cùng một trục mục tiêu.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Kế hoạch45 phút hoàn chỉnh có ba mức hỗ trợ, phiếu hai cột, đoạn viết và cách phản hồi.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán nhãn người học từ một nhiệm vụ.
+- Không cung cấp sẵn bài văn để nhóm hỗ trợ chép.
+- Không lấy hình thức trả lời khác làm lí do hạ yêu cầu tư duy.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng5+12+10+8+10=45 phút.
+- Mọi giàn đỡ vẫn dẫn tới nhận định có căn cứ.
+- Có minh chứng cá nhân, không chỉ sản phẩm nhóm.
+Tiêu chí của tôi:
+Kịch bản và tổng45 phút nhất quán.
+Giàn đỡ phù hợp mức đọc và có thể thay đổi.
+Ba mục tiêu chung không bị hạ xuống chép bài.
+
+12. ITERATION — CẢI TIẾN
+Sau lượt thử, bỏ giàn đỡ không cần nữa và tăng câu hỏi mở thay vì tăng số lượng chữ.

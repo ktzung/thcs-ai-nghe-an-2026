@@ -1,0 +1,80 @@
+{
+  "id": "WRI02",
+  "title": "Dàn ý có người đọc: một góc đọc không thi đua",
+  "description": "Dàn ý năm phần đã điền cho đề xuất góc đọc; mỗi phần nêu chức năng và căn cứ, giữ ý kiến khác trước khi đề nghị thử.",
+  "work": "Góc đọc không có cuộc thi",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Tổ văn đề nghị xây dựng một góc đọc không tổ chức thi số trang đã đọc. Mục tiêu là giúp học sinh tìm được cuốn sách phù hợp và có người để trao đổi.\nNhiều em chỉ ghé thư viện khi phải hoàn thành một phiếu bắt buộc. Một góc đọc thân thiện cần có sách dễ tiếp cận, thời gian lựa chọn và quyền không giới thiệu công khai điều riêng tư.\nCó ý kiến cho rằng thiếu cuộc thi thì ít người tham gia. Đây là lo ngại cần xem xét, nhưng chưa đủ để coi phần thưởng là động lực duy nhất của việc đọc.\nNhóm đề xuất mở một phiên đọc thử, cho phép đổi sách, vẽ hoặc nói ngắn về một chi tiết. Chúng tôi sẽ hỏi người tham gia điều gì hữu ích, thay vì xếp hạng ai đọc nhanh nhất.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "outline",
+    "title": "Đề xuất một phiên đọc thử",
+    "subtitle": "Dàn ý mẫu từ tình huống tự biên soạn, chưa có dữ liệu triển khai.",
+    "parts": [
+      {
+        "label": "Mở vấn đề và luận điểm",
+        "text": "Đề nghị thử một góc đọc không thi số trang, nhằm giúp người học tìm sách phù hợp và có người trao đổi.",
+        "reason": "Nêu rõ thay đổi cần cân nhắc, tránh mở bằng khẩu hiệu quá rộng; căn cứ D1."
+      },
+      {
+        "label": "Nêu nhu cầu và điều kiện",
+        "text": "Dùng tình huống D2 để chỉ ra phiếu bắt buộc có thể giới hạn lựa chọn; đề xuất sách dễ tiếp cận, thời gian chọn và quyền giữ riêng trải nghiệm đọc.",
+        "reason": "Cho người đọc biết cần chuẩn bị gì; không suy từ tình huống mẫu thành thống kê chung."
+      },
+      {
+        "label": "Trình bày lo ngại khác",
+        "text": "Nêu ý kiến thiếu cuộc thi có thể làm ít người tham gia; thừa nhận đây là lo ngại cần được thử chứ không tự phủ nhận.",
+        "reason": "Cho thấy người viết hiểu quyết định có nhiều điều kiện; căn cứ D3."
+      },
+      {
+        "label": "Phản hồi bằng phương án",
+        "text": "Mở một phiên thử cho phép đổi sách, vẽ hoặc nói về chi tiết; dùng nhiều cách tham gia thay một cách xếp hạng.",
+        "reason": "Đáp lo ngại bằng một phương án khả thi, chưa khẳng định chắc chắn nó tốt hơn; căn cứ D4."
+      },
+      {
+        "label": "Đề nghị và cách kiểm",
+        "text": "Đề nghị tổ văn cho phép thử, hỏi người tham gia điều hữu ích và điều nên sửa; quyết định tiếp theo dựa trên phản hồi đã thu.",
+        "reason": "Kết hướng tới hành động và bước kiểm chứng, không tạo thành tích chưa có; căn cứ D4."
+      }
+    ]
+  }
+}

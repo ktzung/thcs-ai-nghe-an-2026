@@ -1,0 +1,169 @@
+{
+  "id": "ASS06",
+  "title": "Dashboard minh chứng: Đọc–viết–nói–nghe",
+  "description": "Mười hai hồ sơ hư cấu, bộ lọc nhóm và các thống kê có phép kiểm; giáo viên diễn giải trong phạm vi nhiệm vụ.",
+  "work": "Bảng minh chứng của một nhiệm vụ mẫu",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Bảng theo dõi dùng mười hai hồ sơ hư cấu M01–M12 chia thành hai nhóm sáu người để minh họa cách xem minh chứng đọc, viết, nói và nghe. Mã 0–3 mô tả mức thể hiện trong một nhiệm vụ đã quan sát:0 chưa đáp ứng tiêu chí,1 bắt đầu,2 đáp ứng,3 thể hiện vững trong phạm vi nhiệm vụ. Mã không đại diện toàn bộ con người.\nCác phép tính chỉ tóm tắt dữ liệu mô phỏng. Giáo viên cần đọc bài gốc, xem điều kiện thực hiện và đối thoại với người học trước khi quyết định hỗ trợ. Không dùng khác biệt giữa hai nhóm để kết luận một phương pháp tốt hơn hay để xếp hạng lớp.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "dashboard",
+    "title": "Bảng minh chứng của một nhiệm vụ mẫu",
+    "subtitle": "Mẫu tự biên soạn; giáo viên đối chiếu mục tiêu và minh chứng trước khi dùng.",
+    "records": [
+      {
+        "id": "M01",
+        "read": 3,
+        "write": 2,
+        "speak": 2,
+        "listen": 2,
+        "group": "A"
+      },
+      {
+        "id": "M02",
+        "read": 2,
+        "write": 1,
+        "speak": 2,
+        "listen": 1,
+        "group": "A"
+      },
+      {
+        "id": "M03",
+        "read": 2,
+        "write": 2,
+        "speak": 1,
+        "listen": 2,
+        "group": "A"
+      },
+      {
+        "id": "M04",
+        "read": 1,
+        "write": 1,
+        "speak": 1,
+        "listen": 1,
+        "group": "A"
+      },
+      {
+        "id": "M05",
+        "read": 3,
+        "write": 2,
+        "speak": 3,
+        "listen": 2,
+        "group": "A"
+      },
+      {
+        "id": "M06",
+        "read": 2,
+        "write": 1,
+        "speak": 2,
+        "listen": 2,
+        "group": "A"
+      },
+      {
+        "id": "M07",
+        "read": 2,
+        "write": 2,
+        "speak": 1,
+        "listen": 2,
+        "group": "B"
+      },
+      {
+        "id": "M08",
+        "read": 1,
+        "write": 1,
+        "speak": 1,
+        "listen": 1,
+        "group": "B"
+      },
+      {
+        "id": "M09",
+        "read": 3,
+        "write": 3,
+        "speak": 2,
+        "listen": 3,
+        "group": "B"
+      },
+      {
+        "id": "M10",
+        "read": 2,
+        "write": 2,
+        "speak": 2,
+        "listen": 2,
+        "group": "B"
+      },
+      {
+        "id": "M11",
+        "read": 1,
+        "write": 0,
+        "speak": 1,
+        "listen": 1,
+        "group": "B"
+      },
+      {
+        "id": "M12",
+        "read": 2,
+        "write": 1,
+        "speak": 2,
+        "listen": 2,
+        "group": "B"
+      }
+    ],
+    "analyses": [
+      "Trong12 hồ sơ hư cấu,6 bản có mã mức viết0 hoặc1; cần đọc bài gốc để xác định chỗ cần hỗ trợ, không gán nhãn người học.",
+      "Trung bình mã quy ước: đọc2,00; viết1,50; nói1,67; nghe1,75. Đây là mô tả số liệu thứ bậc của nhiệm vụ mẫu, không phải điểm chuẩn năng lực.",
+      "Nhóm A vàB cùng trung bình mã viết1,50; nhóm A có đọc2,17 so với1,83 ởB. Chênh lệch này không chứng minh nguyên nhân hay hiệu quả phương pháp."
+    ],
+    "synthetic": true,
+    "scale": [
+      "0 · Chưa đáp ứng tiêu chí trong nhiệm vụ",
+      "1 · Bắt đầu thể hiện",
+      "2 · Đáp ứng",
+      "3 · Thể hiện vững trong nhiệm vụ"
+    ],
+    "summary": {
+      "read": 2.0,
+      "write": 1.5,
+      "speak": 1.6666666666666667,
+      "listen": 1.75
+    }
+  }
+}

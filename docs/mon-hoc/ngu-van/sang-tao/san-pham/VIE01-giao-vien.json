@@ -1,0 +1,97 @@
+{
+  "id": "VIE01",
+  "title": "Bản đồ từ vựng theo ngữ cảnh",
+  "description": "Khám phá sáu từ tả cảnh và nhịp sống; thử thay từ rồi nhận ra sắc thái bị đổi.",
+  "work": "Buổi sáng bên bến sông",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Buổi sáng, con đò khẽ chạm vào bậc đá. Một làn sương mỏng bảng lảng trên mặt sông, che nửa mái nhà bên kia bờ. Những giọt nước còn đọng trên dây neo. Bà lái đò thong thả cuộn sợi dây, chờ hai mẹ con bước xuống. Cậu bé định chạy, nhưng tiếng bà gọi nhỏ làm chân em chậm lại. Khi đò rời bến, khoảng nước trước mũi mở ra trong veo. Bờ tre lùi dần; tiếng chợ sớm chỉ còn lao xao. Cậu bé ngồi sát mẹ, nhìn vệt nắng đầu tiên lay động trên tay áo. Em không nói nữa, như sợ một lời vội vàng sẽ làm mặt sông thức giấc.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Bản đồ từ vựng theo ngữ cảnh",
+    "subtitle": "Buổi sáng bên bến sông · Ngữ liệu tự biên soạn",
+    "type": "lexical",
+    "words": [
+      {
+        "term": "khẽ",
+        "context": "con đò khẽ chạm vào bậc đá",
+        "meaning": "Mức độ nhẹ, gợi chuyển động êm và âm thanh nhỏ.",
+        "alternative": "đập mạnh",
+        "warning": "Thay được về cấu trúc nhưng đổi hẳn cảm giác yên tĩnh."
+      },
+      {
+        "term": "bảng lảng",
+        "context": "làn sương mỏng bảng lảng trên mặt sông",
+        "meaning": "Sương hiện mờ và không có ranh giới sắc nét.",
+        "alternative": "dày đặc",
+        "warning": "Dày đặc tăng mức che phủ; không đồng nghĩa hoàn toàn."
+      },
+      {
+        "term": "thong thả",
+        "context": "Bà lái đò thong thả cuộn sợi dây",
+        "meaning": "Nhịp hành động không gấp gáp, cho người khác thời gian.",
+        "alternative": "chậm chạp",
+        "warning": "Chậm chạp có thể mang đánh giá bất lợi mà đoạn văn không nêu."
+      },
+      {
+        "term": "trong veo",
+        "context": "khoảng nước trước mũi mở ra trong veo",
+        "meaning": "Trong đến mức có thể hình dung nhìn xuyên, sắc thái tươi sáng.",
+        "alternative": "trong",
+        "warning": "Từ trong giữ nghĩa cơ bản nhưng giảm độ gợi hình."
+      },
+      {
+        "term": "lao xao",
+        "context": "tiếng chợ sớm chỉ còn lao xao",
+        "meaning": "Âm thanh nhiều tiếng nhỏ hòa lẫn, nghe từ xa.",
+        "alternative": "ồn ào",
+        "warning": "Ồn ào dễ gợi cường độ và sự khó chịu mạnh hơn."
+      },
+      {
+        "term": "lay động",
+        "context": "vệt nắng đầu tiên lay động trên tay áo",
+        "meaning": "Ánh sáng đổi vị trí nhẹ theo chuyển động của đò và người.",
+        "alternative": "rung chuyển",
+        "warning": "Rung chuyển mạnh và nặng hơn; làm lệch quy mô hình ảnh."
+      }
+    ]
+  }
+}

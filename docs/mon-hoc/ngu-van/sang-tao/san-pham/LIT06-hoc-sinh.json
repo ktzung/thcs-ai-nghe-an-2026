@@ -1,0 +1,122 @@
+{
+  "id": "LIT06",
+  "title": "Mạng biểu tượng: hai chiếc lá và trang sổ",
+  "description": "Năm hình ảnh được nối bằng tương phản, tiếp nối và khoảng trống để người đọc kiểm tra các cách hiểu về ký ức.",
+  "work": "Chiếc lá ép trong sách",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Trong cuốn sổ cũ của mẹ, Linh tìm thấy một chiếc lá bàng đã ngả nâu. Trên trang giấy bên cạnh chỉ có một ngày tháng và nét gạch mảnh.\nLinh hỏi chiếc lá từ đâu tới. Mẹ nhìn ra cửa sổ, nói rằng năm ấy cây bàng trước lớp rụng lá rất sớm. Mẹ không kể thêm.\nChiều hôm sau, Linh mang về một chiếc lá còn xanh. Em đặt nó cạnh chiếc lá nâu rồi ngập ngừng rút tay, sợ làm vỡ những đường gân đã khô.\nMẹ lấy tờ giấy trắng lót giữa hai chiếc lá. Hai màu không còn chạm nhau, nhưng cùng hiện lên khi trang sổ được mở.\nLinh ghi ngày hôm ấy bằng bút chì. Em để dòng bên dưới trống, không hỏi mẹ nên viết điều gì.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "symbols",
+    "title": "Ký ức không phải một bảng mã",
+    "subtitle": "Những liên hệ dưới đây là gợi ý đọc; người học có thể đổi nếu chứng minh được.",
+    "nodes": [
+      {
+        "id": "brown",
+        "label": "Lá nâu",
+        "detail": "Chiếc lá cũ có đường gân đã khô, xuất hiện cùng ngày tháng và nét gạch.",
+        "evidence": "D1,D3.",
+        "group": "Chi tiết"
+      },
+      {
+        "id": "green",
+        "label": "Lá xanh",
+        "detail": "Chiếc lá Linh mang về trong hiện tại; em sợ làm vỡ lá cũ.",
+        "evidence": "D3.",
+        "group": "Chi tiết"
+      },
+      {
+        "id": "paper",
+        "label": "Giấy lót",
+        "detail": "Mẹ đặt giấy trắng giữa hai chiếc lá, tạo khoảng cách nhưng để chúng cùng hiện khi mở sổ.",
+        "evidence": "D4.",
+        "group": "Hành động"
+      },
+      {
+        "id": "book",
+        "label": "Trang sổ",
+        "detail": "Nơi lưu lá cũ, lá mới và các dấu ghi; không kể hết nguồn gốc.",
+        "evidence": "D1,D4,D5.",
+        "group": "Không gian"
+      },
+      {
+        "id": "blank",
+        "label": "Dòng bỏ trống",
+        "detail": "Linh ghi ngày rồi để dòng dưới trống, không nhờ mẹ quyết định lời viết.",
+        "evidence": "D5.",
+        "group": "Khoảng lặng"
+      }
+    ],
+    "edges": [
+      {
+        "from": "brown",
+        "to": "green",
+        "label": "Khác màu, khác thời điểm; chưa đủ để quy về buồn/vui",
+        "evidence": "D1 và D3."
+      },
+      {
+        "from": "green",
+        "to": "paper",
+        "label": "Sự cẩn trọng của Linh được đáp bằng hành động lót giấy",
+        "evidence": "D3–D4."
+      },
+      {
+        "from": "paper",
+        "to": "brown",
+        "label": "Tách mà vẫn cho cùng hiện trong một trang mở",
+        "evidence": "D4."
+      },
+      {
+        "from": "book",
+        "to": "blank",
+        "label": "Lưu giữ đồng thời để dành chỗ chưa viết",
+        "evidence": "D1 và D5; cách khái quát của người đọc."
+      },
+      {
+        "from": "blank",
+        "to": "brown",
+        "label": "Có thể đọc như tôn trọng câu chuyện chưa được kể hết",
+        "evidence": "D2 và D5; không khẳng định có bí mật cụ thể."
+      }
+    ]
+  }
+}

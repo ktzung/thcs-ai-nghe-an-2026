@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Nhà thiết kế trạm học tập đọc hiểu có trách nhiệm cá nhân
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Cách đi trạm: {{rotation_plan}}
+Dấu vết cá nhân: {{individual_trace}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo năm trạm cho Cánh cửa thư viện, mỗi trạm tập trung một thao tác khác nhau: trình tự, điểm nhìn, lời mời, hành động và cách viết kết thúc.
+Phiên bản: Cơ bản — Ba trạm: sự việc, chi tiết và câu hỏi; mỗi cặp chọn hai.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi nhóm chỉ làm sâu hai trạm, có nhiệm vụ cá nhân trước khi ghép.
+- Sản phẩm của trạm trước hỗ trợ trao đổi nhưng không khóa cơ hội học của nhóm khác.
+- Phản hồi dựa vào chứng cứ, không đua tốc độ đi hết trạm.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Năm trạm đều có câu giao việc, đoạn cần đọc và sản phẩm quan sát được.
+- Trạm điểm nhìn phân biệt Minh nghĩ hết chỗ với sự thật có ghế dài.
+- Trạm kết thúc giữ hành động chừa chỗ cho người sau, không suy số người đến thư viện tăng.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML năm trạm chọn được, hộ chiếu ghi tiến độ và bản in; mỗi trạm có nhiệm vụ, căn cứ, câu hỏi và hướng dẫn giáo viên; không cần kéo thả bắt buộc.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không biến hoạt động thành cuộc thi hoàn tất nhanh.
+- Không giao năm bài tóm tắt giống nhau dưới tên khác.
+- Không ghi trường hoặc lớp thật nếu chỉ minh họa lịch luân chuyển.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm năm trạm có năm thao tác phân biệt được.
+- Thử lịch hai trạm/nhóm trong 40 phút; phần chia sẻ phải lấp được góc đọc còn thiếu.
+- Mỗi trạm có một minh chứng nhỏ đủ để giáo viên phản hồi.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Đổi một trạm thành bàn hỗ trợ đọc; giữ cùng mục tiêu nhưng giảm độ dài sản phẩm, không giảm yêu cầu có căn cứ.

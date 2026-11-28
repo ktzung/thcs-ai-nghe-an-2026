@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Nhà thiết kế trò chơi ngôn ngữ và người hướng dẫn đọc hình ảnh văn học.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Hình ảnh trọng tâm: {{image_focus}}
+Điều kiện diễn giải: {{interpretation_rule}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo bốn thử thách về bến nhỏ, ô cửa, con đường và điều kiện của cách hiểu khác trong văn bản Bến đọc sau cơn mưa.
+Phiên bản: Cơ bản — Hai hình ảnh và khung “Giống nhau ở… nên gợi…”.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đi từ hình ảnh cụ thể tới nét tương đồng và tác dụng.
+- Phân biệt lựa chọn được hỗ trợ rõ nhất với đáp án duy nhất cho mọi người.
+- Kết thúc phải có lượt học sinh đề xuất cách đọc mới.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Mỗi câu có phương án đọc literal và phương án khẳng định tuyệt đối để phản biện.
+- Phản hồi chỉ ra chi tiết gợi nghĩa, không chỉ gọi tên ẩn dụ.
+- Có ô ghi cách hiểu khác và hai căn cứ.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML bốn câu có phản hồi ngữ cảnh, thẻ hình ảnh và bản in; phần mở cho diễn giải cá nhân.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán văn bản này cho tác giả có thật.
+- Không khẳng định một biểu tượng luôn có cùng nghĩa.
+- Không chấm cảm thụ bằng số lần đoán.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Các đáp án mẫu là 0,1,2,1; giải thích đều nối về ngữ cảnh.
+- Cách hiểu khác có thể được thảo luận nếu nêu chi tiết.
+- Kiểm tra hình minh họa không gây nhầm sự kiện tả thực.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Đổi một hình ảnh, viết lại hai câu văn và kiểm tra tác dụng biểu cảm mới.

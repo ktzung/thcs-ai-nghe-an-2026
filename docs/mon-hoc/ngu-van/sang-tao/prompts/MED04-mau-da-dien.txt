@@ -1,0 +1,70 @@
+1. ROLE — VAI TRÒ
+Giám tuyển bảo tàng văn học số và người hướng dẫn kiểm nguồn
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 9
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 50 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Phòng đọc Truyện Kiều
+Tác giả/đơn vị biên soạn: Nguyễn Du; thiết kế giám tuyển: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện thơ
+Tình trạng nguồn: Tóm lược sự kiện có nguồn, không phải nguyên văn
+NGỮ LIỆU:
+Truyện Kiều của Nguyễn Du là truyện thơ viết bằng chữ Nôm, theo thể lục bát. Bảo tàng Văn học Việt Nam ghi tác phẩm có 3254 câu và giới thiệu các ấn bản thuộc bộ sưu tập. Sáu trạm dưới đây là thiết kế giám tuyển của bộ học liệu, không phải bản sao hiện vật bảo tàng.
+THAM SỐ RIÊNG:
+Câu hỏi giám tuyển: Người đọc cần biết gì để phân biệt tác phẩm, bản văn và lời diễn giải?
+Thông tin bản văn sẽ bổ sung: Chưa bổ sung đoạn trích; chỉ sử dụng hồ sơ bảo tàng đã dẫn
+Nhãn hình tự dựng: Minh họa học tập của bộ học liệu; không phải ảnh hiện vật
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Phân biệt thông tin nguồn, hiện vật và thiết kế diễn giải.
+Đặt câu hỏi đọc từ thể loại và bản văn có nguồn.
+Viết nhãn trưng bày có căn cứ cùng giới hạn diễn giải.
+
+5. TASK — NHIỆM VỤ
+Thiết kế sáu trạm Phòng đọc Truyện Kiều, chỉ dùng sự kiện được nguồn KIEU hỗ trợ; tách hình tượng mới, tư liệu và nhiệm vụ người đọc.
+Phiên bản: Cơ bản — Dùng ba trạm tác giả–thể thơ–nguồn, với một phiếu kiểm.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi trạm phải buộc người xem đặt hoặc giải một câu hỏi.
+- Giữ nguồn cạnh thông tin thực chứng.
+- Đọc bản văn thật là bước tiếp theo bắt buộc trước phân tích đoạn.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có sáu nhãn trưng bày hoàn chỉnh.
+- Thông tin chữ Nôm, lục bát và 3254 câu ghi đúng phạm vi nguồn.
+- Hình tự dựng và cặp lục bát minh họa có nhãn SELF.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Museum exhibition với sáu gian, giấy ngà, navy và đồng; hình SVG tự dựng, không mô phỏng cổ vật giả.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Bảo tàng HTML sáu trạm có mở chú giải, trình chiếu và phiếu giám tuyển; tải HTML/in; mọi nguồn truy được.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dùng ảnh bảo tàng khi chưa có quyền.
+- Không dựng một trang Nôm hay một ấn bản giả rồi gọi là hiện vật.
+- Không trích đoạn Kiều chưa có bản văn xác định hoặc gán hai câu SELF cho Nguyễn Du.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Các sự kiện chỉ nằm trong phạm vi nguồn KIEU xác nhận.
+- Sáu trạm phân biệt rõ SELF và tư liệu.
+- Hai câu minh họa có đủ 6–8 tiếng và không được ghi là nguyên tác.
+Tiêu chí của tôi:
+Các sự kiện chỉ nằm trong phạm vi nguồn KIEU xác nhận.
+Sáu trạm phân biệt rõ SELF và tư liệu.
+Hai câu minh họa có đủ 6–8 tiếng và không được ghi là nguyên tác.
+
+12. ITERATION — CẢI TIẾN
+Thêm một đoạn giáo viên cung cấp, cập nhật nhãn ấn bản–trang–diễn giải, rồi kiểm lại mọi chú giải phụ thuộc.

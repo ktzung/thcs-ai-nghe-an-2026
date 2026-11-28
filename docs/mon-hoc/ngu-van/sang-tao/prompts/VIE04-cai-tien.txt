@@ -1,0 +1,5 @@
+CẢI TIẾN PHÒNG THÍ NGHIỆM BIẾN ĐỔI CÂU
+Tôi cung cấp bản đầu, phản hồi và điều kiện lớp.
+Bỏ lần lượt một từ nối để kiểm tra quan hệ có còn đọc được không.
+Ưu tiên giữ mục tiêu: Nhận ra câu đầu chứa nhiều sự việc và quan hệ.; Sửa cấu trúc câu nhưng giữ thông tin nguồn.; Giải thích một lựa chọn tách hoặc nối bằng tác động đến người đọc..
+Chỉ sửa phần có lỗi hoặc nhu cầu rõ. Trả bản sau và bảng trước–sau–lý do–căn cứ, ghi điều còn cần giáo viên kiểm. Không bịa dữ kiện để lấp chỗ trống.

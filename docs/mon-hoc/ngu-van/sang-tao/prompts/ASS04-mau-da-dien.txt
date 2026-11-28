@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Biên tập viên phản hồi bài viết hướng tới quyền chủ động của người viết.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Luyện tập
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Một đề xuất được viết lại
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản nghị luận
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Bản nháp dưới đây do bộ học liệu tự viết để tập phản hồi, không phải bài của học sinh thật. Người viết đang đề xuất một hoạt động đọc đầu giờ nhưng dùng nhiều khẳng định tuyệt đối và phán xét người chưa muốn tham gia. Nhiệm vụ của người phản hồi là chỉ ra chỗ cần sửa bằng câu chữ trong bài, liên hệ dữ kiện của ngữ liệu và giao một việc sửa vừa sức.
+Bản sau là một phương án minh họa, không phải bài văn mẫu để chép. Người học có thể giữ quan điểm khác nếu nêu phạm vi, căn cứ và cách đối thoại tôn trọng. Giáo viên vẫn cần đọc bản gốc và nghe lời giải thích của người viết.
+THAM SỐ RIÊNG:
+Lỗi ưu tiên: Khẳng định vượt căn cứ
+Giọng phản hồi: Cụ thể, tôn trọng, hỏi để người viết tự sửa
+Giới hạn hỗ trợ: Gợi một câu và một việc sửa, không viết thay cả bài
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Xác định khẳng định vượt căn cứ trong một đoạn văn.
+Giải thích tác dụng của một lần sửa.
+Viết phản hồi nêu một việc người viết có thể làm tiếp.
+
+5. TASK — NHIỆM VỤ
+Phân tích bản nháp đề xuất đọc đầu giờ, tạo báo cáo bốn chỗ sửa và một nhiệm vụ sửa ưu tiên; giữ lại ý định đề xuất của người viết.
+Phiên bản: Cơ bản — Chỉ xử lý hai câu tuyệt đối và một việc sửa.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Dẫn đúng câu chữ làm căn cứ phản hồi.
+- Chọn lỗi có tác động lớn trước lỗi hình thức.
+- Đưa gợi ý vừa đủ để học sinh tự viết lại.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Mỗi thay đổi có trước, sau, lí do và căn cứ.
+- Gỡ áp đặt phạm vi, nhân quả tuyệt đối và phán xét người khác.
+- Bản minh họa sau vẫn là đề xuất, không đổi thành ca ngợi hoạt động chung chung.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bàn biên tập hai cột, vệt sửa đỏ đất và ghi chú xanh; có nhãn trước/sau ngoài màu.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Hai đoạn hoàn chỉnh, bảng4 thay đổi và phiếu phản hồi một việc sửa; không kết luận điểm số tự động.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gọi người viết lười, yếu hoặc gian lận.
+- Không xóa quan điểm chỉ vì khác người phản hồi.
+- Không biến bản sửa minh họa thành bài bắt buộc chép.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Bốn cụm trước/sau đều có trong đúng phiên bản.
+- Mỗi lí do giải thích tác dụng thay vì chỉ nói viết hay hơn.
+- Thử giữ ý kiến khác nhưng có căn cứ: phản hồi vẫn tôn trọng.
+Tiêu chí của tôi:
+Bốn thay đổi khớp bản trước và bản sau.
+Số lỗi phản hồi vừa sức người học.
+Phản hồi dẫn tới một việc sửa cụ thể.
+
+12. ITERATION — CẢI TIẾN
+Cho học sinh viết phương án sửa thứ hai và so sánh tác dụng, không chọn chỉ theo giống mẫu.

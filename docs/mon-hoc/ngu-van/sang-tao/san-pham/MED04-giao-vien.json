@@ -1,0 +1,128 @@
+{
+  "id": "MED04",
+  "title": "Bảo tàng văn học số",
+  "description": "Sáu trạm giám tuyển về Truyện Kiều: thông tin có nguồn, hình tượng tự dựng và câu hỏi đọc bản văn được phép.",
+  "work": "Phòng đọc Truyện Kiều",
+  "author": "Nguyễn Du; thiết kế giám tuyển: Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "paraphrase",
+  "sourceText": "Truyện Kiều của Nguyễn Du là truyện thơ viết bằng chữ Nôm, theo thể lục bát. Bảo tàng Văn học Việt Nam ghi tác phẩm có 3254 câu và giới thiệu các ấn bản thuộc bộ sưu tập. Sáu trạm dưới đây là thiết kế giám tuyển của bộ học liệu, không phải bản sao hiện vật bảo tàng.",
+  "references": [
+    {
+      "id": "KIEU",
+      "title": "Bảo tàng Văn học Việt Nam — Truyện Kiều, một kiệt tác văn học",
+      "url": "https://baotangvanhoc.vn/hien-vat-hinh-anh/hien-vat-len-tieng/truyen-kieu-mot-kiet-tac-van-hoc/",
+      "publisher": "Bảo tàng Văn học Việt Nam",
+      "type": "Primary museum collection article",
+      "verified": true,
+      "supports": [
+        "Truyện Kiều là sáng tác của Nguyễn Du.",
+        "Tác phẩm được viết bằng chữ Nôm theo thể lục bát.",
+        "Bài bảo tàng ghi số lượng3254câu.",
+        "Bảo tàng giới thiệu các ấn bản Kiều thuộc bộ sưu tập của mình."
+      ],
+      "limits": "Không suy ra mọi cách chia đoạn hay chữ dùng giống nhau giữa các bản. Muốn chú giải một đoạn cụ thể phải chỉ rõ bản văn được cấp phép hoặc bản do giáo viên đưa vào. Không dùng tranh/ảnh bìa từ bảo tàng khi chưa có quyền sử dụng."
+    },
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Bảo tàng văn học số",
+    "subtitle": "Phòng đọc Truyện Kiều · Thông tin giám tuyển có nguồn",
+    "type": "museum",
+    "exhibits": [
+      {
+        "title": "Tác giả và tác phẩm",
+        "caption": "Nguyễn Du — Truyện Kiều",
+        "detail": "Hồ sơ mở đầu giữ một quan hệ đã được nguồn bảo tàng xác nhận. Từ quan hệ ấy, người đọc đặt câu hỏi về tác phẩm; chưa suy ra hoàn cảnh sáng tác hoặc ý định tác giả khi chưa có nguồn bổ sung.",
+        "source": "KIEU — quan hệ tác giả–tác phẩm; hình trưng bày do bộ học liệu dựng.",
+        "scene": "room",
+        "question": "Thông tin nào đã có nguồn, thông tin nào em muốn tìm tiếp?"
+      },
+      {
+        "title": "Chữ Nôm và việc đọc bản văn",
+        "caption": "Tác phẩm được viết bằng chữ Nôm.",
+        "detail": "Tấm trưng bày dùng đường nét chữ tượng trưng do bộ học liệu thiết kế, không giả làm một trang Nôm thật. Khi đọc một đoạn cụ thể, cần ghi rõ ấn bản, người phiên âm/chú giải và trang dùng.",
+        "source": "KIEU — thông tin chữ Nôm; thiết kế và hướng dẫn đọc: SELF.",
+        "scene": "library",
+        "question": "Vì sao một hình giống chữ cổ chưa đủ là tư liệu văn bản?"
+      },
+      {
+        "title": "Nhịp lục bát",
+        "caption": "Một cặp câu tự viết để nhìn nhịp 6–8, không trích Kiều.",
+        "detail": "Sân trường còn một nhành hoa / Bạn về giữ lại lời ca trong chiều. Hai câu do bộ học liệu viết: sáu rồi tám tiếng; hoa nối vần với ca. Dùng để thử nhịp trước khi đối chiếu một đoạn Kiều được giáo viên cung cấp.",
+        "source": "KIEU — thể lục bát; hai câu minh họa và hình nhịp: SELF.",
+        "scene": "school",
+        "question": "Vần nối ở đâu và nhịp em đọc có thể thay đổi thế nào?"
+      },
+      {
+        "title": "Con số và giới hạn",
+        "caption": "3254 câu theo bài giới thiệu của Bảo tàng Văn học Việt Nam.",
+        "detail": "Con số hỗ trợ hình dung quy mô tác phẩm, không thay việc đọc một đoạn. Không suy rằng mọi ấn bản có cùng số trang, cách chia đoạn hay cách trình bày. Ghi nguồn cạnh con số để người đọc kiểm lại.",
+        "source": "KIEU — số câu; nhận xét về cách dùng con số do bộ học liệu biên soạn.",
+        "scene": "room",
+        "question": "Con số này cho biết điều gì và chưa cho biết điều gì về trải nghiệm đọc?"
+      },
+      {
+        "title": "Bàn kiểm ấn bản",
+        "caption": "Phiếu đọc tư liệu — không phải bìa sách lịch sử được sao chép.",
+        "detail": "Trước khi trích, ghi tên bản, đơn vị xuất bản, người phiên âm/chú giải và số trang. So hai bản chỉ khi thực sự có trong tay; nếu chưa có, giữ câu hỏi để kiểm chứ không dựng dị bản. Bảng này là công cụ học tập, không phải danh mục hiện vật.",
+        "source": "KIEU — bảo tàng có giới thiệu các ấn bản; phiếu và bố cục: SELF.",
+        "scene": "library",
+        "question": "Một khác biệt chữ dùng cần được ghi nguồn tới mức nào để người khác kiểm?"
+      },
+      {
+        "title": "Phòng đáp lời hôm nay",
+        "caption": "Trạm sáng tạo của người đọc",
+        "detail": "Chọn một đoạn được phép dùng, ghi một hình ảnh khiến mình dừng lại và thử hai cách diễn giải. Sau đó làm một nhãn trưng bày gồm chi tiết, câu hỏi và giới hạn của cách đọc. Không lấy hình tự vẽ làm bằng chứng về đồ vật lịch sử.",
+        "source": "SELF — nhiệm vụ do bộ học liệu thiết kế, không phải thông tin hiện vật.",
+        "scene": "room",
+        "question": "Nếu bỏ nhãn nguồn và nhãn diễn giải, người xem có thể hiểu nhầm điều gì?"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Quy tắc giám tuyển",
+        "body": "Các thông tin ở phần nguồn được xác nhận từ bài bảo tàng: tác giả, chữ Nôm, thể lục bát, số câu và việc bảo tàng giới thiệu các ấn bản. Mọi cảnh, phiếu và lời mời đọc là thiết kế học tập mới. Không dùng ảnh hiện vật hoặc bìa sách của bảo tàng.",
+        "evidence": "Nguồn KIEU; thiết kế SELF.",
+        "question": "Nhãn nào giúp người xem phân biệt tư liệu và thiết kế?",
+        "teacher": "Giáo viên đối chiếu bản văn hợp pháp trước khi bổ sung đoạn trích.",
+        "tag": "Nguồn và quyền"
+      }
+    ]
+  }
+}

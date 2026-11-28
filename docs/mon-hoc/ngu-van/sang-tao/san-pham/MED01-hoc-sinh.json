@@ -1,0 +1,112 @@
+{
+  "id": "MED01",
+  "title": "Truyện tranh văn học",
+  "description": "Sáu khung kể Chiếc ô trên cầu gỗ; giữ mạch chuyện, đánh dấu lời thoại thêm và trao đổi lựa chọn chuyển thể.",
+  "work": "Chiếc ô trên cầu gỗ",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Cơn mưa bất ngờ đổ xuống khi Bình và chị đi qua chiếc cầu gỗ. Trước mặt họ, một bà cụ đang dừng bên chiếc giỏ được phủ bằng áo mưa. Bình đưa chiếc ô cho bà, rồi định chạy thật nhanh về nhà. Chị giữ tay em lại, chỉ vào tấm ván trơn. Ba người cùng đi chậm, bà cụ ở giữa, chiếc ô nghiêng về phía giỏ. Sang bờ bên kia, Bình mới biết trong giỏ là mấy cuốn sách bà mang tới góc đọc của xóm. Bà hỏi tên em để viết lời cảm ơn. Bình nhìn chiếc áo mình đã ướt và nói hãy ghi tên cả chị; chính chị đã nhắc em đừng giúp người khác bằng cách làm mình gặp nguy hiểm.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Truyện tranh văn học",
+    "subtitle": "Chiếc ô trên cầu gỗ · Ngữ liệu tự biên soạn",
+    "type": "comic",
+    "panels": [
+      {
+        "title": "Mưa trên cầu",
+        "caption": "Bình và chị đang qua chiếc cầu gỗ thì mưa bất ngờ đổ xuống.",
+        "dialogue": "Chị ơi, mưa tới rồi!",
+        "scene": "river",
+        "speaker": "Bình",
+        "mood": "bất ngờ"
+      },
+      {
+        "title": "Chiếc giỏ được che",
+        "caption": "Bà cụ dừng bên giỏ đã được phủ áo mưa. Bình nhìn chiếc ô của mình.",
+        "dialogue": "Bà đi cùng chúng cháu nhé.",
+        "scene": "river",
+        "speaker": "Bình",
+        "mood": "quan tâm"
+      },
+      {
+        "title": "Một cái giữ tay",
+        "caption": "Bình định chạy, chị giữ tay em và chỉ tấm ván trơn.",
+        "dialogue": "Mình đi chậm cùng bà; ván đang trơn.",
+        "scene": "river",
+        "speaker": "Chị",
+        "mood": "thận trọng"
+      },
+      {
+        "title": "Ba người cùng bước",
+        "caption": "Bà cụ ở giữa, chiếc ô nghiêng về phía giỏ; cả ba qua cầu từng bước.",
+        "dialogue": "Chúng cháu đi cùng bà.",
+        "scene": "river",
+        "speaker": "Bình và chị",
+        "mood": "hợp tác"
+      },
+      {
+        "title": "Điều ở trong giỏ",
+        "caption": "Sang bờ bên kia, Bình biết trong giỏ là sách gửi tới góc đọc xóm.",
+        "dialogue": "Mấy cuốn sách này đang chờ thêm người đọc.",
+        "scene": "village",
+        "speaker": "Bà cụ",
+        "mood": "ấm áp"
+      },
+      {
+        "title": "Tên trong lời cảm ơn",
+        "caption": "Bà hỏi tên Bình. Em nhìn áo ướt và muốn ghi tên cả chị.",
+        "dialogue": "Bà ghi tên cả chị nữa ạ; chị đã nhắc cháu giúp cho an toàn.",
+        "scene": "village",
+        "speaker": "Bình",
+        "mood": "nhận ra"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Nhật ký chuyển thể",
+        "body": "Các sự việc và ba nhân vật lấy từ truyện tự biên soạn. Toàn bộ lời thoại trong sáu khung được bộ học liệu thêm để kể bằng hình. Bảng màu mưa lạnh chuyển sang màu xóm ấm, không thêm một tai nạn hay sự cứu hộ kịch tính.",
+        "evidence": "Căn cứ nguồn: tấm ván trơn, ba người đi chậm, giỏ sách và việc ghi tên cả chị.",
+        "question": "Khung nào thay đổi nhịp kể nhiều nhất mà vẫn giữ ý truyện?",
+        "tag": "Chuyển thể có nhãn"
+      }
+    ]
+  }
+}

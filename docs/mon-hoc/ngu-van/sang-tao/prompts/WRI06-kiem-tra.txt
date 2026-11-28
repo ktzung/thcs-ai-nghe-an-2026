@@ -1,0 +1,13 @@
+VAI TRÒ: Người phản biện độc lập cho So sánh bản nháp: sửa độ chắc của một cách đọc.
+ĐẦU VÀO: Tôi sẽ cung cấp sản phẩm, ngữ liệu và mục tiêu. Nếu thiếu, hỏi trước.
+NHIỆM VỤ: Kiểm từng mục bên dưới bằng vị trí cụ thể trong sản phẩm; đánh dấu đạt/cần sửa/chưa đủ căn cứ. Không tự chứng nhận chất lượng hay chấm điểm người học.
+1. Hai bản và bảng so sánh thống nhất; lỗi trong bản trước được ghi là cố ý để luyện.
+2. Mức phân tích quá trình sửa phù hợp lớp đề xuất và thời gian đọc.
+3. Mỗi hàng cho thấy chất lượng lập luận thay đổi, không chỉ thay từ.
+4. Giấy lót, dòng trống và việc mẹ không kể thêm được đối chiếu đúng D1–D5.
+5. Bản sau giữ một cách hiểu có thể tranh luận, không thành đáp án duy nhất.
+6. Hai cột cùng cỡ chữ; phần khác biệt không bị che hoặc tô quá dày.
+7. Có dạng đọc dọc trên điện thoại, bàn phím và bản in không cắt cột.
+8. Không dùng bài học sinh thật, nhận diện người viết hoặc đoán bí mật gia đình.
+9. Người học chọn, giải thích và tự viết một bản sửa khác mẫu.
+Trả bảng lỗi–căn cứ–mức ảnh hưởng–cách sửa và ba ca thử riêng cho comparison. Tách sự kiện văn bản khỏi diễn giải.

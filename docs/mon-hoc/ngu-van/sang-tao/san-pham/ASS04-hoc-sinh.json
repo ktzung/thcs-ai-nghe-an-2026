@@ -1,0 +1,86 @@
+{
+  "id": "ASS04",
+  "title": "Báo cáo phản hồi: Từ phán xét đến đề xuất",
+  "description": "Bản trước–sau và bốn lần sửa cụ thể, giúp giáo viên phản hồi vào câu chữ thay vì dán nhãn người viết.",
+  "work": "Một đề xuất được viết lại",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Bản nháp dưới đây do bộ học liệu tự viết để tập phản hồi, không phải bài của học sinh thật. Người viết đang đề xuất một hoạt động đọc đầu giờ nhưng dùng nhiều khẳng định tuyệt đối và phán xét người chưa muốn tham gia. Nhiệm vụ của người phản hồi là chỉ ra chỗ cần sửa bằng câu chữ trong bài, liên hệ dữ kiện của ngữ liệu và giao một việc sửa vừa sức.\nBản sau là một phương án minh họa, không phải bài văn mẫu để chép. Người học có thể giữ quan điểm khác nếu nêu phạm vi, căn cứ và cách đối thoại tôn trọng. Giáo viên vẫn cần đọc bản gốc và nghe lời giải thích của người viết.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "feedback",
+    "title": "Một đề xuất được viết lại",
+    "subtitle": "Mẫu tự biên soạn; giáo viên đối chiếu mục tiêu và minh chứng trước khi dùng.",
+    "before": "Theo em, mọi lớp đều phải dành mười phút đọc sách vào đầu giờ vì ai đọc sách cũng học giỏi. Nếu có bạn không thích thì bạn ấy chưa hiểu giá trị của sách. Hai buổi thử chắc chắn đủ để chứng minh hoạt động này làm điểm tăng. Chúng ta không nên mất thời gian hỏi ý kiến nữa. Chỉ cần chọn sách hay theo ý nhóm tổ chức rồi yêu cầu cả lớp làm giống nhau thì mọi khó khăn sẽ tự hết.",
+    "after": "Theo em, lớp có thể thử mười phút đọc tự chọn ở đầu hai giờ sinh hoạt rồi xem góp ý để điều chỉnh. Việc đọc có thể mở cơ hội tìm hiểu, nhưng không bảo đảm ai đọc cũng học giỏi. Bạn chưa muốn tham gia có thể đang cần cách chọn sách hoặc thời gian khác. Hai buổi giúp nhóm nhận phản hồi ban đầu, chưa đủ chứng minh điểm số tăng. Nhóm nên giữ việc lớp cần thiết, đưa ra nhiều lựa chọn và hỏi điều gì còn gây khó.",
+    "changes": [
+      {
+        "label": "Thu hẹp phạm vi",
+        "to": "lớp có thể thử",
+        "reason": "Đổi khẳng định áp đặt thành đề xuất có điều kiện.",
+        "evidence": "Ngữ liệu chỉ kể kế hoạch thử trong một phạm vi nhỏ.",
+        "from": "mọi lớp đều phải"
+      },
+      {
+        "label": "Gỡ quan hệ tuyệt đối",
+        "to": "không bảo đảm ai đọc cũng học giỏi",
+        "reason": "Không đánh đồng hoạt động đọc với một kết quả chắc chắn.",
+        "evidence": "Văn bản chưa có bằng chứng về tác động điểm số.",
+        "from": "ai đọc sách cũng học giỏi"
+      },
+      {
+        "label": "Tôn trọng người khác",
+        "to": "có thể đang cần cách chọn sách hoặc thời gian khác",
+        "reason": "Chuyển phán xét người sang giả thuyết nhu cầu cần tìm hiểu.",
+        "evidence": "Ngữ liệu nêu nhiều nhu cầu đọc khác nhau.",
+        "from": "bạn ấy chưa hiểu giá trị của sách"
+      },
+      {
+        "label": "Nêu giới hạn chứng cứ",
+        "to": "chưa đủ chứng minh",
+        "reason": "Tách phản hồi sau lượt thử khỏi kết luận hiệu quả.",
+        "evidence": "Phạm vi chỉ là hai buổi thử.",
+        "from": "chắc chắn đủ để chứng minh"
+      }
+    ],
+    "task": "Chọn một lỗi quan trọng nhất trong bản nháp, giải thích tác dụng của lần sửa và tự viết một phương án khác."
+  }
+}

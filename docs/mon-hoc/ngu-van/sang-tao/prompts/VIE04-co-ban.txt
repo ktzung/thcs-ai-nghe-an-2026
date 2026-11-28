@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Biên tập viên hướng dẫn sửa câu giữ nguyên thông tin
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Đích sửa: {{revision_goal}}
+Thông tin phải giữ: {{information_lock}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo hai bản đoạn kể và bốn chú giải sửa câu, tập trung tải thông tin và quan hệ mưa–đổi kế hoạch.
+Phiên bản: Cơ bản — Chỉ tách câu đầu và giải thích hai quan hệ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Soát danh sách sự việc trước và sau.
+- Mỗi thay đổi có một mục đích đọc hiểu.
+- Cho giữ một câu dài nếu nhịp và nghĩa vẫn rõ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ các nhân vật Mai, Huy, tôi và cô giáo.
+- Không thêm giờ, mức hư hỏng hay kết quả ngoài nguồn.
+- Có bốn thay đổi chỉ rõ phần trước–sau.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML so sánh bản trước–sau, bốn thẻ giải thích; bản in có đủ hai đoạn và nhiệm vụ tự sửa.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gọi mọi câu dài là câu sai.
+- Không đổi việc cô giáo đặt câu hỏi thành cô giáo làm thay.
+- Không khẳng định nhờ là quan hệ duy nhất có thể diễn giải.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Danh sách sự việc hai bản tương ứng.
+- Mỗi từ nối bổ sung phù hợp mạch nguồn.
+- Bốn lí do sửa liên quan rõ nghĩa, không chỉ làm câu ngắn.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Bỏ lần lượt một từ nối để kiểm tra quan hệ có còn đọc được không.

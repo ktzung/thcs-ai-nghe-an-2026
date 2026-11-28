@@ -41,3 +41,22 @@ python3 scripts/integrate_subject_studio.py
 `docs/versions/ui-v2/index.html` and its original `site.js` preserve the previous homepage and are also the source for the existing course/resource sections. `Bo_san_pham_13_mon_v3_Office.zip` is the exact pre-upgrade Office package. The current `Bo_san_pham_13_mon.zip` includes the new interface plus all editable files, PDFs, previews and lab assets. Existing releases and earlier V1/V2 packages stay intact.
 
 Validation: `qa_task_ui.mjs` exercises the task navigation, three panes, Office previews, draft/route restoration, legacy URLs, shared headers and 5 responsive widths. `qa_subject_studios.mjs` covers the original lab calculations and interactions; `qa_teacher_workspaces.mjs` covers all 78 prompts, guides, authored quizzes and storyboards. `qa_ui_integrity.py` checks local links and package contents; when `.build/ui-v3/baseline.json` exists it also verifies pre-upgrade path and file preservation. Set `BASE_URL`, `PLAYWRIGHT_MODULE` and `BROWSER_EXECUTABLE` as needed for the browser checks.
+
+
+## AI Creative Teaching Lab for Literature · 28 November 2026
+
+`docs/mon-hoc/ngu-van/sang-tao/` is a self-contained literature-teaching lab: 60 resources across ten categories (six each), each with seven tabs, 120 standalone artifact pages (teacher and student editions), 120 editable JSON payloads, 300 prompt text files and 60 generated SVG covers. The single-page gallery offers five screens (library, resource, studio, collection, guide) on hash routes, keeps drafts in `localStorage` under `nv-creative-v1-*`, and never calls an external AI service. Shared chrome comes from `docs/assets/ui.js`, `ui.css` and the local fonts; `assets/literature.css` holds the lab-only tokens and components, and `assets/prompt-engine.js` is the single source of truth for the 12-part master prompt contract used by both the studio and the text files.
+
+Rebuild and audit:
+
+```sh
+python3 scripts/build_literature_lab.py        # catalog data, gallery data files, covers, 240 artifacts
+node scripts/build_literature_prompts.mjs      # 300 TXT rendered by the shipped prompt engine
+python3 scripts/build_literature_package.py    # docs/resources/subject-studio/Ngu_van_sang_tao.zip
+node scripts/audit_literature_prompts.mjs      # 12 ordered sections, variable contract, TXT parity, no demo-data leakage
+node scripts/qa_literature_lab.mjs             # browser QA against a static server on 127.0.0.1:8769
+```
+
+Evidence for each run lands in `.build/literature/` (`qa-report.json`, `prompt-audit.json`, `package-report.json`, `build-manifest.json` and screenshots), and `docs/mon-hoc/ngu-van/sang-tao/KIEM_DINH.md` records the checks, the 100-point self-rubric and the known limits. When a teacher replaces the literary work in the studio, the engine drops the sample facts, the sample assessment criteria and the sample visual note, so a prompt prepared for another text cannot carry details from the shipped demo.
+
+The lab ships as its own ZIP and is deliberately excluded from `Bo_san_pham_13_mon.zip`; the 13-subject package, its checksum and every already-published page are unchanged, because this deployment must not edit existing pages. Consequence: no published page links into `sang-tao` yet, so access is by direct URL or through the ZIP until one link is added to `docs/mon-hoc/ngu-van/index.html` by the `build_subject_studio.py` flow. `scripts/qa_ui_integrity.py` keeps guarding the older paths.

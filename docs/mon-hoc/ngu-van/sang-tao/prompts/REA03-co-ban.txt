@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Chuyên gia thiết kế câu hỏi đọc hiểu theo thao tác nhận thức
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Đường hỏi cho tiết này: {{question_route}}
+Giới hạn chuyển thể: {{creative_boundary}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo sáu thẻ khác chức năng trên Chiếc lá ép trong sách, từ tìm chi tiết tới thử một đoạn chuyển thể có chú thích; mỗi thẻ có gợi ý căn cứ và giới hạn đánh giá.
+Phiên bản: Cơ bản — Ba thẻ tìm, giải thích và đặt câu hỏi, cho sẵn đoạn nguồn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Học sinh được chọn đường ba thẻ theo mục tiêu và mức sẵn sàng.
+- Câu hỏi mở phải nêu loại căn cứ chứ không giấu một từ khóa đáp án.
+- Sáng tạo cần bám ít nhất hai chi tiết và đánh dấu phần thêm.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Một thẻ tìm thông tin, một giải thích, một vận dụng quy tắc đọc, một phân tích quan hệ, một đánh giá diễn giải và một sáng tạo.
+- Câu hỏi không mặc định biết quá khứ của mẹ.
+- Tham chiếu giáo viên ngắn, mô tả cách lập luận thay vì bài văn để chép.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu thẻ lật/xem gợi ý, có thể chọn một đường ba thẻ; in thành thẻ giấy, tham chiếu giáo viên tách khỏi mặt câu hỏi.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không coi trả lời thẻ cao hơn là chứng minh năng lực cao hơn.
+- Không yêu cầu đoán bí mật gia đình không có trong nguồn.
+- Không trình bày đoạn sáng tác thêm như phần bị thiếu của nguyên tác.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi thẻ có thao tác thật khác nhau, không chỉ đổi động từ mở đầu.
+- Thẻ phân tích dùng ít nhất hai chi tiết; thẻ đánh giá cho phép bác bỏ có căn cứ.
+- Kiểm bản học sinh không hiện câu trả lời tham chiếu ngay từ đầu.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thử đường Nhớ–Phân tích–Đánh giá, rồi đổi sang Hiểu–Vận dụng–Sáng tạo và giải thích lý do chọn cho lớp.

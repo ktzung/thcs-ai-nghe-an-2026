@@ -1,0 +1,103 @@
+{
+  "id": "PRO01",
+  "title": "Kế hoạch giáo dục: Chủ đề văn hóa đọc",
+  "description": "Trích kế hoạch4 tuần/8 tiết đầy đủ mục tiêu, lịch, minh chứng và điều chỉnh; không mạo nhận kế hoạch năm học chính thức.",
+  "work": "Văn hóa đọc · kế hoạch4 tuần",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Tổ Ngữ văn trong tình huống mô phỏng muốn xây một chủ đề văn hóa đọc kéo dài bốn tuần. Kế hoạch có tám tiết, mỗi tiết bốn mươi lăm phút, nối đọc truyện ngắn, viết lời giới thiệu, trao đổi với bạn đọc và tự sửa sản phẩm. Đây là một trích đoạn kế hoạch giáo dục chủ đề, không phải phân phối chương trình cả năm.\nTổ cần đối chiếu yêu cầu cần đạt của lớp và bộ sách đang dùng trước khi chốt ngữ liệu. Mỗi tuần phải có minh chứng nhìn thấy được và một cách hỗ trợ khi thiếu thiết bị. Nếu lịch thay đổi, tổ ưu tiên giữ hoạt động đọc có căn cứ và lượt thử–sửa thay vì chỉ giữ số lượng sản phẩm trang trí.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "plan",
+    "title": "Văn hóa đọc · kế hoạch4 tuần",
+    "subtitle": "Mẫu tự biên soạn và dữ liệu hư cấu để tập huấn; không phải hồ sơ của trường hoặc học sinh thật.",
+    "sections": [
+      {
+        "title": "Phạm vi và mục tiêu",
+        "body": "Chủ đề4 tuần/8 tiết×45 phút. Người học đọc một truyện ngắn tự biên soạn, viết thẻ giới thiệu có nguồn, trao đổi có căn cứ và sửa sản phẩm. Đây là trích kế hoạch minh họa, không thay kế hoạch năm học hay yêu cầu của cơ sở.",
+        "evidence": "Bốn minh chứng: phiếu đọc, thẻ sách, lượt trao đổi và bản trước–sau.",
+        "question": "Mục tiêu nào có thể quan sát trong8 tiết?",
+        "teacher": "Giáo viên điền yêu cầu đã đối chiếu theo lớp/SGK trước phê duyệt.",
+        "tag": "Phạm vi"
+      },
+      {
+        "title": "Tuần 1 · Đọc và hỏi · 2 tiết",
+        "body": "Tiết 1 đọc Một chỗ cho cây bàng, tách dữ kiện–suy luận. Tiết 2 thảo luận hai cách hiểu và viết đoạn4–5 câu. Đầu ra: phiếu có hai chi tiết và một câu hỏi còn mở.",
+        "evidence": "Ngữ liệu tự biên soạn trong bộ; không gán tác phẩm vào SGK bắt buộc.",
+        "question": "Căn cứ nào giúp phân biệt hai cách hiểu?",
+        "teacher": "Bản giấy và khung vì–nên cho người cần giàn đỡ.",
+        "tag": "Đọc"
+      },
+      {
+        "title": "Tuần 2 · Viết lời giới thiệu · 2 tiết",
+        "body": "Tiết 3 xem cấu trúc thẻ: nhan đề, xuất xứ, vấn đề, câu hỏi mời đọc. Tiết 4 viết hai bản cho hai nhu cầu người đọc. Đầu ra: hai thẻ100–120 chữ và lí do chọn.",
+        "evidence": "Có nguồn cho văn bản giới thiệu; không bịa lời khen hoặc trích dẫn.",
+        "question": "Người chưa đọc biết gì và muốn hỏi gì sau thẻ?",
+        "teacher": "Có thể viết tay; đánh giá quan hệ thông tin–mục đích trước hình thức.",
+        "tag": "Viết"
+      },
+      {
+        "title": "Tuần 3 · Trao đổi và nghe · 2 tiết",
+        "body": "Tiết 5 tập nói90 giây và nghe để hỏi lại. Tiết 6 thử giới thiệu với nhóm khác, ghi hai góp ý không nhận diện. Đầu ra: phiếu câu hỏi và ghi chép điều nghe được.",
+        "evidence": "Không coi lượt nói nhiều là minh chứng duy nhất.",
+        "question": "Câu hỏi nào giúp làm rõ điều chưa hiểu?",
+        "teacher": "Cho trình bày cặp đôi hoặc dùng thẻ hỗ trợ theo nhu cầu.",
+        "tag": "Nói–nghe"
+      },
+      {
+        "title": "Tuần 4 · Sửa và chia sẻ · 2 tiết",
+        "body": "Tiết 7 chọn một góp ý và sửa thẻ hoặc đoạn viết. Tiết 8 giới thiệu bản đã rà, ghi điều đã kiểm và điều chưa biết. Đầu ra: hồ sơ trước–sau và lời phản tư.",
+        "evidence": "Sửa có lí do, không chỉ thay màu hoặc tăng chữ.",
+        "question": "Lần sửa làm thông tin chính xác hơn ở đâu?",
+        "teacher": "Học sinh chọn vật chứng; giáo viên xem từng mục tiêu thay nhãn tổng thể.",
+        "tag": "Tự sửa"
+      },
+      {
+        "title": "Điều chỉnh và kiểm định",
+        "body": "Khi thiếu thiết bị: dùng phiếu/thẻ giấy. Khi hụt một tiết: gộp giới thiệu nhóm nhưng giữ đọc cá nhân và lần sửa. Sau chủ đề, tổ rà tải lượng, tính phù hợp ngữ liệu và tiêu chí còn mơ hồ; không tự tuyên bố tăng hứng thú hay điểm số.",
+        "evidence": "Biên bản điều chỉnh ghi việc đổi, mục tiêu được giữ và lí do.",
+        "question": "Giảm đầu ra nào mà vẫn giữ hoạt động cốt lõi?",
+        "teacher": "Chốt theo điều kiện và quy trình của cơ sở; đây là mẫu tập huấn.",
+        "tag": "Rà soát"
+      }
+    ]
+  }
+}

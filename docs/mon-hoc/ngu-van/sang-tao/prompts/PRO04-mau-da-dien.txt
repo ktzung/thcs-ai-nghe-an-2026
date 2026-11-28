@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Điều phối viên cộng đồng học tập chuyên môn Ngữ văn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 60 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Từ chi tiết tới lời giải thích · phiên tổ60 phút
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản thông tin
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Một tổ Ngữ văn mô phỏng có sáu giáo viên muốn trao đổi về việc học sinh nêu được chi tiết nhưng chưa giải thích tác dụng. Tổ không bắt đầu bằng một báo cáo thành tích. Mỗi người mang một đoạn bài làm đã ẩn nhận diện hoặc dùng bài hư cấu do bộ học liệu cung cấp.
+Phiên sinh hoạt kéo dài sáu mươi phút, ưu tiên xem minh chứng, thử câu giao việc và chọn một điều chỉnh nhỏ. Tổ thống nhất ghi điều đã quan sát, điều đang giả thuyết và dấu hiệu cần theo dõi ở buổi dạy sau. Người điều phối không xếp hạng giáo viên theo số lỗi trong bài học sinh.
+THAM SỐ RIÊNG:
+Thời lượng phiên: 60
+Vấn đề chuyên môn: Nêu được chi tiết nhưng chưa giải thích tác dụng
+Quy mô mô phỏng: 6 giáo viên,3 cặp
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Phân biệt quan sát bài làm với suy nguyên nhân.
+Thiết kế và thử một câu giao việc cần giải thích.
+Ghi cam kết nhỏ cùng minh chứng và mốc rà.
+
+5. TASK — NHIỆM VỤ
+Lập phiên60 phút cho tổ6 giáo viên về lỗi nêu chi tiết nhưng thiếu lí giải, giữ thời gian nhìn bài, thử câu hỏi và theo dõi.
+Phiên bản: Cơ bản — Phiên30 phút với một bài, một câu hỏi và một việc thử.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Phát biểu bắt đầu từ câu chữ quan sát được.
+- Cho mọi thành viên có lượt viết và nói.
+- Kết thúc bằng một điều chỉnh nhỏ có cách theo dõi.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có chuẩn bị và5 mục giờ10/15/20/10/5 phút.
+- Có phiếu quan sát–giả thuyết–cần hỏi và mẫu câu giao việc.
+- Biên bản ghi phạm vi, điều chưa biết và mốc rà.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bàn làm việc tổ chuyên môn dạng giấy ghi chú, navy–đồng, một đường thử–sửa rõ.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Kịch bản họp60 phút, phân vai, phiếu xem bài, câu giao việc mẫu và biên bản cam kết.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không xếp hạng đồng nghiệp từ bài học sinh.
+- Không chép tên hoặc hồ sơ nhận diện vào bản công khai.
+- Không báo cáo hiệu quả trước khi thử.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng agenda60 phút.
+- Có20 phút thử thật câu giao việc, không chỉ bàn ý tưởng.
+- Cam kết cuối có người, mốc và minh chứng cụ thể.
+Tiêu chí của tôi:
+Agenda và tổng60 phút nhất quán.
+Bài mẫu và vấn đề phù hợp nhiệm vụ chuyên môn.
+Thảo luận dẫn tới câu giao việc có thể thử.
+
+12. ITERATION — CẢI TIẾN
+Nếu thảo luận chung chung, lấy lại một câu trong bài và một câu giao việc để thử ngay.

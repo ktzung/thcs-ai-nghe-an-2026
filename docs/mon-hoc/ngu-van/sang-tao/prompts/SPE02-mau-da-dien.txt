@@ -1,0 +1,70 @@
+1. ROLE — VAI TRÒ
+Điều phối viên đối thoại văn học và nhà thiết kế phiên điều trần
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 50 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Chuyện chiếc cặp ở thư viện
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Giờ trả sách, Linh thấy chiếc cặp của Huy dưới bàn. Một quyển truyện thư viện nằm bên trong. Huy vắng mặt; tờ giấy mượn sách trên bàn chưa ghi tên. Linh nói với lớp rằng Huy đã lấy sách không phép. Mai nhắc rằng cô thủ thư thường nhờ Huy gom sách cuối buổi. Chiều ấy, Huy trở lại cùng cô thủ thư; quyển truyện đã được ghi vào sổ mượn trước giờ học. Linh muốn xóa lời nhắn đã gửi trong nhóm. Mai đề nghị Linh sửa thông tin ngay ở chính nơi đã viết, rồi hỏi Huy muốn được giải thích như thế nào. Huy im lặng một lúc và gật đầu.
+THAM SỐ RIÊNG:
+Vấn đề cần điều trần: Khi nào một suy đoán trở thành lời khẳng định gây hại?
+Ba cột ghi nhận: Nguồn xác nhận / cách hiểu / hành động sửa
+Quyền của người được nhắc tới: Được sửa cách người khác tóm tắt ý mình và được từ chối kể đời tư
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Phân biệt quan sát, suy đoán và thông tin đã kiểm chứng.
+Phản hồi một lập trường bằng căn cứ và cách nghe công bằng.
+Đề xuất cách sửa thông tin tôn trọng người bị ảnh hưởng.
+
+5. TASK — NHIỆM VỤ
+Soạn phiên điều trần bốn vai, tám lượt trên Chuyện chiếc cặp; giữ rõ dữ kiện nguồn và lời thoại chuyển thể, kết luận dựa trên ba cột căn cứ–diễn giải–hành động.
+Phiên bản: Cơ bản — Dùng bốn lượt: quan sát, khả năng khác, thông tin mới, cách sửa.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi vai có quyền được nghe và chỉnh cách được tóm tắt.
+- Cho xem lại kết luận khi có thông tin mới.
+- Không đóng phiên bằng phán quyết pháp luật hoặc buộc tha thứ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Bảo toàn trình tự thấy cặp–kết luận–thông tin sổ mượn–sửa lời nhắn.
+- Gắn nhãn lời thoại được thêm.
+- Có hai cách hiểu về sự im lặng cuối truyện và giới hạn của chúng.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bàn điều trần hình bán nguyệt, thẻ vai khác hình và nhãn chữ; một dải bằng chứng ở bên dưới.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML trình diễn tám lượt với bốn vai; bản giáo viên có chú thích, bản học sinh có câu hỏi; phiếu ba cột và bản in.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không áp dụng cho vụ việc thật có người nhận diện được.
+- Không biến lời thoại Huy thành nguyên văn truyện.
+- Không coi im lặng hoặc gật đầu là bằng chứng đã tha thứ hoàn toàn.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Từng nhận định gắn đúng dữ kiện nguồn hoặc nhãn lời thoại thêm.
+- Không có vai nào bị loại quyền phản hồi hay ép nhận lỗi.
+- Kết luận giữ phần chưa biết về cảm xúc và ý định.
+Tiêu chí của tôi:
+Từng nhận định gắn đúng dữ kiện nguồn hoặc nhãn lời thoại thêm.
+Không có vai nào bị loại quyền phản hồi hay ép nhận lỗi.
+Kết luận giữ phần chưa biết về cảm xúc và ý định.
+
+12. ITERATION — CẢI TIẾN
+Đổi người điều phối và yêu cầu viết lại một câu hỏi đang dẫn dắt thành câu hỏi mở.

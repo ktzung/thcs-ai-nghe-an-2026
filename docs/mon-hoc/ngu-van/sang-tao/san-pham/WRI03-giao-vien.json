@@ -1,0 +1,86 @@
+{
+  "id": "WRI03",
+  "title": "Viết từng bước: từ nhận xét tới đoạn có căn cứ",
+  "description": "Bản nháp giả định có lỗi được sửa qua bốn thao tác: thu hẹp nhận xét, giữ đúng chi tiết, nhận ra điều chưa biết và kết có giới hạn.",
+  "work": "Chiếc ghế dưới cây bàng",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chiều thứ sáu, sân trường chỉ còn tiếng chổi. Hân kéo chiếc ghế gỗ sứt một chân ra khỏi kho, định đem bỏ.\nDưới cây bàng, bác bảo vệ đặt lên ghế một cuốn sách bọc giấy báo. “Đợi bác kê lại đã”, bác nói. Hân đứng giữ chiếc chân ghế đang nghiêng.\nHai bạn lớp bên đi qua, dừng lại đọc trang sách mở. Một người chạy về lấy miếng gỗ; người kia mang thêm hai cuốn truyện.\nHân lau mặt ghế. Vết mực cũ vẫn còn, nhưng chiếc ghế không chao nữa. Em viết lên tấm bìa: “Đọc xong, để lại một lời nhắn”.\nSáng thứ hai, trên tấm bìa có thêm dòng chữ nhỏ: “Cảm ơn vì chỗ ngồi”. Hân không biết người viết là ai.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "writing",
+    "title": "Một đoạn viết được sửa bằng căn cứ",
+    "subtitle": "Bản trước là bài viết giả định cố ý chứa lỗi, không phải bài làm học sinh thật. Bản sau chỉ là một phương án minh họa.",
+    "task": "Đọc nguồn, tự chỉ lỗi rồi viết lại bằng lời của mình; khi xem bản sau hãy ghi một lựa chọn em giữ khác mẫu.",
+    "before": "Hân là người luôn biết nghĩ cho người khác. Em thấy ghế hỏng nên mang ra sân và chiếc ghế đã được thay thành ghế mới. Bác bảo vệ đã viết lời cảm ơn nên Hân rất vui. Qua đó truyện khẳng định ai cũng phải giữ mọi đồ cũ. Em thấy câu chuyện rất hay và ý nghĩa.",
+    "after": "Trong truyện, Hân chuyển từ định bỏ ghế sang cùng người khác giữ lại một chỗ đọc. Ở D4, chiếc ghế cũ được kê lại, vết mực vẫn còn; chi tiết này giúp thấy công dụng đổi đi mà dấu cũ không bị xóa. Ở D5, người viết lời nhắn không được xác định. Có thể hiểu giá trị của đồ vật còn tùy cách người ta cùng sử dụng, nhưng không vì thế suy thành quy tắc phải giữ mọi đồ cũ.",
+    "changes": [
+      {
+        "label": "Thu hẹp nhận xét",
+        "from": "Hân là người luôn biết nghĩ cho người khác",
+        "to": "Hân chuyển từ định bỏ ghế sang cùng người khác giữ lại một chỗ đọc",
+        "reason": "Không đủ dữ kiện để nhận xét phẩm chất ở mọi thời điểm; tập trung vào sự thay đổi được kể.",
+        "evidence": "D1,D2,D4."
+      },
+      {
+        "label": "Giữ đúng vật thể",
+        "from": "chiếc ghế đã được thay thành ghế mới",
+        "to": "chiếc ghế cũ được kê lại, vết mực vẫn còn",
+        "reason": "Nguồn kể việc kê lại ghế và giữ dấu cũ, không có ghế mới.",
+        "evidence": "D4."
+      },
+      {
+        "label": "Nhận ra chỗ chưa biết",
+        "from": "Bác bảo vệ đã viết lời cảm ơn",
+        "to": "người viết lời nhắn không được xác định",
+        "reason": "Người viết không được nêu; không lấy suy đoán làm bằng chứng.",
+        "evidence": "D5."
+      },
+      {
+        "label": "Kết có giới hạn",
+        "from": "ai cũng phải giữ mọi đồ cũ",
+        "to": "giá trị của đồ vật còn tùy cách người ta cùng sử dụng",
+        "reason": "Một truyện về một chiếc ghế không chứng minh quy tắc tuyệt đối cho mọi đồ vật.",
+        "evidence": "D2–D5; kết này vẫn là một diễn giải cần lập luận."
+      }
+    ]
+  }
+}

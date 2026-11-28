@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Biên tập viên timeline tự sự cho người đọc đầu THCS
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Số mốc cần giữ: {{milestone_count}}
+Bước ngoặt muốn kiểm tra: {{turning_point}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Chuyển truyện Chiếc ghế dưới cây bàng thành năm mốc có sự kiện quan sát được, căn cứ đoạn và câu hỏi bước ngoặt.
+Phiên bản: Nâng cao — Năm mốc cộng một đường diễn giải “từ định bỏ đến tạo chỗ đọc”, ghi đó là cách khái quát của người đọc.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Học sinh phải tự xếp thẻ trước khi xem thứ tự tham chiếu.
+- Mỗi mốc chỉ có một hành động chính, không diễn giải thay toàn bộ truyện.
+- Để học sinh bảo vệ các lựa chọn bước ngoặt khác nhau nếu có chi tiết.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ ý định đem bỏ ở D1 và hành động giữ chân ghế ở D2.
+- Phân biệt việc hai bạn góp vật liệu/sách với việc Hân viết tấm bìa.
+- Giữ người viết lời nhắn cuối truyện chưa xác định.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Timeline năm mốc có thể chọn; mỗi thẻ mở căn cứ, câu hỏi và ghi chú; có chế độ trình chiếu, bảng thứ tự và bản in.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không thêm ngày chính xác ngoài thứ sáu và sáng thứ hai đã có.
+- Không giải thích vết mực là của ai hoặc ghế từng thuộc lớp nào.
+- Không buộc duy nhất một mốc được coi là bước ngoặt.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm thứ tự D1 đến D5 và hai mốc thời gian được nói rõ.
+- Kiểm mốc góp sách không bị đặt sau lời nhắn sáng thứ hai.
+- Thử hai lựa chọn bước ngoặt và yêu cầu căn cứ thay vì chấm theo vị trí chọn.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Giảm còn ba mốc để luyện tóm lược; sau đó khôi phục năm mốc và chỉ ra chi tiết bị lược làm đổi cách hiểu.

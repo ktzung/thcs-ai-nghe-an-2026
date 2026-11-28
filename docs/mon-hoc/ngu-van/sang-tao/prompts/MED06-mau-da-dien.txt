@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Biên tập viên sách tương tác cho người đọc trẻ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Lá thư từ trạm gác rừng
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Ở trạm gác rừng, bố gửi cho An một lá thư không có ảnh chụp. Bố kể tiếng mưa trên mái tôn, con đường đất sau đêm nước lên và chiếc cầu nhỏ phải chờ kiểm tra trước khi qua. An muốn vẽ ngay một chuyến phiêu lưu thật hào hứng. Đọc tới cuối, em thấy bố chỉ hỏi ở nhà cây mới trồng đã có lá chưa. An mang thư ra cửa sổ, nhìn chậu cây và viết câu trả lời đầu tiên. Trong tranh, em giữ những việc bố đã kể, đặt dấu hỏi ở điều mình chỉ tưởng tượng. Lá thư hồi âm không còn là một câu chuyện về người hùng đi qua mọi trở ngại; nó kể việc hai người ở xa cùng học cách chăm một nơi mình đang sống.
+THAM SỐ RIÊNG:
+Điểm dừng đọc: Cuối thư: cây mới trồng đã có lá chưa
+Độ dài hồi âm: 3 câu: điều quan sát, cảm nghĩ có căn cứ, câu hỏi
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Theo dõi mạch thay đổi của người đọc lá thư.
+Phân biệt việc nguồn kể với tưởng tượng khi minh họa.
+Viết hồi âm ngắn giữ điều biết và điều muốn hỏi.
+
+5. TASK — NHIỆM VỤ
+Làm sách HTML sáu trang từ Lá thư từ trạm gác rừng; mỗi trang có hình tự dựng, câu hỏi và việc ghi lại bằng chứng.
+Phiên bản: Cơ bản — Dùng ba trang thư–dấu hỏi–hồi âm với một câu hỏi mỗi trang.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đọc chữ trước khi suy từ hình.
+- Cho người đọc giữ câu hỏi chưa trả lời.
+- Một tương tác phải dẫn tới ghi điều hiểu hoặc chỉnh điều đoán.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu trang nối đúng mạch lá thư–bản vẽ–hồi âm.
+- Hình minh họa có nhãn tự dựng.
+- Trang cuối có nhiệm vụ viết hồi âm hữu hạn.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Sách giấy khổ ngang, các cửa sổ cảnh rừng và phòng đọc; navy, xanh lá trầm, điểm vàng thư.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sách HTML sáu trang có điều khiển trước–sau, trình chiếu, câu hỏi và bản in; xuất HTML kèm nội dung đầy đủ.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không thay nguồn bằng ảnh giả được gọi là ảnh trạm gác thật.
+- Không đưa khuyến nghị di chuyển qua cầu sau mưa từ câu chuyện.
+- Không tự thêm chiến công, loài cây hay địa danh chưa có nguồn.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu trang bảo toàn mạch nguồn.
+- Câu hỏi buộc phân biệt kể và tưởng tượng.
+- Hồi âm sáng tạo được tách khỏi câu nguồn.
+Tiêu chí của tôi:
+Sáu trang bảo toàn mạch nguồn.
+Câu hỏi buộc phân biệt kể và tưởng tượng.
+Hồi âm sáng tạo được tách khỏi câu nguồn.
+
+12. ITERATION — CẢI TIẾN
+Đọc thử không hình rồi mở hình, so sánh chi tiết nào được hỗ trợ và chi tiết nào bị dẫn sai.

@@ -1,0 +1,86 @@
+{
+  "id": "GAM03",
+  "title": "Ghép nhân vật với hành động và lí do",
+  "description": "Sáu cặp ghép kèm giải thích; từ ghi nhớ chi tiết chuyển sang đọc vai trò trong hợp tác.",
+  "work": "Một góc đọc nhiều người tham gia",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Lớp chuẩn bị một góc đọc chung trong hành lang. An chọn tấm bảng cũ để ghi lịch mượn sách. Bình đo khoảng trống rồi đề nghị đặt kệ thấp để người ngồi xe lăn vẫn tới được. Chi kiểm tra từng cuốn, tách sách rách cần sửa. Dũng vẽ nhãn thể loại bằng chữ và hình đơn giản. Hà hỏi các bạn về giờ đọc yên tĩnh. Minh ghi lại ý kiến chưa thống nhất để cả lớp bàn tiếp.\nCuối buổi, mỗi bạn trình bày một quyết định của mình và nghe một câu hỏi từ nhóm khác. Góc đọc chưa hoàn thành ngay, nhưng lớp đã có một kế hoạch mà nhiều người có thể tham gia.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "matching",
+    "title": "Một góc đọc nhiều người tham gia",
+    "subtitle": "Ngữ liệu tự biên soạn; câu trả lời cần có căn cứ trong văn bản.",
+    "pairs": [
+      {
+        "left": "An",
+        "right": "Dùng bảng cũ ghi lịch mượn sách.",
+        "reason": "Quyết định tận dụng vật liệu có sẵn và giúp quản lý việc mượn."
+      },
+      {
+        "left": "Bình",
+        "right": "Đề nghị kệ thấp để tăng khả năng tiếp cận.",
+        "reason": "Chi tiết nhắc người ngồi xe lăn là căn cứ trực tiếp."
+      },
+      {
+        "left": "Chi",
+        "right": "Phân loại sách rách để sửa.",
+        "reason": "Chi kiểm tra hiện trạng từng cuốn trước khi sử dụng."
+      },
+      {
+        "left": "Dũng",
+        "right": "Làm nhãn thể loại bằng chữ và hình.",
+        "reason": "Hai cách biểu đạt hỗ trợ người đọc nhận diện nhanh."
+      },
+      {
+        "left": "Hà",
+        "right": "Hỏi về giờ đọc yên tĩnh.",
+        "reason": "Hà tìm hiểu nhu cầu trước khi chốt lịch."
+      },
+      {
+        "left": "Minh",
+        "right": "Ghi các ý kiến chưa thống nhất.",
+        "reason": "Việc ghi lại giữ chỗ cho thảo luận, không làm như mọi người đã đồng ý."
+      }
+    ],
+    "teacherNotes": "Sau khi ghép, yêu cầu học sinh chọn hai hành động bổ sung cho nhau; không coi sáu nhân vật là sáu kiểu người cố định."
+  }
+}

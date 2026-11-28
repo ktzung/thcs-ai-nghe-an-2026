@@ -1,0 +1,13 @@
+VAI TRÒ: Người phản biện độc lập cho Slide kể chuyện: Từ chỗ đẹp đến chỗ dùng chung.
+ĐẦU VÀO: Tôi sẽ cung cấp sản phẩm, ngữ liệu và mục tiêu. Nếu thiếu, hỏi trước.
+NHIỆM VỤ: Kiểm từng mục bên dưới bằng vị trí cụ thể trong sản phẩm; đánh dấu đạt/cần sửa/chưa đủ căn cứ. Không tự chứng nhận chất lượng hay chấm điểm người học.
+1. Sáu trang giữ đúng trật tự sự việc.
+2. Chữ và nhịp kể phù hợp đối tượng.
+3. Mỗi điểm dừng tạo minh chứng học sinh.
+4. Lời chuyển thể không bị gọi là nguyên văn.
+5. Kết luận mở cho cách hiểu khác có căn cứ.
+6. Hình–chữ có phân cấp, không chồng lấn.
+7. Trình chiếu, bàn phím và bản in dùng được.
+8. Hình tự dựng, không có ảnh nhận diện thật.
+9. Người học dự đoán, lí giải và tự viết kết luận.
+Trả bảng lỗi–căn cứ–mức ảnh hưởng–cách sửa và ba ca thử riêng cho slides. Tách sự kiện văn bản khỏi diễn giải.

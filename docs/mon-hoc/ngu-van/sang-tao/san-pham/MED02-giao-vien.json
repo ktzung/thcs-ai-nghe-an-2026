@@ -1,0 +1,121 @@
+{
+  "id": "MED02",
+  "title": "Storyboard phim ngắn",
+  "description": "Sáu cảnh từ hạt trong hộp thiếc tới câu hỏi quan sát; có khung hình, nhịp và lời dẫn để nhóm tự dựng.",
+  "work": "Hạt giống trong hộp thiếc",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Nam cất một hạt đậu trong chiếc hộp thiếc rồi quên nó ở bậu cửa. Một buổi sáng, em mở nắp và thấy hạt đã nứt vì chiếc khăn lót còn ẩm. Nam muốn nhổ mầm lên để đo rễ, nhưng bà đề nghị em quan sát qua thành cốc trong. Hai bà cháu chuyển hạt sang cốc và đặt bên cửa có ánh sáng. Mỗi ngày, Nam ghi một điều nhìn thấy và một điều còn đoán. Có hôm lá nghiêng về phía cửa, em viết cây đang tìm nắng, rồi thêm rằng đó là cách nói của mình. Khi bạn đến xem, Nam không đưa ngay lời giải; em hỏi bạn muốn quan sát điều gì trước.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Storyboard phim ngắn",
+    "subtitle": "Hạt giống trong hộp thiếc · Ngữ liệu tự biên soạn",
+    "type": "storyboard",
+    "panels": [
+      {
+        "title": "Hộp bị quên",
+        "caption": "Cận chiếc hộp thiếc trên bậu cửa, ánh sáng đầu ngày.",
+        "dialogue": "Lời dẫn: Nam đã quên một hạt đậu trong chiếc hộp này.",
+        "scene": "room",
+        "speaker": "Người kể",
+        "mood": "tĩnh",
+        "duration": 8,
+        "camera": "Cận tĩnh",
+        "teacher": "Giới thiệu vật và nơi; không thêm chi tiết lịch ngày không có trong nguồn."
+      },
+      {
+        "title": "Nắp mở",
+        "caption": "Tay Nam mở nắp, khung hình tập trung hạt nứt trên khăn ẩm.",
+        "dialogue": "Nam: Có điều gì đã xảy ra khi mình không nhìn?",
+        "scene": "room",
+        "speaker": "Nam",
+        "mood": "ngạc nhiên",
+        "duration": 8,
+        "camera": "Cận tay và hạt",
+        "teacher": "Câu hỏi là thoại thêm; không dùng tua nhanh giả dữ liệu tăng trưởng thật."
+      },
+      {
+        "title": "Một lựa chọn quan sát",
+        "caption": "Nam định chạm mầm; bà đưa chiếc cốc trong vào khung.",
+        "dialogue": "Bà: Hay mình giữ rễ nguyên và nhìn qua thành cốc?",
+        "scene": "room",
+        "speaker": "Bà",
+        "mood": "cân nhắc",
+        "duration": 10,
+        "camera": "Trung cảnh hai người",
+        "teacher": "Giữ ý chuyển cách quan sát thay vì nhổ cây."
+      },
+      {
+        "title": "Sổ hai cột",
+        "caption": "Khung nhìn từ trên xuống trang ghi Điều thấy / Điều đoán.",
+        "dialogue": "Lời dẫn: Mỗi ngày, Nam giữ riêng điều nhìn được và cách hiểu.",
+        "scene": "room",
+        "speaker": "Người kể",
+        "mood": "chăm chú",
+        "duration": 10,
+        "camera": "Cận trang sổ",
+        "teacher": "Bảng trên phim là dụng cụ học tập, không phải kết quả thí nghiệm thật."
+      },
+      {
+        "title": "Lá hướng cửa",
+        "caption": "Cốc cạnh cửa, lá nghiêng; câu cây đang tìm nắng được ghi kèm nhãn cách nói.",
+        "dialogue": "Nam: Mình cần phân biệt hình ảnh gợi nghĩa với điều đã quan sát.",
+        "scene": "room",
+        "speaker": "Nam",
+        "mood": "nhận ra",
+        "duration": 9,
+        "camera": "Cận lá rồi chuyển nét sang chữ",
+        "teacher": "Không dùng một hình lá nghiêng để khẳng định quy luật sinh học cho mọi cây."
+      },
+      {
+        "title": "Câu hỏi mời bạn",
+        "caption": "Nam lùi một bước để bạn nhìn cốc, khung mở rộng.",
+        "dialogue": "Nam: Bạn muốn quan sát điều gì trước?",
+        "scene": "room",
+        "speaker": "Nam",
+        "mood": "chia sẻ",
+        "duration": 10,
+        "camera": "Trung cảnh mở",
+        "teacher": "Giữ kết mở khuyến khích quan sát, không kết bằng lời giải giảng hộ."
+      }
+    ]
+  }
+}

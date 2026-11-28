@@ -1,0 +1,97 @@
+{
+  "id": "PED06",
+  "title": "Bốn trạm đọc: Từ dấu vết đến lập luận",
+  "description": "Bốn trạm có nhiệm vụ và tham chiếu riêng, phiếu hành trình bốn ô cùng lượt tổng hợp để tránh học rời mảnh.",
+  "work": "Một chỗ cho cây bàng · bốn trạm đọc",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chiều thứ sáu, nhóm của Linh muốn đặt một chậu bàng nhỏ ở hành lang. Mọi người chọn ngay chỗ có nắng cạnh cửa lớp. Bác bảo vệ đi qua, nhắc rằng lối ấy còn dùng để chuyển đồ và giúp người di chuyển khó khăn đi lại. Một bạn đề nghị bỏ chậu cây; Linh lại lấy giấy vẽ hai cách đặt khác.\nSáng hôm sau, nhóm mang bản vẽ hỏi người thường đi qua hành lang. Có người cần lối rộng, có người thích nhìn thấy cây từ trong lớp. Cuối cùng, nhóm chọn một góc không chắn đường và làm thẻ nhắc lịch chăm cây. Linh giữ cả bản vẽ bị bỏ: nhờ nó, nhóm hiểu rằng một chỗ đẹp còn phải là chỗ để nhiều người cùng sử dụng.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "stations",
+    "title": "Một chỗ cho cây bàng · bốn trạm đọc",
+    "subtitle": "Ngữ liệu và tình huống tự biên soạn cho tập huấn; không phải văn bản SGK.",
+    "sections": [
+      {
+        "title": "Trạm 1 · Ai nhìn thấy gì?",
+        "body": "Đọc đoạn1, tô một chi tiết nhóm nhìn thấy và một điều bác bảo vệ bổ sung. Viết hai câu: ban đầu nhóm biết…; sau lời nhắc nhóm biết thêm…",
+        "evidence": "Chỗ có nắng; nhu cầu chuyển đồ và đi lại.",
+        "question": "Thông tin mới thuộc về ai sử dụng hành lang?",
+        "tag": "Quan sát"
+      },
+      {
+        "title": "Trạm 2 · Dữ kiện hay suy luận?",
+        "body": "Phân loại ba nhận định: nhóm vẽ hai cách đặt; mọi người đều phản đối cây; bản vẽ cũ giúp nhóm hiểu thêm. Chọn một nhận định cần giải thích hoặc bác bỏ.",
+        "evidence": "Câu 1 là sự việc; câu 2 không có căn cứ; câu 3 là diễn giải được cuối truyện hỗ trợ.",
+        "question": "Câu nào đang thêm điều văn bản không kể?",
+        "tag": "Kiểm căn cứ"
+      },
+      {
+        "title": "Trạm 3 · Hai cách đọc bản cũ",
+        "body": "CáchA: bản cũ cho thấy nhóm dám sửa. CáchB: bản cũ giữ dấu vết của người chưa được nghe. Chọn cách được hỗ trợ rõ hơn hoặc viết cáchC, đều cần chỉ ra chi tiết.",
+        "evidence": "Truyện trực tiếp nêu bản cũ giúp nhóm hiểu tiêu chí dùng chung; B cần lí giải thận trọng, không giả thông tin về người bị bỏ qua.",
+        "question": "Cách hiểu nào mạnh hơn vì căn cứ nào?",
+        "tag": "Diễn giải"
+      },
+      {
+        "title": "Trạm 4 · Viết một câu nối",
+        "body": "Viết một câu dùng quan hệ vì–nên hoặc tuy–nhưng để nối lời nhắc với phương án mới. Giữ dữ kiện, không thêm kích thước hành lang.",
+        "evidence": "Vì lối cũ có nhu cầu đi lại, nhóm tìm vị trí khác để giữ cây mà không chắn đường.",
+        "question": "Câu của em đã có mối nối hay chỉ liệt kê?",
+        "tag": "Tạo lập"
+      },
+      {
+        "title": "Phiếu hành trình",
+        "body": "Mỗi nhóm mang một phiếu4 ô: chi tiết mới; nhận định cần kiểm; cách đọc có căn cứ; câu nối. Mỗi thành viên chịu trách nhiệm giải thích một ô khi về nhóm ban đầu.",
+        "evidence": "Bốn sản phẩm nhỏ từ bốn trạm.",
+        "question": "Ô nào cần sửa sau khi nghe nhóm khác?",
+        "tag": "Minh chứng"
+      },
+      {
+        "title": "Chốt và chuyển giao",
+        "body": "Nhóm chọn một ô để sửa rồi trả lời: cách tổ chức theo trạm có giúp thấy nhiều khía cạnh không? Giao tình huống đặt tủ sách và yêu cầu nêu điều cần hỏi trước khi chọn.",
+        "evidence": "Một lần sửa và một câu hỏi mới.",
+        "question": "Điều nào từ truyện còn dùng được ở tình huống khác?",
+        "tag": "Tổng hợp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Người thiết kế công cụ đối chiếu quá trình sửa bài
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Đơn vị so sánh: {{comparison_unit}}
+Lý do sửa ưu tiên: {{revision_reason}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Lập bảng năm phương diện so sánh bản nháp giả định và bản chỉnh về Chiếc lá ép trong sách; nêu câu trước, câu sau, căn cứ và lý do thay đổi.
+Phiên bản: Cơ bản — Ba hàng về chi tiết đúng, điều chưa biết và mức chắc chắn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Ưu tiên thay đổi làm đoạn đáng tin hơn thay vì dài hơn.
+- Học sinh phải chọn sửa quan trọng nhất và giải thích tiêu chí.
+- Cho giữ câu khác bản sau nếu căn cứ và mức khẳng định phù hợp.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- So sánh mức chắc chắn, quan hệ nguyên nhân, quan hệ chi tiết, điều chưa biết và cách kết.
+- Nêu câu mẹ hết buồn và bí mật là phần bản nháp tự suy, không có trong nguồn.
+- Bản sau giữ cách đọc khả dĩ chứ không xóa hết diễn giải.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML có hai đoạn đầy đủ và bảng năm hàng đối chiếu; xem từng hàng với căn cứ, ghi lý do giữ hoặc đổi và bản in hai cột dễ đọc.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gắn hai bản với tên học sinh thật.
+- Không dùng độ dài hoặc từ trừu tượng như chỉ báo chất lượng chính.
+- Không coi bản sau là lời tác giả giải thích ý định của mình.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi hàng dẫn một khác biệt thực sự tồn tại ở hai bản.
+- Căn cứ D4 về giấy lót phải giữ cả tách và cùng hiện, không chỉ một vế.
+- Một cách sửa thứ ba phải được xét bằng tiêu chí, không bị bác chỉ vì khác mẫu.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Giữ ý muốn bàn về ký ức nhưng viết bản thứ ba bằng giọng riêng; dùng năm hàng để giải thích hai quyết định sửa.

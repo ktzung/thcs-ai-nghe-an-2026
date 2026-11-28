@@ -1,0 +1,97 @@
+{
+  "id": "PED05",
+  "title": "Dự án liên môn: Sách xanh, câu hỏi thật",
+  "description": "Dự án bốn buổi nối đọc, viết, thiết kế và kiểm chứng nguồn; có lịch, phân vai, thẻ mẫu và cách thu góp ý.",
+  "work": "Sách xanh, câu hỏi thật",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Nhóm học sinh muốn làm một góc giới thiệu sách về môi trường. Các bạn không có nhiệm vụ chứng minh rằng một cuốn sách sẽ làm mọi người thay đổi hành vi. Thay vào đó, nhóm chọn ba việc có thể quan sát: tìm được nguồn thông tin, viết lời giới thiệu chính xác và mời người đọc đặt câu hỏi.\nNhóm dự định làm ba thẻ sách, một poster và một phiên trao đổi mười phút. Sách, số liệu và hình ảnh đều phải có ghi nguồn hoặc là sản phẩm tự làm. Sau buổi thử, nhóm giữ góp ý về chỗ khó hiểu và điều người đọc muốn biết thêm. Bản cuối sẽ ghi rõ đã sửa gì, chưa kiểm tra được gì và ai chịu trách nhiệm rà nội dung.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "project",
+    "title": "Sách xanh, câu hỏi thật",
+    "subtitle": "Ngữ liệu và tình huống tự biên soạn cho tập huấn; không phải văn bản SGK.",
+    "sections": [
+      {
+        "title": "Câu hỏi dự án",
+        "body": "Làm thế nào giới thiệu sách về môi trường để người đọc biết nguồn và nêu được câu hỏi, thay vì chỉ nhớ khẩu hiệu? Sản phẩm gồm3 thẻ sách, một poster và phiên trao đổi10 phút.",
+        "evidence": "Ba việc quan sát được trong ngữ liệu: tìm nguồn, giới thiệu chính xác, mời câu hỏi.",
+        "question": "Đầu ra nào giúp thấy mục tiêu đã được thực hiện?",
+        "tag": "Mục tiêu"
+      },
+      {
+        "title": "Lịch bốn buổi",
+        "body": "Buổi 1: chọn chủ đề và nguồn. Buổi 2: viết thẻ, thiết kế poster. Buổi 3: thử với một nhóm nhỏ và ghi câu hỏi. Buổi 4: sửa, giới thiệu và phản tư. Mỗi buổi 45 phút; lịch là đề xuất dự án mẫu.",
+        "evidence": "Có bản đầu và bản sửa thay vì chỉ chấm sản phẩm cuối.",
+        "question": "Mốc nào cần giữ để còn thời gian sửa?",
+        "tag": "Tiến độ"
+      },
+      {
+        "title": "Phân công có bàn giao",
+        "body": "Nhóm4 người: người rà nguồn lập phiếu xuất xứ; người biên tập viết3 thẻ; người thiết kế vẽ hoặc dùng hình có quyền; người điều phối chuẩn bị câu hỏi và ghi góp ý. Mỗi vai bàn giao một sản phẩm nhìn thấy được.",
+        "evidence": "Phiếu nguồn,3 thẻ, poster và sổ câu hỏi.",
+        "question": "Khi một vai chậm, vai nào bị ảnh hưởng?",
+        "tag": "Hợp tác"
+      },
+      {
+        "title": "Mẫu thẻ sách đã điền",
+        "body": "Thẻ mẫu cho văn bản tự biên soạn “Một chỗ cho cây bàng”: vấn đề là vẻ đẹp và khả năng dùng chung; chi tiết gợi đọc là việc giữ bản vẽ bị bỏ; câu hỏi mời bạn đọc: quyết định tốt cần nghe ai? Nguồn: Bộ học liệu Ngữ văn,2026.",
+        "evidence": "Thẻ dùng ngữ liệu tự viết, không mạo nhận một cuốn sách thương mại.",
+        "question": "Thẻ có giúp người chưa đọc muốn hỏi thêm không?",
+        "tag": "Sản phẩm"
+      },
+      {
+        "title": "Phiên trao đổi10 phút",
+        "body": "2 phút giới thiệu mục tiêu;3 phút đọc thẻ;3 phút hỏi–đáp;2 phút ghi một chỗ rõ và một câu hỏi còn lại. Người nghe được phản biện thông tin, nói không biết khi chưa đủ nguồn.",
+        "evidence": "Phiếu góp ý không ghi tên thật trong mẫu.",
+        "question": "Câu hỏi nào giúp nhóm phát hiện chỗ cần sửa?",
+        "tag": "Thử"
+      },
+      {
+        "title": "Đánh giá và công bố",
+        "body": "Rà chính xác nguồn, quan hệ hình–chữ, mức chủ động của từng thành viên và tác dụng của một lần sửa. Bản công bố ghi rõ tác giả sản phẩm, nguồn và phần chưa kiểm chứng.",
+        "evidence": "Một bảng trước–sau và quyết định sửa có lí do.",
+        "question": "Điều nào dự án chưa thể khẳng định?",
+        "tag": "Phản tư"
+      }
+    ]
+  }
+}

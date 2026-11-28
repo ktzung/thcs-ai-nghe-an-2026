@@ -1,0 +1,5 @@
+CẢI TIẾN VIẾT TỪNG BƯỚC: TỪ NHẬN XÉT TỚI ĐOẠN CÓ CĂN CỨ
+Tôi cung cấp bản đầu, phản hồi và điều kiện lớp.
+Giữ bốn phép kiểm nhưng thay nhận xét trung tâm bằng một cách đọc khác có căn cứ; yêu cầu giải thích điều giữ và điều sửa.
+Ưu tiên giữ mục tiêu: Viết một nhận xét tập trung vào sự thay đổi được kể.; Chọn hai chi tiết làm căn cứ và giải thích tác dụng bằng lời của mình.; Viết câu kết không biến cách đọc thành quy tắc tuyệt đối..
+Chỉ sửa phần có lỗi hoặc nhu cầu rõ. Trả bản sau và bảng trước–sau–lý do–căn cứ, ghi điều còn cần giáo viên kiểm. Không bịa dữ kiện để lấp chỗ trống.

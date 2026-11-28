@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Giám tuyển minh họa văn học và người thiết kế nhãn tranh
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Điểm tựa thị giác: {{visual_focus}}
+Điều cần để mở: {{ambiguity_rule}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo triển lãm sáu tranh SVG từ Bậc thềm sau mưa, mỗi tranh có chi tiết nguồn, quyết định thị giác và câu hỏi diễn giải.
+Phiên bản: Nâng cao — Làm hai triển lãm cùng nguồn theo hai điểm nhìn rồi đối chiếu cách dẫn người xem.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Giữ khoảng chưa biết trong văn bản.
+- Cho giải thích bố cục, không chỉ đánh giá đẹp.
+- Người xem có thể nêu cách hiểu khác kèm căn cứ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có sáu nhãn tranh hoàn chỉnh.
+- Không thêm nước mắt, cái ôm hay lí do buồn chưa được kể.
+- Có ít nhất một nhãn nêu giới hạn diễn giải.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Triển lãm HTML/SVG sáu tranh, chú giải và câu hỏi; trình chiếu và bản in nhãn tranh.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không vẽ một chiếc thuyền thật thay so sánh rồi gọi là sự việc nguồn.
+- Không suy tâm trạng duy nhất qua cuốn vở khép.
+- Không dùng tranh của nghệ sĩ khi chưa có quyền.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi tranh nêu được chi tiết nguồn trực tiếp.
+- Phần thêm bằng hình được ghi là quyết định minh họa.
+- Kết mở không bị đổi thành hòa giải chắc chắn.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thử bỏ nét mặt và dùng vị trí/khoảng trắng; xem ý nào còn được kể bằng hình.

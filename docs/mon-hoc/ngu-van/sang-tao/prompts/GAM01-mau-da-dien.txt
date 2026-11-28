@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Nhà thiết kế Escape Room đọc hiểu và chuyên gia riêng tư trong hoạt động lớp học.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Cuốn sổ dưới bàn trả sách
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Khi thư viện chuẩn bị đóng cửa, An nhìn thấy một cuốn sổ nằm dưới bàn trả sách. Bìa sổ ghi “Những điều chưa kịp nói”, không có tên người viết. An định chụp vài trang đưa lên nhóm lớp để tìm chủ, nhưng Bình ngăn lại: có những trang là chuyện riêng. Hai bạn chỉ mô tả màu bìa và nơi nhặt được trong thông báo.
+Sáng hôm sau, một bạn đến nhận sổ và nói được hình chiếc lá ép ở trang cuối. Cô thủ thư mời bạn ấy kiểm tra cuốn sổ ở bàn riêng. Khi ra về, An xóa bản nháp ảnh đã chụp. Trên bảng thông báo, em sửa dòng “ai làm mất?” thành “ai cần tìm lại?”.
+THAM SỐ RIÊNG:
+Số khóa: 4
+Điểm cần suy nghĩ: Tìm lại đồ thất lạc và bảo vệ chuyện riêng
+Phân vai: Người đọc; người giữ căn cứ; người phản biện; người thao tác
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Chỉ ra căn cứ trực tiếp cho một nhận định.
+Phân biệt điều văn bản kể với suy luận và suy diễn.
+Đề xuất cách giải quyết tình huống giữ được sự tôn trọng.
+
+5. TASK — NHIỆM VỤ
+Thiết kế bốn khóa nối tiếp cho truyện cuốn sổ, mỗi khóa kiểm tra một thao tác khác: nhận biết, nối chi tiết, kiểm chứng và diễn giải điểm nhìn.
+Phiên bản: Cơ bản — Hai khóa nhận biết và nối căn cứ, có đoạn văn đánh dấu sẵn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mọi khóa phải buộc người chơi quay lại văn bản.
+- Cho phép dùng gợi ý mà vẫn phải nêu căn cứ.
+- Bố trí thảo luận sau khi mở khóa để chuyển từ trò chơi sang đọc hiểu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Mỗi khóa có ba phương án, một phương án được văn bản hỗ trợ rõ nhất.
+- Viết phản hồi riêng cho từng phương án; chỉ ra lỗi thêm thông tin hoặc nhầm căn cứ.
+- Có luật, phân vai, thời gian, điều kiện hoàn thành và câu hỏi chuyển giao.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Hồ sơ thư viện màu navy–đồng; bốn khóa dạng phong bì, chữ lớn và biểu tượng có nhãn.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Một trò chơi HTML có bốn khóa, trạng thái tiến độ, gợi ý và bảng tổng kết căn cứ; kèm bản in bốn thẻ.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không yêu cầu nhập tên, ảnh hay câu chuyện riêng của người học.
+- Không dùng thời gian bấm làm điểm năng lực đọc.
+- Không thêm một đoạn truyện mới rồi coi đó là lời nguyên tác.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm tra bốn đáp án lần lượt là 0,1,2,0 trong mẫu; mỗi đáp án phải có căn cứ đi kèm.
+- Thử chọn sai rồi sửa: phản hồi vẫn cho cơ hội quay lại văn bản.
+- Thử bàn phím và bản in: có thể giải đủ bốn khóa không cần chuột.
+Tiêu chí của tôi:
+Bốn khóa đều có căn cứ kiểm chứng được trong truyện.
+Độ dài và từ ngữ phù hợp mức đọc của lớp được chọn.
+Khóa đo thao tác đọc, không chỉ đo phản xạ bấm.
+
+12. ITERATION — CẢI TIẾN
+Thay khóa khó nhất bằng hai bước quan sát–suy luận; giữ nguyên mục tiêu, thử lại với một nhóm khác.

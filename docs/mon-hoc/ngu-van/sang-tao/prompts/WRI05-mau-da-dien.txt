@@ -1,0 +1,73 @@
+1. ROLE — VAI TRÒ
+Người thiết kế thẻ kích thích viết bằng ràng buộc tự sự
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Chuyến xe ngày mưa
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Chuyến xe cuối buổi chiều dừng trước mái chợ. Mai ôm một chiếc hộp giấy, nép vào bậc cửa. Trong hộp có chậu cây nhỏ em định mang tặng lớp học mới.
+Người lái xe nhìn vệt nước chảy từ đáy hộp, đưa Mai một tờ báo cũ. Em lót báo rồi ngồi xuống ghế cuối, giữ chậu cây giữa hai bàn chân.
+Tới khúc quanh, chiếc hộp trượt đi. Một bàn tay từ ghế trước giữ lại. Người giúp em không quay đầu, chỉ kéo chiếc ô ướt sát vào mình.
+Khi xe tới trường, Mai bước xuống, để tờ báo đã ráo lên bậc cửa. Em nói lời cảm ơn với cả khoang xe. Không ai trả lời ngay; ngoài cửa, mưa đã thưa hạt.
+THAM SỐ RIÊNG:
+Điểm nhìn thử nghiệm: Mai nhìn thấy hành động nhưng chưa biết người giúp mình là ai
+Hai chi tiết giữ: Chậu cây trong hộp giấy / bàn tay giữ hộp ở khúc quanh
+Độ dài lượt viết: 60–80 từ và ghi chú 20 từ về phần thêm
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Viết một đoạn chuyển thể ngắn giữ hai chi tiết của nguồn.
+Giải thích tác dụng một ràng buộc về điểm nhìn hoặc nhịp kể.
+Đánh dấu phần thêm và không dùng nó làm bằng chứng về bản nguồn.
+
+5. TASK — NHIỆM VỤ
+Tạo sáu thẻ viết cho Chuyến xe ngày mưa, mỗi thẻ thay một phương diện kể nhưng giữ ít nhất hai chi tiết xác định và yêu cầu giải thích phần thêm.
+Phiên bản: Cơ bản — Chọn một trong ba thẻ, viết 40–60 từ và gạch hai chi tiết giữ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Ràng buộc tạo lựa chọn có ý nghĩa, không thi viết lạ nhất.
+- Người học tự chọn thẻ và được điều chỉnh mức dài.
+- Đọc đồng đẳng kiểm tính nhất quán trước khi khen hình thức.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu thẻ khác nhau về điểm nhìn, đồ vật, âm thanh, nhịp, khoảng lặng hoặc phần tiếp.
+- Mỗi thẻ chỉ rõ hai chi tiết giữ và một giới hạn điều không được suy.
+- Gợi ý tham chiếu là phương án mở, không viết sẵn toàn đoạn cho học sinh chép.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bộ thẻ như vé xe và mẩu báo; nét minh họa mưa tự dựng, navy–đồng–xanh xám; mặt thẻ có chỗ khoanh điều giữ và gạch phần thêm.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML sáu thẻ chọn được, mỗi thẻ có nhiệm vụ, ràng buộc, gợi ý và câu hỏi tự kiểm; in thẻ hoặc xuất nội dung đang viết bằng định dạng hỗ trợ.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dùng tình tiết tự thêm để phân tích ý định của nguồn.
+- Không mặc định người giúp Mai thuộc giới, tuổi hoặc nghề nào.
+- Không đánh giá sáng tạo chỉ bằng độ dài, số tính từ hoặc tính gây sốc.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi thẻ giữ hai chi tiết xác định và thay đúng một trọng tâm.
+- Kiểm nhãn chuyển thể xuất hiện ở bản viết và bản xuất.
+- Thử một đoạn trái nguồn để thấy câu hỏi tự kiểm có giúp phát hiện không.
+Tiêu chí của tôi:
+Thẻ giữ đúng hộp giấy, chậu cây, tờ báo và bàn tay theo đoạn nguồn.
+Độ dài và số ràng buộc vừa sức lớp đề xuất.
+Ràng buộc giúp học thao tác kể, không chỉ tạo tình tiết bất ngờ.
+
+12. ITERATION — CẢI TIẾN
+Viết lại cùng một cảnh với ràng buộc khác, so sánh phần ý nghĩa đổi đi và giải thích lựa chọn phù hợp người đọc.

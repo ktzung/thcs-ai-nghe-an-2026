@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Người thiết kế mạng quan hệ tự sự và biên tập viên chứng cứ truyện ngắn
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Lão Hạc — hồ sơ sự việc tóm lược
+Tác giả/đơn vị biên soạn: Nam Cao; phần tóm lược do Bộ học liệu biên soạn
+Loại văn bản: Truyện ngắn
+Tình trạng nguồn: Tóm lược sự kiện có nguồn, không phải nguyên văn
+NGỮ LIỆU:
+Ông giáo kể chuyện lão Hạc. Con trai lão đi đồn điền cao su. Lão bán cậu Vàng trong đau xót, nhờ ông giáo giữ vườn cho con và tiền hậu sự. Tin từ Binh Tư khiến ông giáo tạm hiểu lầm; cái chết của lão làm cách hiểu thay đổi.
+THAM SỐ RIÊNG:
+Quy tắc nối cạnh: Đường liền: sự việc đã đối chiếu; nét đứt: diễn giải có giới hạn
+Quan hệ muốn đọc sâu: Giữ vườn cho con qua việc nhờ ông giáo
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Nối ít nhất bốn quan hệ với một sự việc đã được đối chiếu.
+Phân biệt quan hệ gia đình, điểm nhìn kể chuyện và suy luận về trách nhiệm.
+Sửa một nhãn quan hệ đang quy kết nhân vật quá mức.
+
+5. TASK — NHIỆM VỤ
+Dựng bản đồ Lão Hạc gồm người, vật nuôi, tài sản và người kể; mỗi cạnh có sự việc tham chiếu và nhãn xác định đó là quan hệ văn bản hay diễn giải.
+Phiên bản: Cơ bản — Bốn nút Lão Hạc, con trai, cậu Vàng, ông giáo; ba quan hệ có sự việc đối chiếu.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Cho học sinh chọn cạnh trước khi mở gợi ý.
+- Phân biệt nhân vật vừa tham gia sự việc vừa giữ vai trò người kể xưng tôi.
+- Để trống kết luận về động cơ khi hồ sơ sự việc chưa đủ, thay bằng câu hỏi kiểm chứng.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có Lão Hạc, con trai, cậu Vàng, ông giáo, Binh Tư và mảnh vườn.
+- Cạnh giữ vườn cho con phải đi qua việc nhờ ông giáo, không đổi thành chuyển quyền sở hữu cho ông giáo.
+- Cạnh Binh Tư–ông giáo thể hiện luồng thông tin dẫn tới hiểu lầm tạm thời.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Sơ đồ hồ sơ trên nền giấy, đường liền cho sự việc và đường nét đứt cho diễn giải; navy và đỏ đất; nút tài sản khác hình nút người.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML/SVG có sáu nút, ít nhất sáu cạnh có nhãn; chọn nút/cạnh để đọc căn cứ và giới hạn; bảng văn bản tương đương cho bàn phím và bản in.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không bịa lời nói của Nam Cao hoặc nhân vật.
+- Không suy từ việc bán chó thành kết luận lão không có tình cảm.
+- Không dùng bản chép chưa hoàn thiện làm toàn văn chuẩn; yêu cầu giáo viên đối chiếu ấn bản hợp pháp.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm mọi cạnh có một sự việc nằm trong hồ sơ nguồn.
+- Kiểm mảnh vườn gắn với người con qua sự nhờ giữ, không bị nối sai người hưởng.
+- Thử bỏ một cạnh và nêu thông tin nào bị mất, tránh cạnh chỉ để làm đẹp.
+Tiêu chí của tôi:
+Tên nhân vật và việc giữ vườn được đối chiếu, không đổi người hưởng tài sản.
+Khối đề xuất phản ánh độ khó phân tích quan hệ; không coi Lão Hạc bắt buộc ở mọi bộ sách.
+Mỗi cạnh hỗ trợ mục tiêu đọc quan hệ hoặc điểm nhìn, không thêm để trang trí.
+
+12. ITERATION — CẢI TIẾN
+Cho nhóm đề xuất một cách đọc khác về trách nhiệm; chỉ thêm cạnh diễn giải nếu ghi căn cứ và phản chứng.

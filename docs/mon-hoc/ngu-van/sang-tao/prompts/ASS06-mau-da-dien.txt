@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Chuyên gia trực quan hóa dữ liệu đánh giá thường xuyên và kiểm định phép tính.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 8
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Đánh giá
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Bảng minh chứng của một nhiệm vụ mẫu
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Văn bản nghị luận
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Bảng theo dõi dùng mười hai hồ sơ hư cấu M01–M12 chia thành hai nhóm sáu người để minh họa cách xem minh chứng đọc, viết, nói và nghe. Mã 0–3 mô tả mức thể hiện trong một nhiệm vụ đã quan sát:0 chưa đáp ứng tiêu chí,1 bắt đầu,2 đáp ứng,3 thể hiện vững trong phạm vi nhiệm vụ. Mã không đại diện toàn bộ con người.
+Các phép tính chỉ tóm tắt dữ liệu mô phỏng. Giáo viên cần đọc bài gốc, xem điều kiện thực hiện và đối thoại với người học trước khi quyết định hỗ trợ. Không dùng khác biệt giữa hai nhóm để kết luận một phương pháp tốt hơn hay để xếp hạng lớp.
+THAM SỐ RIÊNG:
+Thang mã minh chứng: 0–3; mã của một nhiệm vụ đã quan sát
+Chia nhóm: A: M01–M06; B: M07–M12
+Câu hỏi phân tích: Những bản viết nào cần đọc thêm để chọn hỗ trợ?
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Đọc đúng một thống kê mô tả theo phạm vi dữ liệu.
+Chỉ ra giới hạn khi so sánh hai nhóm.
+Chọn việc hỗ trợ dựa trên bài gốc thay vì một con số.
+
+5. TASK — NHIỆM VỤ
+Tạo dashboard12 hồ sơ hư cấu với bốn mã đọc–viết–nói–nghe, lọc nhóm A/B và ba phát hiện có giới hạn.
+Phiên bản: Cơ bản — Bốn cột và bảng12 hàng, chỉ đếm số trường hợp cần đọc thêm.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đặt nhãn dữ liệu hư cấu ngay trên bảng.
+- Cho xem bản ghi bên cạnh biểu đồ.
+- Mỗi phát hiện phải dẫn đến câu hỏi kiểm tra bài gốc.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ12 ID vô danh, mỗi nhóm6 bản ghi.
+- Tính số bản viết0/1 và trung bình mã bốn cột.
+- Có chú giải0–3, ghi rõ không phải thang chuẩn hóa hay điểmAI.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bảng kính hiển vi minh chứng, navy–xanh; biểu đồ cột có số, bảng đọc được độc lập với màu.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+DashboardHTML có bộ lọc nhóm, bốn biểu đồ mô tả, bảng12 hàng và xuấtCSV/JSON theo dữ liệu hỗ trợ thực tế.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không nhập tên hoặc hồ sơ thật vào mẫu.
+- Không tự xếp hạng hay quyết định điểm chính thức.
+- Không diễn giải khác biệt nhóm thành tác động phương pháp.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng bốn cột phải là24,18,20,21.
+- Đếm đúng6 bản có mã viết<=1.
+- Lọc nhóm A/Bphải có6 hàng; mỗi nhóm trung bình viết1,50.
+Tiêu chí của tôi:
+Các tổng24/18/20/21 và số 6 khớp12 hàng.
+Chú giải mã dễ hiểu với đối tượng tập huấn.
+Thống kê phục vụ câu hỏi hỗ trợ cụ thể.
+
+12. ITERATION — CẢI TIẾN
+Nếu một số liệu dẫn đến suy diễn, thêm bảng chi tiết và câu hỏi ngữ cảnh thay vì thêm nhiều biểu đồ.

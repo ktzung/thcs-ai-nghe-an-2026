@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Người thiết kế câu hỏi khởi động có giá trị nhận thức.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Thẻ được dùng: {{opening_card}}
+Thời gian khởi động: {{opening_minutes}}
+Câu nối vào đọc: {{bridge_question}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo sáu thẻ mở bài khác nhau từ truyện cây bàng, mỗi thẻ dẫn tới một thao tác đọc và có tham chiếu cho giáo viên.
+Phiên bản: Cơ bản — Một thẻ đổi điều kiện có khung câu hỏi.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi lượt chỉ chọn1–2 thẻ vừa mục tiêu.
+- Khởi động chưa đòi học sinh biết kết luận bài.
+- Cho trả lời bằng viết, nói hoặc nhãn hình.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu thẻ không trùng thao tác: điều kiện, điểm nhìn, căn cứ, phản biện, biểu diễn, nhan đề.
+- Mỗi thẻ ghi cách làm ngắn và điều giáo viên cần nghe.
+- Có câu nối vào hoạt động đọc sau khởi động.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu thẻ HTML/in có câu hỏi, cách làm và tham chiếu giáo viên; phiên bản học sinh không lộ tham chiếu.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dùng toàn bộ sáu thẻ cho một khởi động5 phút.
+- Không lấy hình đẹp làm bằng chứng hiểu truyện.
+- Không biến lời tự viết thành trích nguyên tác.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi thẻ luyện thao tác khác và nối được ngữ liệu.
+- Thử một thẻ trong3 phút còn thời gian chuyển vào đọc.
+- Tham chiếu chấp nhận nhan đề khác nếu có lí do.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Giữ thẻ tạo được câu hỏi tiếp, bỏ thẻ chỉ gây cười mà không phục vụ đọc.

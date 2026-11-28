@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Người điều phối đối chiếu diễn giải văn học
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Hai trọng tâm muốn đối chiếu: {{reading_lenses}}
+Quy tắc căn cứ chung: {{shared_evidence}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Lập bảng năm phương diện cho hai cách đọc Cánh cửa thư viện: sự chủ động của Minh và điều kiện để một bạn đọc được tham gia.
+Phiên bản: Nâng cao — Năm hàng, thêm cột điều còn thiếu và thử một cách đọc thứ ba có sức thuyết phục tương đương.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Hai cột phải dùng cùng chi tiết để thấy khác biệt trọng tâm.
+- Tách điều cả hai giữ đúng với suy luận mỗi bên phải giải thích thêm.
+- Không dùng khẩu hiệu “mọi ý kiến đều đúng”; bác cách đọc trái sự việc.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Năm hàng gồm cửa, chỗ ngồi, tờ đề nghị, bảng Bạn đọc chọn và hành động cuối.
+- Mỗi hàng có D1–D5 và ghi chú giới hạn.
+- Kết luận mẫu cần nêu điều hai cách đọc bổ sung cho nhau và chỗ chưa thể biết.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Bảng so sánh năm hàng có thể mở ghi chú giáo viên; hai tiêu đề quan điểm rõ; bản in không cắt mất căn cứ.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không thêm ý định bí mật cho cô thủ thư.
+- Không đổi suy nghĩ ban đầu của Minh thành quy định thật của thư viện.
+- Không đánh giá cách đọc chỉ bằng số từ hoặc vẻ diễn đạt.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Cùng một chi tiết xuất hiện tương ứng ở hai cột.
+- Mỗi hàng chỉ ra phần được kể và mức suy luận.
+- Thử thêm một nhận xét không có căn cứ để học sinh bác bỏ bằng nguồn.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Cho người học đổi bên, sửa luận điểm để phản ánh một chi tiết từng bỏ qua rồi viết kết luận tổng hợp hai câu.

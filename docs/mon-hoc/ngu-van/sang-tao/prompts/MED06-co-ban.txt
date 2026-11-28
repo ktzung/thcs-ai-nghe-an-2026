@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Biên tập viên sách tương tác cho người đọc trẻ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Điểm dừng đọc: {{reading_stop}}
+Độ dài hồi âm: {{response_length}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Làm sách HTML sáu trang từ Lá thư từ trạm gác rừng; mỗi trang có hình tự dựng, câu hỏi và việc ghi lại bằng chứng.
+Phiên bản: Cơ bản — Dùng ba trang thư–dấu hỏi–hồi âm với một câu hỏi mỗi trang.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đọc chữ trước khi suy từ hình.
+- Cho người đọc giữ câu hỏi chưa trả lời.
+- Một tương tác phải dẫn tới ghi điều hiểu hoặc chỉnh điều đoán.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu trang nối đúng mạch lá thư–bản vẽ–hồi âm.
+- Hình minh họa có nhãn tự dựng.
+- Trang cuối có nhiệm vụ viết hồi âm hữu hạn.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sách HTML sáu trang có điều khiển trước–sau, trình chiếu, câu hỏi và bản in; xuất HTML kèm nội dung đầy đủ.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không thay nguồn bằng ảnh giả được gọi là ảnh trạm gác thật.
+- Không đưa khuyến nghị di chuyển qua cầu sau mưa từ câu chuyện.
+- Không tự thêm chiến công, loài cây hay địa danh chưa có nguồn.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu trang bảo toàn mạch nguồn.
+- Câu hỏi buộc phân biệt kể và tưởng tượng.
+- Hồi âm sáng tạo được tách khỏi câu nguồn.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Đọc thử không hình rồi mở hình, so sánh chi tiết nào được hỗ trợ và chi tiết nào bị dẫn sai.

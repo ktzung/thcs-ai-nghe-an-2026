@@ -1,0 +1,69 @@
+1. ROLE — VAI TRÒ
+Đạo diễn học đường thiết kế storyboard tiết kiệm phương tiện
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Hạt giống trong hộp thiếc
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Nam cất một hạt đậu trong chiếc hộp thiếc rồi quên nó ở bậu cửa. Một buổi sáng, em mở nắp và thấy hạt đã nứt vì chiếc khăn lót còn ẩm. Nam muốn nhổ mầm lên để đo rễ, nhưng bà đề nghị em quan sát qua thành cốc trong. Hai bà cháu chuyển hạt sang cốc và đặt bên cửa có ánh sáng. Mỗi ngày, Nam ghi một điều nhìn thấy và một điều còn đoán. Có hôm lá nghiêng về phía cửa, em viết cây đang tìm nắng, rồi thêm rằng đó là cách nói của mình. Khi bạn đến xem, Nam không đưa ngay lời giải; em hỏi bạn muốn quan sát điều gì trước.
+THAM SỐ RIÊNG:
+Độ dài dự kiến: 55 giây cho sáu cảnh
+Đạo cụ hiện có: Hộp thiếc, hạt đậu, khăn, cốc trong, sổ
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Chuyển sự việc thành sáu cảnh có chức năng kể.
+Phân biệt chỉ dẫn hình, âm thanh và thoại thêm.
+Giải thích quan hệ giữa khung cận và điều cần người xem chú ý.
+
+5. TASK — NHIỆM VỤ
+Tạo storyboard sáu cảnh về hạt giống trong hộp thiếc, ghi thời lượng, khung hình, lời dẫn và mục đích sư phạm.
+Phiên bản: Cơ bản — Dùng bốn cảnh với tranh tĩnh và lời dẫn.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi cảnh chỉ làm rõ một bước.
+- Giữ học sinh nêu điều thấy và điều đoán.
+- Cho phương án dựng bằng tranh hoặc vật thật có sẵn.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu cảnh có caption, thoại và góc máy.
+- Nhật ký hai cột xuất hiện như vật kể.
+- Có nhãn thoại thêm và hình minh họa, không dữ liệu tăng trưởng thật.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Storyboard điện ảnh ít màu, cảnh phòng và cửa sổ; chuyển cận–trung có chủ đích.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML sáu cảnh có nhịp trình chiếu và bản in bảng quay; xuất kịch bản, không hứa tệp phim đã quay.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dựng dữ liệu thực nghiệm tăng trưởng từ vài hình vẽ.
+- Không ép nhổ mầm để quay cảnh đẹp.
+- Không nhầm câu cây tìm nắng với phát biểu khoa học đủ điều kiện.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Cảnh nối đúng trình tự và giữ nhân quả truyện.
+- Mỗi góc máy có trọng tâm quan sát rõ.
+- Tổng thời lượng sáu cảnh được cộng và có thể điều chỉnh.
+Tiêu chí của tôi:
+Cảnh nối đúng trình tự và giữ nhân quả truyện.
+Mỗi góc máy có trọng tâm quan sát rõ.
+Tổng thời lượng sáu cảnh được cộng và có thể điều chỉnh.
+
+12. ITERATION — CẢI TIẾN
+Cắt một cảnh thử nghiệm rồi xem bước nhận ra của Nam còn được hiểu không.

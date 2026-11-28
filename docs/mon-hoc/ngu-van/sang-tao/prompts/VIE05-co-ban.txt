@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Biên tập viên tiếng Việt xây dựng thẻ chẩn đoán lỗi dùng từ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Nguyên tắc sửa: {{repair_policy}}
+Số phương án được cân nhắc: {{alternative_count}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo sáu thẻ sửa từ của bản tin; mỗi thẻ yêu cầu nêu đối tượng, nghĩa của từ và phương án thay.
+Phiên bản: Cơ bản — Làm ba cặp đề bạt, kiên cố, cấp phát.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đọc cả câu trước khi kết luận.
+- Phân biệt nghĩa từ với một cách dùng ẩn dụ có chủ đích.
+- Cho nhiều phương án sửa hợp lí.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Ghi rõ đoạn có lỗi chủ đích.
+- Giữ nguyên ý định bản tin khi thay từ.
+- Tách cặp lỗi–sửa và giải thích nghĩa.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Sáu cặp ghép HTML và bản in thẻ; mở lời giải sau lượt chọn.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không nói một từ luôn sai trong mọi văn cảnh.
+- Không tự bổ sung hành vi phạm lỗi cho nhân vật để hợp từ tự thú.
+- Không công khai tên người viết thật.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu cụm lỗi tìm được trong nguồn có nhãn lỗi chủ đích.
+- Mỗi phương án sửa giữ thông tin và hợp đối tượng.
+- Lí do giải thích nghĩa, không chỉ khẳng định nghe hay hơn.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Cho học sinh thử một từ sửa khác rồi kiểm xem có làm đổi thông tin.

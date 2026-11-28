@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Giáo viên tiếng Việt thiết kế trò ghép cấu trúc câu có giải thích
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Số câu trong lượt chơi: {{sentence_count}}
+Thành phần cần tìm: {{analysis_scope}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo sáu cặp câu–phân tích và phản hồi theo lỗi: tách cụm danh từ, nhầm trạng ngữ, bỏ vị ngữ chính.
+Phiên bản: Nâng cao — Chuyển trạng ngữ lên/xuống cuối câu và giải thích đổi nhấn mạnh.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Ghép xong phải chỉ ranh giới bằng lời.
+- Không dùng thời gian bấm làm điểm năng lực.
+- Cho trao đổi khi một cụm có thể được đọc theo cách khác.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ câu nguồn và dấu câu.
+- Phân tích cả cụm, không chỉ gạch từ hạt nhân.
+- Mỗi đáp án có lí do về cấu trúc và nghĩa.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML ghép sáu cặp bằng bàn phím/select; phản hồi lí do; phiếu in hai cột.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không bảo đảm mọi câu ở mọi ngữ cảnh chỉ có một cách phân tích.
+- Không chấm đúng dựa vào vị trí từ đầu câu.
+- Không chỉ dựa màu để nhận thành phần.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu câu đều có nguyên văn trong đoạn nguồn.
+- Chủ ngữ dài được giữ trọn trong cách phân tích tham chiếu.
+- Hai trạng ngữ có chức năng và ranh giới được nêu rõ.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Cho học sinh đặt câu hỏi sự vật nào–làm gì trước khi thêm thuật ngữ.

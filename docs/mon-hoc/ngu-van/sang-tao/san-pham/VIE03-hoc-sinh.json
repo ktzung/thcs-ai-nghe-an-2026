@@ -1,0 +1,85 @@
+{
+  "id": "VIE03",
+  "title": "Trò chơi phân tích cấu trúc câu",
+  "description": "Ghép sáu câu với bản phân tích chủ ngữ–vị ngữ–trạng ngữ, rồi bảo vệ ranh giới đã chọn.",
+  "work": "Giờ đọc ở sân trường",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Sau hồi trống, nhóm em bắt đầu giờ đọc ở sân trường. Chiếc bàn gỗ dưới gốc bàng đã được lau sạch. Mai đặt ba cuốn truyện lên bàn rồi lùi lại một bước. Một tấm biển nhỏ giới thiệu góc đọc mới của lớp. Những bạn đến sớm xếp ghế thành nửa vòng tròn. Ở cuối sân, cô thủ thư đang chọn thêm sách. Tiếng lá khô dưới chân làm cả nhóm cùng nhìn xuống. Huy nhặt chiếc lá có hình giống con thuyền và đặt nó cạnh cuốn sách đang mở. Buổi đọc chưa bắt đầu bằng một lời giới thiệu; nó bắt đầu bằng một việc rất nhỏ mà ai cũng nhìn thấy.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Trò chơi phân tích cấu trúc câu",
+    "subtitle": "Giờ đọc ở sân trường · Ngữ liệu tự biên soạn",
+    "type": "syntax",
+    "pairs": [
+      {
+        "left": "Sau hồi trống, nhóm em bắt đầu giờ đọc ở sân trường.",
+        "right": "Trạng ngữ: Sau hồi trống; chủ ngữ: nhóm em; vị ngữ: bắt đầu giờ đọc ở sân trường.",
+        "reason": "Cụm thời gian đứng đầu; nhóm em là đối tượng được nói đến."
+      },
+      {
+        "left": "Chiếc bàn gỗ dưới gốc bàng đã được lau sạch.",
+        "right": "Chủ ngữ: Chiếc bàn gỗ dưới gốc bàng; vị ngữ: đã được lau sạch.",
+        "reason": "Dưới gốc bàng bổ sung vị trí cho chiếc bàn trong cụm danh từ ở cách đọc này."
+      },
+      {
+        "left": "Một tấm biển nhỏ giới thiệu góc đọc mới của lớp.",
+        "right": "Chủ ngữ: Một tấm biển nhỏ; vị ngữ: giới thiệu góc đọc mới của lớp.",
+        "reason": "Không tách nhỏ ra khỏi cụm chủ ngữ một tấm biển nhỏ."
+      },
+      {
+        "left": "Những bạn đến sớm xếp ghế thành nửa vòng tròn.",
+        "right": "Chủ ngữ: Những bạn đến sớm; vị ngữ: xếp ghế thành nửa vòng tròn.",
+        "reason": "Đến sớm giới hạn nhóm bạn; vị ngữ chính nêu việc xếp ghế."
+      },
+      {
+        "left": "Ở cuối sân, cô thủ thư đang chọn thêm sách.",
+        "right": "Trạng ngữ: Ở cuối sân; chủ ngữ: cô thủ thư; vị ngữ: đang chọn thêm sách.",
+        "reason": "Vị trí đặt trước dấu phẩy làm nền cho sự việc chính."
+      },
+      {
+        "left": "Tiếng lá khô dưới chân làm cả nhóm cùng nhìn xuống.",
+        "right": "Chủ ngữ: Tiếng lá khô dưới chân; vị ngữ: làm cả nhóm cùng nhìn xuống.",
+        "reason": "Cụm danh từ dài vẫn có thể làm chủ ngữ; không lấy từ đầu làm cả chủ ngữ."
+      }
+    ]
+  }
+}

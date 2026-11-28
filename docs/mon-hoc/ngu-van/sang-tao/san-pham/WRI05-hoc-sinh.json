@@ -1,0 +1,91 @@
+{
+  "id": "WRI05",
+  "title": "Thẻ viết sáng tạo: chiếc hộp trên chuyến xe",
+  "description": "Sáu thẻ thay đổi điểm nhìn, giới hạn lời kể và nhịp cảnh; mỗi thẻ giữ hai chi tiết nguồn và yêu cầu công khai phần sáng tác thêm.",
+  "work": "Chuyến xe ngày mưa",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chuyến xe cuối buổi chiều dừng trước mái chợ. Mai ôm một chiếc hộp giấy, nép vào bậc cửa. Trong hộp có chậu cây nhỏ em định mang tặng lớp học mới.\nNgười lái xe nhìn vệt nước chảy từ đáy hộp, đưa Mai một tờ báo cũ. Em lót báo rồi ngồi xuống ghế cuối, giữ chậu cây giữa hai bàn chân.\nTới khúc quanh, chiếc hộp trượt đi. Một bàn tay từ ghế trước giữ lại. Người giúp em không quay đầu, chỉ kéo chiếc ô ướt sát vào mình.\nKhi xe tới trường, Mai bước xuống, để tờ báo đã ráo lên bậc cửa. Em nói lời cảm ơn với cả khoang xe. Không ai trả lời ngay; ngoài cửa, mưa đã thưa hạt.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "cards",
+    "title": "Sáu cách kể một chuyến xe",
+    "subtitle": "Tất cả đoạn viết từ thẻ là chuyển thể/sáng tác mới, không được gán là lời nguyên bản.",
+    "cards": [
+      {
+        "title": "Một điểm nhìn giới hạn",
+        "prompt": "Viết cảnh khúc quanh chỉ qua điều Mai nhìn và cảm nhận, không biết người giúp là ai.",
+        "detail": "Giữ hộp trượt và bàn tay giữ lại; không tự nêu danh tính người giúp.",
+        "tag": "Điểm nhìn"
+      },
+      {
+        "title": "Đồ vật dẫn đường",
+        "prompt": "Kể 60 từ từ điểm nhìn tờ báo cũ, giữ việc lót đáy hộp và được để lại trên bậc cửa.",
+        "detail": "Đồ vật biết chuyện theo quy ước nhân hóa do em đặt; không trình bày đó là người kể của nguồn.",
+        "tag": "Nhân hóa"
+      },
+      {
+        "title": "Nghe mà không nhìn rõ",
+        "prompt": "Viết cảnh trên xe bằng ba âm thanh, giữ mưa và lời cảm ơn cuối chuyến.",
+        "detail": "Âm thanh mới phải hợp cảnh và được đánh dấu phần thêm; không bịa lời đáp như đã có trong nguồn.",
+        "tag": "Âm thanh"
+      },
+      {
+        "title": "Chậm một khoảnh khắc",
+        "prompt": "Kéo chậm giây chiếc hộp trượt ở khúc quanh trong bốn câu ngắn.",
+        "detail": "Giữ nguyên việc có bàn tay giữ lại; không thêm tai nạn để tạo kịch tính.",
+        "tag": "Nhịp kể"
+      },
+      {
+        "title": "Giữ khoảng lặng",
+        "prompt": "Viết lại đoạn Mai cảm ơn mà chưa có lời đáp ngay, tránh kết luận người khác thờ ơ.",
+        "detail": "Giữ cảnh tới trường và mưa thưa; phân biệt im lặng được kể với nguyên nhân em suy.",
+        "tag": "Khoảng lặng"
+      },
+      {
+        "title": "Một phần tiếp có giới hạn",
+        "prompt": "Viết cảnh chậu cây vào lớp học mới, mở đầu bằng nhãn “Phần tiếp do tôi sáng tác”.",
+        "detail": "Giữ chậu cây được đem tặng và việc chuyến xe đã tới trường; tình tiết lớp học là phần thêm.",
+        "tag": "Viết tiếp"
+      }
+    ]
+  }
+}

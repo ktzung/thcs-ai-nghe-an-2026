@@ -1,0 +1,148 @@
+{
+  "id": "GAM04",
+  "title": "Chọn diễn biến: Chỗ trống trên tờ giới thiệu",
+  "description": "Một truyện phân nhánh tám cảnh; quyết định tạo hậu quả khác nhau về thông tin, thời hạn và lòng tin.",
+  "work": "Chỗ trống trên tờ giới thiệu",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Mai làm tờ giới thiệu góc đọc và được một bạn gửi ảnh buổi sinh hoạt. Trong ảnh có người đã đồng ý xuất hiện, nhưng cũng có bạn chưa được hỏi. Mai chỉ còn một giờ trước lúc in. Em có thể hỏi thêm, chọn ảnh khác hoặc đổi cách kể bằng hình vẽ.\nMột bạn giục Mai cứ đăng trước rồi xin phép sau. Người phụ trách góc đọc lại nhắc rằng câu chuyện hấp dẫn không nhất thiết phải có gương mặt của tất cả mọi người. Mai nhìn bản thiết kế còn trống ở giữa: chính chỗ trống ấy cho em cơ hội nghĩ lại cách giới thiệu một hoạt động chung.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "branch",
+    "title": "Chỗ trống trên tờ giới thiệu",
+    "subtitle": "Ngữ liệu tự biên soạn; câu trả lời cần có căn cứ trong văn bản.",
+    "scenes": [
+      {
+        "id": "bat_dau",
+        "title": "Một giờ trước khi in",
+        "text": "Mai nhận ảnh có người chưa được hỏi. Bản giới thiệu đang thiếu hình trung tâm.",
+        "choices": [
+          {
+            "label": "In ngay ảnh được gửi.",
+            "to": "in_voi",
+            "feedback": "Tiết kiệm thời gian nhưng làm người chưa được hỏi mất quyền lựa chọn."
+          },
+          {
+            "label": "Kiểm tra ai đã đồng ý và cân nhắc hình khác.",
+            "to": "kiem_tra",
+            "feedback": "Chậm hơn một bước, nhưng giữ được cơ hội lựa chọn cho người trong ảnh."
+          }
+        ]
+      },
+      {
+        "id": "in_voi",
+        "title": "Tờ giới thiệu đã lên bảng",
+        "text": "Một bạn thấy ảnh mình trên bảng và đề nghị gỡ. Mai nhận ra bản thiết kế phải sửa ngay, dù đã in.",
+        "choices": [
+          {
+            "label": "Gỡ bản có ảnh, nhận trách nhiệm và mời góp ý cách sửa.",
+            "to": "sua_sai",
+            "feedback": "Sửa hậu quả trước, không ép bạn phải kể lí do riêng."
+          },
+          {
+            "label": "Nói rằng ảnh đã được gửi nên không cần hỏi.",
+            "to": "mat_tin",
+            "feedback": "Việc người khác gửi ảnh không thay sự đồng ý của mọi người trong ảnh."
+          }
+        ]
+      },
+      {
+        "id": "kiem_tra",
+        "title": "Còn một lựa chọn chưa rõ",
+        "text": "Mai xác nhận được vài người đồng ý, nhưng chưa liên lạc được một bạn. Em không biết bạn ấy muốn xuất hiện hay không.",
+        "choices": [
+          {
+            "label": "Đợi được câu trả lời mới đưa ảnh ấy vào bản công bố.",
+            "to": "doi_y_kien",
+            "feedback": "Chưa có phản hồi không đồng nghĩa với đã đồng ý."
+          },
+          {
+            "label": "Đổi sang hình vẽ đồ vật và dẫn câu chuyện không nhận diện.",
+            "to": "ban_moi",
+            "feedback": "Có thể kể giá trị hoạt động qua kệ sách, thẻ đọc và lời giới thiệu do nhóm duyệt."
+          }
+        ]
+      },
+      {
+        "id": "doi_y_kien",
+        "title": "Đến giờ in",
+        "text": "Bạn chưa phản hồi. Mai dùng bản giới thiệu chỉ có chữ và lịch hoạt động, hẹn bổ sung ảnh trong lần sau khi đủ căn cứ.",
+        "choices": [
+          {
+            "label": "Công bố bản tối giản đúng hẹn và ghi phần sẽ bổ sung.",
+            "to": "ket_noi",
+            "feedback": "Bản tối giản vẫn hoàn thành mục tiêu thông tin mà không đoán ý người khác."
+          }
+        ]
+      },
+      {
+        "id": "ban_moi",
+        "title": "Chỗ trống trở thành ý tưởng",
+        "text": "Mai vẽ chiếc kệ mở và đặt các đầu sách nhóm đã chọn quanh lịch đọc. Nhóm kiểm tra chữ nhỏ, nguồn hình và cách mời tham gia.",
+        "choices": [
+          {
+            "label": "Mời một người chưa tham gia đọc thử trước khi in.",
+            "to": "ket_noi",
+            "feedback": "Người đọc thử giúp phát hiện thông tin thiếu mà nhóm thiết kế dễ bỏ qua."
+          }
+        ]
+      },
+      {
+        "id": "sua_sai",
+        "title": "Kết thúc mở: sửa để giữ lòng tin",
+        "text": "Mai gỡ bản cũ, chuyển sang hình đồ vật và cảm ơn bạn đã nhắc. Nhóm thống nhất lần sau kiểm tra sự đồng ý trước khi in. Lòng tin cần được bồi đắp bằng hành động tiếp theo.",
+        "choices": []
+      },
+      {
+        "id": "mat_tin",
+        "title": "Kết thúc cần nhìn lại",
+        "text": "Bạn đề nghị không tham gia giới thiệu nữa. Tờ giấy vẫn trên bảng nhưng mục tiêu mời mọi người lại bị suy giảm. Nhóm cần dừng công bố bản này và tìm cách khắc phục.",
+        "choices": []
+      },
+      {
+        "id": "ket_noi",
+        "title": "Kết thúc: một lời mời có chỗ cho mọi người",
+        "text": "Tờ giới thiệu không dùng ảnh chưa đủ sự đồng ý. Người đọc biết giờ, nơi và cách tham gia; người được giới thiệu vẫn có quyền lựa chọn. Không có thiết kế duy nhất, nhưng quyết định cần có lí do.",
+        "choices": []
+      }
+    ]
+  }
+}

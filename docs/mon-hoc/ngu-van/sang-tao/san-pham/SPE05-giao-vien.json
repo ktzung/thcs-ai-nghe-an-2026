@@ -1,0 +1,97 @@
+{
+  "id": "SPE05",
+  "title": "Phiếu đánh giá thuyết trình",
+  "description": "Bốn tiêu chí quan sát bài giới thiệu sổ hành trình; tách đánh giá nội dung với quan sát nói–nghe thực tế.",
+  "work": "Giới thiệu cuốn sổ hành trình của lớp",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Em muốn giới thiệu cuốn sổ hành trình do lớp tự làm sau chuyến đi bộ quanh khu phố. Trong sổ, mỗi trang ghi một nơi chúng em dừng lại, một điều đã quan sát và một câu hỏi chưa trả lời. Em thích trang về gốc cây bị bó bằng dây vì nó khiến nhóm nhận ra nhìn thấy một dấu vết chưa đủ để biết nguyên nhân. Chúng em không ghi đó là hành vi phá cây khi chưa hỏi người chăm sóc. Cuốn sổ còn thiếu ngày chụp ở hai bức ảnh; nhóm đã đánh dấu để bổ sung trước khi chia sẻ. Nếu đọc sổ, em mong các bạn chọn một câu hỏi và đề xuất cách kiểm chứng thay vì chỉ nhận xét hình đẹp.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Phiếu đánh giá thuyết trình",
+    "subtitle": "Giới thiệu cuốn sổ hành trình của lớp · Ngữ liệu tự biên soạn",
+    "type": "rubric",
+    "criteria": [
+      {
+        "name": "Nội dung có mục đích và trọng tâm",
+        "weight": 30,
+        "levels": [
+          "Nêu rời rạc vài chi tiết, người nghe chưa rõ vì sao giới thiệu sổ.",
+          "Nêu được mục đích nhưng chi tiết chưa nối rõ với trọng tâm.",
+          "Giới thiệu mục đích, chọn hai chi tiết giúp hiểu giá trị của sổ.",
+          "Chọn chi tiết có chủ đích và giải thích vì sao chúng đáng để người nghe tiếp tục khám phá."
+        ]
+      },
+      {
+        "name": "Căn cứ và giới hạn thông tin",
+        "weight": 25,
+        "levels": [
+          "Khẳng định nguyên nhân hoặc dùng ảnh không rõ nguồn mà chưa nhận ra giới hạn.",
+          "Có dẫn chi tiết nhưng còn một suy đoán nói như sự thật.",
+          "Nêu được điều quan sát, điều chưa biết và thông tin cần bổ sung.",
+          "Giải thích cách kiểm chứng và chủ động sửa chỗ thiếu căn cứ khi được hỏi."
+        ]
+      },
+      {
+        "name": "Diễn đạt và phương tiện hỗ trợ",
+        "weight": 25,
+        "levels": [
+          "Người nghe khó theo dõi; phương tiện chưa giúp nhận ra nội dung chính.",
+          "Cấu trúc có thể theo dõi nhưng còn đoạn quá dài hoặc chữ khó đọc.",
+          "Lời nói có mở–thân–kết, tốc độ/âm lượng phù hợp và minh họa dễ đọc.",
+          "Điều chỉnh nhịp, cách diễn đạt và phương tiện theo phản hồi thực tế của người nghe."
+        ]
+      },
+      {
+        "name": "Lắng nghe và phản hồi câu hỏi",
+        "weight": 20,
+        "levels": [
+          "Chưa nhắc đúng câu hỏi hoặc bỏ qua ý người nghe.",
+          "Hiểu một phần câu hỏi, đáp còn vòng hoặc thiếu liên hệ.",
+          "Nhắc đúng câu hỏi và trả lời dựa vào chi tiết trong sổ.",
+          "Hỏi lại khi chưa rõ, nhận phần chưa biết và đề xuất cách bổ sung có căn cứ."
+        ]
+      }
+    ],
+    "sampleResponse": "Em muốn giới thiệu cuốn sổ hành trình do lớp tự làm sau chuyến đi bộ quanh khu phố. Trong sổ, mỗi trang ghi một nơi chúng em dừng lại, một điều đã quan sát và một câu hỏi chưa trả lời. Em thích trang về gốc cây bị bó bằng dây vì nó khiến nhóm nhận ra nhìn thấy một dấu vết chưa đủ để biết nguyên nhân. Chúng em không ghi đó là hành vi phá cây khi chưa hỏi người chăm sóc. Cuốn sổ còn thiếu ngày chụp ở hai bức ảnh; nhóm đã đánh dấu để bổ sung trước khi chia sẻ. Nếu đọc sổ, em mong các bạn chọn một câu hỏi và đề xuất cách kiểm chứng thay vì chỉ nhận xét hình đẹp.",
+    "teacherReference": "Bản chép lời cho thấy có trọng tâm, chi tiết gốc cây và nhận giới hạn ảnh thiếu ngày. Không thể suy ra âm lượng, tốc độ, giao tiếp với người nghe hoặc chất lượng phản hồi từ văn bản này; cần quan sát lượt nói và phần hỏi–đáp. Trọng số chỉ là minh họa, giáo viên điều chỉnh trước khi sử dụng."
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "GAM01",
+  "title": "Escape Room: Giải khóa cuốn sổ",
+  "description": "Bốn khóa đọc hiểu về bằng chứng, riêng tư và điểm nhìn; chỉ hoàn thành khi giải đúng cả bốn khóa.",
+  "work": "Cuốn sổ dưới bàn trả sách",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Khi thư viện chuẩn bị đóng cửa, An nhìn thấy một cuốn sổ nằm dưới bàn trả sách. Bìa sổ ghi “Những điều chưa kịp nói”, không có tên người viết. An định chụp vài trang đưa lên nhóm lớp để tìm chủ, nhưng Bình ngăn lại: có những trang là chuyện riêng. Hai bạn chỉ mô tả màu bìa và nơi nhặt được trong thông báo.\nSáng hôm sau, một bạn đến nhận sổ và nói được hình chiếc lá ép ở trang cuối. Cô thủ thư mời bạn ấy kiểm tra cuốn sổ ở bàn riêng. Khi ra về, An xóa bản nháp ảnh đã chụp. Trên bảng thông báo, em sửa dòng “ai làm mất?” thành “ai cần tìm lại?”.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "escape",
+    "title": "Cuốn sổ dưới bàn trả sách",
+    "subtitle": "Ngữ liệu tự biên soạn; câu trả lời cần có căn cứ trong văn bản.",
+    "puzzles": [
+      {
+        "question": "Chi tiết nào cho thấy An chưa đăng ảnh lên nhóm?",
+        "options": [
+          "An xóa bản nháp ảnh đã chụp.",
+          "Cuốn sổ không có tên người viết.",
+          "Thư viện chuẩn bị đóng cửa."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Đúng: bản nháp được xóa là căn cứ trực tiếp; văn bản không kể một bài đăng ảnh đã công bố.",
+          "Chi tiết này giải thích khó tìm chủ, chưa cho biết ảnh đã đăng hay chưa.",
+          "Thời điểm đóng cửa không chứng minh thao tác đăng ảnh."
+        ],
+        "hint": "Tìm hành động cuối cùng liên quan đến ảnh.",
+        "evidence": "Đoạn cuối: An xóa bản nháp ảnh đã chụp."
+      },
+      {
+        "question": "Vì sao thông báo chỉ tả màu bìa và nơi nhặt?",
+        "options": [
+          "Để mọi người tò mò xem nội dung.",
+          "Để tìm người mất sổ mà hạn chế lộ chuyện riêng.",
+          "Vì Bình đã biết người viết."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Thông báo không công khai nội dung bên trong; tò mò không phải lí do được nêu.",
+          "Đúng: mục tiêu tìm chủ đi cùng việc tránh đưa chuyện riêng ra nhóm.",
+          "Không có chi tiết nào cho biết Bình nhận ra tác giả."
+        ],
+        "hint": "Nối lời nhắc của Bình với cách làm của hai bạn.",
+        "evidence": "Bình nhắc có trang là chuyện riêng; thông báo chỉ mô tả màu bìa và nơi nhặt."
+      },
+      {
+        "question": "Thông tin nào phù hợp để kiểm chứng người nhận sổ trong câu chuyện?",
+        "options": [
+          "Bạn ấy đến sớm nhất.",
+          "Bạn ấy có mặt trong nhóm lớp.",
+          "Bạn ấy mô tả chiếc lá ép ở trang cuối."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Đến sớm không phải bằng chứng sở hữu.",
+          "Có mặt trong nhóm lớp không chứng minh cuốn sổ thuộc về mình.",
+          "Đúng: một đặc điểm riêng bên trong giúp kiểm chứng; cô thủ thư vẫn cho kiểm tra ở bàn riêng."
+        ],
+        "hint": "Tìm điều người nhận biết mà thông báo không nêu.",
+        "evidence": "Người đến nhận nói được hình chiếc lá ép ở trang cuối."
+      },
+      {
+        "question": "Cách hiểu nào có căn cứ hơn về việc đổi lời thông báo?",
+        "options": [
+          "Lời mới chú ý nhu cầu tìm lại của người mất sổ; đây là một diễn giải có căn cứ.",
+          "An chứng minh mọi câu hỏi có từ “mất” đều sai.",
+          "An muốn bảo đảm mình sẽ được thưởng."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Đúng: sự thay đổi điểm nhìn từ truy tìm người làm mất sang hỗ trợ người tìm lại có thể được lí giải từ hành động của An.",
+          "Văn bản không đặt ra một quy tắc ngôn ngữ áp dụng cho mọi hoàn cảnh.",
+          "Không có thông tin về phần thưởng; đây là suy diễn thêm."
+        ],
+        "hint": "So sánh đối tượng được chú ý trong hai cách hỏi.",
+        "evidence": "An đổi “ai làm mất?” thành “ai cần tìm lại?”."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Luật của phòng đọc",
+        "body": "Nhóm 3–4 người có 18 phút để giải bốn khóa theo thứ tự. Mỗi lựa chọn phải kèm một câu giải thích dựa trên ngữ liệu. Có thể mở gợi ý sau một lần thử, không trừ điểm đọc.",
+        "evidence": "Bốn khóa dùng cùng văn bản; không cần tìm thông tin cá nhân ngoài trang.",
+        "question": "Nhóm đang dựa vào câu nào?",
+        "teacher": "Phân vai người đọc, người giữ căn cứ, người phản biện và người thao tác; đổi vai sau khóa 2.",
+        "tag": "Luật chơi"
+      },
+      {
+        "title": "Điều kiện thoát",
+        "body": "Đủ bốn khóa đúng và một nhận định cuối: tìm lại đồ thất lạc cần đi cùng cách bảo vệ chuyện riêng. Chấp nhận nhận định khác nếu nối được hai chi tiết cụ thể.",
+        "evidence": "Thông báo không đăng trang sổ; người nhận kiểm tra ở bàn riêng.",
+        "question": "Em có thể thay một hành động mà vẫn giữ mục tiêu giúp bạn không?",
+        "teacher": "Thảo luận sau trò chơi, không biến tốc độ bấm thành điểm năng lực.",
+        "tag": "Hoàn thành"
+      }
+    ]
+  }
+}

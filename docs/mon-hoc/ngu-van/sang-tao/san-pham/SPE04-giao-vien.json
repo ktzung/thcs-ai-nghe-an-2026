@@ -1,0 +1,119 @@
+{
+  "id": "SPE04",
+  "title": "Podcast văn học",
+  "description": "Kịch bản nghe sáu lượt về việc đọc chậm; có chỉ dẫn giọng, khoảng lặng và phân biệt lời dẫn với nguồn.",
+  "work": "Lắng nghe một trang sách",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chiều nay, câu lạc bộ đọc chọn một trang sách thay vì chọn người đọc nhanh nhất. Mỗi bạn tìm một câu khiến mình dừng lại và ghi một câu hỏi ở mép giấy. Linh chọn câu miêu tả khoảng sân vắng, còn Huy chọn lời một nhân vật chưa nói hết. Khi đọc thành tiếng, cả hai nhận ra dấu phẩy làm nhịp chậm và chỗ xuống dòng mở một khoảng im lặng. Nhóm không thống nhất được một cách đọc duy nhất. Họ thu một bản thử bằng lời của mình, nghe lại, rồi ghi rõ đâu là câu nguồn, đâu là lời dẫn. Bản chia sẻ chỉ được đăng sau khi người tham gia đồng ý và nguồn trích được kiểm tra.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Podcast văn học",
+    "subtitle": "Lắng nghe một trang sách · Ngữ liệu tự biên soạn",
+    "type": "podcast",
+    "roles": [
+      {
+        "name": "Người dẫn",
+        "mission": "Giới thiệu mục tiêu và điều phối nhịp nghe."
+      },
+      {
+        "name": "Linh",
+        "mission": "Chia sẻ lí do dừng ở hình ảnh sân vắng."
+      },
+      {
+        "name": "Huy",
+        "mission": "Nêu câu hỏi về lời nói chưa hết."
+      },
+      {
+        "name": "Biên tập âm thanh",
+        "mission": "Kiểm mức nghe, khoảng lặng, nguồn và sự đồng ý trước chia sẻ."
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "Người dẫn",
+        "text": "Chào mừng bạn đến với Lắng nghe một trang sách. Hôm nay, chúng ta thử dừng ở một câu, không thi đọc nhanh. Sau lời mời này, hãy dành ba nhịp thở để nhớ một câu mình muốn đọc lại.",
+        "evidence": "Lời dẫn tự biên soạn; gợi hoạt động chọn câu trong nguồn.",
+        "question": "Vì sao một khoảng dừng có thể giúp nghe chủ động?"
+      },
+      {
+        "speaker": "Linh",
+        "text": "Tôi chọn hình ảnh khoảng sân vắng. Khi đọc, tôi để chậm ở dấu phẩy. Tôi chưa chắc sân vắng chỉ gợi buồn; nó còn có thể mở chỗ cho một điều sắp đến.",
+        "evidence": "Nguồn nói Linh chọn câu miêu tả khoảng sân vắng; phần diễn giải được thêm.",
+        "question": "Hai cách hiểu cần được kiểm bằng phần nào của bản văn đầy đủ?"
+      },
+      {
+        "speaker": "Huy",
+        "text": "Tôi chú ý lời nhân vật chưa nói hết. Tôi muốn nghe khoảng im lặng sau câu, nhưng không tự điền lời bí mật vào chỗ trống ấy.",
+        "evidence": "Nguồn nói Huy chọn lời một nhân vật chưa nói hết.",
+        "question": "Im lặng cho phép hỏi gì và chưa cho phép kết luận gì?"
+      },
+      {
+        "speaker": "Người dẫn",
+        "text": "Bây giờ hãy dừng bản nghe. Ghi một chi tiết bạn đã nghe được và một điều bạn muốn người đọc làm rõ. Khi nghe lại, xem câu hỏi của mình còn đứng vững không.",
+        "evidence": "Đây là chỉ dẫn tương tác tự biên soạn.",
+        "question": "Câu hỏi của em thay đổi ra sao ở lần nghe thứ hai?"
+      },
+      {
+        "speaker": "Biên tập âm thanh",
+        "text": "Trước khi chia sẻ, nhóm kiểm câu nguồn, tên bản văn, lời dẫn thêm và mức âm lượng. Người đọc có quyền nghe lại và yêu cầu bỏ phần ghi âm của mình.",
+        "evidence": "Nguồn nêu kiểm nguồn và sự đồng ý trước khi đăng.",
+        "question": "Sự đồng ý tham gia thu có đồng nghĩa đồng ý đăng công khai không?"
+      },
+      {
+        "speaker": "Người dẫn",
+        "text": "Phiên hôm nay kết bằng một câu hỏi, không bằng một đáp án chung: cách đọc nào giúp bạn chỉ ra được điều văn bản thực sự nói? Hãy giữ ghi chú để so sánh với lần đọc sau.",
+        "evidence": "Lời kết do bộ học liệu tự biên soạn.",
+        "question": "Minh chứng nào cho thấy em đã nghe để hiểu, thay vì chỉ nghe hết?"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Định dạng thực tế",
+        "body": "Sản phẩm ở đây là kịch bản và phòng đọc HTML. Có thể in hoặc tải văn bản để thu âm bằng công cụ giáo viên chọn; không có tệp MP3 được tạo sẵn trong dữ liệu này.",
+        "evidence": "Nội dung lời dẫn đã biên soạn đầy đủ.",
+        "question": "Bản thu cần thêm điều kiện nào ngoài kịch bản?",
+        "teacher": "Chỉ công bố bản ghi âm sau khi kiểm quyền và sự đồng ý.",
+        "tag": "Sản phẩm"
+      }
+    ]
+  }
+}

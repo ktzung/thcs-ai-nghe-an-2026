@@ -1,0 +1,109 @@
+{
+  "id": "SPE06",
+  "title": "Mô phỏng tình huống giao tiếp",
+  "description": "Bốn vai và sáu lượt thương lượng vị trí bảng đọc; luyện hỏi lại, kiểm nhu cầu và nêu lí do đổi ý.",
+  "work": "Lời mời bên hàng rào",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Sau giờ học, nhóm của An muốn dựng bảng giới thiệu góc đọc sát hàng rào. Minh lo tấm bảng có thể chắn lối đi của lớp nhỏ; An nói vị trí ấy dễ nhìn thấy nhất. Cô phụ trách không chọn hộ mà yêu cầu nhóm quan sát lối đi trước khi quyết định. Hôm sau, các bạn nhận ra có hai chiều di chuyển và một đoạn thường dừng lại đợi người nhà. Nhóm thử đặt bảng bằng giấy ở ba vị trí, nhờ bạn đứng xa đọc và hỏi người đi qua có bị vướng không. Cuối buổi, An đề nghị một vị trí khác và nói rõ mình đã đổi ý vì điều gì.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Mô phỏng tình huống giao tiếp",
+    "subtitle": "Lời mời bên hàng rào · Ngữ liệu tự biên soạn",
+    "type": "dialogue",
+    "roles": [
+      {
+        "name": "An",
+        "mission": "Nêu mục tiêu dễ nhìn và có thể đổi phương án."
+      },
+      {
+        "name": "Minh",
+        "mission": "Nêu nhu cầu đi lại mà không phủ nhận ý của An."
+      },
+      {
+        "name": "Cô phụ trách",
+        "mission": "Yêu cầu quan sát, không quyết định thay."
+      },
+      {
+        "name": "Người ghi",
+        "mission": "Giữ các nhu cầu, phương án và lí do thay đổi."
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "An",
+        "text": "Mình muốn bảng được nhìn thấy từ xa, nên đang nghĩ tới hàng rào. Mọi người thấy có điểm nào cần kiểm trước không?",
+        "evidence": "Nguồn nêu An chọn nơi dễ nhìn.",
+        "question": "Nêu ý kiến và mời kiểm khác với chốt quyết định thế nào?"
+      },
+      {
+        "speaker": "Minh",
+        "text": "Mình hiểu bạn muốn người đi qua thấy bảng. Mình lo lớp nhỏ sẽ bị chắn lối; chúng ta quan sát hai chiều đi lại được không?",
+        "evidence": "Minh lo bảng chắn lối; nhóm sau đó thấy hai chiều di chuyển.",
+        "question": "Minh đã nhắc lại đúng nhu cầu của An chưa?"
+      },
+      {
+        "speaker": "Cô phụ trách",
+        "text": "Các em thử bảng giấy trước. Ghi vị trí người thường dừng và nhờ bạn đứng xa đọc, rồi mới quyết định.",
+        "evidence": "Cô yêu cầu quan sát; nhóm thử ba vị trí bằng bảng giấy.",
+        "question": "Phép thử này cần ghi những gì để so sánh?"
+      },
+      {
+        "speaker": "Người ghi",
+        "text": "Nhóm đang có hai nhu cầu: dễ nhìn và không vướng lối. Chúng ta thử ba chỗ cùng một kích thước bảng để tránh so sánh lệch.",
+        "evidence": "Hai nhu cầu có trong nguồn; giữ kích thước là đề xuất thử được thêm.",
+        "question": "Điều kiện nào đang được bổ sung để kiểm công bằng?"
+      },
+      {
+        "speaker": "An",
+        "text": "Sau lượt thử, mình đề nghị chuyển bảng sang chỗ khác. Mình đổi ý vì bạn đi qua có thể đọc mà không cần tránh bảng, không phải vì ý đầu bị chê.",
+        "evidence": "Nguồn nêu An đổi vị trí và giải thích; lời cụ thể là chuyển thể.",
+        "question": "Lí do đổi ý có tôn trọng cả hai nhu cầu không?"
+      },
+      {
+        "speaker": "Minh",
+        "text": "Mình đồng ý thử vị trí mới thêm một buổi rồi hỏi lại người đi qua. Nếu vẫn vướng, nhóm sửa tiếp thay vì coi đây là phương án cuối mãi mãi.",
+        "evidence": "Lời kết là phần tự biên soạn để giữ vòng phản hồi.",
+        "question": "Một thỏa thuận có thể có điều kiện kiểm lại ra sao?"
+      }
+    ]
+  }
+}

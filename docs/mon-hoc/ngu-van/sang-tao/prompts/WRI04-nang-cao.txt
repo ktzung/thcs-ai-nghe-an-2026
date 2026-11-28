@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Biên tập viên phản hồi viết tập trung vào độ tin cậy của chứng cứ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Thứ tự sửa: {{revision_priority}}
+Kiểu phản hồi: {{feedback_style}}
+Giữ giọng người viết: {{voice_policy}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Xây phòng sửa đoạn về Ngọn đèn bên bến: nêu bốn lỗi cụ thể trong bản nháp giả định, cho người học tự sửa rồi đối chiếu một phương án và lý do.
+Phiên bản: Nâng cao — Bốn kiểu lỗi, hai phương án sửa có giọng khác nhau và một phản hồi ưu tiên lỗi ảnh hưởng lập luận nhất.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Tách việc giữ ý định người viết khỏi việc giữ câu sai.
+- Hỏi trước gợi ý sau; không thay toàn bộ đoạn khi chỉ cần sửa một quan hệ.
+- Cho người học bảo vệ câu sửa khác nếu giữ đúng nguồn và mức khẳng định.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sửa nhãn đạo đức tuyệt đối ở câu đầu.
+- Loại lời mắng và lời xin lỗi không được kể trong nguồn.
+- Đổi kết luận hy sinh mọi hoàn cảnh và cảm xúc chắc chắn thành diễn giải có giới hạn.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML hai bản và bốn thẻ sửa, mỗi thẻ có from/to, lý do, căn cứ; có vùng ghi phương án riêng, chế độ so sánh và bản in.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không chẩn đoán tính cách hoặc trạng thái tâm lý An.
+- Không suy đoán bản nháp do AI hay học sinh nào viết.
+- Không tăng độ dài và từ hoa mỹ như một tiêu chí chất lượng mặc định.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Kiểm bốn cụm from và to thực sự xuất hiện ở đúng hai bản.
+- Tìm mọi lời nói không có trong nguồn và loại khỏi phần dẫn chứng.
+- Một phương án sửa khác vẫn được chấp nhận nếu đúng sự việc và có giới hạn.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Giữ ý muốn bàn về trách nhiệm nhưng thay hai câu theo giọng viết của học sinh; ghi vì sao không cần viết lại cả đoạn.

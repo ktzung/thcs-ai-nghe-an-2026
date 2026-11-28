@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Nhà thiết kế infographic sư phạm cho hoạt động đọc truyện.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Một chỗ cho cây bàng
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Chiều thứ sáu, nhóm của Linh muốn đặt một chậu bàng nhỏ ở hành lang. Mọi người chọn ngay chỗ có nắng cạnh cửa lớp. Bác bảo vệ đi qua, nhắc rằng lối ấy còn dùng để chuyển đồ và giúp người di chuyển khó khăn đi lại. Một bạn đề nghị bỏ chậu cây; Linh lại lấy giấy vẽ hai cách đặt khác.
+Sáng hôm sau, nhóm mang bản vẽ hỏi người thường đi qua hành lang. Có người cần lối rộng, có người thích nhìn thấy cây từ trong lớp. Cuối cùng, nhóm chọn một góc không chắn đường và làm thẻ nhắc lịch chăm cây. Linh giữ cả bản vẽ bị bỏ: nhờ nó, nhóm hiểu rằng một chỗ đẹp còn phải là chỗ để nhiều người cùng sử dụng.
+THAM SỐ RIÊNG:
+Số bảng trực quan: 5
+Chú giải bắt buộc: Dữ kiện văn bản; diễn giải của người đọc
+Ẩn dụ thị giác: Bản vẽ hành lang được sửa qua từng lớp
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Phân biệt quan sát với đánh giá một phương án.
+Nối thông tin mới với quyết định được sửa.
+Giải thích tác dụng của việc giữ bản vẽ bị bỏ.
+
+5. TASK — NHIỆM VỤ
+Thiết kế infographic năm bảng cho Một chỗ cho cây bàng, mỗi bảng có dữ kiện, cách hiểu, câu hỏi và một thao tác người học.
+Phiên bản: Cơ bản — Ba bảng quan sát–điều kiện–quyết định với câu hỏi có khung.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi bảng phải chứa điểm cần nghĩ, không chỉ kết luận.
+- Nối biểu diễn với chi tiết truyện.
+- Giữ chỗ cho phản biện cách đọc khác.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Năm bảng theo quan sát–điều kiện–phương án–căn cứ–giải thích.
+- Có chi tiết lời bác bảo vệ và việc giữ bản vẽ bị bỏ.
+- Chú giải phân biệt dữ kiện kể và diễn giải của người đọc.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Mặt bằng hành lang kết hợp giấy vẽ năm lớp, xanh lá–navy, nét mảnh và vùng chữ rộng.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Infographic HTML/SVG năm bảng đọc độc lập, có câu hỏi mở và bản in A4/A3 thực tế.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không thêm số đo hành lang chưa được cung cấp.
+- Không biến ý kiến bác bảo vệ thành chống cây xanh.
+- Không viết sẵn toàn bộ lời kết thay học sinh.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi bảng có ít nhất một chi tiết kiểm trong nguồn.
+- Thứ tự không làm sai quan hệ nghe lời nhắc rồi vẽ phương án.
+- Khi bỏ màu, nhãn quan sát/diễn giải vẫn phân biệt được.
+Tiêu chí của tôi:
+Năm bảng khớp các sự việc trong truyện.
+Dung lượng bảng phù hợp khối và thời gian.
+Mỗi bảng có thao tác đọc cần làm.
+
+12. ITERATION — CẢI TIẾN
+Giảm một bảng kết luận, thay bằng yêu cầu học sinh vẽ mối nối còn thiếu.

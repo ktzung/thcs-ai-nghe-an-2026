@@ -1,0 +1,85 @@
+{
+  "id": "LIT03",
+  "title": "Timeline một chiếc ghế được giữ lại",
+  "description": "Năm mốc truyện cho thấy sự kiện, dấu hiệu chuyển hướng và kết thúc mở; người đọc giải thích vì sao một hành động là bước ngoặt.",
+  "work": "Chiếc ghế dưới cây bàng",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Chiều thứ sáu, sân trường chỉ còn tiếng chổi. Hân kéo chiếc ghế gỗ sứt một chân ra khỏi kho, định đem bỏ.\nDưới cây bàng, bác bảo vệ đặt lên ghế một cuốn sách bọc giấy báo. “Đợi bác kê lại đã”, bác nói. Hân đứng giữ chiếc chân ghế đang nghiêng.\nHai bạn lớp bên đi qua, dừng lại đọc trang sách mở. Một người chạy về lấy miếng gỗ; người kia mang thêm hai cuốn truyện.\nHân lau mặt ghế. Vết mực cũ vẫn còn, nhưng chiếc ghế không chao nữa. Em viết lên tấm bìa: “Đọc xong, để lại một lời nhắn”.\nSáng thứ hai, trên tấm bìa có thêm dòng chữ nhỏ: “Cảm ơn vì chỗ ngồi”. Hân không biết người viết là ai.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "timeline",
+    "title": "Từ định bỏ đến giữ lại",
+    "subtitle": "Một cách tóm lược truyện tự biên soạn; bước ngoặt cần được giải thích bằng chi tiết.",
+    "events": [
+      {
+        "title": "Định đem bỏ",
+        "label": "Chiều thứ sáu · D1",
+        "detail": "Hân kéo chiếc ghế sứt một chân ra khỏi kho với ý định loại bỏ.",
+        "evidence": "D1: hành động kéo ghế và ý định đem bỏ."
+      },
+      {
+        "title": "Đứng giữ chân ghế",
+        "label": "Cùng buổi chiều · D2",
+        "detail": "Bác bảo vệ đặt sách, đề nghị kê lại ghế; Hân đứng giữ chân ghế đang nghiêng.",
+        "evidence": "D2: sách bọc giấy báo; Hân đứng giữ chân ghế."
+      },
+      {
+        "title": "Người đi qua cùng góp",
+        "label": "D3",
+        "detail": "Hai bạn dừng đọc rồi mang miếng gỗ và truyện tới, tạo thêm khả năng dùng chiếc ghế.",
+        "evidence": "D3: hai hành động góp vật liệu và sách."
+      },
+      {
+        "title": "Một lời mời được viết",
+        "label": "D4",
+        "detail": "Ghế hết chao; Hân giữ vết mực cũ và viết lời mời để người đọc để lại lời nhắn.",
+        "evidence": "D4: ghế không chao; tấm bìa được viết."
+      },
+      {
+        "title": "Người nhận chưa được biết",
+        "label": "Sáng thứ hai · D5",
+        "detail": "Lời cảm ơn xuất hiện nhưng người viết không được xác định; kết thúc mở sang một cộng đồng đọc.",
+        "evidence": "D5: Hân không biết người viết là ai."
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+1. ROLE — VAI TRÒ
+Người thiết kế phiếu đọc hiểu có giàn đỡ chứng cứ
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Luyện tập
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Chiếc ghế dưới cây bàng
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện ngắn tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Chiều thứ sáu, sân trường chỉ còn tiếng chổi. Hân kéo chiếc ghế gỗ sứt một chân ra khỏi kho, định đem bỏ.
+Dưới cây bàng, bác bảo vệ đặt lên ghế một cuốn sách bọc giấy báo. “Đợi bác kê lại đã”, bác nói. Hân đứng giữ chiếc chân ghế đang nghiêng.
+Hai bạn lớp bên đi qua, dừng lại đọc trang sách mở. Một người chạy về lấy miếng gỗ; người kia mang thêm hai cuốn truyện.
+Hân lau mặt ghế. Vết mực cũ vẫn còn, nhưng chiếc ghế không chao nữa. Em viết lên tấm bìa: “Đọc xong, để lại một lời nhắn”.
+Sáng thứ hai, trên tấm bìa có thêm dòng chữ nhỏ: “Cảm ơn vì chỗ ngồi”. Hân không biết người viết là ai.
+THAM SỐ RIÊNG:
+Khung câu trả lời: Chi tiết ở D… / Cách hiểu của tôi / Điều chưa chắc
+Giàn đỡ: Cho sẵn cụm từ neo, chưa cho sẵn cách hiểu
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Trả lời năm câu hỏi bằng chi tiết đúng đoạn.
+Viết một suy luận có từ thể hiện mức độ chắc chắn.
+Nêu một câu hỏi không thể trả lời chỉ bằng nguồn hiện có.
+
+5. TASK — NHIỆM VỤ
+Tạo năm điểm dừng trên truyện Chiếc ghế dưới cây bàng; mỗi điểm có cụm từ neo, câu hỏi, ô trả lời chi tiết–suy luận và gợi ý giáo viên tách riêng.
+Phiên bản: Cơ bản — Ba điểm dừng, cho sẵn mẫu “Tôi đọc thấy… nên có thể hiểu…”.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Đi từ tìm chi tiết tới suy luận, không gắn tất cả câu hỏi cùng độ khó.
+- Bắt buộc chỉ vị trí căn cứ trước khi đưa cách hiểu.
+- Cho phép học sinh nói hoặc vẽ rồi mới viết một câu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Phủ D1–D5 với năm câu hỏi khác chức năng.
+- Có câu kiểm tra điều truyện không cho biết về người viết lời nhắn.
+- Gợi ý tham chiếu chỉ mô tả căn cứ tối thiểu, không soạn bài văn hoàn chỉnh.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Phiếu giấy học tập rõ cột; dấu ghim bên lề, màu xanh ngọc cho căn cứ và viền nét đứt cho suy luận; chữ lớn.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML năm điểm dừng có thể chọn, trường ghi câu trả lời và bản in; chế độ học sinh ẩn gợi ý giáo viên; xuất đúng dữ liệu đang ghi.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không tự điền đáp án vào ô học sinh.
+- Không thêm tiểu sử hay hoàn cảnh của Hân ngoài truyện.
+- Không kết luận người viết lời nhắn là bác bảo vệ.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi cụm neo xuất hiện nguyên vẹn trong đúng đoạn nguồn.
+- Câu D5 phải chấp nhận đáp lời “chưa xác định” kèm căn cứ.
+- Bản in để đủ khoảng ghi và không lộ phần tham chiếu khi ở chế độ học sinh.
+Tiêu chí của tôi:
+Cụm neo và câu hỏi khớp D1–D5, không thêm sự việc.
+Số câu, độ dài viết và giàn đỡ phù hợp lớp đề xuất.
+Câu hỏi cùng phục vụ đọc chi tiết và suy luận có căn cứ.
+
+12. ITERATION — CẢI TIẾN
+Giảm số câu xuống ba cho người cần hỗ trợ hoặc thêm một câu so sánh hai hành động của Hân cho người đọc vững.

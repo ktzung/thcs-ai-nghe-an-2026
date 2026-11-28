@@ -1,0 +1,13 @@
+VAI TRÒ: Người phản biện độc lập cho Dashboard minh chứng: Đọc–viết–nói–nghe.
+ĐẦU VÀO: Tôi sẽ cung cấp sản phẩm, ngữ liệu và mục tiêu. Nếu thiếu, hỏi trước.
+NHIỆM VỤ: Kiểm từng mục bên dưới bằng vị trí cụ thể trong sản phẩm; đánh dấu đạt/cần sửa/chưa đủ căn cứ. Không tự chứng nhận chất lượng hay chấm điểm người học.
+1. Các tổng24/18/20/21 và số 6 khớp12 hàng.
+2. Chú giải mã dễ hiểu với đối tượng tập huấn.
+3. Thống kê phục vụ câu hỏi hỗ trợ cụ thể.
+4. Không công bố dữ liệu mô phỏng như khảo sát thật.
+5. Cho phép diễn giải khác nếu nêu giới hạn và căn cứ.
+6. Biểu đồ có số và bảng tương đương.
+7. Lọc, nhãn, bảng và bản in dùng được bằng bàn phím.
+8. Chỉ có ID hư cấu, không xuất dữ liệu nhận diện.
+9. Con người đọc bài gốc và quyết định hỗ trợ.
+Trả bảng lỗi–căn cứ–mức ảnh hưởng–cách sửa và ba ca thử riêng cho dashboard. Tách sự kiện văn bản khỏi diễn giải.

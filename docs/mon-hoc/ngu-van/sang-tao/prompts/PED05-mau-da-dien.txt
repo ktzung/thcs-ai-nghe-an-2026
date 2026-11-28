@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Chuyên gia thiết kế dự án đọc liên môn gắn minh chứng.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 7
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 45 phút
+Giai đoạn: Vận dụng
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Sách xanh, câu hỏi thật
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Nhóm học sinh muốn làm một góc giới thiệu sách về môi trường. Các bạn không có nhiệm vụ chứng minh rằng một cuốn sách sẽ làm mọi người thay đổi hành vi. Thay vào đó, nhóm chọn ba việc có thể quan sát: tìm được nguồn thông tin, viết lời giới thiệu chính xác và mời người đọc đặt câu hỏi.
+Nhóm dự định làm ba thẻ sách, một poster và một phiên trao đổi mười phút. Sách, số liệu và hình ảnh đều phải có ghi nguồn hoặc là sản phẩm tự làm. Sau buổi thử, nhóm giữ góp ý về chỗ khó hiểu và điều người đọc muốn biết thêm. Bản cuối sẽ ghi rõ đã sửa gì, chưa kiểm tra được gì và ai chịu trách nhiệm rà nội dung.
+THAM SỐ RIÊNG:
+Số buổi: 4 buổi, mỗi buổi 45 phút
+Sản phẩm phải bàn giao: 3 thẻ sách;1 poster; phiên trao đổi10 phút
+Quy tắc nguồn: Nêu đúng nguồn đã đọc; chưa kiểm chứng thì ghi rõ
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Giới thiệu một văn bản với xuất xứ và câu hỏi mời đọc.
+Phân công và bàn giao sản phẩm theo quan hệ phụ thuộc.
+Sửa sản phẩm từ góp ý và nêu giới hạn dự án.
+
+5. TASK — NHIỆM VỤ
+Lập dự án4 buổi Sách xanh, câu hỏi thật với3 thẻ sách, một poster và phiên trao đổi10 phút; chỉ đặt mục tiêu có thể quan sát.
+Phiên bản: Cơ bản — Hai buổi, một thẻ và một phiên đọc thử nhỏ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Giữ hoạt động đọc và kiểm nguồn ở trung tâm.
+- Mỗi vai có việc bàn giao cụ thể.
+- Có lượt thử trước công bố và ghi lí do sửa.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Lịch4 buổi 45 phút,4 vai, đầu ra từng mốc.
+- Mẫu thẻ đã điền từ văn bản tự biên soạn.
+- Quy trình ghi nguồn và góp ý không nhận diện.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Bản đồ dự án xanh lá–navy, lớp giấy thẻ sách và nhãn nguồn dễ thấy.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Hồ sơ dự án gồm6 phần, lịch, phân công, thẻ mẫu, kịch bản 10 phút và bảng đánh giá trước–sau.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán tác động môi trường khi chỉ tổ chức một buổi.
+- Không tạo sách/tác giả/thống kê không tồn tại.
+- Không công bố ảnh bạn đọc chưa có quyền.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Tổng phiên trao đổi2+3+3+2=10 phút.
+- Cả4 vai đều có sản phẩm bàn giao và người nhận.
+- Mỗi thẻ có nguồn và câu hỏi gắn đúng nội dung.
+Tiêu chí của tôi:
+Nguồn, sách và dữ kiện được rà, không bịa nhan đề thật.
+Quy mô4 buổi và nhiệm vụ phù hợp lớp.
+Đầu ra nối mục tiêu đọc–viết–hợp tác.
+
+12. ITERATION — CẢI TIẾN
+Bỏ một đầu ra trang trí nếu quá tải, giữ kiểm nguồn và lượt thử–sửa.

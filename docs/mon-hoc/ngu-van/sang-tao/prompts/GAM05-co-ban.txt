@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Người thiết kế hành trình học tập và dự án văn hóa đọc.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Người đọc trọng tâm: {{quest_audience}}
+Sản phẩm cuối: {{quest_product}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo quest bốn chặng giúp nhóm xây một lời mời góc đọc từ hiểu nhu cầu tới báo cáo lượt thử.
+Phiên bản: Cơ bản — Ba chặng và một mẫu lời mời có khung.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Mỗi chặng phải tạo một quyết định có thể dùng.
+- Cho thay đổi phương án sau khi nhận thông tin mới.
+- Đánh giá sự phù hợp nhu cầu, không đếm huy hiệu.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Có bốn câu hỏi, ba phương án và phản hồi riêng.
+- Nêu rõ người đọc ít thời gian và người cần hỗ trợ tiếp cận.
+- Kết thúc có lời mời hai câu và câu báo cáo giới hạn.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML bốn chặng có tiến độ và phiếu nhiệm vụ in; lưu được quyết định bằng tệp.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không dựng phản hồi rồi gọi là dữ liệu khảo sát thật.
+- Không đồng nhất người đọc với một sở thích.
+- Không ép học sinh công khai thói quen cá nhân.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Đáp án tham chiếu lần lượt 1,0,2,1.
+- Lời mời cho mười phút phải nêu hành động làm được trong thời gian ấy.
+- Báo cáo cuối phải nêu phạm vi lượt thử và việc cần sửa.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Đổi đối tượng sang người cần nghe kể và làm lại lời mời, giữ mục tiêu tiếp cận.

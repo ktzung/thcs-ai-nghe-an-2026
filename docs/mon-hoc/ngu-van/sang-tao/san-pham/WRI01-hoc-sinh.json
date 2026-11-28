@@ -1,0 +1,148 @@
+{
+  "id": "WRI01",
+  "title": "Bản đồ lập luận: một giờ đọc không màn hình",
+  "description": "Bảy nút phân biệt đề xuất, lý do, quan sát hư cấu, phản biện và kế hoạch thu minh chứng; không biến ý tưởng thành kết quả nghiên cứu.",
+  "work": "Một giờ đọc không màn hình",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Lớp tôi muốn thử một giờ đọc không màn hình mỗi tuần. Đề xuất này nhằm tạo một khoảng thời gian tập trung, chứ không coi sách điện tử là cách đọc kém hơn.\nGóc đọc hiện có ghế nhưng ít sách phù hợp. Nếu chỉ yêu cầu cất điện thoại, hoạt động dễ biến thành ngồi im. Nhóm tổ chức cần chuẩn bị sách, bản chữ lớn và lựa chọn nghe đọc cho người cần hỗ trợ.\nMột bạn phản đối vì thường đọc bằng điện thoại. Ý kiến ấy nhắc chúng tôi phân biệt mục tiêu tập trung với việc bắt mọi người dùng cùng một phương tiện.\nLớp dự định thử hai buổi, thu phiếu phản hồi và ghi cách tham gia. Chưa có dữ liệu để kết luận hoạt động làm tăng kết quả học tập. Sau thử nghiệm, chúng tôi sẽ quyết định giữ, sửa hay dừng.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "argument",
+    "title": "Đề xuất chưa phải kết quả",
+    "subtitle": "Văn bản và quan sát minh họa do Bộ học liệu biên soạn; chưa có dữ liệu thực nghiệm.",
+    "nodes": [
+      {
+        "id": "claim",
+        "label": "Đề xuất thử",
+        "detail": "Thử một giờ đọc không màn hình mỗi tuần, rồi đánh giá khả năng phù hợp.",
+        "evidence": "D1 và D4.",
+        "group": "Luận điểm"
+      },
+      {
+        "id": "goal",
+        "label": "Mục tiêu mong muốn",
+        "detail": "Tạo một khoảng thời gian tập trung; đây là mục tiêu, chưa phải hiệu quả đã được chứng minh.",
+        "evidence": "D1.",
+        "group": "Lý do"
+      },
+      {
+        "id": "observation",
+        "label": "Điều kiện hiện có",
+        "detail": "Góc đọc trong tình huống hư cấu có ghế nhưng ít sách phù hợp.",
+        "evidence": "D2.",
+        "group": "Quan sát hư cấu"
+      },
+      {
+        "id": "access",
+        "label": "Điều kiện tiếp cận",
+        "detail": "Chuẩn bị sách, bản chữ lớn và lựa chọn nghe đọc; cất điện thoại một mình chưa tạo hoạt động đọc.",
+        "evidence": "D2.",
+        "group": "Điều kiện"
+      },
+      {
+        "id": "counter",
+        "label": "Ý kiến phản biện",
+        "detail": "Một bạn thường đọc bằng điện thoại nên không muốn cách đọc ấy bị coi thấp hơn.",
+        "evidence": "D3.",
+        "group": "Phản biện"
+      },
+      {
+        "id": "response",
+        "label": "Phản hồi có điều chỉnh",
+        "detail": "Phân biệt mục tiêu tập trung với yêu cầu mọi người dùng cùng phương tiện.",
+        "evidence": "D3.",
+        "group": "Phản hồi"
+      },
+      {
+        "id": "test",
+        "label": "Điều cần kiểm tra",
+        "detail": "Dự định thử hai buổi, thu phản hồi và ghi cách tham gia; chưa có kết quả về học tập.",
+        "evidence": "D4.",
+        "group": "Kế hoạch kiểm chứng"
+      }
+    ],
+    "edges": [
+      {
+        "from": "goal",
+        "to": "claim",
+        "label": "Nêu mục đích của đề xuất, không chứng minh thành công",
+        "evidence": "D1."
+      },
+      {
+        "from": "observation",
+        "to": "access",
+        "label": "Cho thấy điều kiện cần chuẩn bị",
+        "evidence": "D2; quan sát chỉ thuộc tình huống mẫu."
+      },
+      {
+        "from": "access",
+        "to": "claim",
+        "label": "Đặt điều kiện để đề xuất không thành ngồi im",
+        "evidence": "D2."
+      },
+      {
+        "from": "counter",
+        "to": "claim",
+        "label": "Nêu giới hạn cần giải quyết công bằng",
+        "evidence": "D3."
+      },
+      {
+        "from": "response",
+        "to": "counter",
+        "label": "Đáp lại bằng phân biệt mục tiêu và phương tiện",
+        "evidence": "D3."
+      },
+      {
+        "from": "response",
+        "to": "claim",
+        "label": "Điều chỉnh cách thực hiện đề xuất",
+        "evidence": "D3."
+      },
+      {
+        "from": "test",
+        "to": "claim",
+        "label": "Tạo bước kiểm tra sau thử, chưa phải bằng chứng hiện có",
+        "evidence": "D4."
+      }
+    ]
+  }
+}

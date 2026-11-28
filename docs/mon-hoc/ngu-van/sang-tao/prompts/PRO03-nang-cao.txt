@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Chuyên gia phản hồi sư phạm và biên tập phiếu nhận xét học sinh.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Phạm vi minh chứng: {{comment_scope}}
+Việc tiếp theo: {{next_action}}
+Điều không được suy: {{comment_limit}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Sửa phiếu nhận xétM04 từ phán xét người sang mô tả việc đã thấy, chỗ cần hỗ trợ và một hành động tiếp theo.
+Phiên bản: Nâng cao — Hai phiên bản phản hồi cho cùng mục tiêu, khác mức giàn đỡ và kèm cách người học hồi đáp.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Nhận xét có phạm vi nhiệm vụ rõ.
+- Tôn trọng cách hiểu khác nếu có căn cứ.
+- Giao một việc vừa sức, không viết thay bài.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ minh chứng đã chọn hình ảnh bến và chi tiết ghế.
+- Nêu phần thiếu là lời giải thích mối nối.
+- Chỉ ghi một lần sửa đã thấy, không kết luận cả quá trình.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Phiếu nhận xét trước–sau, bảng4 thay đổi và mẫu3 câu có thể điều chỉnh theo bài gốc.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gán nhãn lười hoặc thiếu năng khiếu.
+- Không suy chưa đọc chỉ vì bài ngắn.
+- Không đòi giống ý giáo viên mới được ghi nhận.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Mỗi nhận xét chỉ về minh chứng được cung cấp.
+- Có một hành động cụ thể thay từ cố gắng chung chung.
+- Không khẳng định tiến bộ hoặc không tiến bộ toàn diện từ một bài.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Rút phiếu còn ba câu nhưng giữ phạm vi, căn cứ và hành động; nhờ đồng nghiệp rà giọng điệu.

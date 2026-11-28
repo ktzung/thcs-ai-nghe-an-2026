@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Người thiết kế trạm học tập Ngữ văn và đánh giá qua minh chứng.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Số trạm: {{station_count}}
+Thời gian mỗi trạm: {{station_minutes}}
+Sản phẩm tổng hợp: {{synthesis_product}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Thiết kế4 trạm 5 phút cho truyện cây bàng, mỗi trạm tạo một mảnh bằng chứng dùng được trong lượt tổng hợp cuối.
+Phiên bản: Cơ bản — Hai trạm và một đoạn tổng hợp chung.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Bốn trạm cùng phục vụ một mục tiêu đọc có căn cứ.
+- Có nhiệm vụ tổng hợp sau luân chuyển.
+- Đổi vai và cho hỗ trợ tiếp cận ở mọi trạm.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Trạm 1 điểm nhìn; trạm 2 dữ kiện/suy luận; trạm 3 cách đọc; bản 4 câu nối.
+- Mỗi trạm có câu giao việc, căn cứ, tham chiếu và cách hỗ trợ.
+- Phiếu hành trình4 ô và câu hỏi chuyển giao sau tổng hợp.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Bộ4 trạm, phiếu4 ô, kịch bản 45 phút và tham chiếu giáo viên tách phần học sinh.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không cho mỗi trạm một văn bản dài mới.
+- Không công bố tham chiếu trước lúc học sinh thử.
+- Không chỉ kiểm số dấu hoàn thành.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Bốn lượt×5 phút=20 phút, trong kế hoạch45 phút có tổng hợp.
+- Mỗi sản phẩm trạm được dùng trong một nhận định cuối.
+- Bản giấy có đủ nguồn và hướng dẫn để làm không cần mạng.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Thay trạm quá tải bằng lựa chọn hai mức giàn đỡ, giữ sản phẩm cuối tương đương.

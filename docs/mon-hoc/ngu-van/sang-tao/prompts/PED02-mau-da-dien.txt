@@ -1,0 +1,71 @@
+1. ROLE — VAI TRÒ
+Biên kịch bài giảng trực quan và người thiết kế điểm dừng tư duy.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: 6
+Chương trình: Chương trình GDPT 2018 môn Ngữ văn; đối chiếu yêu cầu cụ thể trước khi áp dụng
+Bộ sách/kế hoạch: Chưa gắn một bộ SGK; dùng theo kế hoạch giáo dục của trường
+Người học: Nhóm học sinh có mức hỗ trợ khác nhau; đã được tiếp cận ngữ liệu
+Thời lượng: 40 phút
+Giai đoạn: Đọc sâu
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: Một chỗ cho cây bàng · sáu điểm dừng
+Tác giả/đơn vị biên soạn: Bộ học liệu Ngữ văn, 2026
+Loại văn bản: Truyện tự biên soạn
+Tình trạng nguồn: Ngữ liệu tự biên soạn
+NGỮ LIỆU:
+Chiều thứ sáu, nhóm của Linh muốn đặt một chậu bàng nhỏ ở hành lang. Mọi người chọn ngay chỗ có nắng cạnh cửa lớp. Bác bảo vệ đi qua, nhắc rằng lối ấy còn dùng để chuyển đồ và giúp người di chuyển khó khăn đi lại. Một bạn đề nghị bỏ chậu cây; Linh lại lấy giấy vẽ hai cách đặt khác.
+Sáng hôm sau, nhóm mang bản vẽ hỏi người thường đi qua hành lang. Có người cần lối rộng, có người thích nhìn thấy cây từ trong lớp. Cuối cùng, nhóm chọn một góc không chắn đường và làm thẻ nhắc lịch chăm cây. Linh giữ cả bản vẽ bị bỏ: nhờ nó, nhóm hiểu rằng một chỗ đẹp còn phải là chỗ để nhiều người cùng sử dụng.
+THAM SỐ RIÊNG:
+Số trang kể chuyện: 6
+Quy tắc điểm dừng: Dự đoán hoặc nêu căn cứ trước khi chuyển trang
+Nhãn lời thoại: Lời chuyển thể/tự biên soạn, không phải trích nguyên văn
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+Tóm tắt chuỗi thay đổi quyết định theo thứ tự.
+Phân biệt hình chuyển thể với dữ kiện nguyên liệu.
+Viết kết luận có hai chi tiết thay vì chép thông điệp.
+
+5. TASK — NHIỆM VỤ
+Soạn sáu slide cho truyện cây bàng, mỗi trang chỉ mở một bước nhận thức và có câu giao việc trước khi chuyển.
+Phiên bản: Cơ bản — Bốn trang với ba điểm dừng rõ.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Không công bố kết luận trước lúc học sinh dự đoán.
+- Mỗi hình phải làm rõ một quan hệ hoặc điều kiện.
+- Có lượt học sinh viết kết luận riêng cuối chuỗi.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Sáu trang gồm chỗ có nắng, lời nhắc, hai phương án, nhu cầu, lựa chọn và bản bị bỏ.
+- Lời thoại chuyển thể phải gắn nhãn.
+- Ghi chú giáo viên có thao tác dừng, câu hỏi và minh chứng cần nghe.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: Storyboard hiện đại từ nét chì sang màu xanh, hình rộng và tối đa ba dòng chính mỗi trang.
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Bộ sáu trang HTML trình chiếu/in, mỗi trang có hình dựng, lời ngắn, ghi chú giáo viên và câu hỏi; chỉ xuất định dạng đã hỗ trợ.
+Định dạng mong muốn: HTML tương tác, bản in/PDF và dữ liệu chỉnh sửa khi công cụ hỗ trợ
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không hứa tệp PPTX nếu chưa được tạo thật.
+- Không dùng hình chặn lối đi như phương án đúng.
+- Không ghi lời chuyển thể thành trích dẫn tác giả.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu trang đúng trình tự tình huống.
+- Mỗi trang có hoạt động trước chuyển, không chỉ câu trang trí.
+- Thử ở điện thoại và bản in: câu hỏi không chồng lên hình.
+Tiêu chí của tôi:
+Sáu trang giữ đúng trật tự sự việc.
+Chữ và nhịp kể phù hợp đối tượng.
+Mỗi điểm dừng tạo minh chứng học sinh.
+
+12. ITERATION — CẢI TIẾN
+Cắt một câu giải thích khỏi slide và chuyển thành câu hỏi để học sinh tự nêu.

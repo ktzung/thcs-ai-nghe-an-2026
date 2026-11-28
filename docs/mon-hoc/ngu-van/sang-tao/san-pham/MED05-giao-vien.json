@@ -1,0 +1,103 @@
+{
+  "id": "MED05",
+  "title": "Triển lãm tranh minh họa",
+  "description": "Sáu tranh SVG diễn giải một truyện ngắn, với nhãn chi tiết–góc nhìn và câu hỏi để người xem kiểm căn cứ.",
+  "work": "Bậc thềm sau mưa",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Sau cơn mưa, bậc thềm trường giữ lại một vệt nước. Một chiếc lá mắc ở mép gạch, nghiêng như chiếc thuyền chưa chọn hướng. Em định gạt lá đi để lối bước sạch hơn, nhưng dừng lại khi thấy bóng cửa sổ trong vũng nhỏ. Bên trong, người bạn đang ngồi một mình với cuốn vở khép. Em không đoán ngay bạn buồn vì điều gì. Em nhấc chiếc lá khỏi lối đi, đặt nó dưới gốc cây rồi ngồi cách bạn một chỗ ghế. Ngoài kia, nắng trở lại chậm. Hai đứa chưa nói chuyện; khoảng ngồi trống giữa chúng em vẫn đủ cho một lời hỏi khi bạn muốn.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Triển lãm tranh minh họa",
+    "subtitle": "Bậc thềm sau mưa · Ngữ liệu tự biên soạn",
+    "type": "exhibition",
+    "exhibits": [
+      {
+        "title": "Vệt nước giữ trời",
+        "caption": "Góc nhìn thấp, nền sân rộng; một mảng nước nhỏ phản chiếu cửa sổ.",
+        "detail": "Tranh làm nổi tương quan nhỏ–rộng: một chi tiết ít được chú ý mở một cách nhìn khác. Không biến vệt nước thành biểu tượng có một đáp án bắt buộc.",
+        "source": "SELF — chi tiết vệt nước và bóng cửa sổ trong nguồn.",
+        "scene": "school",
+        "question": "Vì sao hạ điểm nhìn có thể làm đổi điều người xem chú ý?"
+      },
+      {
+        "title": "Chiếc thuyền chưa đi",
+        "caption": "Lá ở mép gạch, hình nghiêng trên nền nước.",
+        "detail": "Hình lá như thuyền bám so sánh của nguồn. Góc tranh giữ lại cảm giác chưa chọn hướng, thay vì vẽ một chiếc thuyền thật không có trong truyện.",
+        "source": "SELF — hình so sánh chiếc lá và thuyền.",
+        "scene": "river",
+        "question": "Nếu vẽ thành thuyền thật, người xem có thể nhầm điều gì?"
+      },
+      {
+        "title": "Bàn tay dừng lại",
+        "caption": "Khung cận bàn tay và lá, không hoàn tất hành động gạt đi.",
+        "detail": "Khoảnh khắc dừng cho thấy nhân vật chuyển từ làm sạch lối bước sang nhìn thêm. Tranh không cần vẽ nét mặt bi kịch để người xem nhận ra thay đổi.",
+        "source": "SELF — nhân vật định gạt lá nhưng dừng lại.",
+        "scene": "school",
+        "question": "Một hành động chưa làm có thể kể điều gì?"
+      },
+      {
+        "title": "Cuốn vở khép",
+        "caption": "Người bạn và cuốn vở, gương mặt giản lược để giữ điều chưa biết.",
+        "detail": "Nguồn chỉ cho biết bạn ngồi một mình với vở khép. Tranh giữ tư thế và đồ vật, không thêm nước mắt hay lí do buồn khi chưa được kể.",
+        "source": "SELF — không suy đoán nguyên nhân tâm trạng.",
+        "scene": "room",
+        "question": "Chi tiết nào là quan sát và chi tiết nào dễ bị người vẽ thêm?"
+      },
+      {
+        "title": "Một chỗ ghế",
+        "caption": "Hai người ngồi cách nhau một chỗ; nhịp khoảng trắng lớn hơn nét mặt.",
+        "detail": "Khoảng trống không tự động là xa cách; có thể được đọc như chỗ dành cho quyền lựa chọn. Đây là gợi ý diễn giải, cần nối với câu khi bạn muốn.",
+        "source": "SELF — khoảng ghế và lời kể cuối nguồn.",
+        "scene": "room",
+        "question": "Em có thể đề xuất một cách hiểu khác của khoảng trống không?"
+      },
+      {
+        "title": "Nắng trở lại chậm",
+        "caption": "Ánh sáng đi từ sân vào phòng, hai nhân vật chưa đối thoại.",
+        "detail": "Kết tranh giữ trạng thái chưa nói chuyện. Một lời hỏi chưa xuất hiện vẫn có thể hiện diện như khả năng; không vẽ một cái ôm để kết thay nguồn.",
+        "source": "SELF — nắng trở lại và lời hỏi khi bạn muốn.",
+        "scene": "school",
+        "question": "Vì sao giữ kết mở có thể quan trọng hơn kết vui ngay?"
+      }
+    ]
+  }
+}

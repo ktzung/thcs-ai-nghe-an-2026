@@ -1,0 +1,66 @@
+1. ROLE — VAI TRÒ
+Người thiết kế đánh giá thường xuyên ngắn cho lớp Ngữ văn.
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Thời gian điền phiếu: {{ticket_minutes}}
+Buổi dạy sẽ điều chỉnh: {{next_lesson}}
+Cách trả lời: {{response_mode}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Soạn ba câu Exit Ticket cho bài mười phút đọc và ba quy tắc điều chỉnh tiết sau dựa vào kiểu thiếu minh chứng.
+Phiên bản: Cơ bản — Hai câu: phạm vi và một bằng chứng.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Phiếu làm được trong3–5 phút.
+- Câu hỏi phải đo các chỗ dễ hiểu sai của bài vừa học.
+- Kết quả dùng để điều chỉnh dạy, không xếp hạng.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Ba câu lần lượt phạm vi đề xuất, mối nối căn cứ và giới hạn kết luận.
+- Mỗi câu có tham chiếu ngắn, chấp nhận diễn đạt khác.
+- Ba quy tắc nếu–thì chỉ rõ hoạt động đầu buổi tiếp theo.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+Một phiếu3 câu, tham chiếu giáo viên và bảng3 quy tắc quyết định hỗ trợ.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không đưa tên học sinh vào phiếu mẫu.
+- Không gọi một câu trả lời sai là năng lực yếu.
+- Không thêm câu thu thập cảm xúc riêng tư ngoài mục tiêu.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Thử làm trong5 phút với độ dài yêu cầu.
+- Ba quy tắc đều liên kết một dấu hiệu với một hành động dạy cụ thể.
+- Bản học sinh không hiện tham chiếu.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Sau một buổi dùng, bỏ câu không tạo được quyết định hỗ trợ và thay bằng câu rõ hơn.

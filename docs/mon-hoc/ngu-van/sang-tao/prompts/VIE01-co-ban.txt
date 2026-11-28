@@ -1,0 +1,65 @@
+1. ROLE — VAI TRÒ
+Biên tập viên từ điển ngữ cảnh cho học sinh THCS
+
+2. CONTEXT — BỐI CẢNH
+Khối đề xuất: {{grade_level}}
+Chương trình: {{curriculum}}
+Bộ sách/kế hoạch: {{textbook_series}}
+Người học: {{student_profile}}
+Thời lượng: {{lesson_duration}}
+Giai đoạn: {{teaching_stage}}
+
+3. INPUT DATA — DỮ LIỆU ĐẦU VÀO
+Tác phẩm/chủ đề: {{literary_work}}
+Tác giả/đơn vị biên soạn: {{author}}
+Loại văn bản: {{text_genre}}
+Tình trạng nguồn: {{source_kind}}
+NGỮ LIỆU:
+{{source_text}}
+THAM SỐ RIÊNG:
+Các từ cần khảo sát: {{focus_words}}
+Không khí muốn giữ: {{tone_goal}}
+
+4. LEARNING OBJECTIVES — MỤC TIÊU HỌC TẬP
+{{learning_objectives}}
+
+5. TASK — NHIỆM VỤ
+Tạo bản đồ sáu từ trong đoạn bến sông; mỗi từ có ngữ cảnh, nghĩa tại chỗ, phép thay từ và cảnh báo lệch sắc thái.
+Phiên bản: Cơ bản — Dùng ba từ khẽ, thong thả, lao xao và hai lựa chọn thay thế.
+
+6. PEDAGOGICAL REQUIREMENTS — YÊU CẦU SƯ PHẠM
+- Cho học sinh dự đoán nghĩa trước khi mở lời giải.
+- Đặt nghĩa từ trong nhịp điệu và điểm nhìn của đoạn.
+- Yêu cầu nói điều mất đi sau khi thay từ.
+
+7. CONTENT REQUIREMENTS — YÊU CẦU NỘI DUNG
+- Giữ nguyên câu chứa từ được chọn.
+- Phân biệt nghĩa cơ bản, sắc thái và hiệu quả trong đoạn.
+- Có ít nhất hai phép thay đúng cấu trúc nhưng đổi cảm giác.
+
+8. CREATIVE DIRECTION — ĐỊNH HƯỚNG SÁNG TẠO
+Phong cách do giáo viên chọn: {{visual_style}}
+Tăng độ rõ của nội dung trước khi thêm trang trí.
+
+9. OUTPUT SPECIFICATION — ĐẶC TẢ ĐẦU RA
+HTML tương tác sáu mục từ, nút mở nghĩa và so sánh; bản in A4 giữ đủ câu, nghĩa và cảnh báo.
+Định dạng mong muốn: {{output_format}}
+
+10. CONSTRAINTS — RÀNG BUỘC
+- Không gọi mọi từ thay thế là sai ngữ pháp.
+- Không gán cảm giác của người đọc thành ý định chắc chắn của tác giả.
+- Không thay ngữ cảnh nguồn bằng câu tự tạo mà không ghi nhãn.
+- Không bịa trích dẫn, ngữ liệu, nguồn hoặc hiệu quả chưa có minh chứng.
+- Phân biệt nguyên tác, tóm lược, chuyển thể và gợi ý diễn giải; giữ quyền đọc khác có căn cứ.
+- Nếu thiếu văn bản nguồn hoặc mục tiêu, hỏi trước khi tạo phần phụ thuộc. Không dùng dữ liệu nhận diện học sinh.
+- Không giả tệp âm thanh/video/Office hoặc tuyên bố đã xuất bản khi công cụ chưa thực hiện.
+
+11. QUALITY ASSURANCE — KIỂM TRA CHẤT LƯỢNG
+- Sáu từ và câu ngữ cảnh đều có trong đoạn nguồn.
+- Mỗi nghĩa giải thích được trong câu, không chỉ lặp lại từ.
+- So sánh chỉ rõ phần nghĩa giữ và phần sắc thái đổi.
+Tiêu chí của tôi:
+{{assessment_criteria}}
+
+12. ITERATION — CẢI TIẾN
+Cho học sinh thay thêm một từ rồi kiểm tra xem nhịp cảnh vẫn êm hay đã gấp.

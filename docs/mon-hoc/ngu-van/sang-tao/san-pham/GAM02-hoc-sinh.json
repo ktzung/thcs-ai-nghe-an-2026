@@ -1,0 +1,103 @@
+{
+  "id": "GAM02",
+  "title": "Truy tìm manh mối: Hộp hạt giống",
+  "description": "Ba thử thách phân biệt quan sát, giả thuyết và kết luận vội; có phản hồi cho từng lựa chọn.",
+  "work": "Hộp hạt giống bị ướt",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Tổ trực nhật thấy chiếc hộp đựng hạt giống trong góc lớp bị ướt. Cửa sổ phía đông còn hé, trên bệ có vệt nước mưa. Bình nhớ hôm qua Hà đã tưới cây, nên đoán Hà làm đổ nước vào hộp. Hà chỉ vào bình tưới vẫn đầy đặt ở phía bên kia phòng.\nChi lấy tờ giấy kê dưới hộp: mép giấy hướng cửa sổ ướt hơn phần còn lại. Cả nhóm dời hộp vào chỗ khô và ghi lại điều đã quan sát. Các bạn thống nhất chưa tìm người có lỗi; trước hết cần biết nước đi vào theo đường nào và làm sao giữ hạt giống cho ngày gieo.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "type": "clue-hunt",
+    "title": "Hộp hạt giống bị ướt",
+    "subtitle": "Ngữ liệu tự biên soạn; câu trả lời cần có căn cứ trong văn bản.",
+    "puzzles": [
+      {
+        "question": "Đâu là quan sát có thể dùng làm manh mối?",
+        "options": [
+          "Hà chắc chắn bất cẩn.",
+          "Mép giấy phía cửa sổ ướt hơn.",
+          "Bình không thích Hà."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Đây là kết luận về người, chưa phải một quan sát.",
+          "Đúng: vị trí mép giấy ướt được văn bản kể và có thể đối chiếu.",
+          "Văn bản không cho biết tình cảm này."
+        ],
+        "hint": "Tìm điều có thể nhìn và mô tả vị trí.",
+        "evidence": "Chi kiểm tra tờ giấy kê dưới hộp."
+      },
+      {
+        "question": "Bình tưới đầy chứng minh điều gì chắc chắn nhất?",
+        "options": [
+          "Hà chưa bao giờ tưới cây.",
+          "Mưa chắc chắn là nguyên nhân duy nhất.",
+          "Chi tiết này khiến lời đoán ban đầu cần được kiểm tra thêm."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Một chiếc bình hiện đầy không chứng minh mọi hành động trước đó.",
+          "Văn bản chưa loại trừ tất cả đường nước khác.",
+          "Đúng: chi tiết làm giả thuyết đơn giản kém chắc hơn, nhưng chưa đủ kết luận nguyên nhân."
+        ],
+        "hint": "Phân biệt bác bỏ một suy luận với chứng minh một nguyên nhân khác.",
+        "evidence": "Hà chỉ bình tưới vẫn đầy ở bên kia phòng."
+      },
+      {
+        "question": "Bước tiếp theo phù hợp với cách làm của nhóm là gì?",
+        "options": [
+          "Kiểm tra đường nước ở cửa sổ và bảo quản hạt giống.",
+          "Đăng tên người bị nghi lên nhóm lớp.",
+          "Bỏ hộp đi để không cần giải thích."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Đúng: vừa bảo vệ vật chung, vừa tiếp tục tìm căn cứ.",
+          "Việc công khai nghi ngờ có thể gây tổn thương khi chưa có căn cứ.",
+          "Bỏ hộp không giải quyết câu hỏi nguyên nhân và làm mất vật cần giữ."
+        ],
+        "hint": "Đọc lại điều nhóm thống nhất ở cuối truyện.",
+        "evidence": "Nhóm cần biết nước đi theo đường nào và giữ hạt giống."
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "VIE04",
+  "title": "Phòng thí nghiệm biến đổi câu",
+  "description": "Tách, nối và sắp lại câu để đoạn kể rõ quan hệ thời gian–nguyên nhân mà không thêm sự việc.",
+  "work": "Tin nhắn sau cơn mưa",
+  "author": "Bộ học liệu Ngữ văn, 2026",
+  "sourceType": "original",
+  "sourceText": "Lớp tôi hẹn dọn góc đọc vào chiều thứ Sáu nhưng cơn mưa đến sớm làm những tấm bìa ngoài hành lang bị ướt và chúng tôi phải mang sách vào phòng học rồi nhận ra chưa ai giữ bản danh sách các việc cần làm. Mai quay lại lấy chiếc sổ cũ, Huy tìm khăn lau, còn tôi đứng nhìn chồng sách lộn xộn và nghĩ mọi chuyện đã hỏng. Cô giáo không làm thay. Cô hỏi việc nào còn làm được khi trời mưa. Chúng tôi chia lại công việc, chuyển phần trang trí sang hôm sau và dành buổi chiều để bọc những cuốn sách đang cần sửa.",
+  "references": [
+    {
+      "id": "SELF",
+      "title": "Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026",
+      "limits": "Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật."
+    },
+    {
+      "id": "CT2018",
+      "title": "Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018",
+      "url": "https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf",
+      "publisher": "Bộ Giáo dục và Đào tạo; bản PDF được cổng bồi dưỡng giáo viên Hà Nội lưu hành",
+      "type": "Ministry curriculum PDF,110pages",
+      "verified": true,
+      "supports": [
+        "Môn học tổ chức quanh đọc, viết, nói và nghe, tích hợp kiến thức tiếng Việt và văn học.",
+        "Phát triển năng lực ngôn ngữ, năng lực văn học và năng lực chung.",
+        "Chương trình mở; cần đối chiếu yêu cầu từng lớp và lựa chọn ngữ liệu.",
+        "THCS nhấn mạnh đọc nội dung tường minh/hàm ẩn, nhận biết và phân tích hình thức; THPT tăng phân tích, đánh giá, so sánh và lập luận có căn cứ."
+      ],
+      "locators": {
+        "title": "PDF page1: TT32/2018/TT-BGDĐT,26/12/2018",
+        "principles": "PDF pages3–5",
+        "competencies": "PDF pages6–11",
+        "gradeSections": {
+          "6": 40,
+          "7": 45,
+          "8": 49,
+          "9": 54,
+          "10": 59,
+          "11": 65,
+          "12": 71
+        },
+        "pedagogy": 78,
+        "assessment": 85,
+        "suggestedTexts": 92
+      },
+      "limits": "Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK."
+    }
+  ],
+  "showcase": {
+    "title": "Phòng thí nghiệm biến đổi câu",
+    "subtitle": "Tin nhắn sau cơn mưa · Ngữ liệu tự biên soạn",
+    "type": "transform",
+    "before": "Lớp tôi hẹn dọn góc đọc vào chiều thứ Sáu nhưng cơn mưa đến sớm làm những tấm bìa ngoài hành lang bị ướt và chúng tôi phải mang sách vào phòng học rồi nhận ra chưa ai giữ bản danh sách các việc cần làm. Mai quay lại lấy chiếc sổ cũ, Huy tìm khăn lau, còn tôi đứng nhìn chồng sách lộn xộn và nghĩ mọi chuyện đã hỏng. Cô giáo không làm thay. Cô hỏi việc nào còn làm được khi trời mưa. Chúng tôi chia lại công việc, chuyển phần trang trí sang hôm sau và dành buổi chiều để bọc những cuốn sách đang cần sửa.",
+    "after": "Lớp tôi hẹn dọn góc đọc vào chiều thứ Sáu. Cơn mưa đến sớm khiến những tấm bìa ngoài hành lang bị ướt, nên chúng tôi chuyển sách vào phòng học. Lúc ấy, cả nhóm mới nhận ra chưa ai giữ danh sách công việc. Mai quay lại lấy chiếc sổ cũ; Huy tìm khăn lau. Tôi nhìn chồng sách lộn xộn và nghĩ mọi chuyện đã hỏng. Cô giáo không làm thay mà hỏi việc nào còn làm được khi trời mưa. Nhờ câu hỏi ấy, chúng tôi chia lại việc, chuyển trang trí sang hôm sau và dành buổi chiều bọc những cuốn sách cần sửa.",
+    "task": "Giữ đủ các sự việc, tách câu quá tải và làm rõ vì sao nhóm đổi kế hoạch.",
+    "changes": [
+      {
+        "label": "Tách câu mở đầu",
+        "from": "Lớp tôi hẹn ... rồi nhận ra chưa ai giữ bản danh sách",
+        "to": "Lớp tôi hẹn dọn góc đọc vào chiều thứ Sáu. ... Lúc ấy, cả nhóm mới nhận ra ...",
+        "reason": "Tách ba chặng: hẹn, mưa và phát hiện thiếu danh sách.",
+        "evidence": "Các sự việc đều có trong bản trước."
+      },
+      {
+        "label": "Làm rõ quan hệ nguyên nhân",
+        "from": "cơn mưa đến sớm làm ... và chúng tôi phải mang sách",
+        "to": "Cơn mưa ... khiến ... nên chúng tôi chuyển sách",
+        "reason": "Cặp khiến–nên giúp đọc rõ mưa làm bìa ướt và nhóm chuyển sách.",
+        "evidence": "Không thay địa điểm hay nguyên nhân."
+      },
+      {
+        "label": "Phân nhóm hành động song song",
+        "from": "Mai quay lại ... Huy tìm ... còn tôi đứng nhìn",
+        "to": "Mai quay lại ...; Huy tìm khăn lau. Tôi nhìn ...",
+        "reason": "Tách cảm giác của người kể khỏi hai việc nhóm đang làm.",
+        "evidence": "Mai lấy sổ, Huy tìm khăn và tôi nghĩ mọi chuyện hỏng vẫn được giữ."
+      },
+      {
+        "label": "Nối ý chuyển biến",
+        "from": "Cô hỏi ... Chúng tôi chia lại công việc",
+        "to": "Nhờ câu hỏi ấy, chúng tôi chia lại việc",
+        "reason": "Nêu mối liên hệ được mạch đoạn gợi, không biến thành sự kiện mới.",
+        "evidence": "Câu hỏi đứng trước việc chia lại kế hoạch."
+      }
+    ]
+  }
+}
