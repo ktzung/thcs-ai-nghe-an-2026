@@ -28,7 +28,7 @@ node scripts/qa_literature_lab.mjs             # QA trình duyệt với máy ch
 python3 scripts/qa_ui_integrity.py             # hồi quy liên kết nội bộ và các gói đã publish
 ```
 
-`qa_literature_lab.mjs` dùng `BASE_URL`, `PLAYWRIGHT_MODULE`, `BROWSER_EXECUTABLE` như các script QA khác trong repo. Chứng cứ chạy nằm ở `.build/literature/` (`qa-report.json`, `prompt-audit.json`, `package-report.json`, `build-manifest.json`, ảnh chụp `*-1440.png`, `*-390.png`).
+`qa_literature_lab.mjs` dùng `BASE_URL`, `PLAYWRIGHT_MODULE`, `BROWSER_EXECUTABLE` như các script QA khác trong repo; để kiểm bản đã publish, chạy với `BASE_URL=https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/ngu-van/sang-tao/`. Chứng cứ chạy nằm ở `.build/literature/` (`qa-report.json`, `prompt-audit.json`, `package-report.json`, `build-manifest.json`, ảnh chụp `*-1440.png`, `*-390.png`).
 
 ## 3. Kết quả kiểm
 
@@ -46,6 +46,7 @@ python3 scripts/qa_ui_integrity.py             # hồi quy liên kết nội b�
 | Tiếp cận | nhãn ARIA cho tab/`aria-pressed`/`role=status`, `:focus-visible` theo `ui.css`, điều khiển ≥44 px, không dùng emoji làm biểu tượng, `prefers-reduced-motion` | đạt ở 360/390/768/1024/1440 px, không tràn ngang |
 | Liên kết | `requestfailed` và phản hồi ≥400 trong toàn phiên QA; 60 ảnh bìa `decode()` | 137 kiểm tra đạt, 0 yêu cầu lỗi, 0 lỗi trang, 0 tràn ngang |
 | Ngoại tuyến | `Ngu_van_sang_tao.zip` (4,1 MB, 626 mục) giải nén và mở bằng `file://` | trang chạy, prompt studio dài 3.891 ký tự, 0 request thất bại, 0 lỗi trang; `CourseUI` và Be Vietnam Pro ở trạng thái `loaded`, `document.fonts.check` đạt cho cả hai họ |
+| Bản đã publish | chạy lại `qa_literature_lab.mjs` với `BASE_URL` trỏ GitHub Pages ngày 28/11/2026, sau commit `8d87944` | 137/137 kiểm tra đạt, 0 request lỗi, 0 lỗi trang; mọi URL của thư viện trả về 200 và ZIP trên server khớp từng byte với gói đã kiểm offline |
 | Hồi quy | `qa_ui_integrity.py` | passed: 979 liên kết nội bộ, 1.491 đường dẫn cũ được giữ, `Bo_san_pham_13_mon.zip` không đổi |
 
 ## 4. Tự chấm theo rubric 100 điểm
