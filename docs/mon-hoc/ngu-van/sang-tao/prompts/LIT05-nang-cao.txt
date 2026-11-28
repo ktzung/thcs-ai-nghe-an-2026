@@ -16,6 +16,8 @@ Loại văn bản: {{text_genre}}
 Tình trạng nguồn: {{source_kind}}
 NGỮ LIỆU:
 {{source_text}}
+NGUỒN / ẤN BẢN / QUYỀN SỬ DỤNG:
+{{source_reference}}
 THAM SỐ RIÊNG:
 Cách đọc không gian: {{space_lens}}
 Loại đường nối: {{link_types}}

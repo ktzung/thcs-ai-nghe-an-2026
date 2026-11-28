@@ -53,11 +53,6 @@
       "Ghi một đề xuất của nhóm và phạm vi thử được nêu trong ngữ liệu.",
       "Chỉ ra một chi tiết hỗ trợ việc cần nhiều lựa chọn đọc; giải thích trong một câu.",
       "Viết một điều chưa thể khẳng định sau hai buổi và một minh chứng cần thu thêm."
-    ],
-    "decisionRules": [
-      "Nếu nhiều phiếu bỏ mất “hai buổi”, đầu giờ sau cho so sánh hai nhận định khác phạm vi.",
-      "Nếu phiếu có chi tiết nhưng chưa giải thích mối nối, dùng một bài neo để tập viết vì–nên.",
-      "Nếu người học đã nêu giới hạn rõ, chuyển sang thiết kế cách thu góp ý không nhận diện; chưa suy thành bằng chứng hiệu quả."
     ]
   }
 }

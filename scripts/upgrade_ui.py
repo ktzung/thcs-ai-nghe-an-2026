@@ -123,5 +123,7 @@ def upgrade():
     for path in ['khoa-hoc.html','hoc-lieu.html','versions/']:
         if BASE+path+'<' not in page:page=page.replace('</urlset>',f'<url><loc>{BASE+path}</loc></url></urlset>')
     p.write_text(page)
+    from integrate_literature_lab import integrate
+    integrate()
     print('Task-first UI applied; resource paths and older versions retained.')
 if __name__=='__main__':upgrade()

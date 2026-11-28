@@ -16,6 +16,8 @@ Loại văn bản: {{text_genre}}
 Tình trạng nguồn: {{source_kind}}
 NGỮ LIỆU:
 {{source_text}}
+NGUỒN / ẤN BẢN / QUYỀN SỬ DỤNG:
+{{source_reference}}
 THAM SỐ RIÊNG:
 Đường hỏi cho tiết này: {{question_route}}
 Giới hạn chuyển thể: {{creative_boundary}}

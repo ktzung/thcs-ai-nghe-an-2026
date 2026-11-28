@@ -87,3 +87,13 @@ Slide QR mới ghi 30 mục / 6 tình huống / 15–18 phút. Tên tệp mới 
 Trang chủ dẫn nhanh vào Khóa học, Xưởng bộ môn, Kho tài nguyên và Khảo sát. Cả 13 chuyên trang tách Soạn học liệu/Trải nghiệm bộ môn, dùng ba tab Mẫu dùng ngay/Tạo biến thể/Hướng dẫn & kiểm tra. Có bộ xem lớn trong trang, liên kết ghi nhớ công việc–tab–tài liệu–trang, lịch sử Back/Forward và bản nháp theo môn.
 
 Bộ xưởng ngoại tuyến hiện tại đồng bộ giao diện mới. Bộ Office trước nâng cấp được giữ nguyên ở `Bo_san_pham_13_mon_v3_Office.zip`; danh mục `docs/versions/index.html` liên kết trang chủ trước nâng cấp, các bộ V1/V2/V3 và release khóa học cũ. Nội dung Word/PPTX/PDF, QR, phiếu và dịch vụ khảo sát không thay đổi trong đợt này. Xem `docs/deployment.md` để tái tạo và kiểm định giao diện.
+
+## Không gian sáng tạo học liệu số Ngữ văn
+
+[Mở phân hệ Ngữ văn](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/ngu-van/sang-tao/) · [Hồ sơ kiểm định](docs/mon-hoc/ngu-van/sang-tao/KIEM_DINH.md)
+
+Phân hệ có 60 tài nguyên thuộc 10 nhóm, gồm 12 mẫu tiêu biểu; mỗi tài nguyên đi cùng sản phẩm đã biên soạn, Master Prompt 12 thành phần, studio tùy chỉnh, quy trình trên lớp và checklist. Bộ lọc/yêu thích, phiên bản prompt và các bản HTML/JSON giáo viên–học sinh phục vụ xem, thực hành, chỉnh sửa và tái sử dụng.
+
+Có 60 ảnh WebP xem trước thực tế, 120 PDF giáo viên/học sinh và 300 TXT prompt được dựng từ bộ dữ liệu/sản phẩm HTML, bên cạnh dữ liệu chỉnh sửa. Thay dữ kiện trong studio chỉ đổi prompt; website không gọi API AI hoặc giả nhận đã sinh một sản phẩm mới. Các nguồn, ngữ liệu tự biên soạn, tóm lược và dữ liệu hư cấu có nhãn riêng. Khối lớp là gợi ý hoạt động, cần giáo viên đối chiếu chương trình và SGK.
+
+Gói Ngữ văn hiện tại gồm cả studio sáu công việc và tệp Office gốc; bộ xưởng 13 môn được đồng bộ qua bộ tích hợp. Các bản trước giữ ở `Ngu_van_sang_tao_v1.zip`, `Bo_san_pham_13_mon_v4_UI.zip` và danh mục Phiên bản trước. Xem `docs/deployment.md` để tái tạo; hồ sơ kiểm định chỉ ghi kết quả có bằng chứng, không tự chứng nhận điểm chất lượng hay hiệu quả học tập.

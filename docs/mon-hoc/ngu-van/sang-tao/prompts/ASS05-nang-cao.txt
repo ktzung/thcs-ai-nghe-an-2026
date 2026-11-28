@@ -16,6 +16,8 @@ Loại văn bản: {{text_genre}}
 Tình trạng nguồn: {{source_kind}}
 NGỮ LIỆU:
 {{source_text}}
+NGUỒN / ẤN BẢN / QUYỀN SỬ DỤNG:
+{{source_reference}}
 THAM SỐ RIÊNG:
 Giai đoạn hồ sơ: {{portfolio_period}}
 Mục tiêu được theo dõi: {{portfolio_focus}}

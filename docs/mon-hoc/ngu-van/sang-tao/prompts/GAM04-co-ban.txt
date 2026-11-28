@@ -16,6 +16,8 @@ Loại văn bản: {{text_genre}}
 Tình trạng nguồn: {{source_kind}}
 NGỮ LIỆU:
 {{source_text}}
+NGUỒN / ẤN BẢN / QUYỀN SỬ DỤNG:
+{{source_reference}}
 THAM SỐ RIÊNG:
 Thời hạn tình huống: {{deadline}}
 Đánh đổi cần xem: {{branch_focus}}

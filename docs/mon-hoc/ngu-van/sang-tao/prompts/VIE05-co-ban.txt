@@ -16,6 +16,8 @@ Loại văn bản: {{text_genre}}
 Tình trạng nguồn: {{source_kind}}
 NGỮ LIỆU:
 {{source_text}}
+NGUỒN / ẤN BẢN / QUYỀN SỬ DỤNG:
+{{source_reference}}
 THAM SỐ RIÊNG:
 Nguyên tắc sửa: {{repair_policy}}
 Số phương án được cân nhắc: {{alternative_count}}

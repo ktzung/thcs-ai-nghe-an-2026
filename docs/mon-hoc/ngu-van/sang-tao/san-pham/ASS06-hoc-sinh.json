@@ -147,11 +147,6 @@
         "group": "B"
       }
     ],
-    "analyses": [
-      "Trong12 hồ sơ hư cấu,6 bản có mã mức viết0 hoặc1; cần đọc bài gốc để xác định chỗ cần hỗ trợ, không gán nhãn người học.",
-      "Trung bình mã quy ước: đọc2,00; viết1,50; nói1,67; nghe1,75. Đây là mô tả số liệu thứ bậc của nhiệm vụ mẫu, không phải điểm chuẩn năng lực.",
-      "Nhóm A vàB cùng trung bình mã viết1,50; nhóm A có đọc2,17 so với1,83 ởB. Chênh lệch này không chứng minh nguyên nhân hay hiệu quả phương pháp."
-    ],
     "synthetic": true,
     "scale": [
       "0 · Chưa đáp ứng tiêu chí trong nhiệm vụ",

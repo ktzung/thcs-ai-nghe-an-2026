@@ -103,25 +103,6 @@
         "detail": "Tin từ Binh Tư khiến ông giáo tạm hiểu lầm; sau cái chết của lão, cách hiểu thay đổi.",
         "evidence": "LAOHAC: trình tự thông tin và thay đổi cách hiểu; không tái tạo đoạn thiếu."
       }
-    ],
-    "hypotheses": [
-      {
-        "claim": "Việc giữ vườn và tiền hậu sự có thể được đọc như sự cố gắng giữ trách nhiệm trong cảnh bế tắc.",
-        "support": [
-          "C2",
-          "C4"
-        ],
-        "counter": "Các việc chuẩn bị không tự nói hết nội tâm hoặc mọi nguyên nhân hành động; cần toàn văn để phân tích sâu hơn."
-      },
-      {
-        "claim": "Truyện có thể được đọc như một lời nhắc về việc trì hoãn phán xét khi hiểu biết về người khác còn giới hạn.",
-        "support": [
-          "C1",
-          "C3",
-          "C5"
-        ],
-        "counter": "Sự thay đổi cách hiểu của người kể không làm mọi thông tin trước đó thành vô giá trị; cần chỉ ra thông tin nào được giữ và điều gì được xem lại."
-      }
     ]
   }
 }

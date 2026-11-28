@@ -1,0 +1,14 @@
+/** Render real artifact previews and complete teacher/student PDFs. */
+import fs from 'node:fs/promises';import path from 'node:path';import {pathToFileURL} from 'node:url';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright');
+const root=path.resolve(import.meta.dirname,'..'),site=path.join(root,'docs/mon-hoc/ngu-van/sang-tao'),out=path.join(root,'.build/literature');
+const resources=JSON.parse(await fs.readFile(path.join(out,'resources.json'),'utf8'));
+const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
+const errors=[],results=[];let cursor=0;
+async function worker(){const context=await browser.newContext({viewport:{width:1100,height:950},deviceScaleFactor:1}),page=await context.newPage();let current='';page.on('pageerror',e=>errors.push({id:current,error:String(e)}));
+ while(cursor<resources.length){const record=resources[cursor++];for(const mode of ['giao-vien','hoc-sinh']){current=record.id+'/'+mode;const file=path.join(site,record.artifacts[mode].html);await page.goto(pathToFileURL(file).href,{waitUntil:'load'});await page.evaluate(()=>document.fonts.ready);await page.locator('.artifact-main').waitFor();const text=await page.locator('.artifact-main').innerText();if(text.length<150)throw Error('Artifact not substantive: '+current);
+  if(mode==='giao-vien'){const box=await page.locator('.artifact-main').evaluate(e=>{const r=e.getBoundingClientRect();return {x:r.x+scrollX,y:r.y+scrollY,width:r.width,height:r.height};});await page.screenshot({path:path.join(site,'thumbnails',record.id+'.webp'),type:'webp',quality:86,clip:{x:Math.max(0,Math.floor(box.x)),y:Math.floor(box.y),width:Math.min(1100,Math.floor(box.width)),height:Math.max(200,Math.min(760,Math.floor(box.height)))}});}
+  await page.pdf({path:path.join(site,record.artifacts[mode].pdf),format:'A4',preferCSSPageSize:true,printBackground:true,displayHeaderFooter:true,headerTemplate:'<span></span>',footerTemplate:`<div style="width:100%;font-size:8px;color:#526575;padding:0 15mm;display:flex;justify-content:space-between"><span>${record.id} · ${mode==='giao-vien'?'Bản giáo viên':'Bản học sinh'} · Bộ học liệu Ngữ văn</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`});results.push({id:record.id,mode,html:file,pdf:record.artifacts[mode].pdf,textChars:text.length});
+ }if(results.length%20===0)console.log('Rendered '+results.length+'/120 editions');}
+ await context.close();}
+try{await Promise.all([worker(),worker(),worker()]);if(errors.length)throw Error(JSON.stringify(errors));await fs.writeFile(path.join(out,'render-report.json'),JSON.stringify({passed:true,resources:resources.length,editions:results.length,previews:resources.length,errors,results},null,2));console.log(JSON.stringify({passed:true,editions:results.length,previews:resources.length,errors}));}finally{await browser.close();}

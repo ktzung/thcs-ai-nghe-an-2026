@@ -33,3 +33,6 @@ catalog.write_text(before+prefix+json.dumps(items,ensure_ascii=False)+';\n')
 sitemap=ROOT/'docs/sitemap.xml';v=sitemap.read_text();v=re.sub(r'\s*<url><loc>'+re.escape(BASE)+r'mon-hoc/.*?</url>','',v)
 v=v.replace('</urlset>',''.join(f'  <url><loc>{BASE}mon-hoc/{path}</loc></url>\n' for path in ['']+[s['slug']+'/' for s in SUBJECTS])+'</urlset>');sitemap.write_text(v)
 print('Integrated subject studio hub, 13 links, resource catalog and sitemap.')
+
+from integrate_literature_lab import integrate as integrate_literature
+integrate_literature()

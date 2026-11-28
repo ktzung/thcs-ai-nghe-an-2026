@@ -17,6 +17,9 @@ Tình trạng nguồn: Ngữ liệu tự biên soạn
 NGỮ LIỆU:
 Bảng theo dõi dùng mười hai hồ sơ hư cấu M01–M12 chia thành hai nhóm sáu người để minh họa cách xem minh chứng đọc, viết, nói và nghe. Mã 0–3 mô tả mức thể hiện trong một nhiệm vụ đã quan sát:0 chưa đáp ứng tiêu chí,1 bắt đầu,2 đáp ứng,3 thể hiện vững trong phạm vi nhiệm vụ. Mã không đại diện toàn bộ con người.
 Các phép tính chỉ tóm tắt dữ liệu mô phỏng. Giáo viên cần đọc bài gốc, xem điều kiện thực hiện và đối thoại với người học trước khi quyết định hỗ trợ. Không dùng khác biệt giữa hai nhóm để kết luận một phương pháp tốt hơn hay để xếp hạng lớp.
+NGUỒN / ẤN BẢN / QUYỀN SỬ DỤNG:
+Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026 · Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật.
+Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018 · https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf · Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK.
 THAM SỐ RIÊNG:
 Thang mã minh chứng: 0–3; mã của một nhiệm vụ đã quan sát
 Chia nhóm: A: M01–M06; B: M07–M12

@@ -138,11 +138,15 @@ check(await page.locator('#nv-field-source_text').inputValue()==='','demo-only c
 await set('#nv-field-source_text','Ngữ liệu tự biên soạn cho lớp 8A: nhân vật Châu kể lại buổi thực địa.');await page.waitForTimeout(60);
 check((await text('#nv-source-status')).includes('ngữ liệu mới'),'warning shifts to a re-check note once new data is present');
 if(await count('#nv-field-author'))await set('#nv-field-author','Nhóm chuyên môn tự biên soạn');
+await set('#nv-field-source_kind','Tự biên soạn');
+await set('#nv-field-source_reference','Nhóm chuyên môn tự biên soạn, được phép dùng trong lớp 8A.');
 await set('#nv-field-learning_objectives','Nêu được hai mối quan hệ và dẫn chứng trong ngữ liệu mới.');
 await set('#nv-field-text_genre','Truyện ngắn');
 for(const key of await page.evaluate(()=>window.NV_PROMPTS.LIT02.fields.map(f=>f.key))){const f='#nv-field-'+key;if(await count(f)){const tag=await page.locator(f).evaluate(e=>e.tagName);if(tag==='SELECT'){const v=await page.locator(f).evaluate(e=>(e.options[Math.min(1,e.options.length-1)]||{}).value||'');if(v)await set(f,v);}else await set(f,'Tham số riêng cho '+key);}}
 const custom=await val('#nv-builder-prompt');
-check(!custom.includes(demoWork)&&custom.includes('Chưa có tiêu chí cho tác liệu mới')&&(custom.match(/\(Cần giáo viên cung cấp/g)||[]).length<=2,'substituted prompt drops demo data and demo criteria, leaving at most two missing inputs');
+await fs.writeFile(out+'/qa-custom-prompt.txt',custom);
+const defaultCriteria=await page.evaluate(()=>window.NV_CATALOG.find(r=>r.id==='LIT02').checklist.slice(0,3));
+check(!custom.includes(demoWork)&&defaultCriteria.every(c=>!custom.includes(c))&&/Tiêu chí của tôi:\n(?:Chưa có tiêu chí cho ngữ liệu mới|\(Cần giáo viên cung cấp)/.test(custom)&&(custom.match(/\(Cần giáo viên cung cấp/g)||[]).length<=2,'substituted prompt drops demo data and demo criteria, leaving at most two missing inputs');
 check(custom.includes('Tham số riêng cho ')||custom.length>1500,'per-resource parameters reach the prompt');
 await set('#nv-field-literary_work','Một tác phẩm khác để thử');await page.waitForTimeout(80);
 check(await page.evaluate(()=>document.getElementById('nv-builder-prompt').value.includes(window.LitPrompt.portable[window.NV_SHOWCASES.LIT02.type].slice(0,40))),'changing the work swaps in the generic task text for this showcase type');

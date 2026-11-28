@@ -98,16 +98,17 @@ def build():
     print(f'Built {len(SUBJECTS)} subject pages and hub.')
 
 def package():
+    from deterministic_zip import StableZipFile
     d=ROOT/'docs/resources/subject-studio';d.mkdir(parents=True,exist_ok=True)
-    with zipfile.ZipFile(d/'Bo_san_pham_13_mon.zip','w',zipfile.ZIP_DEFLATED) as z:
+    with StableZipFile(d/'Bo_san_pham_13_mon.zip','w',zipfile.ZIP_DEFLATED) as z:
         z.writestr('BAT_DAU.html','<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=mon-hoc/index.html"><a href="mon-hoc/index.html">Mở xưởng học liệu 13 môn</a>')
         z.writestr('README.txt','Giải nén toàn bộ, mở BAT_DAU.html. 13 sản phẩm chạy trong trình duyệt; không cần mạng hay API. Trình duyệt có thể hạn chế lưu bản nháp khi mở file://: hãy tải bài làm. Các liên kết về website khóa học hoặc nguồn tham khảo cần mạng. Âm thanh cần bấm Phát. In/lưu PDF bằng hộp thoại của trình duyệt. Dữ liệu và ngữ liệu hư cấu được gắn nhãn trên từng trang.\n')
-        for p in OUT.rglob('*'):
+        for p in sorted(OUT.rglob('*')):
             if p.is_file():z.write(p,p.relative_to(ROOT/'docs'))
-        for p in (ROOT/'docs/assets/fonts').glob('*'):
+        for p in sorted((ROOT/'docs/assets/fonts').glob('*')):
             if p.is_file():z.write(p,p.relative_to(ROOT/'docs'))
         z.write(ROOT/'docs/assets/favicon.svg','assets/favicon.svg')
-        for name in ['ui.css','ui.js']:
+        for name in ['style.css','ui.css','ui.js']:
             p=ROOT/'docs/assets'/name
             if p.exists():z.write(p,'assets/'+name)
         guide=ROOT/'docs/resources/subject-studio/HUONG_DAN.md'
@@ -117,6 +118,8 @@ def package():
         report=ROOT/'docs/resources/subject-studio/KIEM_DINH.md'
         if report.exists():z.write(report,'resources/subject-studio/KIEM_DINH.md')
     print('Packaged offline studios.')
+    from integrate_literature_lab import integrate as integrate_literature
+    integrate_literature()
 
 if __name__=='__main__':
     build()

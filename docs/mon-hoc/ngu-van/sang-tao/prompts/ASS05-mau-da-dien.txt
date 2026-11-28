@@ -17,6 +17,9 @@ Tình trạng nguồn: Ngữ liệu tự biên soạn
 NGỮ LIỆU:
 Hồ sơ dưới đây mô phỏng một người học trong dự án góc đọc, gồm bốn dấu mốc từ lựa chọn sách tới sửa lời giới thiệu. Tất cả ngày, bản viết và nhận xét là dữ liệu hư cấu do bộ học liệu tạo để minh họa cách tổ chức hồ sơ. Các mục không chứng minh hiệu quả của một lớp thật.
 Hồ sơ ưu tiên vật chứng nhỏ: một câu hỏi đọc, một đoạn có căn cứ, một lần phản hồi và một quyết định sửa. Người học giải thích vì sao chọn vật chứng và sẽ làm gì tiếp. Khi dùng với lớp, giáo viên thống nhất phạm vi lưu, người được xem và cách bỏ thông tin nhận diện trước khi chia sẻ.
+NGUỒN / ẤN BẢN / QUYỀN SỬ DỤNG:
+Ngữ liệu tự biên soạn — Bộ học liệu Ngữ văn, 2026 · Tình huống, đoạn văn và lời thoại tự biên soạn cho hoạt động học; không gán cho tác giả có thật.
+Bộ GDĐT — Chương trình GDPT môn Ngữ văn 2018 · https://boiduonghanoi.edu.vn/pluginfile.php/45/mod_folder/content/0/2-CT-Ngu-van.pdf · Trang mục lục dùng số trang in của tài liệu. Đây là bản chương trình gốc2018, không tự chứng nhận hiệu lực pháp lý toàn bộ đến2026. Không dùng làm căn cứ gán một tác phẩm cố định cho mọi bộ SGK.
 THAM SỐ RIÊNG:
 Giai đoạn hồ sơ: Bốn tuần minh họa tháng11/2026
 Mục tiêu được theo dõi: Đọc có căn cứ và sửa nhận định quá rộng

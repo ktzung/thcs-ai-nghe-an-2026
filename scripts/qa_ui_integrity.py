@@ -36,8 +36,11 @@ with zipfile.ZipFile(pack) as z:
  names=z.namelist();assert all(p in names for p in ['assets/ui.css','assets/ui.js','mon-hoc/index.html','BAT_DAU.html'])
  assert sum(n.endswith('.docx') for n in names)==78
  assert sum(n.endswith('.pptx') for n in names)==13
- assert sum(n.endswith('.pdf') for n in names)==91
- assert sum(n.endswith('.webp') for n in names)==325
+ module='mon-hoc/ngu-van/sang-tao/'
+ assert sum(n.endswith('.pdf') and not n.startswith(module) for n in names)==91
+ assert sum(n.endswith('.webp') and not n.startswith(module) for n in names)==325
+ assert sum(n.endswith('.pdf') and n.startswith(module) for n in names)==120
+ assert sum(n.endswith('.webp') and n.startswith(module) for n in names)==60
  z.extractall(OUT/'offline')
 result={'passed':True,'html_pages':len(files),'local_links_checked':checked,'preservation':preserved,'offline_files':len(names),'offline_bytes':pack.stat().st_size,'offline_sha256':hashlib.sha256(pack.read_bytes()).hexdigest()}
 (OUT/'qa-integrity.json').write_text(json.dumps(result,indent=2));print(json.dumps(result))

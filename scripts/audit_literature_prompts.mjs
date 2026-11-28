@@ -8,7 +8,7 @@ const ctx=createContext({window:{},console});
 for(const f of ['data/catalog.js','data/prompts.js','data/showcases.js','data/sources.js','assets/prompt-engine.js'])runInContext(readFileSync(path.join(site,f),'utf8'),ctx,{filename:f});
 const {NV_CATALOG:catalog,NV_PROMPTS:promptMap,NV_SHOWCASES:showcases,NV_SOURCES:sources,LitPrompt:P}=ctx.window;
 const CODES=['ROLE','CONTEXT','INPUT DATA','LEARNING OBJECTIVES','TASK','PEDAGOGICAL REQUIREMENTS','CONTENT REQUIREMENTS','CREATIVE DIRECTION','OUTPUT SPECIFICATION','CONSTRAINTS','QUALITY ASSURANCE','ITERATION'];
-const VARS=['grade_level','curriculum','textbook_series','literary_work','author','source_text','source_kind','text_genre','learning_objectives','lesson_duration','student_profile','teaching_stage','difficulty_level','visual_style','output_format','assessment_criteria'];
+const VARS=['grade_level','curriculum','textbook_series','literary_work','author','source_text','source_kind','source_reference','text_genre','learning_objectives','lesson_duration','student_profile','teaching_stage','difficulty_level','visual_style','output_format','assessment_criteria'];
 const STOP=new Set('học sinh viên người học văn bản tác phẩm liệu nguồn dữ nội dung yêu cần mục tiêu sản phẩm hoạt lớp giáo trình chương ngữ nghĩa phân tích hệ thống thống nhất tham số chính tả cách thức vấn đề đề xuất hiện đại thời lượng giai đoạn định dạng chuẩn đánh giá học liệu ngôn từ hình thức'.split(/\s+/));
 const get=r=>({...r,...promptMap[r.id],showcase:showcases[r.id]});
 const blocks=t=>t.split('\n\n');
@@ -35,6 +35,10 @@ for(const item of catalog){
  const substituted=P.generate(r,{...d,literary_work:'TÁC PHẨM THAY THẾ XYZ',author:'ĐƠN VỊ THAY THẾ XYZ',source_text:'Ngữ liệu thay thế XYZ, ghi rõ nguồn tự biên soạn.',learning_objectives:'',...Object.fromEntries(r.fields.map(f=>[f.key,'']))},'basic',false);
  const demoWords=[...words(r.work+' '+r.author+' '+r.sourceText)].filter(w=>(corpus[w]||0)===1);
  blocks(substituted).slice(3).forEach((b,i)=>{const leak=[...words(b)].filter(w=>demoWords.includes(w));if(leak.length)errors.push(`mục ${i+4} giữ chi tiết mẫu: ${leak.slice(0,4).join(', ')}`);});
+ for(const ref of (r.references||[]))if(ref.url&&!filled.includes(ref.url))errors.push('bản đã điền thiếu URL nguồn: '+ref.url);
+ const neutral={...d,literary_work:'BÀI MỚI XYZ',author:'TÁC GIẢ MỚI XYZ',source_text:'Ngữ liệu tự biên soạn mới XYZ, không dùng lại dữ kiện trước.',source_reference:'https://example.edu.vn/ngu-lieu-moi-xyz',learning_objectives:'Giải thích một chi tiết của ngữ liệu mới XYZ',assessment_criteria:'Căn cứ đúng với ngữ liệu mới XYZ',visual_style:'Bố cục mới XYZ',...Object.fromEntries(r.fields.map(f=>[f.key,'tham số mới XYZ']))};
+ const changedCases=[['đổi tác phẩm',neutral],['chỉ đổi nguồn',{...neutral,literary_work:d.literary_work,author:d.author}],['chỉ đổi tác giả',{...neutral,literary_work:d.literary_work,source_text:d.source_text}]];
+ for(const [label,input]of changedCases){const text=P.generate(r,input,'basic',false),parts=blocks(text);if(parts[0].includes(r.prompt.role))errors.push(label+': giữ vai trò có thể gắn dữ kiện cũ');if(parts[5].includes(r.prompt.pedagogicalRequirements.join('\n- ')))errors.push(label+': giữ yêu cầu sư phạm nguyên mẫu');for(const ref of (r.references||[]))if(ref.url&&text.includes(ref.url))errors.push(label+': mang URL mẫu sang nguồn mới');}
  const nameHits=names(r);
  blocks(substituted).forEach((b,i)=>{const keep=nameHits.filter(n=>b.includes(n));if(keep.length)errors.push(`mục ${i+1} còn tên riêng mẫu sau khi đổi tác phẩm: ${keep.slice(0,3).join(', ')}`);});
  if(!check.includes('VAI TRÒ')||!check.includes('NHIỆM VỤ'))errors.push('prompt phản biện thiếu khung');
@@ -57,3 +61,5 @@ const summary={resources:rows.length,clean:rows.length-fails.length,sections:row
 writeFileSync(path.join(out,'prompt-audit.json'),JSON.stringify({summary,fails,rows},null,2));
 console.log(JSON.stringify(summary,null,2));
 if(fails.length)console.log(fails.map(f=>f.id+': '+f.errors.join(' | ')).join('\n').slice(0,4000));
+
+if(fails.length)process.exitCode=1;

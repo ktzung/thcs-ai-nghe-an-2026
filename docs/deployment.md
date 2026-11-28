@@ -45,18 +45,34 @@ Validation: `qa_task_ui.mjs` exercises the task navigation, three panes, Office 
 
 ## AI Creative Teaching Lab for Literature · 28 November 2026
 
-`docs/mon-hoc/ngu-van/sang-tao/` is a self-contained literature-teaching lab: 60 resources across ten categories (six each), each with seven tabs, 120 standalone artifact pages (teacher and student editions), 120 editable JSON payloads, 300 prompt text files and 60 generated SVG covers. The single-page gallery offers five screens (library, resource, studio, collection, guide) on hash routes, keeps drafts in `localStorage` under `nv-creative-v1-*`, and never calls an external AI service. Shared chrome comes from `docs/assets/ui.js`, `ui.css` and the local fonts; `assets/literature.css` holds the lab-only tokens and components, and `assets/prompt-engine.js` is the single source of truth for the 12-part master prompt contract used by both the studio and the text files.
+`docs/mon-hoc/ngu-van/sang-tao/` adds 60 resources across ten categories, six each, with twelve flagship examples. The static gallery separates authored showcase data, source records, prompt specifications, rendering families and application state. Existing six-job studios, Office/PDF/MD/TXT URLs, QR slides and the survey service retain their contracts.
 
-Rebuild and audit:
+The gallery offers library, resource, studio, saved collection and guide screens. A resource has seven sections and opens on its authored product. Drafts and versions use the `nv-creative-v1-*` local-storage namespace. There is no server-side AI call or API key. Shared chrome and local fonts come from `docs/assets/`; module-only styles and behavior stay under `sang-tao/assets/`.
+
+The prompt engine is shared by the browser and the generated TXT files. A changed work, author or source must remove context inherited from the authored example, including pedagogy, constraints, evidence checks and provenance. A custom source-reference field accompanies copied/exported prompts. The authored showcase remains the example; it does not pretend to be new AI output after editing prompt inputs.
+
+Teacher and student HTML/JSON are separate exports. Student payloads omit instructor-only analysis as well as fields hidden visually. Self-check games intentionally keep answers and feedback for offline use; these files are not secure examination delivery.
+
+Rebuild sequence:
 
 ```sh
-python3 scripts/build_literature_lab.py        # catalog data, gallery data files, covers, 240 artifacts
-node scripts/build_literature_prompts.mjs      # 300 TXT rendered by the shipped prompt engine
-python3 scripts/build_literature_package.py    # docs/resources/subject-studio/Ngu_van_sang_tao.zip
-node scripts/audit_literature_prompts.mjs      # 12 ordered sections, variable contract, TXT parity, no demo-data leakage
-node scripts/qa_literature_lab.mjs             # browser QA against a static server on 127.0.0.1:8769
+python3 scripts/build_literature_lab.py
+node scripts/build_literature_prompts.mjs
+node scripts/render_literature_artifacts.mjs
+python3 scripts/build_literature_lab.py
+python3 scripts/build_literature_package.py
+python3 -c "import sys; sys.path.insert(0, 'scripts'); from build_subject_studio import package; package()"
+node scripts/audit_literature_prompts.mjs
+node scripts/qa_literature_lab.mjs
+python3 scripts/qa_literature_pdf.py
+REQUIRE_PDF=1 node scripts/qa_literature_completion.mjs
+python3 scripts/qa_ui_integrity.py
 ```
 
-Evidence for each run lands in `.build/literature/` (`qa-report.json`, `prompt-audit.json`, `package-report.json`, `build-manifest.json` and screenshots), and `docs/mon-hoc/ngu-van/sang-tao/KIEM_DINH.md` records the checks, the 100-point self-rubric and the known limits. When a teacher replaces the literary work in the studio, the engine drops the sample facts, the sample assessment criteria and the sample visual note, so a prompt prepared for another text cannot carry details from the shipped demo.
+`render_literature_artifacts.mjs` creates actual artifact WebP previews and teacher/student PDFs from the shipped HTML. Native printing must expand the authored content and preserve mode-specific references and learner responses; renderer controls do not define the printed content boundary. Set `PLAYWRIGHT_MODULE` and `BROWSER_EXECUTABLE` when the runtime is not discoverable. Set the browser QA `BASE_URL` to the exact local or published module under test.
 
-The lab ships as its own ZIP and is deliberately excluded from `Bo_san_pham_13_mon.zip`; the 13-subject package, its checksum and every already-published page are unchanged, because this deployment must not edit existing pages. Consequence: no published page links into `sang-tao` yet, so access is by direct URL or through the ZIP until one link is added to `docs/mon-hoc/ngu-van/index.html` by the `build_subject_studio.py` flow. `scripts/qa_ui_integrity.py` keeps guarding the older paths.
+`scripts/integrate_literature_lab.py` maintains generated entry links from the Ngữ văn page, homepage, subject hub, resource catalog and downloads. The current Ngữ văn ZIP includes the creative lab plus the original Ngữ văn studio and its editable files. Rebuild the 13-subject package after integration so its advertised download includes the lab too. Preserve `Ngu_van_sang_tao_v1.zip` and `Bo_san_pham_13_mon_v4_UI.zip` as the pre-update packages; keep older releases and earlier Office files intact. The existing UI/subject builders call the integration hook so regeneration does not erase the entry.
+
+Run evidence lives in `.build/literature/`; `docs/mon-hoc/ngu-van/sang-tao/KIEM_DINH.md` records the validated scope and limits. Do not derive a 90/100 or 94/100 quality claim from schema completeness or checklist counts. The local release candidate passed 2,001 completion checks: 120 artifact mounts, 120 PDF checks and 360 download checks; both extracted ZIPs ran their tested core workflows with no network requests or page errors. The separate 137-check interface run passed at five widths. PDF text inspection covered 120 files / 338 pages with no detected blank pages or missing IDs. The UI integrity run checked 22 pages / 990 links and retained 1,491 old paths plus 1,306 unchanged protected files. These results do not mean every PDF page was visually reviewed or that teaching effectiveness was measured. The final PDF pass verifies complete matching option banks and teacher explanations, all lexical entries/story branches, and usable plan first pages. All 42 pages of the 14 PDFs affected by these print corrections were rendered and visually inspected. Freeze packaged documentation, rebuild both ZIPs and compare repeated-run SHA256 before publication; the matching-commit GitHub Pages receipt remains a separate gate.
+
+Both current ZIP packers use fixed entry metadata and sorted files through `scripts/deterministic_zip.py`. Identical source-file bytes produce identical ZIP bytes; the release check compares two package runs by SHA256. This does not promise a byte-identical end-to-end render: Chromium-generated PDFs can carry their own metadata before packaging.
