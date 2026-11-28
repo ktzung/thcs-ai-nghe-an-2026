@@ -76,3 +76,22 @@ python3 scripts/qa_ui_integrity.py
 Run evidence lives in `.build/literature/`; `docs/mon-hoc/ngu-van/sang-tao/KIEM_DINH.md` records the validated scope and limits. Do not derive a 90/100 or 94/100 quality claim from schema completeness or checklist counts. The local release candidate passed 2,001 completion checks: 120 artifact mounts, 120 PDF checks and 360 download checks; both extracted ZIPs ran their tested core workflows with no network requests or page errors. The separate 137-check interface run passed at five widths. PDF text inspection covered 120 files / 338 pages with no detected blank pages or missing IDs. The UI integrity run checked 22 pages / 990 links and retained 1,491 old paths plus 1,306 unchanged protected files. These results do not mean every PDF page was visually reviewed or that teaching effectiveness was measured. The final PDF pass verifies complete matching option banks and teacher explanations, all lexical entries/story branches, and usable plan first pages. All 42 pages of the 14 PDFs affected by these print corrections were rendered and visually inspected. Freeze packaged documentation, rebuild both ZIPs and compare repeated-run SHA256 before publication; the matching-commit GitHub Pages receipt remains a separate gate.
 
 Both current ZIP packers use fixed entry metadata and sorted files through `scripts/deterministic_zip.py`. Identical source-file bytes produce identical ZIP bytes; the release check compares two package runs by SHA256. This does not promise a byte-identical end-to-end render: Chromium-generated PDFs can carry their own metadata before packaging.
+
+
+## Practical exam interface · 28 November 2026
+
+The module at `/de-thi/` retains its index and thirteen subject URLs, three product groups per subject, the 100-point weighting (30/25/20/15/10), pass threshold 50 and criterion floors 15/30 and 12.5/25. Its new interface uses the existing local course font, navy/teal palette and thirteen authored subject illustrations. The subject catalogue adds accent-insensitive search and category filters. Subject pages add a persistent product choice, optional lesson-context fields, collapsible prompts, progress and a Markdown self-check export. These are browser-local functions; this module does not receive submissions, call an AI service or award grades.
+
+Requirements now distinguish mandatory repairs from numerical deductions, and request three documented review decisions rather than three forced edits. Answer keys are separated from learner documents, except explicitly formative self-practice pages. The Toán/Ngữ văn/Tiếng Anh/Tin học suggestions remove unsupported book-unit labels or universal scheduling claims. The physical-education brief no longer asks an agent to infer recovery time from two heart-rate readings or receive named health lists. These are authored practice briefs; the instructor still verifies curriculum/source fit and assessment plans.
+
+Rebuild:
+
+```sh
+node scripts/build_de_thi.mjs
+python3 scripts/package_de_thi.py
+node scripts/qa_de_thi.mjs
+```
+
+`PLAYWRIGHT_MODULE`, `BROWSER_EXECUTABLE` and `BASE_URL` can select the local test runtime/browser/host. The dossier packer generates thirteen reproducible blank ZIPs with exactly four top-level items; no checkboxes are precompleted. The old module is preserved at `/de-thi/tai-ve/De_thi_phien_ban_1.zip`. Do not overwrite that archive during regeneration. It is a module snapshot, not the complete course website.
+
+Local verification: 260 browser assertions across fourteen pages at 375/768/1024/1440px, 43 unique local links, search/empty/reset states, group and draft persistence, TXT equality, partial/completed self-check exports, blocked clipboard selection, keyboard skip link, no-JavaScript content and malformed storage. No page errors or horizontal overflow were detected. A representative ten-page Toán print was text-checked for all three prompts and visually inspected; this does not assert that every subject's printed pages were visually reviewed. Run evidence is under `.build/de-thi/`. Publishing requires a matching-commit GitHub Pages build and a live smoke check.
