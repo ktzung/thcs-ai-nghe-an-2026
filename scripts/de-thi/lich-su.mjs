@@ -3,9 +3,9 @@ export default {
   ten: "Lịch sử",
   moTaNgan: "Tìm hiểu quá khứ qua sử liệu, tái hiện và giải thích sự kiện",
   goiY: [
-    "Cách mạng tháng Tám năm 1945 — Lịch sử 9, học kì 1",
-    "Nhà nước Văn Lang – Âu Lạc — Lịch sử 6, học kì 1",
-    "Việt Nam thời Lý – Trần — Lịch sử 7, học kì 1: kháng chiến chống Mông – Nguyên",
+    "Cách mạng tháng Tám năm 1945 — Lịch sử 9",
+    "Nhà nước Văn Lang – Âu Lạc — Lịch sử 6",
+    "Việt Nam thời Lý – Trần — Lịch sử 7: kháng chiến chống Mông – Nguyên",
     "Chủ đề lịch sử thế giới lớp 8: các cuộc cách mạng tư sản thời cận đại",
   ],
   nhom: [

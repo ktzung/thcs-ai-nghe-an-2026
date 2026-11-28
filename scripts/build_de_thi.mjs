@@ -1,229 +1,100 @@
 #!/usr/bin/env node
-// Sinh muc "De kiem tra thuc hanh cuoi khoa" cho 13 mon vao docs/de-thi/.
-// Chay:  node scripts/build_de_thi.mjs       (tu thu muc goc cua du an)
-import { readdir, readFile, mkdir, writeFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
-import { dirname, join } from "node:path";
-
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const DATA = join(ROOT, "scripts", "de-thi");
-const OUT = join(ROOT, "docs", "de-thi");
-const BASE = "https://ktzung.github.io/thcs-ai-nghe-an-2026";
-
-const ORDER = ["toan", "ngu-van", "tieng-anh", "khoa-hoc-tu-nhien", "lich-su", "dia-li",
-  "tin-hoc", "cong-nghe", "giao-duc-cong-dan", "am-nhac", "mi-thuat",
-  "giao-duc-the-chat", "hoat-dong-trai-nghiem"];
-
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-
-function shell() {
-  const h = readFile(join(ROOT, "docs", "mon-hoc", "index.html"), "utf8");
-  return h.then((src) => {
-    const header = src.match(/<header class="app-header">[\s\S]*?<\/header>/);
-    const footer = src.match(/<footer class="app-footer">[\s\S]*?<\/footer>/);
-    if (!header || !footer) throw new Error("Khong tim thay header/footer trong docs/mon-hoc/index.html");
-    let hd = header[0]
-      .replace(/<a href="\.\.\/mon-hoc\/" aria-current="page"/, '<a href="../mon-hoc/"')
-      .replace(/<a href="\.\.\/de-thi\/"/, '<a href="../de-thi/" aria-current="page"');
-    return { header: hd, footer: footer[0] };
-  });
-}
-
-const CHUNG_YEU_CAU = [
-  ["Ngữ liệu phải đúng", "Dữ kiện, số liệu, tên riêng, mốc thời gian và mọi trích dẫn phải khớp sách giáo khoa hoặc nguồn đáng tin cậy mà thầy/cô tự đối chiếu. Agent tạo rất nhanh những chi tiết sai nhưng trông rất hợp lý."],
-  ["Không dùng dữ liệu thật của học sinh", "Không đưa vào công cụ: họ tên, ngày sinh, email, ảnh, bài làm, điểm, danh sách lớp. Nếu sản phẩm cần ví dụ, tự tạo tên giả theo mẫu HS-01, HS-02."],
-  ["Không nộp nguyên văn bản máy viết", "Phải thấy dấu vết hiệu đính: nội dung sai đã sửa, ý thừa đã cắt, dữ liệu đã thay bằng đúng bản trong sách."],
-  ["Sản phẩm dùng được ngay", "Không phải bản mô tả ý tưởng. Một tệp README kể lể \"tôi định làm gì\" không thay thế được sản phẩm."],
-  ["Tiếng Việt có dấu, in được", "Cỡ chữ in được trên A4, không phụ thuộc mạng khi đã chép về máy."],
+// Static practical exam: keep all subject URLs and source prompts in scripts/de-thi.
+import { readdir, readFile, mkdir, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const OUT = join(ROOT, 'docs/de-thi');
+const BASE = 'https://ktzung.github.io/thcs-ai-nghe-an-2026';
+const VERSION = 'dethi3-20261128';
+const ORDER = ['toan','ngu-van','tieng-anh','khoa-hoc-tu-nhien','lich-su','dia-li','tin-hoc','cong-nghe','giao-duc-cong-dan','am-nhac','mi-thuat','giao-duc-the-chat','hoat-dong-trai-nghiem'];
+const CATEGORY = ['khoa-hoc','ngon-ngu','ngon-ngu','khoa-hoc','xa-hoi','xa-hoi','khoa-hoc','khoa-hoc','xa-hoi','nghe-thuat','nghe-thuat','nghe-thuat','xa-hoi'];
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const CHECKS = [
+ 'Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.',
+ 'Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.',
+ 'Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.',
+ 'Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.',
+ 'Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.',
+ 'Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.'
 ];
-
-const HO_SO = `Ho_Ten_Nhom<A>_<Ten_Bai_Day>.zip
-├── 00-thong-tin.md   Lớp, bộ sách, bài dạy, công cụ và chế độ đã chọn
-├── 10-cau-lenh.md    Nguyên văn mọi câu lệnh đã gửi agent
-├── 20-san-pham/      Sản phẩm chính, mở và dùng được ngay
-└── 30-kiem-tra.md    Kết quả tự kiểm tra và chỗ đã sửa tay`;
-
-const KIEM_CHUNG = [
-  "Tôi đã chọn đúng một nhóm và sản phẩm đủ thành phần của nhóm đó.",
-  "Tôi mở hoặc in sản phẩm ra và tự dùng thử như sẽ dùng trong giờ lên lớp.",
-  "Không có họ tên, ngày sinh, ảnh, điểm hay bài làm thật của học sinh nào trong tệp nộp.",
-  "Ảnh chụp phiên làm việc đã làm mờ email và avatar.",
-  "Tôi liệt kê được ít nhất 3 chỗ đã sửa tay và lý do sửa.",
+const RUBRIC = [
+ ['Sản phẩm sử dụng được',30,'Đủ đầu ra đã chọn; mở, in hoặc chạy thử thành công.','Thiếu một phần đầu ra hoặc còn lỗi ảnh hưởng sử dụng.'],
+ ['Phù hợp môn học',25,'Đúng lớp, bài và yêu cầu cần đạt; dữ kiện có nguồn đối chiếu.','Chưa gắn rõ mục tiêu hoặc còn lỗi kiến thức cần sửa.'],
+ ['Kiểm chứng và hiệu đính',20,'Có ít nhất 3 quyết định rà soát với minh chứng và lý do.','Chỉ nêu đã kiểm tra, chưa chỉ rõ kiểm tra gì và kết quả.'],
+ ['Hồ sơ câu lệnh',15,'Ghi prompt thực tế, lần điều chỉnh và 1–2 ảnh phiên làm việc.','Chỉ chép prompt mẫu hoặc thiếu dấu vết điều chỉnh.'],
+ ['Trình bày và tổ chức',10,'Đủ 4 mục; chữ rõ, tệp có tên dễ hiểu và phiên bản sử dụng rõ.','Cấu trúc khó tra cứu, lỗi chữ hoặc nhầm bản học sinh/giáo viên.']
 ];
-
-const RUBRIC = (ten) => [
-  ["1. Sản phẩm dùng được ngay", "30", "Mở, in hoặc chạy được không phải chỉnh; đủ thành phần của nhóm đã chọn."],
-  [`2. Bám sát chương trình ${ten}`, "25", "Đúng bài, đúng lớp, đúng bộ sách; dữ liệu và trích dẫn không có chi tiết bịa."],
-  ["3. Hiệu đính và kiểm chứng", "20", "Tệp 30-kiem-tra.md nêu được ít nhất 3 chỗ đã sửa và lý do."],
-  ["4. Hồ sơ câu lệnh", "15", "Tệp 10-cau-lenh.md có câu lệnh rõ, kèm ràng buộc và ảnh chụp minh chứng."],
-  ["5. Trình bày và cấu trúc tệp", "10", "Đúng mục 2; tiếng Việt không lỗi phông, không dấu chấm hỏi thay dấu."],
+const REQUIREMENTS = [
+ ['Đúng nội dung','Tự đối chiếu SGK hoặc nguồn đáng tin cậy; ghi nguồn, trang/mục và ngày truy cập nếu dùng web. Không để dữ kiện bịa hoặc ô chờ xác minh trong bản cuối.'],
+ ['Bảo vệ học sinh','Không đưa họ tên, ngày sinh, email, ảnh, bài làm, điểm hay danh sách lớp thật vào công cụ hoặc tệp nộp. Dùng dữ liệu giả HS-01, HS-02.'],
+ ['Có dấu vết chuyên môn','Ghi ít nhất 3 quyết định rà soát: đã kiểm tra gì, minh chứng trước–sau, vì sao sửa hoặc giữ nguyên. Không cần cố tạo ra lỗi để đủ số lần sửa.'],
+ ['Mở được, dùng được','Nộp sản phẩm thực tế cùng tài nguyên cần thiết. Trang tương tác phải thử khi ngắt mạng; tài liệu phải có bản in A4 rõ ràng.'],
+ ['Phân biệt người dùng','Bản giao học sinh không chứa đáp án/hướng dẫn chấm. Ngoại lệ: trang tự luyện có phản hồi được ghi rõ là học liệu luyện tập, không dùng như hệ thống thi bảo mật.']
 ];
-
-function page(d, sh, version) {
-  const url = `${BASE}/de-thi/`;
-  const nhomRows = d.nhom.map((n) => `<tr><th scope="row">${n.ma}</th><td><b>${esc(n.ten)}.</b> ${esc(n.moTa)}</td><td>${esc(n.phuHop)}</td></tr>`).join("");
-  const prompts = d.nhom.map((n) => `
-    <article class="prompt-card">
-      <h3>Nhóm ${n.ma} — ${esc(n.ten)}</h3>
-      <pre class="prompt-text" id="prompt-${n.ma.toLowerCase()}" tabindex="0">${esc(n.prompt)}</pre>
-      <p class="prompt-actions">
-        <button type="button" class="btn primary" data-copy="prompt-${n.ma.toLowerCase()}">Sao chép prompt</button>
-        <button type="button" class="btn ghost" data-download="prompt-${n.ma.toLowerCase()}" data-name="${d.slug}-nhom-${n.ma.toLowerCase()}.txt">Tải .txt</button>
-        <span class="copy-status" role="status" aria-live="polite"></span>
-      </p>
-    </article>`).join("");
-  const switcher = ORDER.map((s) => `<option value="${s}.html"${s === d.slug ? " selected" : ""}>${esc((MON_NAMES[s] || s))}</option>`).join("");
-
-  return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Đề thực hành cuối khoá · ${esc(d.ten)} · Sư phạm số THCS</title>
-<meta name="description" content="Đề kiểm tra thực hành cuối khoá môn ${d.ten}: chọn một nhóm sản phẩm, làm ở nhà, nộp kèm hồ sơ câu lệnh. Prompt mẫu sao chép được.">
-<meta name="theme-color" content="#153553"><meta property="og:title" content="Đề thực hành cuối khoá · ${esc(d.ten)}">
-<meta property="og:image" content="${BASE}/assets/social-cover.jpg"><link rel="icon" href="../assets/favicon.svg">
-<link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/ui.css?v=${version}">
-<link rel="stylesheet" href="de-thi.css?v=${version}">
-<script defer src="../assets/ui.js?v=${version}"></script><script defer src="de-thi.js?v=${version}"></script>
-<link rel="canonical" href="${url}${d.slug}.html"></head>
-<body data-ui-version="3">
-<a class="skip" href="#main">Đến nội dung chính</a>
-${sh.header}
-<main id="main" class="wrap de-thi">
-<nav class="crumbs" aria-label="Vị trí trang"><a href="../index.html">Trang chủ</a> › <a href="index.html">Đề thi cuối khoá</a> › <b>${esc(d.ten)}</b></nav>
-<header class="exam-head">
-  <div>
-    <p class="eyebrow">ĐỀ KIỂM TRA THỰC HÀNH CUỐI KHOÁ</p>
-    <h1>${esc(d.ten)}</h1>
-    <p class="exam-sub">${esc(d.moTaNgan)}</p>
-  </div>
-  <div class="exam-tools">
-    <label class="mon-switch" for="mon-switch">Chuyển môn
-      <select id="mon-switch">${switcher}</select>
-    </label>
-    <button type="button" class="btn ghost" data-print>In / lưu PDF</button>
-  </div>
-</header>
-
-<table class="exam-meta"><tbody>
-<tr><th scope="row">Môn</th><td>${esc(d.ten)} — THCS</td></tr>
-<tr><th scope="row">Hình thức</th><td>Cá nhân, làm ở nhà</td></tr>
-<tr><th scope="row">Sản phẩm</th><td>01 học liệu dùng được ngay cho giờ dạy</td></tr>
-<tr><th scope="row">Công cụ</th><td>Qoder, Google Antigravity hoặc ChatGPT cho máy tính để bàn</td></tr>
-</tbody></table>
-
-<div class="note"><b>Được phép và khuyến khích dùng AI.</b> Đề này không kiểm tra trí nhớ. Nó kiểm tra một việc: thầy/cô có giao được cho agent tạo ra <b>một sản phẩm dùng được thật</b> cho giờ ${esc(d.ten)} của mình hay không. Điều kiện bắt buộc là khai báo đúng câu lệnh đã dùng và chứng minh đã tự kiểm tra kết quả.</div>
-
-<section id="de-bai"><h2>1. Đề bài</h2>
-<p>Chọn <b>một bài dạy hoặc một chủ đề</b> trong sách ${esc(d.ten)} mà thầy/cô đang dạy hoặc sẽ dạy (ghi rõ bộ sách: Kết nối tri thức, Cánh diều hay Chân trời sáng tạo; lớp; tên bài). Giao việc cho <b>một</b> công cụ đã học để tạo <b>một</b> sản phẩm theo một trong ba nhóm dưới đây.</p>
-<p class="goi-y"><b>Gợi ý bài dạy:</b></p>
-<ul>${d.goiY.map((g) => `<li>${esc(g)}</li>`).join("")}</ul>
-<div class="scroll-x"><table class="nhom"><thead><tr><th>Nhóm</th><th>Sản phẩm phải nộp</th><th>Phù hợp với</th></tr></thead><tbody>${nhomRows}</tbody></table></div>
-<p>Chọn một nhóm, làm một sản phẩm. <mark>Nhóm A là mặc định</mark> cho người chưa từng dùng agent; nhóm B và C cho người muốn thử sức cao hơn. Không làm nhiều sản phẩm — chấm sâu hơn chấm nhiều.</p></section>
-
-<section id="ho-so"><h2>2. Hồ sơ nộp</h2>
-<p>Nén tất cả thành một tệp <code>.zip</code>, tên viết không dấu theo mẫu <code>Nguyen_Thi_Hoa_NhomB_Ten_Bai_Day.zip</code>, gửi cho giảng viên phụ trách lớp. Bên trong có đúng bốn mục.</p>
-<pre class="tree">${esc(HO_SO)}</pre>
-<p><b>10-cau-lenh.md</b> — với mỗi câu lệnh, ghi rõ đã đổi gì so với mẫu ở mục 5 và vì sao đổi. Kèm 1–2 ảnh chụp phiên làm việc, đã làm mờ email và avatar.</p>
-<p><b>20-san-pham/</b> — nhóm B phải mở được bằng nháy đúp và không gọi mạng. Nhóm A và C phải có tệp <code>.md</code> kèm bản <code>.docx</code> hoặc <code>.pdf</code> in ra khổ A4.</p>
-<p><b>30-kiem-tra.md</b> — trả lời đủ bảng kiểm ở mục 6 và liệt kê <mark>ít nhất 3 chỗ đã sửa tay</mark> kèm lý do.</p></section>
-
-<section id="yeu-cau"><h2>3. Yêu cầu bắt buộc</h2>
-<div class="note warn"><b>Sai một trong các điều sau thì bài chưa đạt,</b> không phụ thuộc chất lượng phần còn lại.</div>
-<ol class="yeu-cau-list">${CHUNG_YEU_CAU.map(([t, m]) => `<li><b>${esc(t)}.</b> ${esc(m)}</li>`).join("")}</ol>
-<h3>Riêng môn ${esc(d.ten)}</h3>
-<ul class="dacthu">${d.dacThu.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>
-
-<section id="thang-cham"><h2>4. Thang chấm</h2>
-<div class="scroll-x"><table class="rubric"><thead><tr><th>Tiêu chí</th><th class="num">Điểm</th><th>Mức đạt tối thiểu</th></tr></thead><tbody>
-${RUBRIC(d.ten).map(([t, d2, m]) => `<tr><td>${esc(t)}</td><td class="num">${d2}</td><td>${esc(m)}</td></tr>`).join("")}
-<tr class="total"><td>Tổng</td><td class="num">100</td><td>Quy về thang 10</td></tr>
-</tbody></table></div>
-<p><b>Mức:</b> Xuất sắc 90–100 · Tốt 80–89 · Khá 65–79 · Đạt 50–64 · Chưa đạt dưới 50. <mark>Điểm sàn để đạt là 50</mark>, trong đó tiêu chí 1 và 2 mỗi cái phải được ít nhất một nửa số điểm.</p>
-<p><b>Trừ điểm:</b> thiếu một trong bốn mục hồ sơ trừ 10; sản phẩm chỉ là dàn ý mô tả trừ 30; phát hiện dữ liệu bịa mà không tự sửa trừ 20; dùng dữ liệu thật của học sinh — chưa đạt, phải nộp lại.</p></section>
-
-<section id="prompt"><h2>5. Prompt mẫu — bấm để sao chép</h2>
-<p>Thay mọi phần trong <code>[NGOẶC VUÔNG]</code> bằng dữ liệu của mình. Giữ nguyên các dòng &ldquo;Ràng buộc&rdquo; — đó là phần phân biệt một câu lệnh tốt với một câu lệnh lười.</p>
-${prompts}</section>
-
-<section id="bang-kiem"><h2>6. Bảng kiểm trước khi nén tệp</h2>
-<ul class="checklist">${[...KIEM_CHUNG, ...d.tuKiemTra].map((x, i) => `<li><label><input type="checkbox" data-kiem="${d.slug}-${i}"><span>${esc(x)}</span></label></li>`).join("")}</ul>
-<p class="reset-line"><button type="button" class="btn ghost" data-reset-check>Xoá toàn bộ đánh dấu</button></p></section>
-
-<footer class="exam-foot"><a href="index.html">← Danh sách đề thi các môn</a><a href="../mon-hoc/${d.slug}/">Xưởng bộ môn ${esc(d.ten)}</a></footer>
-</main>
-${sh.footer}
-</body></html>`;
+function fullPrompt(n) {
+ const specific = n.ma === 'C' ? '\n- Các số câu, tỉ lệ và thời lượng dưới đây là cấu hình mẫu để thực hành; nếu chưa phù hợp, hỏi giáo viên xác nhận ma trận và phạm vi trước khi tạo. Không gọi đây là cấu trúc đề bắt buộc của Bộ GDĐT.' : '';
+ return `TRƯỚC KHI THỰC HIỆN\n- Làm việc trong thư mục 20-san-pham/. Chỉ triển khai nhóm ${n.ma}.\n- Hỏi lại nếu thiếu yêu cầu cần đạt hoặc ngữ liệu/nguồn; không tự suy đoán tên bài, số trang, chuẩn đầu ra.\n- Tách bản học sinh và tài liệu đáp án/hướng dẫn giáo viên; riêng trang tự luyện được hiện phản hồi sau khi làm.\n- Chỉ sử dụng dữ liệu giả, không đưa dữ liệu thật của học sinh vào công cụ.${specific}\n\n${n.prompt}\n\nNGHIỆM THU\n- Tự rà soát kiến thức, nguồn và sự khớp nhau giữa mục tiêu, nhiệm vụ, đánh giá. Nêu rõ phần giáo viên cần kiểm chứng, không khẳng định đã kiểm chứng khi chưa có nguồn.\n- Tài liệu: giữ tệp nguồn chỉnh sửa và chuẩn bị bản Word hoặc PDF in A4; giáo viên có thể xuất bản in sau khi duyệt. Được thêm tệp phụ để tách bản học sinh và bản giáo viên nếu danh sách tệp ban đầu chưa tách.\n- Nếu có web: không phụ thuộc CDN/API/phông trực tuyến; thử mở index.html bằng nháy đúp khi tắt mạng, kể cả các ảnh, âm thanh và nút thao tác.\n- Báo cáo tệp đã tạo và cách mở; giáo viên tự thử sử dụng và ghi quyết định rà soát trong 30-kiem-tra.md.`;
 }
-
-function indexPage(list, sh, version) {
-  const cards = list.map((d) => `<a class="mon-card" href="${d.slug}.html"><img src="../mon-hoc/assets/${d.slug}.svg" width="64" height="48" alt="" loading="lazy"><b>${esc(d.ten)}</b><small>${esc(d.moTaNgan)}</small><span>3 nhóm sản phẩm · 3 prompt mẫu</span></a>`).join("");
-  return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Đề kiểm tra thực hành cuối khoá · 13 môn · Sư phạm số THCS</title>
-<meta name="description" content="Đề thực hành cuối khoá cho 13 môn THCS: mỗi môn một đề riêng, ba nhóm sản phẩm để chọn, prompt mẫu sao chép được.">
-<meta name="theme-color" content="#153553"><meta property="og:title" content="Đề kiểm tra thực hành cuối khoá">
-<meta property="og:image" content="${BASE}/assets/social-cover.jpg"><link rel="icon" href="../assets/favicon.svg">
-<link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/ui.css?v=${version}">
-<link rel="stylesheet" href="de-thi.css?v=${version}">
-<script defer src="../assets/ui.js?v=${version}"></script><script defer src="de-thi.js?v=${version}"></script>
-<link rel="canonical" href="${BASE}/de-thi/"></head>
-<body data-ui-version="3">
-<a class="skip" href="#main">Đến nội dung chính</a>
-${sh.header}
-<main id="main" class="wrap de-thi index">
-<header class="exam-head">
-  <div><p class="eyebrow">BỒI DƯỠNG GIÁO VIÊN PHỔ THÔNG</p><h1>Đề kiểm tra thực hành cuối khoá</h1>
-  <p class="exam-sub">Mỗi môn một đề. Chọn nhóm sản phẩm, làm ở nhà, nộp kèm hồ sơ câu lệnh.</p></div>
-  <div class="exam-tools"><button type="button" class="btn ghost" data-print>In / lưu PDF</button></div>
-</header>
-<div class="note"><b>Được phép và khuyến khích dùng AI.</b> Đề không kiểm tra trí nhớ mà kiểm tra một việc: thầy/cô có giao được cho agent tạo ra <b>một sản phẩm dùng được thật</b> cho giờ dạy của mình hay không. Điều kiện bắt buộc là khai báo đúng câu lệnh đã dùng và chứng minh đã tự kiểm tra kết quả.</div>
-<h2>Chọn môn</h2>
-<nav class="mon-grid" aria-label="Đề thi theo môn">${cards}</nav>
-<h2>Thể lệ chung</h2>
-<div class="scroll-x"><table class="rubric"><thead><tr><th>Nội dung</th><th>Quy định</th></tr></thead><tbody>
-<tr><td>Sản phẩm</td><td>Một học liệu dùng được ngay, theo một trong ba nhóm: A bộ học liệu một tiết dạy, B sản phẩm chạy được hoặc tương tác, C bộ công cụ kiểm tra đánh giá.</td></tr>
-<tr><td>Hồ sơ nộp</td><td>Một tệp <code>.zip</code> gồm 4 mục: <code>00-thong-tin.md</code>, <code>10-cau-lenh.md</code>, <code>20-san-pham/</code>, <code>30-kiem-tra.md</code>.</td></tr>
-<tr><td>Thang chấm</td><td>100 điểm: sản phẩm dùng được ngay 30, bám sát chương trình môn 25, hiệu đính và kiểm chứng 20, hồ sơ câu lệnh 15, trình bày 10. Điểm sàn để đạt là 50.</td></tr>
-<tr><td>Ràng buộc</td><td>Dữ liệu và trích dẫn phải khớp sách giáo khoa; không dùng dữ liệu thật của học sinh; không nộp nguyên văn bản máy viết.</td></tr>
-</tbody></table></div>
-<p class="index-foot">Chưa có đề môn nào của thầy cô? Đề được sinh tự động từ <code>scripts/de-thi/</code> — gửi yêu cầu cho ban tổ chức lớp.</p>
-</main>
-${sh.footer}
-</body></html>`;
+function icon(type) {
+ const paths = {paper:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5M10 12h5m-5 4h5"/>',folder:'<path d="M3 6h7l2 3h9v11H3z"/><path d="M3 6V4h7l2 2h8v3"/>',check:'<path d="m5 12 4 4 10-11"/><path d="M19 13v7H3V4h11"/>',screen:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4m-4-9 3 2 5-6"/>',search:'<circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/>'};
+ return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[type]||paths.paper}</svg>`;
 }
-
-const files = (await readdir(DATA)).filter((f) => f.endsWith(".mjs")).map((f) => f.replace(/\.mjs$/, ""));
-const missing = ORDER.filter((s) => !files.includes(s));
-const extra = files.filter((s) => !ORDER.includes(s));
-if (missing.length) console.warn("THIEU MON:", missing.join(", "));
-if (extra.length) console.warn("MON LA:", extra.join(", "));
-
-const MON_NAMES = {};
-const list = [];
-for (const slug of files) {
-  const mod = await import(join(DATA, `${slug}.mjs`));
-  const d = mod.default;
-  if (d.slug !== slug) throw new Error(`${slug}: truong slug khop ten tep`);
-  for (const k of ["slug", "ten", "moTaNgan", "goiY", "nhom", "dacThu", "tuKiemTra"])
-    if (!d[k]) throw new Error(`${slug}: thieu truong ${k}`);
-  if (d.nhom.length !== 3) throw new Error(`${slug}: nhom phai du 3`);
-  MON_NAMES[slug] = d.ten;
-  list.push(d);
+function portfolio() {
+ return `<figure class="portfolio-art" aria-label="Hồ sơ thực hành gồm bốn mục: thông tin, câu lệnh, sản phẩm và kiểm tra"><div class="portfolio-caption">HỒ SƠ THỰC HÀNH <span>01 tệp ZIP</span></div><div class="portfolio-sheet"><div class="sheet-heading">Một sản phẩm.<br><strong>Có thể mang vào lớp.</strong></div><div class="artifact-line">${icon('paper')}<div><b>00 · Thông tin bài dạy</b><small>Lớp · mục tiêu · công cụ</small></div></div><div class="artifact-line">${icon('screen')}<div><b>10 · Quá trình giao việc</b><small>Prompt thực tế · ảnh minh chứng</small></div></div><div class="artifact-line artifact-feature">${icon('folder')}<div><b>20 · Sản phẩm hoàn chỉnh</b><small>Tệp nguồn + bản sử dụng</small></div></div><div class="artifact-line">${icon('check')}<div><b>30 · Kết quả kiểm tra</b><small>Đối chiếu · thử dùng · hiệu đính</small></div></div></div><figcaption>Cấu trúc hồ sơ cần nộp</figcaption></figure>`;
 }
-list.sort((a, b) => ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug));
-
-const sh = await shell();
-const version = "dethi2-20261128";
-await mkdir(OUT, { recursive: true });
-for (const d of list) await writeFile(join(OUT, `${d.slug}.html`), page(d, sh, version));
-await writeFile(join(OUT, "index.html"), indexPage(list, sh, version));
-console.log(`Da sinh ${list.length} trang mon + index vao docs/de-thi/`);
-
-const SITEMAP = join(ROOT, "docs", "sitemap.xml");
-try {
-  let sm = await readFile(SITEMAP, "utf8");
-  const urls = [`${BASE}/de-thi/`, ...list.map((d) => `${BASE}/de-thi/${d.slug}.html`)];
-  const missing = urls.filter((u) => !sm.includes(`<loc>${u}</loc>`));
-  if (missing.length) {
-    sm = sm.replace("</urlset>", missing.map((u) => `<url><loc>${u}</loc></url>`).join("") + "\n</urlset>");
-    await writeFile(SITEMAP, sm);
-    console.log(`sitemap.xml: them ${missing.length} URL`);
-  } else console.log("sitemap.xml: du bo URL de-thi");
-} catch (e) { console.log("sitemap.xml: bo qua (" + (e.code || e.message) + ")"); }
+function miniProduct(ma) {
+ if(ma==='A') return '<div class="mini-product mini-lesson" aria-hidden="true"><div class="mini-paper"><b>KẾ HOẠCH BÀI DẠY</b><i></i><div><span>Mở đầu</span><span>Khám phá</span><span>Luyện tập</span></div></div><div class="mini-slip">PHIẾU HỌC TẬP<i></i><i></i></div></div>';
+ if(ma==='B') return '<div class="mini-product mini-web" aria-hidden="true"><div class="mini-window"><span>index.html · ngoại tuyến</span><div class="mini-plot"><i></i><i></i><i></i><i></i></div><div class="mini-feedback">Thử thao tác · nhận phản hồi</div></div></div>';
+ return '<div class="mini-product mini-assess" aria-hidden="true"><div class="mini-matrix"><b>MA TRẬN &amp; RUBRIC</b><div><span>Mục tiêu</span><span>Câu hỏi</span><span>Điểm</span><span>Nhận biết</span><span>01–04</span><span>2,0</span><span>Vận dụng</span><span>05–06</span><span>3,0</span></div></div><span class="mini-key">ĐÁP ÁN RIÊNG</span></div>';
+}
+function steps(subject=false) {
+ return `<nav class="exam-steps" aria-label="Các bước thực hiện">${[
+ ['Chọn môn & sản phẩm',subject?'#de-bai':'#chon-mon','Chỉ làm một nhóm'],
+ ['Tạo cùng agent',subject?'#prompt':'#cach-lam','Dùng prompt, rồi điều chỉnh'],
+ ['Kiểm chứng & sửa',subject?'#yeu-cau':'#thang-cham','Giáo viên quyết định'],
+ ['Đóng gói & nộp',subject?'#bang-kiem':'#ho-so','Một ZIP, đủ minh chứng']
+ ].map(([t,h,s],i)=>`<a href="${h}"><span class="step-number">${i+1}</span><span><b>${t}</b><small>${s}</small></span></a>`).join('')}</nav>`;
+}
+function rubric() {
+ return `<section id="thang-cham" class="exam-section"><div class="section-heading"><div><p class="eyebrow">TIÊU CHÍ ĐÁNH GIÁ</p><h2>Biết trước cách chấm</h2></div><strong class="score-total">100 <small>điểm</small></strong></div><div class="score-strip" aria-hidden="true">${RUBRIC.map(([t,v],i)=>`<span style="flex:${v}" class="score-${i}">${v}</span>`).join('')}</div><div class="rubric-list">${RUBRIC.map(([t,v,m,p],i)=>`<details><summary><span class="rubric-index">${i+1}</span><b>${t}</b><strong>${v}<small> điểm</small></strong></summary><div><p><b>Minh chứng tốt:</b> ${m}</p><p><b>Cần hoàn thiện:</b> ${p}</p><p class="muted">Điểm cụ thể do giảng viên xác định theo mức độ hoàn thành; các mô tả này hỗ trợ tự rà soát, không phải công cụ tự chấm.</p></div></details>`).join('')}</div><div class="pass-rule"><b>Điều kiện đạt</b><p>Tổng <strong>từ 50/100</strong>; tiêu chí 1 <strong>từ 15/30</strong> và tiêu chí 2 <strong>từ 12,5/25</strong>. Đồng thời đáp ứng yêu cầu bắt buộc về dữ liệu và sản phẩm sử dụng được.</p></div><p class="muted">Mức đánh giá giữ nguyên: Xuất sắc 90–100 · Tốt 80–dưới 90 · Khá 65–dưới 80 · Đạt 50–dưới 65 · Chưa đạt dưới 50.</p><details class="plain-details"><summary>Các trường hợp cần bổ sung hoặc nộp lại</summary><p>Có dữ liệu thật của học sinh, dữ kiện bịa chưa sửa, sản phẩm chỉ là mô tả ý tưởng hoặc không thể mở: cần khắc phục và được kiểm tra lại trước khi công nhận đạt. Thiếu một trong bốn mục hồ sơ vẫn trừ 10 điểm/mục theo thể lệ; phần minh chứng bị thiếu cũng không đủ cơ sở cho điểm tương ứng. Không áp dụng mức trừ điểm để thay thế điều kiện bắt buộc.</p></details></section>`;
+}
+function submission(slug) {
+ return `<section id="ho-so" class="exam-section"><div class="section-heading"><div><p class="eyebrow">ĐẦU RA CẦN NỘP</p><h2>Một ZIP, bốn mục rõ ràng</h2></div>${slug?`<a class="btn ghost" href="tai-ve/ho-so-${slug}.zip" download>Tải khung hồ sơ ZIP</a>`:''}</div><p>Đặt tên không dấu: <code>Ho_Ten_NhomA_Ten_Bai_Day.zip</code>. Gửi qua kênh giảng viên thông báo; trang này hướng dẫn và tải mẫu, <b>không nhận bài nộp</b>. Hạn nộp do giảng viên phụ trách lớp thông báo.</p><ol class="file-list"><li><code>00-thong-tin.md</code><span>Lớp, bộ sách, bài/chủ đề, yêu cầu cần đạt, nguồn và công cụ đã dùng.</span></li><li><code>10-cau-lenh.md</code><span>Prompt thực tế theo trình tự, thay đổi và lý do. Đặt 1–2 ảnh đã che thông tin cá nhân trong <code>20-san-pham/minh-chung/</code> và dẫn đường dẫn tại đây.</span></li><li><code>20-san-pham/</code><span>Tệp nguồn chỉnh sửa + bản sử dụng. A/C: Markdown và Word hoặc PDF A4; B: <code>index.html</code> cùng tệp cục bộ, mở được khi ngắt mạng. Tách tài liệu học sinh và giáo viên nếu có đáp án.</span></li><li><code>30-kiem-tra.md</code><span>Bảng kiểm và ít nhất 3 quyết định rà soát. Mỗi quyết định có nội dung kiểm tra, kết quả, minh chứng và lý do sửa/giữ nguyên.</span></li></ol><div class="note"><b>Mẫu hồ sơ là khung trống.</b> Cần điền nội dung thực tế và thay hướng dẫn trong thư mục sản phẩm bằng tệp đã hoàn thiện; không nộp nguyên gói mẫu.</div></section>`;
+}
+function requirements(d) {
+ return `<section id="yeu-cau" class="exam-section"><p class="eyebrow">CỔNG KIỂM TRA CHẤT LƯỢNG</p><h2>Đúng kiến thức, an toàn, dùng được</h2><div class="requirement-grid">${REQUIREMENTS.map(([t,m])=>`<article><h3>${t}</h3><p>${m}</p></article>`).join('')}</div><div class="subject-focus"><img src="../mon-hoc/assets/${d.slug}.svg" width="180" height="133" alt="" loading="lazy"><div><h3>Riêng môn ${esc(d.ten)}</h3><ul>${d.dacThu.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div></section>`;
+}
+async function shell() {
+ const src = await readFile(join(ROOT,'docs/mon-hoc/index.html'),'utf8');
+ const hd = src.match(/<header class="app-header">[\s\S]*?<\/header>/)?.[0];
+ const ft = src.match(/<footer class="app-footer">[\s\S]*?<\/footer>/)?.[0];
+ if(!hd||!ft)throw new Error('Missing shared shell');
+ return {header:hd.replace(/<a href="\.\.\/mon-hoc\/" aria-current="page"/,'<a href="../mon-hoc/"').replace(/<a href="\.\.\/de-thi\/"/,'<a href="../de-thi/" aria-current="page"'),footer:ft};
+}
+function document(title,description,path,body,sh,slug='') {
+ return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Sư phạm số THCS</title><meta name="description" content="${esc(description)}"><meta name="theme-color" content="#153553"><meta property="og:title" content="${esc(title)}"><meta property="og:image" content="${BASE}/assets/social-cover.jpg"><link rel="icon" href="../assets/favicon.svg"><link rel="canonical" href="${BASE}/de-thi/${path}"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/ui.css?v=${VERSION}"><link rel="stylesheet" href="de-thi.css?v=${VERSION}"><script defer src="../assets/ui.js?v=${VERSION}"></script><script defer src="de-thi.js?v=${VERSION}"></script></head><body data-ui-version="3"><a class="skip" href="#main">Đến nội dung chính</a>${sh.header}<main id="main" class="wrap de-thi ${slug?'subject-exam':'exam-index'}" ${slug?`data-subject="${slug}"`:''}>${body}<footer class="exam-foot"><a href="${slug?'index.html':'../mon-hoc/'}">${slug?'Danh sách đề thi 13 môn':'Khám phá xưởng bộ môn'}</a><a href="tai-ve/De_thi_phien_ban_1.zip" download>Tải bản đề thi trước nâng cấp</a><span>Cập nhật 28/11/2026</span></footer></main>${sh.footer}</body></html>`;
+}
+function subjectPage(d,list,sh) {
+ const body = `<nav class="crumbs" aria-label="Vị trí trang"><a href="../index.html">Trang chủ</a><span>/</span><a href="index.html">Đề thi cuối khoá</a><span>/</span><span>${esc(d.ten)}</span></nav><header class="subject-head"><div><p class="eyebrow">ĐỀ THỰC HÀNH CUỐI KHOÁ · CÁ NHÂN · LÀM Ở NHÀ</p><h1>${esc(d.ten)}</h1><p class="exam-sub">${esc(d.moTaNgan)}. Chọn một bài dạy thực tế và hoàn thiện một sản phẩm cho lớp của mình.</p><div class="exam-tools"><label for="mon-switch">Chuyển môn <select id="mon-switch">${list.map(x=>`<option value="${x.slug}.html"${x.slug===d.slug?' selected':''}>${esc(x.ten)}</option>`).join('')}</select></label><button class="btn ghost" type="button" data-print>In / lưu PDF</button><a href="../mon-hoc/${d.slug}/" class="text-link">Xem sản phẩm tham khảo</a></div></div><img class="subject-art" src="../mon-hoc/assets/${d.slug}.svg" width="320" height="237" alt="" fetchpriority="high"></header>${steps(true)}<div class="exam-layout"><aside class="exam-outline"><b>Trong đề này</b><nav aria-label="Mục lục đề thi"><a href="#de-bai">Chọn sản phẩm</a><a href="#prompt">Prompt & bối cảnh</a><a href="#yeu-cau">Yêu cầu chất lượng</a><a href="#thang-cham">Thang chấm 100 điểm</a><a href="#ho-so">Hồ sơ cần nộp</a><a href="#bang-kiem">Kiểm tra trước khi nộp</a></nav><p>Dùng Qoder, Google Antigravity hoặc ChatGPT cho máy tính để bàn; không bắt buộc gói trả phí.</p><a class="btn primary" href="tai-ve/ho-so-${d.slug}.zip" download>Tải khung hồ sơ</a></aside><div class="exam-content"><section id="de-bai" class="exam-section"><p class="eyebrow">BƯỚC 1 · CHỈ CHỌN MỘT NHÓM</p><h2>Thầy/cô muốn tạo sản phẩm nào?</h2><p>Ghi rõ lớp, bộ sách hoặc tài liệu đang dùng, tên bài/chủ đề và yêu cầu cần đạt. Nhóm A gợi ý cho người mới; ba nhóm dùng cùng thang chấm. Không cộng điểm chỉ vì chọn nhóm phức tạp hơn.</p><div class="product-options">${d.nhom.map(n=>`<article class="product-option" data-product="${n.ma}">${miniProduct(n.ma)}<div class="product-body"><span class="group-label">Nhóm ${n.ma}</span><h3>${esc(n.ten)}</h3><p>${esc(n.moTa)}</p><p class="product-fit">${esc(n.phuHop)}</p><button type="button" class="btn ghost" data-group="${n.ma}" aria-pressed="false">Chọn nhóm ${n.ma}</button></div></article>`).join('')}</div><p class="selection-status" role="status" aria-live="polite" data-selection>Chọn một nhóm để đánh dấu hướng làm. Có thể đổi lựa chọn sau.</p><details class="plain-details"><summary>Gợi ý chọn bài/chủ đề môn ${esc(d.ten)}</summary><p>Đây là hướng gợi ý, không thay thế mục lục và kế hoạch giáo dục của trường. Chỉ dùng bài thực tế thuộc sách hoặc tài liệu thầy/cô đang dạy.</p><ul>${d.goiY.map(g=>`<li>${esc(g)}</li>`).join('')}</ul></details></section><section id="prompt" class="exam-section"><p class="eyebrow">BƯỚC 2 · GIAO VIỆC CÓ BỐI CẢNH</p><h2>Điền bối cảnh, lấy prompt phù hợp</h2><p>Thay các ô <code>[NGOẶC VUÔNG]</code>, đọc lại trước khi gửi. Prompt là điểm bắt đầu; ghi lại cả các lượt điều chỉnh trong hồ sơ. AI được phép hỗ trợ, giáo viên chịu trách nhiệm duyệt bản cuối.</p><details class="brief-editor plain-details"><summary>Điền nhanh bối cảnh bài dạy (tuỳ chọn)</summary><p class="muted">Các ô này chỉ lưu trên trình duyệt hiện tại, không gửi lên máy chủ. Không nhập thông tin học sinh.</p><div class="brief-grid"><label>Lớp<input data-brief="LOP" placeholder="Ví dụ: 8" maxlength="40"></label><label>Bộ sách / tài liệu<input data-brief="BO_SACH" placeholder="Bộ sách đang dạy" maxlength="180"></label><label class="wide">Bài dạy / chủ đề<input data-brief="TEN_BAI_DAY" placeholder="Tên đúng theo tài liệu của thầy/cô" maxlength="300"></label><label class="wide">Yêu cầu cần đạt<textarea data-brief="YEU_CAU_CAN_DAT" rows="3" placeholder="Học sinh làm được gì sau hoạt động?" maxlength="2000"></textarea></label><label class="wide">Nguồn đối chiếu<textarea data-brief="NGUON" rows="2" placeholder="Tên tài liệu, trang/mục hoặc URL; ngữ liệu sẽ đính kèm khi giao việc" maxlength="1200"></textarea></label></div><p data-draft-status class="muted" role="status"></p></details>${d.nhom.map(n=>`<details class="prompt-card" data-prompt-group="${n.ma}"${n.ma==='A'?' open':''}><summary><span class="group-label">${n.ma}</span><b>${esc(n.ten)}</b><span class="prompt-toggle-label">Xem prompt</span></summary><div class="prompt-content"><p class="prompt-hint" data-placeholder-status></p><pre class="prompt-text" id="prompt-${n.ma.toLowerCase()}" tabindex="0">${esc(fullPrompt(n))}</pre><div class="prompt-actions"><button type="button" class="btn primary" data-copy="prompt-${n.ma.toLowerCase()}">Sao chép prompt</button><button type="button" class="btn ghost" data-download="prompt-${n.ma.toLowerCase()}" data-name="${d.slug}-nhom-${n.ma.toLowerCase()}.txt">Tải prompt TXT</button><span class="copy-status" role="status" aria-live="polite"></span></div></div></details>`).join('')}</section>${requirements(d)}${rubric()}${submission(d.slug)}<section id="bang-kiem" class="exam-section"><p class="eyebrow">BƯỚC 3 & 4 · TỰ KIỂM TRA VÀ ĐÓNG GÓI</p><h2>Thử dùng trước khi gửi bài</h2><div class="check-progress"><strong data-check-count>0/${CHECKS.length+d.tuKiemTra.length} mục đã kiểm tra</strong><progress max="${CHECKS.length+d.tuKiemTra.length}" value="0" aria-label="Tiến độ tự kiểm tra"></progress><span>Tự đánh dấu không thay thế chấm bài.</span></div><ul class="checklist">${[...CHECKS,...d.tuKiemTra].map((x,i)=>`<li><label><input type="checkbox" data-kiem="${d.slug}-${i}"><span>${esc(x)}</span></label></li>`).join('')}</ul><h3>Ghi 3 quyết định rà soát</h3><p>Ví dụ: đối chiếu một trích dẫn; thử một thao tác khi ngắt mạng; điều chỉnh một câu hỏi cho đúng năng lực lớp. Mỗi mục ghi kết quả, minh chứng và lý do sửa hoặc giữ nguyên.</p><div class="review-notes">${['Kiến thức & nguồn','Thử sử dụng sản phẩm','Sự phù hợp với lớp học'].map((t,i)=>`<label>${i+1}. ${t}<textarea data-review="${i}" rows="3" placeholder="Đã kiểm tra… Kết quả… Minh chứng… Quyết định và lý do…" maxlength="4000"></textarea></label>`).join('')}</div><p class="muted">Dấu kiểm, lựa chọn nhóm và ghi chú lưu trên máy này khi trình duyệt cho phép. Tải bản kiểm tra để giữ một bản riêng; thao tác này chưa nộp bài.</p><div class="final-actions"><button type="button" class="btn primary" data-export-check>Tải 30-kiem-tra.md</button><a class="btn ghost" href="tai-ve/ho-so-${d.slug}.zip" download>Tải khung hồ sơ ZIP</a><button type="button" class="text-button" data-reset-check>Xoá dấu kiểm</button></div><p class="muted" data-export-status role="status"></p></section></div></div>`;
+ return document(`Đề thực hành cuối khoá · ${d.ten}`,`Đề thực hành môn ${d.ten}: chọn sản phẩm, cá nhân hoá prompt, tải hồ sơ mẫu và tự kiểm tra.`,`${d.slug}.html`,body,sh,d.slug);
+}
+function indexPage(list,sh) {
+ const body = `<header class="exam-hero"><div class="hero-copy"><p class="eyebrow">BỒI DƯỠNG GIÁO VIÊN · 13 MÔN THCS</p><h1>Đề thực hành<br><span>cuối khoá</span></h1><p class="hero-purpose">Tạo một học liệu có thể mang vào lớp.</p><p>Chọn môn, giao việc cho agent và hoàn thiện sản phẩm cho một giờ dạy thực tế. Nộp kèm câu lệnh đã dùng và kết quả tự kiểm chứng.</p><div class="hero-actions"><a class="btn primary" href="#chon-mon">Chọn môn bắt đầu</a><a class="btn ghost" href="#thang-cham">Xem cách chấm</a></div><p class="hero-note">Cá nhân · Làm ở nhà · Được dùng AI · Không bắt buộc gói trả phí</p></div>${portfolio()}</header>${steps()}<section id="chon-mon" class="exam-section"><div class="section-heading"><div><p class="eyebrow">ĐỀ THI THEO MÔN</p><h2>Bắt đầu từ giờ dạy của thầy/cô</h2></div><span class="result-count" data-result-count role="status" aria-live="polite">13 môn học</span></div><div class="catalog-controls" hidden data-search-controls><label class="subject-search">${icon('search')}<span class="sr-only">Tìm môn học hoặc sản phẩm</span><input id="subject-search" type="search" placeholder="Tìm môn, ví dụ: Toán, mô phỏng…" autocomplete="off"></label><div class="subject-filters" role="group" aria-label="Lọc nhóm môn">${[['all','Tất cả'],['khoa-hoc','Khoa học & công nghệ'],['ngon-ngu','Ngôn ngữ'],['xa-hoi','Xã hội & trải nghiệm'],['nghe-thuat','Nghệ thuật & thể chất']].map(([v,t],i)=>`<button type="button" data-filter="${v}" aria-pressed="${i===0}">${t}</button>`).join('')}</div></div><nav class="mon-grid" aria-label="Đề thực hành theo môn">${list.map((d,i)=>`<a class="mon-card" href="${d.slug}.html" data-category="${CATEGORY[i]}" data-search="${esc([d.ten,d.moTaNgan,...d.nhom.map(n=>n.ten)].join(' '))}"><div class="mon-art"><img src="../mon-hoc/assets/${d.slug}.svg" width="180" height="133" alt="" loading="lazy"></div><div class="mon-card-content"><h3>${esc(d.ten)}</h3><p>${esc(d.moTaNgan)}</p><span class="subject-example">Gợi ý: ${esc(d.nhom[1].ten)}</span><span class="card-action">Xem đề & chọn sản phẩm</span></div></a>`).join('')}</nav><div class="empty-state" hidden><h3>Chưa tìm thấy môn phù hợp</h3><p>Thử tên ngắn hơn hoặc xoá bộ lọc để xem đủ 13 môn.</p><button class="btn ghost" data-clear-search type="button">Xoá tìm kiếm và bộ lọc</button></div><noscript><p>Thầy/cô có thể mở trực tiếp từng đề. Bật JavaScript nếu muốn tìm kiếm, sao chép prompt và lưu bảng kiểm.</p></noscript></section><section id="cach-lam" class="exam-section format-section"><div><p class="eyebrow">MỘT NHIỆM VỤ, BA HƯỚNG LÀM</p><h2>Chọn một nhóm.<br>Làm đến khi dùng được.</h2><p>Nhóm A phù hợp để bắt đầu. Chọn B hoặc C khi sản phẩm đáp ứng đúng nhu cầu dạy học; cả ba nhóm được đánh giá bằng cùng thang 100 điểm.</p><button class="btn ghost" type="button" data-print>In / lưu hướng dẫn PDF</button></div><div class="format-list">${[['A','Bộ học liệu một tiết','Kế hoạch bài dạy, phiếu học tập và câu hỏi kiểm tra.'],['B','Sản phẩm tương tác','Trang luyện tập, mô phỏng hoặc công cụ chạy ngoại tuyến.'],['C','Bộ công cụ đánh giá','Ma trận, nhiệm vụ/câu hỏi, đáp án và rubric.']].map(([m,t,s])=>`<article>${miniProduct(m)}<div><span class="group-label">Nhóm ${m}</span><h3>${t}</h3><p>${s}</p></div></article>`).join('')}</div></section><div class="index-bottom">${rubric()}${submission()}</div><section class="exam-section faq-section"><h2>Trước khi bắt tay vào làm</h2><details class="plain-details"><summary>Có phải tạo cả ba nhóm hoặc dùng nhiều công cụ?</summary><p>Không. Chọn một nhóm, dùng một công cụ phù hợp đã học. Tập trung chất lượng chuyên môn, khả năng sử dụng và minh chứng kiểm tra. Không chấm theo số lượng công cụ hay gói trả phí.</p></details><details class="plain-details"><summary>Chưa biết lập trình có làm được không?</summary><p>Có thể chọn nhóm A. Agent hỗ trợ soạn bản đầu; thầy/cô kiểm tra mục tiêu, hoạt động, ngữ liệu và bản in. Nhóm B cần thử toàn bộ chức năng khi tắt mạng, không chỉ xem giao diện.</p></details><details class="plain-details"><summary>Cần sửa tay đúng ba chỗ mới được nộp?</summary><p>Cần ghi ít nhất ba quyết định rà soát có căn cứ. Nếu một phần đã đúng, ghi nguồn kiểm chứng và lý do giữ nguyên. Chỉ sửa khi cần; không tạo lỗi hoặc mô tả một lần sửa không xảy ra.</p></details><details class="plain-details"><summary>Khi nào và nộp bài ở đâu?</summary><p>Giảng viên phụ trách lớp thông báo hạn nộp và kênh nhận bài. Trang này không nhận tệp, không tự chấm và không gửi bảng kiểm lên máy chủ. Bản ZIP mẫu không phải bài đã hoàn thành.</p></details></section>`;
+ return document('Đề kiểm tra thực hành cuối khoá · 13 môn','Chọn môn học và một sản phẩm thực hành với agent. Có prompt mẫu, hồ sơ ZIP, thang chấm và bảng kiểm.', '',body,sh);
+}
+const files=(await readdir(join(ROOT,'scripts/de-thi'))).filter(f=>f.endsWith('.mjs'));
+if(ORDER.some(s=>!files.includes(s+'.mjs')))throw new Error('Missing subject');
+const list=[];
+for(const slug of ORDER){
+ const d=(await import(join(ROOT,'scripts/de-thi',`${slug}.mjs`))).default;
+ if(d.slug!==slug||d.nhom.map(n=>n.ma).join('')!=='ABC')throw new Error(`Invalid subject ${slug}`);
+ list.push(d);
+}
+const sh=await shell();
+await mkdir(join(OUT,'tai-ve'),{recursive:true});
+for(const d of list)await writeFile(join(OUT,`${d.slug}.html`),subjectPage(d,list,sh));
+await writeFile(join(OUT,'index.html'),indexPage(list,sh));
+// Machine-readable, public content for the reproducible blank dossier packer.
+await writeFile(join(OUT,'tai-ve','ho-so-data.json'),JSON.stringify(list.map(d=>({slug:d.slug,ten:d.ten,checks:[...CHECKS,...d.tuKiemTra],nhom:d.nhom.map(n=>({ma:n.ma,ten:n.ten,moTa:n.moTa})),rubric:RUBRIC.map(([ten,diem])=>({ten,diem}))})),null,2)+'\n');
+console.log(`Built ${list.length} subject exams + index (${VERSION})`);

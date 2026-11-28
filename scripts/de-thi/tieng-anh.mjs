@@ -1,12 +1,12 @@
 export default {
   slug: "tieng-anh",
   ten: "Tiếng Anh",
-  moTaNgan: "Giao tiếp 4 kỹ năng và ngữ pháp, từ vựng theo bậc A1-B2",
+  moTaNgan: "Nghe, nói, đọc, viết với ngữ liệu phù hợp trình độ lớp học",
   goiY: [
-    "Global Success 9, Unit 1: Local environment (lớp 9, học kì 1)",
-    "Global Success 8, Unit 2: Our customs (lớp 8, học kì 1)",
-    "Global Success 7, Unit 5: Food and drinks (lớp 7, học kì 1)",
-    "Global Success 6, Unit 1: My new school (lớp 6, học kì 1)",
+    "Một unit đang dạy: ghi đúng tên unit và bộ sách từ tài liệu thực tế",
+    "Bài đọc về trường học, cộng đồng hoặc môi trường phù hợp lớp",
+    "Hoạt động giao tiếp theo cặp: hỏi thông tin, đưa lời khuyên hoặc trình bày ý kiến",
+    "Ôn từ vựng và cấu trúc ngữ pháp đã học, kèm ngữ liệu giáo viên cung cấp",
   ],
   nhom: [
     {
@@ -15,7 +15,7 @@ export default {
       moTa: "Giáo án 45 phút cho một kỹ năng + worksheet in A4 + 3 câu hỏi kiểm tra miệng, có phần lời thoại của giáo viên.",
       phuHop: "Người mới dùng agent lần đầu",
       prompt: `Bạn là trợ lý soạn bài Tiếng Anh trung học cơ sở theo Chương trình GDPT 2018, viết tiến trình bằng tiếng Việt và toàn bộ ngữ liệu bằng tiếng Anh.
-Dữ liệu: sách [BO_SACH], lớp [LOP], unit [TEN_UNIT], kỹ năng chính [KY_NANG_CHINH] (nghe, nói, đọc, viết hoặc ngôn ngữ), thời lượng [SO_TIET] tiết 45 phút.
+Dữ liệu: sách [BO_SACH], lớp [LOP], unit [TEN_UNIT], kỹ năng chính [KY_NANG_CHINH] (nghe, nói, đọc, viết hoặc ngôn ngữ), thời lượng một tiết 45 phút.
 Hãy tạo ba tệp trong thư mục này:
 1. giao-an.md — giáo án một tiết theo trình tự Pre/While/Post cho kỹ năng chính.
 - Mỗi hoạt động ghi: mục tiêu, thời lượng, việc của giáo viên, việc của học sinh, sản phẩm dự kiến, thời gian dự kiến.
@@ -37,7 +37,7 @@ Ràng buộc:
 Phạm vi: chỉ tạo ba tệp index.html, hoc.css, tu-hoc.js trong thư mục này; không dùng thư viện bên ngoài.
 Kết quả:
 - index.html gồm 3 khối: Vocabulary (bảng từ), Reading (đoạn văn 150-200 từ và 5 câu hỏi), Speaking (6 câu mẫu để học sinh luyện nói theo).
-- Vocabulary: mỗi từ có phiên âm IPA, nghĩa tiếng Việt, một ví dụ và nút Lo để đọc to cả từ lẫn câu ví dụ bằng speechSynthesis với lang en-GB; nếu trình duyệt không có giọng đọc thì ẩn nút và ghi chú.
+- Vocabulary: mỗi từ có phiên âm IPA, nghĩa tiếng Việt, một ví dụ và nút Lo để đọc to cả từ lẫn câu ví dụ bằng speechSynthesis với lang en-GB nếu máy có giọng cục bộ. Khi không có giọng cục bộ hoặc đã tắt mạng mà không phát được, ẩn nút và hiện phiên âm/câu mẫu; không cam kết mọi máy đều có âm thanh offline.
 - Reading: 5 câu hỏi nhiều lựa chọn có phản hồi đúng/sai ngay tại chỗ kèm giải thích một dòng và vị trí câu chứa đáp án trong bài đọc.
 - Speaking: mỗi câu mẫu có nút phát, ô ghi gợi ý trả lời và nút Hiện câu hỏi để học sinh tự luyện theo cặp.
 - tu-hoc.js chứa toàn bộ dữ liệu từ vựng, bài đọc, câu hỏi, đáp án trong tệp; không gửi dữ liệu đi đâu.
@@ -56,7 +56,7 @@ Ràng buộc:
 Dữ liệu: lớp [LOP], sách [BO_SACH], phạm vi [PHAM_VI_UNIT], thời lượng làm bài [SO_PHUT] phút cho kỹ năng viết và đọc.
 Tạo bốn tệp trong thư mục này:
 1. ma-tran.md — bảng ma trận 3 mức độ (nhận biết, thông hiểu, vận dụng) cho từng phần: Listening, Phonetics và Vocabulary và Grammar, Reading, Writing; ghi số câu, điểm, yêu cầu cần đạt.
-2. de-kiem-tra.md — đề in được cho học sinh: bài nghe với ô trả lời, 10 câu ngữ âm và từ vựng - ngữ pháp, 1 bài đọc 180-220 từ với 5 câu chọn đáp án và 3 câu trả lời ngắn, 1 đề viết 60-80 từ kèm dàn ý gợi ý.
+2. de-kiem-tra.md — đề in được cho học sinh: bài nghe với ô trả lời, 10 câu ngữ âm và từ vựng - ngữ pháp, 1 bài đọc 180-220 từ với 5 câu chọn đáp án và 3 câu trả lời ngắn, 1 đề viết 60-80 từ (giáo viên điều chỉnh theo lớp); thêm thẻ nhiệm vụ nói và thời lượng nói riêng, khớp rubric. Dàn ý hỗ trợ chỉ có trong bản ôn luyện, không đưa vào đề kiểm tra chính thức nếu chưa được xác nhận.
 3. script-nghe.md — lời đọc của giáo viên cho bài nghe: độ dài 120-160 từ, tốc độ chậm vừa, đọc 2 lần, đánh dấu chỗ ngắt hơi, kèm transcript có in đậm đáp án.
 4. dap-an-va-rubric.md — bảng đáp án chi tiết cho từng câu; rubric nói 4 tiêu chí (nội dung, độ lưu loát, từ vựng và ngữ pháp, phát âm) mỗi tiêu chí 4 mức mô tả cụ thể; rubric viết theo thang điểm nội dung, bố cục, ngôn ngữ.
 Ràng buộc:
@@ -68,7 +68,7 @@ Ràng buộc:
   ],
   dacThu: [
     "Đọc to toàn bộ lời thoại và bài khoá: câu đúng ngữ pháp nhưng không tự nhiên, hoặc cụm từ người bản xứ không dùng, là lỗi phổ biến nhất khi agent soạn môn Tiếng Anh.",
-    "Kiểm tra từ vựng và thì có vượt trình độ lớp học không, đoạn đọc có nằm trong khoảng 150-220 từ theo quy định của sách hay không; từ ngoài bảng từ phải có nghĩa tiếng Việt.",
+    "Kiểm tra từ vựng và thì có vượt trình độ lớp học không, độ dài đoạn đọc có phù hợp yêu cầu cần đạt và trình độ lớp hay không; từ ngoài bảng từ phải có nghĩa tiếng Việt.",
     "Bài nghe phải có script đọc và transcript đi kèm, độ dài và tốc độ đọc phù hợp; tự đọc thử một lần để chắc rằng học sinh nghe được trong hai lần đọc.",
   ],
   tuKiemTra: [

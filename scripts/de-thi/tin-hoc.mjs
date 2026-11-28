@@ -4,9 +4,9 @@ export default {
   moTaNgan: "Giải quyết vấn đề bằng máy tính, thao tác phần mềm và công dân số",
   goiY: [
     "Tin học 7: Làm quen với bảng tính điện tử",
-    "Tin học 7: Sắp xếp, lọc dữ liệu và biểu đồ cột",
-    "Tin học 8: Câu lệnh rẽ nhánh if trong Python",
-    "Tin học 9: Tìm hiểu trí tuệ nhân tạo qua một ứng dụng có thật",
+    "Bài thực hành bảng tính: sắp xếp, lọc dữ liệu và biểu đồ theo chương trình lớp đang dạy",
+    "Bài thực hành cấu trúc rẽ nhánh bằng ngôn ngữ lập trình đang dùng tại trường",
+    "Chủ đề ứng dụng trí tuệ nhân tạo phù hợp kế hoạch giáo dục của trường",
   ],
   nhom: [
     {

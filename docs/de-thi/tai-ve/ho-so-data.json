@@ -1,0 +1,691 @@
+[
+  {
+    "slug": "toan",
+    "ten": "Toán",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã tự giải hết mọi bài trong giáo án, phiếu và đề kiểm tra, đáp án của tôi khớp với đáp án trong tệp.",
+      "Tôi đã kiểm tra điều kiện xác định, tính hữu tỉ và độ gọn của đáp số để học sinh làm được bằng tay, không cần máy tính cầm tay."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Giáo án 45 phút + phiếu bài tập có lời giải mẫu + đề kiểm tra miệng 3 câu tự luận ngắn."
+      },
+      {
+        "ma": "B",
+        "ten": "Trang luyện tập tương tác chạy offline",
+        "moTa": "Một trang web tĩnh mở bằng nháy đúp: 12 câu tự luyện, hiện lời giải từng bước, tự chấm điểm, có hình vẽ SVG, in ra A4 được."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ đề kiểm tra theo ma trận",
+        "moTa": "Đề minh hoạ 90 phút theo ma trận giáo viên xác nhận: trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng/sai, tự luận; kèm ma trận, đáp án và rubric chấm."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "ngu-van",
+    "ten": "Ngữ văn",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã đối chiếu tên tác giả, năm sáng tác, thể loại và mọi câu trích dẫn với sách giáo khoa.",
+      "Tôi đã tự làm toàn bộ câu hỏi trong nhóm sản phẩm đã chọn; với câu hỏi mở, đã kiểm tra khả năng chấp nhận các cách hiểu có căn cứ."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Giáo án 45 phút + 1 phiếu học tập in ra A4 + 3 câu hỏi kiểm tra miệng có đáp án."
+      },
+      {
+        "ma": "B",
+        "ten": "Trang học liệu chạy offline cho học sinh",
+        "moTa": "Một trang web tĩnh mở bằng nháy đúp: phần đọc 400-600 từ, 5 câu hỏi tự chấm điểm có phản hồi đúng/sai, 1 ô tự luận hiện gợi ý, in ra A4 được."
+      },
+      {
+        "ma": "C",
+        "ten": "Ngân hàng câu hỏi theo ma trận",
+        "moTa": "20 câu trắc nghiệm cho một chủ đề Ngữ văn + ma trận mức độ + bảng đáp án có giải thích từng câu + biểu điểm."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "tieng-anh",
+    "ten": "Tiếng Anh",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã đọc to mọi câu tiếng Anh trong sản phẩm và sửa những câu nghe gượng hoặc vượt trình độ học sinh lớp mình.",
+      "Tôi đã đối chiếu từ vựng với bảng từ của unit trong sách giáo khoa và tự làm hết phần đọc, phần viết trước khi đưa cho học sinh."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Giáo án 45 phút cho một kỹ năng + worksheet in A4 + 3 câu hỏi kiểm tra miệng, có phần lời thoại của giáo viên."
+      },
+      {
+        "ma": "B",
+        "ten": "Trang tự học tiếng Anh chạy offline",
+        "moTa": "Một trang web tĩnh mở bằng nháy đúp: bảng từ vựng có nút đọc câu, bài đọc tự chấm điểm, phần nói theo mẫu, in ra A4 được."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ công cụ kiểm tra 4 kỹ năng",
+        "moTa": "Đề kiểm tra kỹ năng đọc-viết nghe-nói kèm script đọc cho giáo viên, ma trận, đáp án và rubric nói 4 tiêu chí."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "khoa-hoc-tu-nhien",
+    "ten": "Khoa học tự nhiên",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã tiến hành hoặc đối chiếu lại thí nghiệm với bộ thiết bị của trường để chắc hiện tượng, thời gian và số liệu trong sản phẩm là khả thi.",
+      "Tôi đã soát đơn vị đo, kí hiệu hoá học, tên dụng cụ và mục an toàn; mọi số liệu chưa tự đo đều được đánh dấu là số liệu mẫu."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Giáo án 45 phút theo tiến trình tìm tòi khám phá + phiếu quan sát thí nghiệm + 3 câu hỏi kiểm tra miệng có đáp án."
+      },
+      {
+        "ma": "B",
+        "ten": "Mô phỏng thí nghiệm chạy offline",
+        "moTa": "Một trang web tĩnh mở bằng nháy đúp: thay đổi đại lượng, quan sát hiện tượng, bảng số liệu tự điền, đồ thị, chế độ dự đoán trước khi chạy."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ công cụ kiểm tra, đánh giá",
+        "moTa": "Đề kiểm tra theo ma trận + đáp án giải thích hiện tượng + rubric chấm tiết thực hành + bảng tự đánh giá của học sinh."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "lich-su",
+    "ten": "Lịch sử",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã kiểm tra lại mọi mốc thời gian, tên nhân vật, địa danh và tên sự kiện trong sản phẩm so với sách giáo khoa.",
+      "Tôi đã tự viết câu trả lời cho 2 câu tự luận và đối chiếu xem đáp án có đòi hỏi dẫn chứng cụ thể hay chỉ là nhận định chung."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Giáo án 45 phút + phiếu khai thác sử liệu in A4 + 3 câu hỏi kiểm tra miệng có đáp án."
+      },
+      {
+        "ma": "B",
+        "ten": "Dòng thời gian và bản đồ tương tác offline",
+        "moTa": "Một trang web tĩnh mở bằng nháy đúp: dòng thời gian bấm vào mốc hiện nội dung, sơ đồ nguyên nhân - diễn biến - kết quả, 6 câu tự chấm, in ra A4 được."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ công cụ kiểm tra, đánh giá",
+        "moTa": "Đề kiểm tra theo ma trận + đáp án có dẫn chứng + rubric chấm bài tự luận lịch sử + bảng hỏi ôn tập theo mốc."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "dia-li",
+    "ten": "Địa lí",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã đối chiếu từng số liệu và năm lấy số liệu trong sản phẩm với Niên giám thống kê hoặc Atlat Địa lí Việt Nam đang dùng, và ghi rõ nguồn ngay dưới bảng số liệu.",
+      "Tôi đã tự đọc lược đồ và tự làm hết câu hỏi biểu đồ trong sản phẩm, đồng thời kiểm tra tên địa danh khớp với bản đồ hành chính hiện hành."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Giáo án 45 phút có hoạt động khai thác Atlat + phiếu học tập in A4 kèm bảng số liệu + 3 câu hỏi miệng có đáp án."
+      },
+      {
+        "ma": "B",
+        "ten": "Atlat số và biểu đồ tương tác chạy offline",
+        "moTa": "Trang web tĩnh mở bằng nháy đúp: lược đồ SVG bấm được, biểu đồ vẽ từ bảng số liệu, 5 câu hỏi đọc biểu đồ tự chấm, in ra A4."
+      },
+      {
+        "ma": "C",
+        "ten": "Đề kiểm tra kèm ma trận, đáp án và rubric",
+        "moTa": "Ma trận 4 mức độ + đề 12 câu trắc nghiệm và 4 câu tự luận khai thác Atlat, biểu đồ + đáp án có giải thích + rubric chấm tự luận."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "tin-hoc",
+    "ten": "Tin học",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã gõ lại và chạy thật toàn bộ công thức, đoạn mã và hướng dẫn thao tác trong sản phẩm trên đúng máy, đúng phiên bản phần mềm của phòng thực hành.",
+      "Tôi đã tự làm hết 8 nhiệm vụ hoặc toàn bộ bài thực hành từ đầu đến cuối, đồng thời xoá dữ liệu mẫu và các trường hợp đặc biệt mà agent để sót."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Giáo án thực hành 45 phút chia 3 mức nhiệm vụ + phiếu học tập in A4 + 3 câu hỏi miệng về lỗi thường gặp."
+      },
+      {
+        "ma": "B",
+        "ten": "Bài luyện thao tác có tự chấm",
+        "moTa": "Ứng dụng web tĩnh mở bằng nháy đúp: 8 nhiệm vụ tăng dần độ khó, máy chấm và giải thích ngay, lưu tiến độ trên máy, in được ra A4."
+      },
+      {
+        "ma": "C",
+        "ten": "Đề kiểm tra kèm ma trận, đáp án và rubric",
+        "moTa": "Ma trận 4 mức độ tách lí thuyết và thực hành + đề 15 câu trắc nghiệm và 3 bài thực hành trên máy + đáp án theo điểm chấm + rubric."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "cong-nghe",
+    "ten": "Công nghệ",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã tự tay làm thử bài thực hành từ bước đầu đến bước cuối, đối chiếu thứ tự các bước với sách giáo khoa và xác nhận thiết bị thật của trường làm được như hướng dẫn.",
+      "Tôi đã rà mọi chỗ liên quan đến điện, dao, nhiệt và hoá chất để bảo đảm mỗi bước đều có cảnh báo an toàn cụ thể, và đã xoá những dụng cụ, vật tư mà nhà trường không có."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Giáo án 45 phút có bước kiểm tra an toàn + phiếu lắp ráp thực hành theo nhóm + 3 câu hỏi miệng có đáp án."
+      },
+      {
+        "ma": "B",
+        "ten": "Mô phỏng quy trình kèm an toàn sử dụng",
+        "moTa": "Trang web tĩnh mở bằng nháy đúp: mô phỏng từng bước lắp ráp hoặc vận hành, bấm sai bước là báo lỗi mất an toàn, có bài kiểm tra tự chấm."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ công cụ kiểm tra, đánh giá",
+        "moTa": "Ma trận 4 mức độ + đề lí thuyết và đề thực hành có thời lượng + đáp án theo từng bước + rubric chấm sản phẩm và chấm an toàn."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "giao-duc-cong-dan",
+    "ten": "Giáo dục công dân",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã đối chiếu từng câu có dẫn luật với đúng tên văn bản và quy định đang có hiệu lực, đồng thời ghi rõ mỗi chuẩn mực trong đáp án thuộc đạo đức, kỉ luật hay pháp luật.",
+      "Tôi đã đọc lại toàn bộ tình huống và câu hỏi để chắc chắn không chi tiết nào khiến học sinh bị lộ chuyện riêng của bản thân hoặc bị chạm tới hoàn cảnh gia đình các em."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Giáo án 45 phút theo hướng hình thành hành vi + phiếu xử lí tình huống in A4 + 3 câu hỏi miệng có đáp án."
+      },
+      {
+        "ma": "B",
+        "ten": "Trang xử lí tình huống có nhánh",
+        "moTa": "Trang web tĩnh mở bằng nháy đúp: chuỗi tình huống chọn cách ứng xử, mỗi lựa chọn đưa câu chuyện đi một hướng và hiện hậu quả ngay."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ công cụ kiểm tra, đánh giá",
+        "moTa": "Ma trận 4 mức độ + đề 15 câu trắc nghiệm và 2 câu tình huống tự luận + đáp án chỉ rõ chuẩn mực bị vi phạm + rubric 4 mức."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "am-nhac",
+    "ten": "Âm nhạc",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã xác minh tên tác giả, tên tác phẩm, vùng miền dân ca, nhịp và điệu thức đúng như sách giáo khoa.",
+      "Tôi đã tự hát hoặc tự làm hết phần nhạc lí trong sản phẩm và chuẩn bị sẵn file nhạc, thiết bị phát cho giờ lên lớp."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Kế hoạch bài dạy 35 phút + 1 phiếu học tập in vừa mặt A4 + tài liệu thưởng thức ngắn + 3 câu hỏi miệng có gợi ý nhận xét."
+      },
+      {
+        "ma": "B",
+        "ten": "Trang tự chấm nhạc lí cho học sinh",
+        "moTa": "Trang web tĩnh mở bằng nháy đúp: bảng kí hiệu âm nhạc, 8 câu tự chấm có phản hồi đúng/sai, xếp hình nốt theo nhịp, in ra A4 được."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ công cụ đánh giá trình diễn",
+        "moTa": "Rubric 4 tiêu chí × 4 mức mô tả nghe - nhìn được, phiếu ghi điểm cả lớp dạng bảng tính, phiếu tự đánh giá của học sinh, hướng dẫn quy đổi điểm."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "mi-thuat",
+    "ten": "Mĩ thuật",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã đối chiếu từng mô tả hoạ tiết, chất liệu, quy trình trong học liệu với vật thật và dụng cụ của lớp.",
+      "Tôi đã kiểm nguồn và quyền dùng của mọi ảnh, đồng thời thử mở trang trưng bày trên máy không có mạng."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Kế hoạch bài dạy 35 phút theo 5 hoạt động + phiếu học tập có khung vẽ in A4 + danh sách vật liệu và phương án thay thế."
+      },
+      {
+        "ma": "B",
+        "ten": "Trang trưng bày sản phẩm mĩ thuật số",
+        "moTa": "Trang web tĩnh mở bằng nháy đúp: lưới ảnh sản phẩm kèm thuyết minh chất liệu, kích thước, bộ lọc theo tổ, xem ảnh to, chú thích bản quyền."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ công cụ đánh giá sản phẩm mĩ thuật",
+        "moTa": "Rubric 4 tiêu chí × 4 mức mô tả nhìn thấy được trên sản phẩm + phiếu chấm tiết trưng bày + bảng tổng hợp cả lớp + phiếu tự nhận xét."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "giao-duc-the-chat",
+    "ten": "Giáo dục thể chất",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã thử nghiệm bài tập trên sân và chỉnh lại thời lượng, cự li, số lần lặp cho khớp với học sinh lớp mình.",
+      "Tôi đã chuẩn bị phương án điều chỉnh tải lượng, phương án khi sân không bảo đảm và kiểm tra không có tên hoặc dữ liệu sức khoẻ học sinh trong tệp nộp."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một tiết dạy",
+        "moTa": "Kế hoạch bài dạy theo thời lượng giáo viên xác nhận có sơ đồ sân tập và tải lượng + phiếu quan sát kĩ thuật + 3 trò chơi khởi động, mỗi mục ghi rõ mức an toàn."
+      },
+      {
+        "ma": "B",
+        "ten": "Công cụ theo dõi vận động đo được",
+        "moTa": "Trang tĩnh mở bằng nháy đúp: nhập chỉ số tự đo theo buổi, tự cộng thời gian và số buổi, vẽ biểu đồ tuần, in phiếu mang về nhà."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ công cụ đánh giá vận động",
+        "moTa": "Rubric 4 tiêu chí × 4 mức theo từng giai đoạn động tác + bảng chấm cả lớp + phiếu thành tích để trống cho giáo viên đo + hướng dẫn tổng hợp phản hồi."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  },
+  {
+    "slug": "hoat-dong-trai-nghiem",
+    "ten": "Hoạt động trải nghiệm, hướng nghiệp",
+    "checks": [
+      "Tôi đã chọn một nhóm, ghi rõ lớp, bài/chủ đề và yêu cầu cần đạt.",
+      "Sản phẩm đủ thành phần của nhóm đã chọn; đã mở, in hoặc chạy thử.",
+      "Dữ kiện, trích dẫn và đáp án đã đối chiếu nguồn; không còn chỗ chờ xác minh.",
+      "Không có dữ liệu thật của học sinh; ảnh minh chứng đã che thông tin cá nhân.",
+      "Tôi đã ghi ít nhất 3 quyết định rà soát, kèm minh chứng sửa hoặc lý do giữ nguyên.",
+      "Hồ sơ có đủ 4 mục; bản dành cho học sinh tách khỏi đáp án/hướng dẫn giáo viên.",
+      "Tôi đã rà mọi tình huống trong phiếu và thay hết tên thật, chi tiết thật của học sinh lớp mình bằng nhân vật giả định.",
+      "Tôi đã chạy thử hoạt động theo kịch bản và xác nhận mỗi học sinh đều có một vai, một sản phẩm dự kiến."
+    ],
+    "nhom": [
+      {
+        "ma": "A",
+        "ten": "Bộ học liệu một hoạt động",
+        "moTa": "Kế hoạch tổ chức theo 4 bước + phiếu học sinh in A4 + kịch bản điều hành từng phút + 3 cách đánh giá nhanh cuối hoạt động."
+      },
+      {
+        "ma": "B",
+        "ten": "Bảng tự đánh giá năng lực nghề nghiệp",
+        "moTa": "Trang tĩnh mở bằng nháy đúp: học sinh tự chấm theo các nhóm tiêu chí, có biểu đồ kết quả và gợi ý tìm hiểu thêm, in được phiếu ra A4."
+      },
+      {
+        "ma": "C",
+        "ten": "Bộ công cụ đánh giá hoạt động trải nghiệm",
+        "moTa": "Rubric 4 tiêu chí × 4 mức theo hành vi quan sát được + phiếu quan sát viết tay trong tiết + phiếu tự đánh giá và đánh giá bạn + bảng tổng hợp cả lớp."
+      }
+    ],
+    "rubric": [
+      {
+        "ten": "Sản phẩm sử dụng được",
+        "diem": 30
+      },
+      {
+        "ten": "Phù hợp môn học",
+        "diem": 25
+      },
+      {
+        "ten": "Kiểm chứng và hiệu đính",
+        "diem": 20
+      },
+      {
+        "ten": "Hồ sơ câu lệnh",
+        "diem": 15
+      },
+      {
+        "ten": "Trình bày và tổ chức",
+        "diem": 10
+      }
+    ]
+  }
+]

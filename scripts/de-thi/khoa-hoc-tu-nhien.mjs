@@ -3,10 +3,10 @@ export default {
   ten: "Khoa học tự nhiên",
   moTaNgan: "Tìm hiểu tự nhiên qua quan sát, thí nghiệm và chứng cứ",
   goiY: [
-    "Chủ đề Chất và sự biến đổi của chất — KHTN 8, học kì 2: phản ứng hoá học và định luật bảo toàn khối lượng",
-    "Chủ đề Lực và chuyển động — KHTN 8, học kì 1: áp suất trong chất lỏng",
-    "Chủ đề Con người và sức khoẻ — KHTN 8, học kì 1: dinh dưỡng và tiêu hoá ở người",
-    "Chủ đề Thế giới sống — KHTN 6, học kì 1: tế bào và sự lớn lên, phân chia của tế bào",
+    "Chủ đề Chất và sự biến đổi của chất — KHTN 8: phản ứng hoá học và định luật bảo toàn khối lượng",
+    "Chủ đề Lực và chuyển động — KHTN 8: áp suất trong chất lỏng",
+    "Chủ đề Con người và sức khoẻ — KHTN 8: dinh dưỡng và tiêu hoá ở người",
+    "Chủ đề Thế giới sống — KHTN 6: tế bào và sự lớn lên, phân chia của tế bào",
   ],
   nhom: [
     {
