@@ -101,3 +101,10 @@ Gói Ngữ văn hiện tại gồm cả studio sáu công việc và tệp Offic
 Sharing policy (03 December 2026): only the current Web Slide and its Web-only offline package are shared. Current synchronized course PPTX/PDF copies are local instructor files; their public files, ZIP, metadata and download controls were withdrawn. Old archived versions remain unchanged.
 
 Không gian trực quan: `/truc-quan/` có 21 mẫu web tương tác thuộc 13 nhóm môn, từ Mầm non đến THPT. Mỗi mẫu gồm trải nghiệm, tổ chức lớp học, prompt và tự đối chiếu; tải từng HTML hoặc gói Web ngoại tuyến. Dựng lại bằng `scripts/build_visual_library.py`.
+
+## Studio học liệu sáng tạo theo môn · 03/12/2026
+[Mở Studio](https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/) · mã nguồn `docs/studio/`, nội dung `scripts/studio_data/`, dựng bằng `scripts/build_studio.py` (cần Python 3.12+), kiểm thử bằng `scripts/qa_studio.mjs` (thêm `--thumbs` để chụp lại ảnh xem trước).
+
+Bộ Essential gồm **60 học liệu tương tác cho 12 môn** (mỗi môn 5, Ngữ văn giữ không gian riêng 60 tài nguyên), dùng 11 kiểu sản phẩm: mô phỏng tham số, dòng thời gian, tình huống rẽ nhánh, phân loại, dự đoán, sơ đồ, quy trình, thẻ ghi nhớ, xưởng nhịp điệu, phối màu và phiếu đánh giá. Mỗi sản phẩm có trang chạy riêng (`studio/san-pham/`), ảnh chụp thật, 5 loại Prompt viết riêng (Quick, Master 15 phần, Filled, Refinement, Verification), Prompt Builder có báo trường thiếu, hướng dẫn tổ chức lớp, ba biến thể, checklist kiểm chứng theo môn, nguồn và giới hạn.
+
+Giới hạn: chưa có bộ Creative/Advanced; không gọi AI; chưa đo hiệu quả học tập; chưa thử với học sinh. Âm thanh ở môn Âm nhạc là âm tổng hợp, đã kiểm thao tác bật tắt nhưng chưa nghe thử bằng loa. Khối lớp chỉ là gợi ý, giáo viên đối chiếu chương trình và sách giáo khoa. Nhân vật, số liệu tình huống là hư cấu và có nhãn.
