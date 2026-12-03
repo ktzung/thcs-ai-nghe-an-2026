@@ -49,38 +49,7 @@ def check(folder):
  return public,report
 
 def publish(folder,public):
- dest=DOCS/public['base'];dest.mkdir(parents=True,exist_ok=True)
- for c in public['chapters']:
-  for kind in ['pptx','pdf']:shutil.copy2(folder/c[kind],dest/c[kind])
- (dest/'manifest.json').write_text(json.dumps(public,ensure_ascii=False,indent=2))
- with zipfile.ZipFile(dest/public['bundle'],'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
-  for c in public['chapters']:
-   for kind in ['pptx','pdf']:z.write(dest/c[kind],c[kind])
-  font_root=Path('/Users/ktdung/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libreoffice-headless/libreoffice/LibreOfficeDev.app/Contents/Resources/fonts/truetype')
-  fonts=[font_root/f'NotoSans-{name}.ttf' for name in ['Regular','Bold','Italic','BoldItalic']]
-  for font in fonts:
-   if font.exists():z.write(font,'Fonts/'+font.name)
-  # Read the supplied font's own copyright and license name records.
-  font=fonts[0].read_bytes();records=struct.unpack_from('>H',font,4)[0];name_offset=None
-  for i in range(records):
-   tag,_,offset,_=struct.unpack_from('>4sIII',font,12+i*16)
-   if tag==b'name':name_offset=offset;break
-  assert name_offset is not None
-  _,count,strings=struct.unpack_from('>HHH',font,name_offset);license_parts=[]
-  for i in range(count):
-   platform,encoding,language,name_id,length,offset=struct.unpack_from('>HHHHHH',font,name_offset+6+i*12)
-   if name_id not in [0,13,14]:continue
-   data=font[name_offset+strings+offset:name_offset+strings+offset+length]
-   text=data.decode('utf-16-be' if platform in [0,3] else 'mac_roman')
-   if text not in license_parts:license_parts.append(text)
-  assert any('OFL' in value or 'Open Font License' in value for value in license_parts),'Font license missing'
-  z.writestr('Fonts/LICENSE.txt','\n\n'.join(license_parts))
-  z.writestr('HUONG_DAN.txt','BÀI GIẢNG ĐỒNG BỘ WEB SLIDE · NGHỆ AN 2026\n\nMỗi chuyên đề có PowerPoint chỉnh sửa được và PDF để đọc/in.\nSố trang gồm 1 bìa chuyên đề + các slide nội dung.\nPowerPoint sử dụng Noto Sans. Nếu máy chưa có font, cài các tệp TTF trong Fonts trước khi chỉnh sửa để giữ bố cục. PDF đã nhúng font.\nNguồn hiện hành: https://ktzung.github.io/thcs-ai-nghe-an-2026/bai-giang/\nCác tệp cũ được giữ trong Phiên bản trước, không dùng như bản hiện hành.\n')
- data='window.COURSE_DOWNLOADS = '+json.dumps(public,ensure_ascii=False,separators=(',',':'))+';\n'
- author=ROOT.parent/'THCS_AI_PEDAGOGY_TRAINING/10_WEB_SLIDES/assets/downloads-data.js'
- if author.parent.exists():author.write_text(data)
- (DOCS/'bai-giang/assets/downloads-data.js').write_text(data)
- print('Published',dest)
+ raise RuntimeError('Web-only sharing: PPTX/PDF remain local. Public export is disabled by the instructor.')
 
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('folder',type=Path);parser.add_argument('--publish',action='store_true');args=parser.parse_args()

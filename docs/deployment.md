@@ -99,7 +99,7 @@ Local verification: 260 browser assertions across fourteen pages at 375/768/1024
 
 ## Primary Web slides · 3 December 2026
 
-`/bai-giang/` is the primary lecture, copied byte-for-byte from `THCS_AI_PEDAGOGY_TRAINING/10_WEB_SLIDES/index.html` and `assets/`. The extractor under `build/` is not public. It contains 132 content slides and 140 viewer screens, with chapter entry screens 3, 26, 49, 74, 97, 120. The homepage, course iframe, chapter cards and resource catalog use this deck. The ZIP `resources/slides/Bai_giang_Web_THCS_2026.zip` contains the same runtime and local fonts; unzip and open `index.html`. The Web-only ZIP contains the viewer and fonts. Current, editable PowerPoint and PDF exports are also available separately per chapter and as a combined download bundle.
+`/bai-giang/` is the primary lecture, copied byte-for-byte from `THCS_AI_PEDAGOGY_TRAINING/10_WEB_SLIDES/index.html` and `assets/`. The extractor under `build/` is not public. It contains 132 content slides and 140 viewer screens, with chapter entry screens 3, 26, 49, 74, 97, 120. The homepage, course iframe, chapter cards and resource catalog use this deck. The ZIP `resources/slides/Bai_giang_Web_THCS_2026.zip` contains the same runtime and local fonts; unzip and open `index.html`. The Web-only ZIP contains the viewer and fonts. Current editable PowerPoint/PDF exports are retained locally for the instructor and are not published.
 
 Regenerate the integration and ZIP with:
 
@@ -116,26 +116,10 @@ Older course pages, the V5 resource catalog, PDFs, slide previews and releases a
 Validate with `python3 scripts/check_primary_course.py`, JS syntax checks, and browser checks for the homepage, embedded/standalone presentation, all six chapter links, search/keyboard controls, mobile layout and current resource filters. Publish through the existing `main` → `/docs` Pages build, and require its commit to match the pushed commit before declaring success.
 
 
-## Synchronized PowerPoint/PDF downloads · 3 December 2026
+## Local synchronized PowerPoint/PDF copies · 3 December 2026
 
-The current downloadable files are under `resources/slides/web-20261203/`. Each includes its existing Web chapter divider followed by its content: 23/23/25/23/23/21 pages, 138 in total. The full Web viewer remains 140 screens because it also has a whole-course cover and agenda. Old V5/TRAINING files and releases stay outside the current download UI.
+The six native exports remain in the instructor's local `02_PRESENTATIONS/Ban_dong_bo_Web_20261203` folder outside this repository's Pages source. Page counts including chapter dividers are 23/23/25/23/23/21. The authoring and parity-check scripts remain available for local maintenance; public publication through `publish_course_exports.py --publish` is disabled. Never restore the former `resources/slides/web-20261203/` folder or download controls without a new instructor instruction.
 
-`scripts/export_web_course.mjs` uses the local Web page as its document layout source, including effective text wrapping, hidden duplicate bullets, contrast, shape positions and icons. It creates editable PowerPoint text and shapes with Artifact Tool, preserves the original instructor notes cached in `scripts/course_presenter_notes.json`, and validates each saved PPTX with the first-party finalizer. The PDFs are converted from those same saved PPTX files with LibreOffice, with embedded fonts. Decorative chapter backgrounds are images; body text and diagrams remain native editable PowerPoint elements.
+## Web-only course sharing · 03 December 2026
 
-Build privately under `.build/course-exports` with the bundled runtime Node/Python and installed LibreOffice. Set `EXPORT_REVISION` to a new directory name; optional `EXPORT_CHAPTER=CD01` restricts a run. `REUSE_LAYOUT=1` may be used only when the Web content/style and private layout cache have not changed. Rebuild the cache after any slide-renderer or content change.
-
-```sh
-node --max-old-space-size=8192 scripts/export_web_course.mjs
-python3 scripts/publish_course_exports.py .build/course-exports/final/<revision>
-# Render and inspect the PDF pages before publishing their copies.
-python3 scripts/publish_course_exports.py .build/course-exports/final/<revision> --publish
-python3 scripts/promote_web_slides.py
-python3 scripts/check_primary_course.py
-python3 scripts/check_course_downloads.py
-```
-
-The publisher verifies every native PPTX text fragment against the rendered Web source, per-page PDF content with Poppler, page counts, file hashes and editable text. PDF comparison normalizes prose bullet dashes lost by font extraction while preserving numeric minus/range signs; native PPTX text comparison stays exact after whitespace normalization. Private PNGs and validation receipts are not public website files. All 138 PDF pages were rendered, with 55,261 extracted word boxes inside their page bounds.
-
-`manifest.json` binds the 12 files to the SHA-256 of the canonical Web deck, renderer and slide CSS. `promote_web_slides.py` refuses stale exports or changed file bytes. It adds current links to module cards, resource entries and the embedded viewer. The parent viewer follows the child frame's hash, so downloads track the chapter actually being viewed. The standalone viewer uses `downloads-data.js` and an accessible download dialog, with current-chapter highlighting. The portable Web viewer uses public online download URLs when opened as a local file.
-
-The combined ZIP includes all six pairs, four Noto Sans TTF faces and their license; install the fonts before editing on machines that do not already have Noto Sans. PDF readers use the embedded fonts. No survey data or server settings are changed.
+Instructor correction supersedes the native export publication instructions above. The current course exposes only Web Slide links and its Web-only ZIP. Current synchronized PPTX/PDF exports and their bundle/manifest were removed from `/docs`; local instructor copies are retained outside the Pages source. `publish_course_exports.py --publish` refuses public export. Do not reintroduce Office/PDF controls or bundle links when rebuilding. Older archive files and Git history are not erased; hiding/withdrawing current files does not revoke previously downloaded copies. Run `check_course_downloads.py` to verify this contract and `check_primary_course.py` to verify the current Web course.
