@@ -470,6 +470,8 @@
   function renderSourceSlide(s) {
     var sl = el('section', 'sl sl-fade');
     sl.setAttribute('data-src', s._code || s.code || '');
+    sl.setAttribute('role', 'group');
+    sl.setAttribute('aria-label', (s._code ? s._code + ' — ' : '') + (s.title || ''));
     var frag = document.createDocumentFragment();
     var mods = s._mods || {};
     var sh = s.shapes || [];
