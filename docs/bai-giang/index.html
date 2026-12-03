@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Phát triển năng lực số &amp; sư phạm số thích ứng · THCS Nghệ An 2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23073B83'/%3E%3Cpath d='M8 22V10h3l5 7 5-7h3v12h-3v-7l-5 6-5-6v7z' fill='%23E5A038'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="app">
+
+  <div id="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <div id="stagewrap">
+    <main id="stage" aria-live="polite" aria-label="Khu vực trình chiếu"></main>
+  </div>
+
+  <div id="brand" aria-hidden="true">
+    <span class="brand-dot"></span>
+    <span>THCS · Nghệ An 2026</span>
+  </div>
+
+  <nav id="dock" aria-label="Điều khiển trình chiếu">
+    <button id="prevBtn" class="dock-btn icon" title="Slide trước (←)" aria-label="Slide trước">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div id="pos" aria-live="polite">
+      <b id="posNum">—</b>
+      <span id="posCh">Bìa</span>
+    </div>
+
+    <button id="nextBtn" class="dock-btn icon" title="Slide tiếp (→)" aria-label="Slide tiếp">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <span class="dock-sep" aria-hidden="true"></span>
+
+    <button id="menuBtn" class="dock-btn text" title="Mục lục (M)" aria-label="Mở mục lục">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Mục lục</span>
+    </button>
+
+    <button id="fsBtn" class="dock-btn icon" title="Toàn màn hình (F)" aria-label="Bật/tắt toàn màn hình">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <button id="helpBtn" class="dock-btn icon" title="Phím tắt (?)" aria-label="Trợ giúp phím tắt">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 9.3a2.6 2.6 0 1 1 3.7 2.4c-.8.4-1.2 1-1.2 1.9v.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.2" r=".9" fill="currentColor"/></svg>
+    </button>
+  </nav>
+
+  <div id="rotateTip" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4 7h10a4 4 0 0 1 0 8H9M7 4L4 7l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Xoay ngang thiết bị để xem slide lớn hơn
+  </div>
+
+  <div id="scrim" hidden></div>
+
+  <aside id="menu" aria-label="Mục lục bài giảng" hidden>
+    <header class="menu-head">
+      <div class="menu-title">
+        <span>Mục lục</span>
+        <small id="menuCount"></small>
+      </div>
+      <button id="menuClose" class="ghost-btn" aria-label="Đóng mục lục">✕</button>
+    </header>
+    <div class="menu-search">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search" type="search" placeholder="Tìm slide, từ khóa…" autocomplete="off" spellcheck="false">
+      <kbd>/</kbd>
+    </div>
+    <div id="menuList" class="menu-list"></div>
+  </aside>
+
+  <div id="help" role="dialog" aria-modal="true" aria-label="Phím tắt" hidden>
+    <div class="help-card">
+      <header>
+        <h2>Điều khiển trình chiếu</h2>
+        <button id="helpClose" class="ghost-btn" aria-label="Đóng">✕</button>
+      </header>
+      <dl class="keys">
+        <div><dt><kbd>→</kbd><kbd>↓</kbd><kbd>Space</kbd></dt><dd>Slide tiếp theo</dd></div>
+        <div><dt><kbd>←</kbd><kbd>↑</kbd></dt><dd>Slide trước</dd></div>
+        <div><dt><kbd>Home</kbd><kbd>End</kbd></dt><dd>Về bìa / slide cuối</dd></div>
+        <div><dt><kbd>M</kbd> hoặc <kbd>/</kbd></dt><dd>Mở mục lục &amp; tìm kiếm</dd></div>
+        <div><dt><kbd>F</kbd></dt><dd>Toàn màn hình</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>Bảng phím tắt này</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>Đóng bảng / thoát toàn màn hình</dd></div>
+      </dl>
+      <p class="help-foot">Vuốt ngang trên thiết bị cảm ứng để chuyển slide. Địa chỉ có dạng <code>#12</code> để mở thẳng một slide.</p>
+    </div>
+  </div>
+
+</div>
+
+<script src="assets/deck.js"></script>
+<script src="assets/icons.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
