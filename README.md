@@ -99,3 +99,5 @@ Có 60 ảnh WebP xem trước thực tế, 120 PDF giáo viên/học sinh và 3
 Gói Ngữ văn hiện tại gồm cả studio sáu công việc và tệp Office gốc; bộ xưởng 13 môn được đồng bộ qua bộ tích hợp. Các bản trước giữ ở `Ngu_van_sang_tao_v1.zip`, `Bo_san_pham_13_mon_v4_UI.zip` và danh mục Phiên bản trước. Xem `docs/deployment.md` để tái tạo; hồ sơ kiểm định chỉ ghi kết quả có bằng chứng, không tự chứng nhận điểm chất lượng hay hiệu quả học tập.
 
 Sharing policy (03 December 2026): only the current Web Slide and its Web-only offline package are shared. Current synchronized course PPTX/PDF copies are local instructor files; their public files, ZIP, metadata and download controls were withdrawn. Old archived versions remain unchanged.
+
+Không gian trực quan: `/truc-quan/` có 21 mẫu web tương tác thuộc 13 nhóm môn, từ Mầm non đến THPT. Mỗi mẫu gồm trải nghiệm, tổ chức lớp học, prompt và tự đối chiếu; tải từng HTML hoặc gói Web ngoại tuyến. Dựng lại bằng `scripts/build_visual_library.py`.

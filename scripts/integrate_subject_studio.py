@@ -36,3 +36,7 @@ print('Integrated subject studio hub, 13 links, resource catalog and sitemap.')
 
 from integrate_literature_lab import integrate as integrate_literature
 integrate_literature()
+
+if (ROOT/'docs/truc-quan/index.html').exists():
+    from build_visual_library import integrate as integrate_visual
+    integrate_visual()

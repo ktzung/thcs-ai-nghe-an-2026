@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
 BASE = 'https://ktzung.github.io/thcs-ai-nghe-an-2026/'
 E = lambda value: html.escape(str(value), quote=True)
-MARKER = 'primary-web-only-20261203'
+MARKER = 'web-only-visuals-20261203'
 ZIP_NAME = 'resources/slides/Bai_giang_Web_THCS_2026.zip'
 
 def section(page, section_id):

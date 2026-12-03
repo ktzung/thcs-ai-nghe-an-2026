@@ -108,9 +108,13 @@ def package():
         for p in sorted((ROOT/'docs/assets/fonts').glob('*')):
             if p.is_file():z.write(p,p.relative_to(ROOT/'docs'))
         z.write(ROOT/'docs/assets/favicon.svg','assets/favicon.svg')
-        for name in ['style.css','ui.css','ui.js']:
+        for name in ['style.css','ui.css','ui.js','visual-entry.css']:
             p=ROOT/'docs/assets'/name
             if p.exists():z.write(p,'assets/'+name)
+        visual=ROOT/'docs/truc-quan'
+        if visual.exists():
+            for p in sorted(visual.rglob('*')):
+                if p.is_file():z.write(p,p.relative_to(ROOT/'docs'))
         guide=ROOT/'docs/resources/subject-studio/HUONG_DAN.md'
         if guide.exists():z.writestr('resources/subject-studio/HUONG_DAN.md',guide.read_text().replace('[Tải bộ ngoại tuyến](Bo_san_pham_13_mon.zip)','Bản ngoại tuyến đã giải nén').replace('(Bo_san_pham_13_mon_v1.zip)','('+BASE+'resources/subject-studio/Bo_san_pham_13_mon_v1.zip)').replace('(Bo_san_pham_13_mon_v2.zip)','('+BASE+'resources/subject-studio/Bo_san_pham_13_mon_v2.zip)').replace('(Bo_san_pham_13_mon_v3_Office.zip)','('+BASE+'resources/subject-studio/Bo_san_pham_13_mon_v3_Office.zip)'))
         office_guide=ROOT/'docs/resources/subject-studio/TEP_WORD_POWERPOINT_PDF.md'

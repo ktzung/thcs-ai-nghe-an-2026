@@ -127,5 +127,8 @@ def upgrade():
     integrate()
     from promote_web_slides import promote
     promote()
+    if (ROOT/'docs/truc-quan/index.html').exists():
+        from build_visual_library import integrate as integrate_visual
+        integrate_visual()
     print('Task-first UI applied; primary Web slides promoted and older versions archived.')
 if __name__=='__main__':upgrade()
