@@ -1,0 +1,92 @@
+{
+  "version": "2026.12.03",
+  "sourceHash": "c0eeb2247bcf91952ffc4af160465ca514ec9d0ed3f68ce3c606b508db946d42",
+  "base": "resources/slides/web-20261203/",
+  "bundle": "Bai_giang_6_chuyen_de_PPTX_PDF.zip",
+  "chapters": [
+    {
+      "id": "CD01",
+      "title": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+      "contentSlides": 22,
+      "pages": 23,
+      "webStart": 3,
+      "pptx": "CD01_Web_2026.pptx",
+      "pdf": "CD01_Web_2026.pdf",
+      "sourceHash": "c0eeb2247bcf91952ffc4af160465ca514ec9d0ed3f68ce3c606b508db946d42",
+      "pptxBytes": 839419,
+      "pdfBytes": 1680652,
+      "pptxSha256": "d4aad4ac116e21a99c69547b1895198caa995d61d1057bf233933936738110e8",
+      "pdfSha256": "3692c7cc7e5124f7eddc65b83656f980e2aafbfa75b091eb45f467c818213dda"
+    },
+    {
+      "id": "CD02",
+      "title": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+      "contentSlides": 22,
+      "pages": 23,
+      "webStart": 26,
+      "pptx": "CD02_Web_2026.pptx",
+      "pdf": "CD02_Web_2026.pdf",
+      "sourceHash": "c0eeb2247bcf91952ffc4af160465ca514ec9d0ed3f68ce3c606b508db946d42",
+      "pptxBytes": 820985,
+      "pdfBytes": 1465197,
+      "pptxSha256": "2a021e5bade8bbb59d48253195b92d145e306ec0d1a708cc3b1db322e1fef01a",
+      "pdfSha256": "d764bc2a5c14b2734e660fc943c19c71cc033de5ae25547fffd516fa56eb7a36"
+    },
+    {
+      "id": "CD03",
+      "title": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+      "contentSlides": 24,
+      "pages": 25,
+      "webStart": 49,
+      "pptx": "CD03_Web_2026.pptx",
+      "pdf": "CD03_Web_2026.pdf",
+      "sourceHash": "c0eeb2247bcf91952ffc4af160465ca514ec9d0ed3f68ce3c606b508db946d42",
+      "pptxBytes": 941474,
+      "pdfBytes": 1804413,
+      "pptxSha256": "8d0bfbd063f59fa6064f7aaf9b82722bca74e50f21fd67b3758accff27a417f7",
+      "pdfSha256": "ddd0839fd89d60a9eb04ba86b4bd9784eefd5ab93c20550c5be975f1a1f870fe"
+    },
+    {
+      "id": "CD04",
+      "title": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+      "contentSlides": 22,
+      "pages": 23,
+      "webStart": 74,
+      "pptx": "CD04_Web_2026.pptx",
+      "pdf": "CD04_Web_2026.pdf",
+      "sourceHash": "c0eeb2247bcf91952ffc4af160465ca514ec9d0ed3f68ce3c606b508db946d42",
+      "pptxBytes": 808147,
+      "pdfBytes": 1437947,
+      "pptxSha256": "a444fbfe2781b8d3b3f0a3a85c6b24b970bab37ff4d4436a4d798d9b7a3d7ac8",
+      "pdfSha256": "7de29d0daefdf50df255b4c3c839610a907d92090afbcdd03b58c4a868a42a4b"
+    },
+    {
+      "id": "CD05",
+      "title": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+      "contentSlides": 22,
+      "pages": 23,
+      "webStart": 97,
+      "pptx": "CD05_Web_2026.pptx",
+      "pdf": "CD05_Web_2026.pdf",
+      "sourceHash": "c0eeb2247bcf91952ffc4af160465ca514ec9d0ed3f68ce3c606b508db946d42",
+      "pptxBytes": 784548,
+      "pdfBytes": 1349920,
+      "pptxSha256": "1e0902c2fb5463860472d4dc80256ecee70ba91162e7c85f527fc5f2b10e6e9c",
+      "pdfSha256": "e4c944052f40a85137f0e85eb4357a028c056446e2295a22837fb2c6fd044ea2"
+    },
+    {
+      "id": "CD06",
+      "title": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+      "contentSlides": 20,
+      "pages": 21,
+      "webStart": 120,
+      "pptx": "CD06_Web_2026.pptx",
+      "pdf": "CD06_Web_2026.pdf",
+      "sourceHash": "c0eeb2247bcf91952ffc4af160465ca514ec9d0ed3f68ce3c606b508db946d42",
+      "pptxBytes": 724539,
+      "pdfBytes": 1503910,
+      "pptxSha256": "8a9d247ddc24ad0b6630217abeb38832b89cba74814af9a6fd23c312876775e0",
+      "pdfSha256": "7f76675c8de006ef88348b94b9c1929231d47879afa7d5bde504330ba97a145d"
+    }
+  ]
+}

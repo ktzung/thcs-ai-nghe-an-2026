@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
 ROOT=Path(__file__).resolve().parents[1];DOCS=ROOT/'docs';sys.path.insert(0,str(ROOT/'scripts'))
-from promote_web_slides import assignment
+from promote_web_slides import assignment,MARKER
 catalog=(DOCS/'data/catalog.js').read_text();modules=assignment(catalog,'COURSE_MODULES')[0];resources=assignment(catalog,'COURSE_RESOURCES')[0]
 deck=json.loads((DOCS/'bai-giang/assets/deck.js').read_text().split('=',1)[1].strip().removesuffix(';'))
 assert len(deck['slides'])==132 and len(deck['chapters'])==6
@@ -37,7 +37,7 @@ for name in paths:
  if name in ['index.html','khoa-hoc.html','hoc-lieu.html']:
   assert not re.search(r'href="(?:resources/slides/(?:CD0[1-6]|Bai_giang_Tong_hop|Slide_mo_dau)|https://github.com/ktzung/thcs-ai-nghe-an-2026/releases/)',content),name
   assert 'src="data/slides.js"' not in content,name
-  assert 'data/catalog.js?v=primary-web-20261203' in content,name
+  assert 'data/catalog.js?v='+MARKER in content,name
  for href in parser.links:
   url=urlparse(urljoin(base,href))
   if url.hostname!='check.example':continue

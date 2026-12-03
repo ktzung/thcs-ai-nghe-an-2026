@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
 BASE = 'https://ktzung.github.io/thcs-ai-nghe-an-2026/'
 E = lambda value: html.escape(str(value), quote=True)
-MARKER = 'primary-web-20261203'
+MARKER = 'primary-web-exports-20261203'
 ZIP_NAME = 'resources/slides/Bai_giang_Web_THCS_2026.zip'
 
 def section(page, section_id):
@@ -70,16 +70,36 @@ def promote(source=None):
         previous = previous.replace('</head>', '<meta name="robots" content="noindex"></head>', 1)
         previous = re.sub(r'<link rel="canonical"[^>]+>', '', previous)
         archive.write_text(previous)
+    downloads_path = DOCS/'resources/slides/web-20261203/manifest.json'
+    downloads = json.loads(downloads_path.read_text()) if downloads_path.exists() else None
+    if downloads:
+        digest = hashlib.sha256()
+        for name in ['assets/deck.js','assets/app.js','assets/style.css']:
+            digest.update((dest/name).read_bytes())
+        if digest.hexdigest() != downloads['sourceHash']:
+            raise ValueError('PowerPoint/PDF exports are stale; export and validate the current Web slides first.')
     modules, _, _ = assignment(catalog, 'COURSE_MODULES')
     by_id = {m['id']:m for m in modules}
     for ch in chapters:
         m = by_id[ch['id']]
         m.update(title=ch['title'], pages=ch['actualCount'], web='bai-giang/#'+str(ch['start']), webSlide=ch['start'])
+        m.pop('downloads', None)
+        if downloads:
+            item = next(d for d in downloads['chapters'] if d['id'] == ch['id'])
+            m['downloads'] = {'pptx':downloads['base']+item['pptx'],'pdf':downloads['base']+item['pdf'],'pages':item['pages']}
+            for kind in ['pptx','pdf']:
+                if hashlib.sha256((DOCS/m['downloads'][kind]).read_bytes()).hexdigest() != item[kind+'Sha256']:
+                    raise ValueError('Download file differs from validated export: '+item['id']+' '+kind)
     resources, _, _ = assignment(catalog, 'COURSE_RESOURCES')
     legacy = {'full', 'sixQR', 'surveyQR', *(c['id'] for c in chapters)}
     resources = [r for r in resources if r['id'] not in legacy and not r['id'].startswith('web-')]
     web_resources = [{'id':'web-main','title':'Bài giảng chính · 6 chuyên đề','description':f'{content_count} slide nội dung, {total} màn hình trình chiếu. Có mục lục, tìm kiếm, phím tắt và toàn màn hình.','kind':'Bài giảng','themes':[], 'links':[{'label':'Mở bài giảng Web','href':'bai-giang/','bytes':0},{'label':'Tải bản Web ngoại tuyến · ZIP','href':ZIP_NAME,'bytes':0}]}]
     web_resources += [{'id':'web-'+c['id'],'title':c['id']+' · '+c['title'],'description':f"{c['session']} · {c['actualCount']} slide nội dung. "+by_id[c['id']]['description'],'kind':'Bài giảng','themes':[c['id']], 'links':[{'label':'Mở chuyên đề','href':by_id[c['id']]['web'],'bytes':0}]} for c in chapters]
+    if downloads:
+        web_resources[0]['links'].append({'label':'Tải PowerPoint + PDF · 6 chuyên đề · ZIP','href':downloads['base']+downloads['bundle'],'bytes':(DOCS/downloads['base']/downloads['bundle']).stat().st_size,'download':True})
+        for entry in web_resources[1:]:
+            item = next(d for d in downloads['chapters'] if entry['id'] == 'web-'+d['id'])
+            entry['links'] += [{'label':'Tải '+('PowerPoint' if kind=='pptx' else 'PDF'),'href':downloads['base']+item[kind],'bytes':item[kind+'Bytes'],'download':True} for kind in ['pptx','pdf']]
     catalog = replace_assignment(catalog, 'COURSE_MODULES', modules)
     catalog = replace_assignment(catalog, 'COURSE_RESOURCES', web_resources+resources)
     catalog_path.write_text(catalog)
@@ -93,7 +113,7 @@ def promote(source=None):
     head = head.replace('</head>', f'<link rel="stylesheet" href="assets/course-viewer.css?v={MARKER}"><script defer src="assets/course-viewer.js?v={MARKER}"></script></head>')
     banner = f'''<section class="page-banner wrap"><p class="breadcrumb"><a href="index.html">Trang chủ</a> / Khóa học</p><p class="eyebrow">BÀI GIẢNG CHÍNH · 3 NGÀY · 6 CHUYÊN ĐỀ</p><h1>Học theo chuyên đề.<br>Thực hành qua sản phẩm.</h1><p>{content_count} slide nội dung, {total} màn hình gồm bìa và trang chuyển chuyên đề. Xem trực tiếp, tìm kiếm và mở đúng phần cần học.</p><div class="primary-course-actions"><a class="button primary" href="bai-giang/">Mở bài giảng chính</a><a class="button outline" href="{ZIP_NAME}" download>Tải bài giảng Web · ZIP</a></div><div data-lecturer-inline hidden></div></section>'''
     options = ''.join(f'<option value="{c["start"]}">{c["id"]} · {E(c["title"])}</option>' for c in chapters)
-    viewer = f'''<section class="section wrap primary-course" id="xem-slide" data-primary-course="{MARKER}"><div class="section-heading"><div><p class="eyebrow">TRÌNH CHIẾU TRỰC TIẾP</p><h2>Một bài giảng.<br>Trọn mạch sáu buổi.</h2></div><p>Dùng Mục lục để tìm slide; phím trái/phải để chuyển trang. Trên điện thoại, mở bài giảng riêng và xoay ngang để xem lớn hơn.</p></div><div class="primary-course-toolbar"><label for="primary-chapter">Mở nhanh chuyên đề<select id="primary-chapter"><option value="1">Bìa toàn khóa</option><option value="2">Mục lục 6 chuyên đề</option>{options}</select></label><a class="button primary" id="primary-open" href="bai-giang/#1" target="_blank" rel="noopener">Mở riêng để trình chiếu</a></div><iframe class="primary-course-frame" id="primary-course-frame" src="bai-giang/#1" title="Bài giảng chính: Phát triển năng lực số và sư phạm số thích ứng" allow="fullscreen" allowfullscreen></iframe><noscript><p><a href="bai-giang/">Mở trực tiếp bài giảng Web</a>. Trình chiếu tương tác cần JavaScript.</p></noscript></section>'''
+    viewer = f'''<section class="section wrap primary-course" id="xem-slide" data-primary-course="{MARKER}"><div class="section-heading"><div><p class="eyebrow">TRÌNH CHIẾU TRỰC TIẾP</p><h2>Một bài giảng.<br>Trọn mạch sáu buổi.</h2></div><p>Dùng Mục lục để tìm slide; phím trái/phải để chuyển trang. Trên điện thoại, mở bài giảng riêng và xoay ngang để xem lớn hơn.</p></div><div class="primary-course-toolbar"><label for="primary-chapter">Mở nhanh chuyên đề<select id="primary-chapter"><option value="1">Bìa toàn khóa</option><option value="2">Mục lục 6 chuyên đề</option>{options}</select></label><a class="button primary" id="primary-open" href="bai-giang/#1" target="_blank" rel="noopener">Mở riêng để trình chiếu</a></div><div class="primary-file-actions" id="primary-files" hidden><a class="button outline" data-format="pptx" download>Tải PowerPoint chuyên đề</a><a class="button outline" data-format="pdf" download>Tải PDF chuyên đề</a></div><iframe class="primary-course-frame" id="primary-course-frame" src="bai-giang/?v={MARKER}#1" title="Bài giảng chính: Phát triển năng lực số và sư phạm số thích ứng" allow="fullscreen" allowfullscreen></iframe><noscript><p><a href="bai-giang/">Mở trực tiếp bài giảng Web</a>. Trình chiếu tương tác cần JavaScript.</p></noscript></section>'''
     roadmap = '''<section class="section wrap" id="chuong-trinh"><div class="section-heading"><div><p class="eyebrow">LỘ TRÌNH 6 CHUYÊN ĐỀ</p><h2>Từ hiểu đúng<br>đến làm được trong lớp học.</h2></div><p>Chọn chuyên đề để mở bài giảng chính tại đúng phần. Dùng kho mẫu liên quan để tạo và đối chiếu sản phẩm thực hành.</p></div><div class="module-grid" id="module-grid"></div></section>'''
     intro = section(course, 'gioi-thieu').replace('Website tập hợp bản trình chiếu V5, kho Master Prompt V4 và các sổ tay, công cụ nền V3. Mỗi tài nguyên ghi rõ định dạng và phiên bản để thầy cô lựa chọn.', 'Bài giảng Web hiện hành đi cùng kho Master Prompt, sổ tay và công cụ thực hành. Chọn chuyên đề, xem mẫu rồi tạo sản phẩm phù hợp với lớp học.')
     lecturer = section(course, 'giang-vien')
