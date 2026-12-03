@@ -1,0 +1,16 @@
+RES=[
+dict(id='LAB21',flag=True,t='Xưởng tranh đối xứng',en='Symmetry Pixel Studio',g=[6,7,8],topic='Đối xứng trục, đối xứng tâm và hoa văn lặp trong tạo hình',lv=2,min=35,
+ stage=['Khám phá','Sáng tạo','Mở rộng'],cog=['Hiểu','Vận dụng','Sáng tạo'],
+ prob='Học sinh vẽ hoa văn đối xứng bằng mắt nên thường lệch, và khó kiểm chứng mình đã làm đối xứng chưa.',diff='Tô một nửa, phần còn lại tự phản chiếu; ngay cả khi tô tự do, bảng kết quả kiểm tra thật các kiểu đối xứng của tranh.',reuse='Họa tiết trang trí, logo, hoa văn dân tộc, Toán hình học.',
+ obj=['Tạo tranh có đối xứng trục dọc, hai trục và xoay 4 hướng.','Nhận diện kiểu đối xứng của một họa tiết.','Giải thích cách đối xứng tạo nhịp điệu và sự cân bằng.'],
+ pre='Khái niệm trục đối xứng.',mis=['Đối xứng chỉ có một kiểu.','Tranh đối xứng thì nhàm chán.'],dfc='Khó lật hình trong đầu.',
+ ped='Học qua sáng tạo có ràng buộc; liên môn Toán – Mĩ thuật; tự kiểm chứng.',evid='Ảnh PNG tranh và nhận xét về kiểu đối xứng.',
+ dom='Lưới 12 × 12. Đối xứng trục dọc: ô (r, c) cùng màu với (r, 11 − c). Đối xứng trục ngang: (r, c) với (11 − r, c). Đối xứng tâm (quay 180°): (r, c) với (11 − r, 11 − c). Đối xứng quay 90°: (r, c) với (c, 11 − r). Bảng kết quả kiểm tra thật trên lưới đã tô; lưới trống không tính.',
+ concept='Tấm kính vạn hoa: tô một góc, hoa văn nở ra theo chế độ đối xứng.',struct=['8 màu','4 chế độ đối xứng','Lưới 12 × 12','Bảng kiểm tra đối xứng','Tải PNG'],visual='Gallery sáng tạo: ô lớn, màu rõ, viền mảnh.',interact='Bấm hoặc kéo; dùng Tab và Enter; tải PNG.',out='HTML tự chứa, PNG tạo bằng canvas.',cons='Không dùng hình ảnh có bản quyền; tranh chỉ lưu khi học sinh tải về.',
+ chk=['Chế độ hai trục tạo đủ 4 góc.','Quay 90° không bị lệch hàng cột.'],refine=['Thêm lưới lớn hơn.','Thêm thư viện hoa văn dân tộc có nguồn.'],
+ vars=[('chude','Chủ đề họa tiết','hoa văn trang trí'),('mau','Bảng màu','nóng – lạnh')],
+ before='Cho xem họa tiết thổ cẩm hoặc gạch bông (hình ảnh có quyền) và hỏi “Em thấy lặp lại gì?”.',during='Học sinh tạo hai tranh với hai chế độ khác nhau và so sánh.',after='Chuyển một tranh sang vẽ tay trên giấy khổ lớn.',
+ var3=['Thiết kế logo lớp đối xứng.','Hoa văn đối xứng bốn màu theo mùa.','Họa tiết lặp để in lên áo.'],src=[],lim='Là mô hình lưới số; không thay thế cảm giác nét vẽ tay. PNG chỉ chứa lưới màu.',
+ show=dict(type='pixel',title='Tô một góc, hoa văn nở ra',intro='Chọn màu và chế độ đối xứng.',size=12,palette=[dict(name='Trắng',hex='#ffffff'),dict(name='Đỏ',hex='#c0392b',dark=True),dict(name='Cam',hex='#e67e22'),dict(name='Vàng',hex='#f1c40f'),dict(name='Lục',hex='#2e8b57',dark=True),dict(name='Lam',hex='#1f6fb2',dark=True),dict(name='Tím',hex='#7d3c98',dark=True),dict(name='Đen',hex='#1a1a1a',dark=True)],
+  tasks=['Tạo một họa tiết bằng chế độ “Xoay 4 hướng”. Bảng kiểm tra cho biết điều gì?','Tô tự do một hình rồi nhìn bảng kiểm tra: tranh có đối xứng nào không?','Chọn bảng màu nóng hoặc lạnh và giải thích cảm giác tranh gợi.'])),
+]
