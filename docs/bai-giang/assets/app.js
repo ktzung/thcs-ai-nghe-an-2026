@@ -15,8 +15,8 @@
   var idleTimer = null;
 
   /* ---------- design layer: card radius, header sheen, section icons ---------- */
-  var DARK_FILL = {
-    '#073B83': 1, '#168B85': 1, '#C83E3E': 1, '#0756B8': 1,
+  var TIP_L = 0, TIP_R = 0.25;   // chevron/arrow text inset, calibrated against the LibreOffice render
+  var DARK_FILL = {    '#073B83': 1, '#168B85': 1, '#C83E3E': 1, '#0756B8': 1,
     '#E5A038': 1, '#6B7789': 1, '#368C57': 1, '#7950B3': 1
   };
 
@@ -357,11 +357,86 @@
     return n;
   }
 
+  /* ---------- accessibility: WCAG AA ink ---------- */
+  function lumRGB(rgb) {
+    var f = function (v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); };
+    return 0.2126 * f(rgb[0]) + 0.7152 * f(rgb[1]) + 0.0722 * f(rgb[2]);
+  }
+  function contrast(a, b) {
+    var L1 = lumRGB(a), L2 = lumRGB(b);
+    return (Math.max(L1, L2) + 0.05) / (Math.min(L1, L2) + 0.05);
+  }
+  function rgbStr(s) {
+    s = String(s);
+    var m = s.match(/[\d.]+/g);
+    if (!m) return null;
+    if (m.length > 3 && +m[3] < 0.98) return null;   // translucent or empty: not a solid ground
+    return [Math.round(+m[0]), Math.round(+m[1]), Math.round(+m[2])];
+  }
+  function hexOf(rgb) {
+    return '#' + rgb.map(function (v) { return ('0' + Math.max(0, Math.min(255, v)).toString(16)).slice(-2); }).join('').toUpperCase();
+  }
+  // WCAG AA ink against the colour actually composited under the glyphs
+  function inkFix(c, b, target) {
+    if (contrast(c, b) >= target) return null;
+    var best = null, bestCR = contrast(c, b);
+    [[23, 36, 58], [255, 255, 255], [0, 0, 0]].forEach(function (toward) {
+      for (var t = 5; t <= 100; t += 5) {
+        var mix = [0, 1, 2].map(function (i) { return Math.round(c[i] + (toward[i] - c[i]) * t / 100); });
+        var cr = contrast(mix, b);
+        if (cr > bestCR) { bestCR = cr; best = mix; }
+        if (cr >= target) return mix;
+      }
+    });
+    return best ? hexOf(best) : null;
+  }
+
+
+  function bgAt(sl, painted, x, y) {
+    for (var i = painted.length - 1; i >= 0; i--) {
+      var q = painted[i];
+      if (x >= q.r.left && x <= q.r.right && y >= q.r.top && y <= q.r.bottom) return q.c;
+    }
+    return null;
+  }
+  // ink is corrected last, once the geometry it sits on is final
+  function inkPass(sl) {
+    var painted = [];
+    Array.prototype.forEach.call(sl.querySelectorAll('.sh'), function (d) {
+      var c = rgbStr(getComputedStyle(d).backgroundColor);
+      if (!c) return;
+      var r = d.getBoundingClientRect();
+      if (r.width < 1 || r.height < 1) return;
+      painted.push({ r: r, c: c });
+    });
+    Array.prototype.forEach.call(sl.querySelectorAll('.tbx span'), function (s) {
+      if (!s.textContent.trim()) return;
+      var r = s.getBoundingClientRect();
+      if (r.width < 1 || r.height < 1) return;
+      var bg = bgAt(sl, painted, r.left + r.width / 2, r.top + Math.min(r.height / 2, 6));
+      if (!bg) {
+        for (var n = s.parentElement; n && n !== sl.parentElement; n = n.parentElement) {
+          var st = getComputedStyle(n);
+          if (st.backgroundImage && st.backgroundImage !== 'none') return;   // gradient: not measurable
+          bg = rgbStr(st.backgroundColor);
+          if (bg) break;
+        }
+      }
+      if (!bg) return;
+      var fg = rgbStr(getComputedStyle(s).color);
+      if (!fg) return;
+      var px = parseFloat(getComputedStyle(s).fontSize);
+      var large = px >= 18.66 || (s.style.fontWeight === '700' && px >= 14);
+      var fix = inkFix(fg, bg, large ? 3 : 4.5);
+      if (fix) s.style.color = fix;
+    });
+  }
+
   function buildText(o, tip) {
     var t = o.t;
     var ins = t.i || [0, 0, 0, 0];
     var padL = pt2px(ins[0]), padT = pt2px(ins[1]), padR = pt2px(ins[2]), padB = pt2px(ins[3]);
-    if (tip) padR += tip;               // preset text rect excludes the arrow point
+    if (tip) { padL += tip * TIP_L; padR += tip * TIP_R; }  // keep text clear of the arrow points
     var tb = el('div', 'tb anchor-' + (t.a === 'm' ? 'm' : 't'));
     tb.setAttribute('style',
       'left:' + px(o.x) + ';top:' + px(o.y) + ';width:' + px(o.w) + ';height:' + px(o.h) +
@@ -397,7 +472,8 @@
     sl.setAttribute('data-src', s._code || s.code || '');
     var frag = document.createDocumentFragment();
     var mods = s._mods || {};
-    (s.shapes || []).forEach(function (o, i) {
+    var sh = s.shapes || [];
+    sh.forEach(function (o, i) {
       if (o._hide) return;
       frag.appendChild(buildShape(o, mods[i]));
       if (o.t) frag.appendChild(buildText(o, tipOf(o)));
@@ -531,6 +607,7 @@
     else node = renderSourceSlide(v.s);
 
     stage.replaceChildren(node);
+    if (v.type === 'slide') inkPass(node);
   }
 
   function go(vi, opts) {

@@ -561,3 +561,16 @@ body.idle{cursor:none}
 @media (prefers-reduced-motion:reduce){
   *{animation:none !important;transition:none !important}
 }
+
+/* ---------- keyboard focus ---------- */
+:focus-visible{outline:2px solid var(--accent,#073B83);outline-offset:2px;border-radius:4px}
+.menu-list :focus-visible{outline-offset:-2px}
+
+/* ---------- print / PDF ---------- */
+@media print{
+  @page{size:1280px 720px;margin:0}
+  body,#app{background:#fff;height:auto;overflow:visible}
+  #dock,#menu,#scrim,#help,#progress,#rotateTip{display:none !important}
+  #stagewrap{position:static;padding:0;display:block}
+  #stage{--scale:1;transform:none;width:1280px;height:720px;border-radius:0;box-shadow:none}
+}
