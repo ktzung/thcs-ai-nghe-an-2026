@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
 BASE = 'https://ktzung.github.io/thcs-ai-nghe-an-2026/'
 E = lambda value: html.escape(str(value), quote=True)
-MARKER = 'web-only-visuals-20261203'
+MARKER = 'online-only-20261204'
 ZIP_NAME = 'resources/slides/Bai_giang_Web_THCS_2026.zip'
 
 def section(page, section_id):
@@ -146,3 +146,8 @@ def promote(source=None):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser();parser.add_argument('--source', type=Path)
     promote(parser.parse_args().source)
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()

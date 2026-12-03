@@ -43,6 +43,9 @@ for name in paths:
   if url.hostname!='check.example':continue
   target=DOCS/unquote(url.path.lstrip('/'))
   if target.is_dir():target=target/'index.html'
+  if name.startswith('versions/') and not target.exists():
+   from enforce_online_only import PACKS
+   if target.relative_to(DOCS).as_posix() in PACKS:continue
   assert target.is_file(),(name,href)
   checked+=1
 course=(DOCS/'khoa-hoc.html').read_text()
@@ -57,14 +60,9 @@ source=ROOT.parent/'THCS_AI_PEDAGOGY_TRAINING/10_WEB_SLIDES'
 if source.is_dir():
  for p in [source/'index.html',*sorted((source/'assets').rglob('*'))]:
   if p.is_file():assert (DOCS/'bai-giang'/p.relative_to(source)).read_bytes()==p.read_bytes(),str(p)
-with zipfile.ZipFile(DOCS/'resources/slides/Bai_giang_Web_THCS_2026.zip') as z:
- assert z.testzip() is None
- runtime={p.relative_to(DOCS/'bai-giang').as_posix():p for p in (DOCS/'bai-giang').rglob('*') if p.is_file()}
- assert set(z.namelist())==set(runtime)
- for name,p in runtime.items():assert z.read(name)==p.read_bytes(),name
- assert not any(name.startswith('build/') for name in z.namelist())
+assert not (DOCS/'resources/slides/Bai_giang_Web_THCS_2026.zip').exists()
 # A second integration must not change any public file or the ZIP.
 def hashes():return {p.relative_to(DOCS).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in DOCS.rglob('*') if p.is_file()}
 before=hashes();subprocess.run([sys.executable,str(ROOT/'scripts/promote_web_slides.py')],check=True,stdout=subprocess.DEVNULL);after=hashes()
 assert before==after,'Integration is not idempotent'
-print(json.dumps({'passed':True,'chapters':6,'content_slides':132,'screens':140,'local_links':checked,'runtime_assets_match_source':source.is_dir(),'offline_matches_runtime':True,'idempotent':True}))
+print(json.dumps({'passed':True,'chapters':6,'content_slides':132,'screens':140,'local_links':checked,'runtime_assets_match_source':source.is_dir(),'offline_download_hidden':True,'idempotent':True}))

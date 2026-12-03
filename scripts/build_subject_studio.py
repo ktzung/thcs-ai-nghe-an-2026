@@ -135,3 +135,8 @@ if __name__=='__main__':
     from upgrade_ui import upgrade
     upgrade()
     package()
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()

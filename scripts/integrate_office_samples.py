@@ -40,3 +40,8 @@ def integrate():
     (ROOT/'.build/office/manifests.json').write_text(json.dumps(all_records,ensure_ascii=False,indent=2))
     print('Integrated 13 subject file viewers and 13 packs; 182 Office/PDF files.')
 if __name__=='__main__':integrate()
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()
