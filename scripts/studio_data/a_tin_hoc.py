@@ -1,0 +1,16 @@
+RES=[
+dict(id='LAB21',flag=True,t='Cuộc đua sắp xếp: ba thuật toán, một dãy số',en='Sorting Race',g=[8,9],topic='Thuật toán sắp xếp nổi bọt, chọn, chèn và đếm số lần so sánh',lv=3,min=40,
+ stage=['Khám phá','Hình thành kiến thức','Đánh giá'],cog=['Hiểu','Phân tích','Đánh giá'],
+ prob='Học sinh chép mã sắp xếp mà không biết từng bước thay đổi dãy thế nào, nên không so sánh được hiệu quả.',diff='Chạy từng bước trên cột số; số lần so sánh và đổi chỗ được đếm thật bằng cách chạy các thuật toán trên cùng dãy.',reuse='Tìm kiếm, độ phức tạp, kiểm thử thuật toán.',
+ obj=['Mô tả được quy tắc của ba thuật toán sắp xếp.','So sánh số lần so sánh và đổi chỗ của chúng trên cùng một dãy.','Dự đoán thuật toán nhanh hơn khi dãy đã gần sắp xếp hoặc sắp ngược.'],
+ pre='Mảng, so sánh hai số, đổi chỗ hai phần tử.',mis=['Thuật toán nào ít đổi chỗ thì ít so sánh.','Mọi thuật toán sắp xếp chạy như nhau trên mọi dãy.'],dfc='Khó theo dõi nhiều phần tử thay đổi qua nhiều bước.',
+ ped='Trực quan hóa thuật toán; dự đoán – chạy – giải thích; thử trên nhiều bộ dữ liệu (kiểm thử).',evid='Bảng đếm cho 3 dãy và lời giải thích.',
+ dom='Nổi bọt: so sánh các cặp kề nhau và đổi chỗ nếu sai thứ tự; sau mỗi lượt phần tử lớn nhất về cuối. Chọn: tìm phần tử nhỏ nhất của phần chưa sắp xếp rồi đổi về đầu. Chèn: chèn từng phần tử vào đúng chỗ trong phần đã sắp xếp. Với n phần tử, nổi bọt và chọn luôn thực hiện khoảng n(n−1)/2 lần so sánh; chèn chỉ cần n−1 lần khi dãy đã sắp xếp. Số lần đổi chỗ phụ thuộc dữ liệu.',
+ concept='Cuộc đua công bằng: cùng một dãy, đếm trung thực số bước của từng thuật toán.',struct=['Chọn thuật toán','Lùi – tiến – tự chạy','Màu: so sánh, đổi chỗ, đã đúng chỗ','Bảng tổng số lần so sánh và đổi chỗ của cả ba thuật toán','Ba dãy thử'],visual='Developer Studio: cột số, màu đặt tên bằng chữ trong ghi chú.',interact='Bước tiếp, lùi, chạy tự động, đổi dãy.',out='HTML tự chứa; thuật toán chạy thật trong trang.',cons='Dãy ngắn (8 phần tử) để nhìn rõ; không so sánh tốc độ thời gian thật.',
+ chk=['Chạy tay với dãy mẫu và so với bảng đếm.','Dãy đã sắp ngược cho kết quả đúng.','Dãy rỗng hoặc 1 phần tử không áp dụng.'],refine=['Thêm sắp xếp nhanh (quick sort) và hợp nhất.','Thêm biểu đồ n tăng dần.'],
+ vars=[('thuattoan','Thuật toán','nổi bọt và chèn'),('dayso','Dãy thử','6 3 8 2 9 1 5 4')],
+ before='Hỏi: “Sắp xếp 8 thẻ số trên bàn, em làm thế nào?”.',during='Nhóm dự đoán thuật toán ít so sánh nhất rồi kiểm tra trên ba loại dãy.',after='Viết mã giả của một thuật toán và nêu trường hợp nó chạy nhanh nhất.',
+ var3=['Sắp xếp danh sách tên theo chữ cái.','Đếm thuật toán trên dãy 20 phần tử.','Cuộc thi “thẻ số” giữa các nhóm.'],src=[],lim='Dãy 8 phần tử; chỉ đếm so sánh và đổi chỗ, không đo thời gian chạy.',
+ show=dict(type='algo',title='Cuộc đua sắp xếp',intro='Màu vàng: đang so sánh; đỏ: vừa đổi chỗ; xanh lục: đã đúng chỗ.',data=[6,3,8,2,9,1,5,4],algorithms=['bubble','selection','insertion'],
+  tasks=['Ghi số lần so sánh và đổi chỗ của ba thuật toán với dãy mẫu, dãy ngẫu nhiên, dãy sắp ngược.','Thuật toán nào có số lần so sánh không đổi? Vì sao?','Dự đoán rồi kiểm tra: nếu dãy đã sắp xếp, thuật toán nào nhanh nhất?'])),
+]

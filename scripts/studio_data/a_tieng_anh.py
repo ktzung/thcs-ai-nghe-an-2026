@@ -1,0 +1,17 @@
+RES=[
+dict(id='LAB21',flag=True,t='Listening Cloze: A Day at School',en='Listening Cloze',g=[6,7],topic='Thì hiện tại đơn, ngôi thứ ba số ít, nghe và điền từ',lv=2,min=30,
+ stage=['Luyện tập','Củng cố','Đánh giá'],cog=['Hiểu','Vận dụng'],
+ prob='Học sinh làm bài điền từ trên giấy nhưng ít có cơ hội nghe lại, tự kiểm tra và thử nhiều lần.',diff='Đoạn văn có chỗ trống gõ trực tiếp; nghe cả đoạn bằng giọng tổng hợp của trình duyệt; kiểm tra, gợi ý chữ cái đầu và đáp án.',reuse='Nghe điền từ ở mọi chủ đề, ôn thì và mẫu câu.',
+ obj=['Điền đúng dạng động từ ở thì hiện tại đơn với chủ ngữ she/he/it.','Nghe và nhận ra âm cuối -s/-es.','Tự kiểm tra và sửa lỗi bằng gợi ý.'],
+ pre='Thì hiện tại đơn; từ vựng thói quen hằng ngày.',mis=['Thêm -s cho mọi động từ.','Quên -es/-ies sau brush, go, study.'],dfc='Âm cuối /s/, /z/, /ɪz/ khó nghe.',
+ ped='Retrieval practice; phản hồi tức thì; đa phương thức (đọc – nghe).',evid='Số ô đúng sau lần đầu và sau gợi ý.',
+ dom='Hiện tại đơn ngôi thứ ba số ít: động từ thêm -s (wakes, plays, starts), thêm -es sau -s, -sh, -ch, -x, -o (brushes, goes), có bất quy tắc has. Cụm “gets up” cũng đúng ở vị trí này. Đoạn văn mức A1–A2.',
+ concept='Một ngày của bạn Lan; học sinh vừa nghe vừa điền.',struct=['Đoạn văn 6 chỗ trống','Từ gợi ý','Kiểm tra – gợi ý – đáp án – xóa','Nghe cả đoạn'],visual='Communication Studio: chữ lớn, ô điền nổi bật.',interact='Gõ trực tiếp vào ô; nút nghe.',out='HTML tự chứa, dùng Web Speech API khi trình duyệt hỗ trợ.',cons='Giọng đọc là giọng tổng hợp của thiết bị; có thể khác nhau giữa trình duyệt.',
+ chk=['Mỗi ô có đáp án chấp nhận hợp lí.','Câu tự nhiên.'],refine=['Thêm cloze quá khứ đơn.','Thêm câu hỏi nghe hiểu.'],
+ vars=[('chude','Chủ đề','daily routine'),('thi','Thì','present simple')],
+ before='Hỏi: “What time do you get up?”.',during='Nghe cả đoạn một lần không nhìn chữ, rồi điền.',after='Viết đoạn văn 5 câu về một ngày của em.',
+ var3=['Cloze về sở thích.','Nghe điền tên món ăn.','Nhóm tự tạo cloze cho nhau.'],src=[],lim='Giọng đọc tổng hợp có thể phát âm khác giọng người bản ngữ; cần giáo viên nghe thử trước.',
+ show=dict(type='cloze',title='A Day at School',intro='Điền dạng đúng của động từ. Có thể nghe cả đoạn.',speak='en-US',bank=['wakes','brushes','has','goes','starts','plays'],
+  text='Every morning, Lan [[wakes|gets]] up at six o’clock. She [[brushes]] her teeth, [[has]] breakfast and [[goes]] to school by bike. Her first lesson [[starts]] at seven fifteen. After school, she [[plays]] badminton with her friends.',
+  tasks=['Nghe không nhìn chữ, ghi 3 từ em nghe được.','Viết lại đoạn văn về một ngày của em, dùng ít nhất 4 động từ ngôi thứ nhất.'])),
+]

@@ -8,7 +8,7 @@ from subjects import SUBJECTS,CATEGORIES,KIND,INTER,SOURCES
 from upgrade_ui import header,footer
 import importlib
 E=lambda s:html.escape(str(s),quote=True)
-V='st1-20261203'
+V='st2-20261203'
 def js(v):return json.dumps(v,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
 def unfrom(o):
     if isinstance(o,dict):return {('from' if k=='from_' else k):unfrom(v) for k,v in o.items()}
@@ -18,13 +18,18 @@ REQ=['id','t','en','g','topic','lv','min','stage','cog','prob','diff','reuse','o
 def load():
     rows=[];meta=[]
     for s in SUBJECTS:
-        mod=importlib.import_module('s_'+s['slug'].replace('-','_'))
-        for r in mod.RES:
+        base=s['slug'].replace('-','_');pool=[]
+        for pref,tier in [('s_','essential'),('c_','creative'),('a_','advanced')]:
+            try:mod=importlib.import_module(pref+base)
+            except ModuleNotFoundError:continue
+            pool+=[(tier,x) for x in mod.RES]
+        for tier,r in pool:
             r=copy.deepcopy(r);miss=[k for k in REQ if k not in r];assert not miss,(s['slug'],r.get('id'),miss)
             cat=r['id'][:3];assert cat in [c[0] for c in CATEGORIES],r['id']
             show=unfrom(r['show']);t=show['type'];assert t in KIND,r['id']
             assert len(r['obj'])>=3 and len(r['var3'])>=3 and len(r['chk'])>=2,r['id']
             if t=='rubric':assert sum(c['weight'] for c in show['criteria'])==100,r['id']
+            if t=='matrix':assert all(o['id'] in show['scores'] and all(c['id'] in show['scores'][o['id']] for c in show['criteria']) for o in show['options']),r['id']
             if t=='sort':assert {i['bin'] for i in show['items']}<= {b['id'] for b in show['bins']},r['id']
             if t=='predict':assert all(0<=q['answer']<len(q['options']) for q in show['questions']),r['id']
             if t=='branch':
@@ -32,23 +37,23 @@ def load():
                 for k,n in nodes.items():
                     for c in n.get('choices',[]):assert c['next'] in nodes,(r['id'],k,c['next'])
             full=f"{s['slug']}.{r['id']}"
-            r['show']=show;r['uid']=full;r['slug']=s['slug'];r['category']=cat;r['type']=t;r['kind']=KIND[t];r['interaction']=INTER[t]
+            r['show']=show;r['tier']=tier;r['uid']=full;r['slug']=s['slug'];r['category']=cat;r['type']=t;r['kind']=KIND[t];r['interaction']=INTER[t]
             r['categoryTitle']=next(c[1] for c in CATEGORIES if c[0]==cat);r['flag']=bool(r.get('flag'))
-            r['tools']='Trình duyệt web trên điện thoại, máy tính bảng hoặc máy tính; chạy không cần mạng'+('; cần loa hoặc tai nghe' if t=='sequencer' else '')
+            r['tools']='Trình duyệt web trên điện thoại, máy tính bảng hoặc máy tính'+('; cần loa hoặc tai nghe' if t=='sequencer' else '')
             r['src']=list(dict.fromkeys(s['src']+r.get('src',[])));r['thumb']=f'thumbnails/{full}.jpg'
             r['status']='Đã triển khai: sản phẩm tương tác chạy được, chưa kiểm chứng với học sinh'
             rows.append(r)
     ids=[r['uid'] for r in rows];assert len(ids)==len(set(ids)),'duplicate ids'
     return rows
 def meta_of(r):
-    keys=['uid','slug','id','t','en','category','categoryTitle','g','topic','type','kind','interaction','lv','min','stage','cog','prob','flag','tools','thumb']
+    keys=['uid','tier','slug','id','t','en','category','categoryTitle','g','topic','type','kind','interaction','lv','min','stage','cog','prob','flag','tools','thumb']
     m={k:r[k] for k in keys};m['title']=m.pop('t');return m
 def full_of(r):
     o={k:v for k,v in r.items() if k not in ['thumb']}
     o['title']=o.pop('t');o['sources']=[SOURCES[k] for k in r['src']];return o
 def standalone(r,subj):
     aim=r['obj'][0]
-    return f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(r['t'])} · {E(subj['name'])} · Studio học liệu</title><meta name="robots" content="noindex"><link rel="stylesheet" href="../../assets/ui.css?v={V}"><link rel="stylesheet" href="../assets/studio.css?v={V}"></head><body class="st-standalone" style="--accent:{subj['accent']};--soft:{subj['soft']};--deep:{subj['deep']}"><header><p class="eyebrow" style="margin:0;color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem">{E(subj['name'])} · {E(r['categoryTitle'])} · {E(r['uid'])}</p><h1>{E(r['t'])}</h1><p class="st-aim">Mục tiêu: {E(aim)}</p></header><main id="sx-root" class="sx" aria-label="Sản phẩm tương tác"></main><footer><p><b>Nguồn và giới hạn:</b> {E(r['lim'])}</p><p>Học liệu mẫu chạy hoàn toàn trên trình duyệt, không gọi dịch vụ AI và không gửi dữ liệu. Giáo viên cần thẩm định kiến thức, mục tiêu và điều kiện lớp học trước khi dùng. <a href="../index.html#/r/{E(r['uid'])}">Xem Master Prompt và hướng dẫn lớp học</a>.</p></footer><script src="../assets/engine.js?v={V}"></script><script>StudioEngine.mount(document.getElementById('sx-root'),{js(r['show'])});</script></body></html>'''
+    return f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(r['t'])} · {E(subj['name'])} · Studio học liệu</title><meta name="robots" content="noindex"><link rel="stylesheet" href="../../assets/ui.css?v={V}"><link rel="stylesheet" href="../assets/studio.css?v={V}"></head><body class="st-standalone" style="--accent:{subj['accent']};--soft:{subj['soft']};--deep:{subj['deep']}"><header><p class="eyebrow" style="margin:0;color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem">{E(subj['name'])} · {E(r['categoryTitle'])} · {E(r['uid'])}</p><h1>{E(r['t'])}</h1><p class="st-aim">Mục tiêu: {E(aim)}</p></header><main id="sx-root" class="sx" aria-label="Sản phẩm tương tác"></main><footer><p><b>Nguồn và giới hạn:</b> {E(r['lim'])}</p><p>Học liệu mẫu chạy hoàn toàn trên trình duyệt, không gọi dịch vụ AI và không gửi dữ liệu. Giáo viên cần thẩm định kiến thức, mục tiêu và điều kiện lớp học trước khi dùng. <a href="../index.html#/r/{E(r['uid'])}">Xem Master Prompt và hướng dẫn lớp học</a>.</p></footer><script src="../assets/engine.js?v={V}"></script><script src="../assets/engine-lab.js?v={V}"></script><script>StudioEngine.mount(document.getElementById('sx-root'),{js(r['show'])});</script></body></html>'''
 def build():
     rows=load();(OUT/'data').mkdir(parents=True,exist_ok=True);(OUT/'san-pham').mkdir(exist_ok=True);(OUT/'thumbnails').mkdir(exist_ok=True)
     subjects=[]
@@ -60,13 +65,13 @@ def build():
         (OUT/f"data/r-{s['slug']}.js").write_text('window.STUDIO_RES=window.STUDIO_RES||{};Object.assign(window.STUDIO_RES,'+js(part)+');\n')
     by={s['slug']:s for s in SUBJECTS}
     for r in rows:(OUT/'san-pham'/(r['uid']+'.html')).write_text(standalone(r,by[r['slug']]))
-    head=f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio học liệu sáng tạo theo môn · Sư phạm số THCS</title><meta name="description" content="{len(rows)} học liệu tương tác theo 12 môn: mô phỏng, dòng thời gian, tình huống, trò chơi và phiếu đánh giá, kèm Master Prompt chuyên biệt, Prompt Builder và hướng dẫn tổ chức lớp học."><meta name="theme-color" content="#153553"><link rel="canonical" href="https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/"><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/ui.css?v={V}"><link rel="stylesheet" href="assets/studio.css?v={V}"><script defer src="../assets/ui.js?v={V}"></script><script defer src="data/catalog.js?v={V}"></script><script defer src="assets/engine.js?v={V}"></script><script defer src="assets/app.js?v={V}"></script></head>'''
+    head=f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio học liệu sáng tạo theo môn · Sư phạm số THCS</title><meta name="description" content="{len(rows)} học liệu tương tác theo 12 môn: mô phỏng, dòng thời gian, tình huống, trò chơi và phiếu đánh giá, kèm Master Prompt chuyên biệt, Prompt Builder và hướng dẫn tổ chức lớp học."><meta name="theme-color" content="#153553"><link rel="canonical" href="https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/"><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/ui.css?v={V}"><link rel="stylesheet" href="assets/studio.css?v={V}"><script defer src="../assets/ui.js?v={V}"></script><script defer src="data/catalog.js?v={V}"></script><script defer src="assets/engine.js?v={V}"></script><script defer src="assets/engine-lab.js?v={V}"></script><script defer src="assets/app.js?v={V}"></script></head>'''
     fallback='<noscript><section class="st-noscript"><h1>Studio học liệu sáng tạo</h1><p>Bật JavaScript để xem thư viện và tùy chỉnh Prompt. Các sản phẩm vẫn mở độc lập:</p><ul>'+''.join(f'<li><a href="san-pham/{E(r["uid"])}.html">{E(by[r["slug"]]["name"])} · {E(r["t"])}</a></li>' for r in rows)+'</ul></section></noscript>'
     (OUT/'index.html').write_text(head+'<body>'+header('../','resources')+'<main id="main"><div id="studio-app" class="st-app" aria-live="polite"></div>'+fallback+'</main><div id="st-toast" class="st-toast" role="status" aria-live="polite" hidden></div>'+footer('../')+'</body></html>')
     tmp=ROOT/'.build/studio';tmp.mkdir(parents=True,exist_ok=True)
     (tmp/'resources.json').write_text(json.dumps([{'uid':r['uid'],'file':f'san-pham/{r["uid"]}.html','thumb':r['thumb'],'type':r['type']} for r in rows],ensure_ascii=False,indent=1))
     integrate(rows)
-    rec={'resources':len(rows),'subjects':len(SUBJECTS),'perSubject':{s['slug']:sum(1 for r in rows if r['slug']==s['slug']) for s in SUBJECTS},'types':sorted({r['type'] for r in rows}),'api':False}
+    rec={'resources':len(rows),'subjects':len(SUBJECTS),'tiers':{t:sum(1 for r in rows if r['tier']==t) for t in ['essential','creative','advanced']},'perSubject':{s['slug']:sum(1 for r in rows if r['slug']==s['slug']) for s in SUBJECTS},'types':sorted({r['type'] for r in rows}),'api':False}
     (tmp/'build-manifest.json').write_text(json.dumps(rec,ensure_ascii=False,indent=1));print(json.dumps(rec,ensure_ascii=False))
 def integrate(rows):
     marker='STUDIO-ENTRY';n=len(rows)
