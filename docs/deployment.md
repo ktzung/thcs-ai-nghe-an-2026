@@ -95,3 +95,22 @@ node scripts/qa_de_thi.mjs
 `PLAYWRIGHT_MODULE`, `BROWSER_EXECUTABLE` and `BASE_URL` can select the local test runtime/browser/host. The dossier packer generates thirteen reproducible blank ZIPs with exactly four top-level items; no checkboxes are precompleted. The old module is preserved at `/de-thi/tai-ve/De_thi_phien_ban_1.zip`. Do not overwrite that archive during regeneration. It is a module snapshot, not the complete course website.
 
 Local verification: 260 browser assertions across fourteen pages at 375/768/1024/1440px, 43 unique local links, search/empty/reset states, group and draft persistence, TXT equality, partial/completed self-check exports, blocked clipboard selection, keyboard skip link, no-JavaScript content and malformed storage. No page errors or horizontal overflow were detected. A representative ten-page Toán print was text-checked for all three prompts and visually inspected; this does not assert that every subject's printed pages were visually reviewed. Run evidence is under `.build/de-thi/`. Publishing requires a matching-commit GitHub Pages build and a live smoke check.
+
+
+## Primary Web slides · 3 December 2026
+
+`/bai-giang/` is the primary lecture, copied byte-for-byte from `THCS_AI_PEDAGOGY_TRAINING/10_WEB_SLIDES/index.html` and `assets/`. The extractor under `build/` is not public. It contains 132 content slides and 140 viewer screens, with chapter entry screens 3, 26, 49, 74, 97, 120. The homepage, course iframe, chapter cards and resource catalog use this deck. The ZIP `resources/slides/Bai_giang_Web_THCS_2026.zip` contains the same runtime and local fonts; unzip and open `index.html`. It is a Web deck, not a new PowerPoint/PDF export.
+
+Regenerate the integration and ZIP with:
+
+```sh
+python3 scripts/promote_web_slides.py
+# Or choose another source explicitly:
+python3 scripts/promote_web_slides.py --source /absolute/path/to/10_WEB_SLIDES
+```
+
+Without the sibling authoring directory, regeneration uses the checked-in `docs/bai-giang` runtime. `upgrade_ui.upgrade()` calls this integration last, so rebuilding the site does not restore the old course viewer. Running the integration twice produces identical published output.
+
+Older course pages, the V5 resource catalog, PDFs, slide previews and releases are preserved. The old course viewer is available only from the version archive at `versions/khoa-hoc-truoc-20261203.html`; it uses an isolated V5 catalog. It is not presented as the current lecture or loaded on the current course page. Subject examples, exams and survey services retain their existing paths.
+
+Validate with `python3 scripts/check_primary_course.py`, JS syntax checks, and browser checks for the homepage, embedded/standalone presentation, all six chapter links, search/keyboard controls, mobile layout and current resource filters. Publish through the existing `main` → `/docs` Pages build, and require its commit to match the pushed commit before declaring success.

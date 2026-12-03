@@ -125,5 +125,7 @@ def upgrade():
     p.write_text(page)
     from integrate_literature_lab import integrate
     integrate()
-    print('Task-first UI applied; resource paths and older versions retained.')
+    from promote_web_slides import promote
+    promote()
+    print('Task-first UI applied; primary Web slides promoted and older versions archived.')
 if __name__=='__main__':upgrade()
