@@ -20,20 +20,10 @@ def build():
  integrate()
 
 def integrate():
- # A dedicated, short entry from the current library and each existing subject space.
+ # Keep per-subject entry links; avoid duplicating top-nav banners on main hub pages.
  marker='VISUAL-WEB-ENTRY'
- for name in ['hoc-lieu.html','index.html']:
-  p=D/name;s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S)
-  card=f'<!--{marker}:START--><aside class="visual-entry wrap"><div><p class="eyebrow">HỌC LIỆU WEB ĐA MÔN</p><h2>Nhìn thấy điều đang học.</h2><p>{len(SAMPLES)} mẫu đồ họa tương tác, có cách dạy, prompt và tiêu chí đối chiếu — từ Mầm non đến THPT.</p></div><a class="button primary" href="truc-quan/">Mở Không gian trực quan</a></aside><!--{marker}:END-->'
-  if name=='hoc-lieu.html':s=s.replace('<div data-library-area="find">','<div data-library-area="find">'+card,1)
-  else:s=s.replace('</main>',card+'</main>',1)
-  if 'assets/visual-entry.css' not in s:s=s.replace('</head>','<link rel="stylesheet" href="assets/visual-entry.css?v=20261203"></head>')
-  p.write_text(s)
- p=D/'mon-hoc/index.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S)
- entry=f'<!--{marker}:START--><aside class="visual-entry"><div><b>Không gian trực quan đa cấp học</b><p>{len(SAMPLES)} mẫu web tương tác, có cách dạy và prompt để tạo lại.</p></div><a class="sh-button secondary" href="../truc-quan/">Mở các mẫu đồ họa web</a></aside><!--{marker}:END-->'
- s=s.replace('</section>', '</section>'+entry,1)
- if 'visual-entry.css' not in s:s=s.replace('</head>','<link rel="stylesheet" href="../assets/visual-entry.css?v=20261203"></head>')
- p.write_text(s)
+ for name in ['hoc-lieu.html','index.html','mon-hoc/index.html']:
+  p=D/name;s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S);p.write_text(s)
  for slug in SUBJECT_NAMES:
   p=D/'mon-hoc'/slug/'index.html'
   if not p.exists():continue

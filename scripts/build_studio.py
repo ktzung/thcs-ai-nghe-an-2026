@@ -75,12 +75,8 @@ def build():
     (tmp/'build-manifest.json').write_text(json.dumps(rec,ensure_ascii=False,indent=1));print(json.dumps(rec,ensure_ascii=False))
 def integrate(rows):
     marker='STUDIO-ENTRY';n=len(rows)
-    card=lambda href,title,text,btn:f'<!--{marker}:START--><aside class="visual-entry wrap"><div><p class="eyebrow">STUDIO HỌC LIỆU SÁNG TẠO</p><h2>{title}</h2><p>{text}</p></div><a class="button primary sh-button" href="{href}">{btn}</a></aside><!--{marker}:END-->'
-    p=D/'hoc-lieu.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S);s=s.replace('<div data-library-area="find">',card('studio/',f'{n} học liệu tương tác cho {len(SUBJECTS)} môn.','Mô phỏng, dòng thời gian, tình huống, trò chơi và phiếu đánh giá; mỗi sản phẩm có Master Prompt, Prompt Builder và hướng dẫn tổ chức lớp.','Mở Studio học liệu')+'<div data-library-area="find">',1);p.write_text(s)
-    p=D/'index.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S);s=s.replace('</main>',card('studio/',f'Studio học liệu: {n} sản phẩm cho {len(SUBJECTS)} môn.','Xem, thử và tạo biến thể bằng Master Prompt chuyên biệt.','Mở Studio')+'</main>',1);p.write_text(s)
-    p=D/'mon-hoc/index.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S)
-    ent=f'<!--{marker}:START--><aside class="visual-entry"><div><b>Studio học liệu sáng tạo theo môn</b><p>{n} sản phẩm tương tác, Master Prompt và Prompt Builder cho {len(SUBJECTS)} môn.</p></div><a class="sh-button secondary" href="../studio/">Mở Studio</a></aside><!--{marker}:END-->'
-    s=s.replace('</section>','</section>'+ent,1);p.write_text(s)
+    for name in ['hoc-lieu.html','index.html','mon-hoc/index.html']:
+        p=D/name;s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S);p.write_text(s)
     for sub in SUBJECTS+[dict(slug='ngu-van',name='Ngữ văn')]:
         slug=sub['slug'];p=D/'mon-hoc'/slug/'index.html'
         if not p.exists():continue
