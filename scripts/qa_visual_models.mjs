@@ -11,7 +11,11 @@ expect('parabol',{a:0},'đường y = 0');expect('parabol',{a:-1},'y = -4');
 expect('don-bay',{f:20,left:2,right:4,load:10},'Hai mômen bằng nhau');expect('don-bay',{f:40,left:4,right:1,load:5},'160 N');
 expect('ke-hoach-xanh',{pot:true,plant:true,plan:true,shelf:false},'57 điểm; 45 phút');expect('ke-hoach-xanh',{pot:true,plant:true,plan:true,shelf:true},'92 điểm; 75 phút');
 expect('bieu-do',{last:9},'trung bình 5, trung vị 4');expect('bieu-do',{last:19},'trung bình 7, trung vị 4');expect('bieu-do',{last:0},'trung vị 4');
+expect('loc-nuoc',{sand:12,grain:2},'40 mL/phút');expect('loc-nuoc',{sand:24,grain:1},'10 mL/phút');
+expect('mach-nha',{mode:'series',sw2:false},'cả hai đèn cùng tắt');expect('mach-nha',{mode:'parallel',sw2:false},'Đèn 1 vẫn sáng');
+expect('song-co',{amp:80,freq:4},'chu kì T = 0,25 s');
+expect('thang-ph',{ph:2},'Acid');expect('thang-ph',{ph:11},'Base');
 fs.mkdirSync('.build/visual-web/exports',{recursive:true});
 for(const c of D.samples){const d=M.defaults(c),r=M.render(c,d);assert.ok(r.svg.startsWith('<svg')&&!r.svg.includes('NaN')&&r.summary.length>12);const html=M.standalone(c,d);assert.ok(html.endsWith('</script></html>'),'Standalone script must close: '+c.id);assert.ok(!html.includes('src="http'));fs.writeFileSync('.build/visual-web/exports/'+c.id+'.html',html);checks+=3;}
-assert.equal(D.samples.length,21);assert.equal(new Set(D.samples.map(s=>s.subject)).size,13);assert.equal(new Set(D.samples.map(s=>s.level)).size,4);checks+=3;
-console.log(JSON.stringify({passed:true,checks,samples:D.samples.length,standaloneFiles:21,numericalCases:24}));
+assert.equal(D.samples.length,25);assert.equal(new Set(D.samples.map(s=>s.subject)).size,14);assert.equal(new Set(D.samples.map(s=>s.level)).size,4);checks+=3;
+console.log(JSON.stringify({passed:true,checks,samples:D.samples.length,standaloneFiles:25,numericalCases:31}));
