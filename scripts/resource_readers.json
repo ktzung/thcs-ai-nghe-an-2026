@@ -1,0 +1,123 @@
+[
+  {
+    "id": "Giao_trinh_Giang_vien",
+    "source": "resources/guides/Giao_trinh_Giang_vien.pdf",
+    "title": "Giáo trình giảng viên",
+    "description": "Khung triển khai và hướng dẫn tổ chức tập huấn.",
+    "kind": "Sổ tay & biểu mẫu",
+    "themes": []
+  },
+  {
+    "id": "So_tay_Thuc_hanh",
+    "source": "resources/guides/So_tay_Thuc_hanh.pdf",
+    "title": "Sổ tay thực hành",
+    "description": "Ghi chép, thực hành và tự đánh giá sau mỗi chuyên đề.",
+    "kind": "Sổ tay & biểu mẫu",
+    "themes": []
+  },
+  {
+    "id": "Phieu_Thuc_hanh",
+    "source": "resources/guides/Phieu_Thuc_hanh.pdf",
+    "title": "Phiếu thực hành",
+    "description": "Mẫu phiếu để điều chỉnh cho lớp và tổ chuyên môn.",
+    "kind": "Sổ tay & biểu mẫu",
+    "themes": []
+  },
+  {
+    "id": "Prompt_Library",
+    "source": "resources/guides/Prompt_Library.pdf",
+    "title": "Thư viện prompt nền V3",
+    "description": "Bộ prompt theo mạch nội dung của chương trình nền.",
+    "kind": "Master Prompt",
+    "themes": []
+  },
+  {
+    "id": "Bo_cong_cu_Danh_gia",
+    "source": "resources/assessment/Bo_cong_cu_Danh_gia.pdf",
+    "title": "Bộ công cụ đánh giá",
+    "description": "Công cụ và hướng dẫn đánh giá trong khóa học.",
+    "kind": "Đánh giá & dữ liệu",
+    "themes": [
+      "CD05"
+    ]
+  },
+  {
+    "id": "Bo_de_Phan_hoa_KHTN7",
+    "source": "resources/assessment/Bo_de_Phan_hoa_KHTN7.pdf",
+    "title": "Bộ đề phân hóa KHTN 7",
+    "description": "Ví dụ tham khảo để giáo viên thẩm định và điều chỉnh.",
+    "kind": "Đánh giá & dữ liệu",
+    "themes": [
+      "CD03",
+      "CD05"
+    ]
+  },
+  {
+    "id": "Ngan_hang_Lien_mon",
+    "source": "resources/cases/Ngan_hang_Lien_mon.pdf",
+    "title": "Ngân hàng ví dụ liên môn",
+    "description": "Tình huống và gợi ý vận dụng theo môn học.",
+    "kind": "Sổ tay & biểu mẫu",
+    "themes": [
+      "CD03"
+    ]
+  },
+  {
+    "id": "Hoc_lieu_Giay",
+    "source": "resources/offline/Hoc_lieu_Giay.pdf",
+    "title": "Học liệu giấy",
+    "description": "Phương án thực hành khi hạn chế thiết bị hoặc kết nối.",
+    "kind": "Sổ tay & biểu mẫu",
+    "themes": []
+  },
+  {
+    "id": "Khao_sat",
+    "source": "resources/assessment/Khao_sat.xlsx",
+    "title": "Phiếu ghi minh chứng quan sát · V3",
+    "description": "Bảng ghi 4 nhiệm vụ quan sát 0–3. Dùng cùng minh chứng thực hành; khác với form tự đánh giá 18 mục trên website.",
+    "kind": "Đánh giá & dữ liệu",
+    "themes": [
+      "CD05"
+    ]
+  },
+  {
+    "id": "Rubric",
+    "source": "resources/assessment/Rubric.xlsx",
+    "title": "Rubric đánh giá sản phẩm",
+    "description": "Bảng mẫu xem trực tuyến; dữ liệu minh họa không phải kết quả triển khai.",
+    "kind": "Đánh giá & dữ liệu",
+    "themes": [
+      "CD05"
+    ]
+  },
+  {
+    "id": "Phan_tich_Cau_hoi",
+    "source": "resources/assessment/Phan_tich_Cau_hoi.xlsx",
+    "title": "Phân tích câu hỏi",
+    "description": "Bảng mẫu xem trực tuyến; dữ liệu minh họa không phải kết quả triển khai.",
+    "kind": "Đánh giá & dữ liệu",
+    "themes": [
+      "CD05"
+    ]
+  },
+  {
+    "id": "Dashboard",
+    "source": "resources/assessment/Dashboard.xlsx",
+    "title": "Bảng theo dõi học tập",
+    "description": "Bảng mẫu xem trực tuyến; dữ liệu minh họa không phải kết quả triển khai.",
+    "kind": "Đánh giá & dữ liệu",
+    "themes": [
+      "CD05"
+    ]
+  },
+  {
+    "id": "PDCA_4_Tuan",
+    "source": "resources/assessment/PDCA_4_Tuan.xlsx",
+    "title": "Kế hoạch PDCA 4 tuần",
+    "description": "Bảng mẫu xem trực tuyến; dữ liệu minh họa không phải kết quả triển khai.",
+    "kind": "Đánh giá & dữ liệu",
+    "themes": [
+      "CD06"
+    ]
+  }
+]

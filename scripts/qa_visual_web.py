@@ -44,7 +44,7 @@ for name in ['teaching','create','experience']:
 call('scroll','up','10000');call('wait','--fn','scrollY < 10');call('click','#tab-create');call('fill','#new-title','Đồ thị nhiệt độ mới')
 prompt=call('get','value','#prompt-preview');test('ĐÃ ĐỔI ĐỀ BÀI' in prompt and '3/4 là 3' not in prompt,'prompt must not inherit unrelated knowledge')
 call('fill','#new-source','Dữ liệu minh họa: 10, 15, 12.');test('Dữ liệu minh họa: 10, 15, 12.' in call('get','value','#prompt-preview'),'custom prompt source')
-call('download','#download-prompt',str(OUT/'qa-prompt.txt'));test((OUT/'qa-prompt.txt').is_file(),'prompt download')
+test(js('document.getElementById("download-prompt").hidden && document.getElementById("download-prompt").disabled'),'prompt file export hidden');test(js('!document.getElementById("copy-prompt").hidden'),'prompt copy available')
 call('scroll','up','10000');call('wait','--fn','scrollY < 10');call('click','#tab-experience')
 test(js('document.getElementById("download-model").hidden && document.getElementById("download-model").disabled'),'resource HTML download hidden')
 test(not (ROOT/'docs/resources/visual-web/Khong_gian_truc_quan_Web.zip').exists(),'offline pack withdrawn')
