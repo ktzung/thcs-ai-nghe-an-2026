@@ -8,7 +8,7 @@ from subjects import SUBJECTS,CATEGORIES,KIND,INTER,SOURCES
 from upgrade_ui import header,footer
 import importlib
 E=lambda s:html.escape(str(s),quote=True)
-V='st2-20261203'
+V='st3-20261204'
 def js(v):return json.dumps(v,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
 def unfrom(o):
     if isinstance(o,dict):return {('from' if k=='from_' else k):unfrom(v) for k,v in o.items()}
