@@ -6,8 +6,8 @@ Website giới thiệu và cung cấp học liệu cho chương trình **Phát t
 
 ## Nội dung
 
-- **13 chuyên trang theo môn** tại [`/mon-hoc/`](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/): 78 bộ công việc mẫu và 78 Master Prompt cho giáo án, bài giảng, trò chơi, đề kiểm tra, phản hồi và sáng kiến. Có **78 Word, 13 PowerPoint, 91 PDF**, xem trực tiếp 325 trang/slide và tải riêng hoặc ZIP theo môn. Mỗi bộ có mẫu đã điền, hướng dẫn sáu bước và phép kiểm. Giữ 13 lab đặc trưng, nghiệp vụ riêng từng môn và xưởng công thức Toán dùng KaTeX cục bộ. [Hướng dẫn](docs/resources/subject-studio/TEP_WORD_POWERPOINT_PDF.md).
-- **Bài giảng chính:** [Web Slide 6 chuyên đề](https://ktzung.github.io/thcs-ai-nghe-an-2026/bai-giang/) từ `THCS_AI_PEDAGOGY_TRAINING/10_WEB_SLIDES`, gồm 132 slide nội dung và 140 màn hình có bìa/chuyển chuyên đề. Trang chủ và khóa học dẫn tới bộ này; có tìm kiếm, phím tắt, toàn màn hình và ZIP Web ngoại tuyến. Chỉ chia sẻ bản Web; PowerPoint/PDF đồng bộ giữ cục bộ cho giảng viên. Bộ V5/TRAINING cũ được ẩn khỏi danh mục hiện hành, giữ tại Phiên bản trước.
+- **13 chuyên trang theo môn** tại [`/mon-hoc/`](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/): 78 bộ công việc mẫu và 78 Master Prompt cho giáo án, bài giảng, trò chơi, đề kiểm tra, phản hồi và sáng kiến. Có **78 Word, 13 PowerPoint, 91 PDF**, xem trực tiếp 325 trang/slide. Mỗi bộ có mẫu đã điền, hướng dẫn sáu bước và phép kiểm. Giữ 13 lab đặc trưng, nghiệp vụ riêng từng môn và xưởng công thức Toán dùng KaTeX cục bộ. [Hướng dẫn](docs/resources/subject-studio/TEP_WORD_POWERPOINT_PDF.md).
+- **Bài giảng chính:** [Web Slide 6 chuyên đề](https://ktzung.github.io/thcs-ai-nghe-an-2026/bai-giang/) từ `THCS_AI_PEDAGOGY_TRAINING/10_WEB_SLIDES`, gồm 132 slide nội dung và 140 màn hình có bìa/chuyển chuyên đề. Trang chủ và khóa học dẫn tới bộ này; có tìm kiếm, phím tắt, toàn màn hình và xem trực tiếp trên Web. Chỉ chia sẻ bản Web; PowerPoint/PDF đồng bộ giữ cục bộ cho giảng viên. Bộ V5/TRAINING cũ được ẩn khỏi danh mục hiện hành, giữ tại Phiên bản trước.
 - 33 bộ tài nguyên có tìm kiếm, lọc theo chuyên đề và loại học liệu.
 - 36 Master Prompt / 12 kho V4: chỉnh dữ kiện, sao chép, tải TXT, đọc sản phẩm mẫu và phép kiểm.
 - Video có phụ đề, audio TTS; trải nghiệm 5 sản phẩm ngay trong website: sách lật, trò chơi, đóng vai, đề cương và infographic.
@@ -27,7 +27,7 @@ Mở `http://localhost:8765/`. Sửa nội dung trong `docs/`; `data/catalog.js`
 
 GitHub Pages xuất bản từ nhánh `main`, thư mục `/docs`. `.nojekyll` cho phép phục vụ nguyên trạng các tệp học liệu.
 
-Tệp PowerPoint mới và gói ngoại tuyến đầy đủ được cung cấp qua Release `v1.1.0`; các release `v1.0.0`–`v1.0.3` được giữ nguyên. Các tệp lớn không được commit vào lịch sử Git. ZIP công khai được chọn lọc từ học liệu, loại dữ liệu dựng và đường dẫn máy biên soạn; không thay thế hay sửa bản gốc.
+Các bản phát hành trước đã cung cấp PowerPoint và gói ngoại tuyến qua Release `v1.1.0`; các release `v1.0.0`–`v1.0.3` được giữ nguyên. Các tệp lớn không được commit vào lịch sử Git. ZIP công khai được chọn lọc từ học liệu, loại dữ liệu dựng và đường dẫn máy biên soạn; không thay thế hay sửa bản gốc.
 
 Các script trong `scripts/` hỗ trợ chuẩn bị bản sao từ bộ học liệu gốc, đóng gói ZIP và kiểm tra với Playwright. Kiểm tra giao diện cần cài `playwright`; có thể chọn browser qua biến `BROWSER_EXECUTABLE`, URL qua `BASE_URL`.
 
@@ -65,15 +65,15 @@ Mã QR ở trang chủ và `khao-sat.html` dẫn thẳng tới form lưu dữ li
 
 Release `v1.0.1` bổ sung bản bài giảng có QR; các tệp và ZIP ngoại tuyến trong `v1.0.0` được giữ nguyên.
 
-## Đồng bộ QR ở cả 6 chuyên đề · v1.0.2
+## Lịch sử · Đồng bộ QR ở cả 6 chuyên đề · v1.0.2
 
 Mỗi CD01–CD06 có trang mở đầu ghi tên chuyên đề, mã QR và liên kết khảo sát. PowerPoint, PDF, bản xem trước và liên kết trang PDF thống nhất; từng bộ chuyên đề có thêm 1 trang. Bài giảng V5 tổng hợp có 163 trang (156 trang gốc + 6 trang mở đầu chuyên đề + QR chung), bản TRAINING tổng hợp có 139 trang. Bản gốc và v1.0.0/v1.0.1 giữ nguyên. Học viên đã có mã xác nhận không cần gửi lại cùng khảo sát ở các buổi sau.
 
-## QR website học liệu ở cuối chuyên đề · v1.0.3
+## Lịch sử · QR website học liệu ở cuối chuyên đề · v1.0.3
 
 CD01–CD06 giữ QR khảo sát ở đầu, thêm trang cuối có QR và liên kết đến website học liệu. PowerPoint, PDF, bản xem trước, số trang và liên kết tải đồng bộ. V5 có 20/24/32/36/27/19 trang theo chuyên đề và 169 trang tổng hợp; TRAINING có 24/24/26/24/24/22 trang theo chuyên đề và 145 trang tổng hợp. Gói ZIP mới đủ PowerPoint/PDF và hai loại QR. Các bản trước và release v1.0.0–v1.0.2 giữ nguyên.
 
-## Gói ngoại tuyến đầy đủ và khảo sát 2.0 · v1.1.0
+## Lịch sử · Gói ngoại tuyến đầy đủ và khảo sát 2.0 · v1.1.0
 
 Gói `Hoc_lieu_THCS_AI_Nghe_An_2026_Offline_QR_Dau_Cuoi.zip` gồm website chạy bằng `BAT_DAU.html`, 169 ảnh xem trước, hai bộ V5/TRAINING (14 cặp PPTX/PDF có QR đầu/cuối), 36 Master Prompt, 12 bộ sản phẩm, video/audio/phụ đề, sổ tay, biểu mẫu và công cụ Excel. Đường dẫn tải trên bản ngoại tuyến trỏ tới tệp nằm trong gói. QR và dịch vụ trực tuyến cần mạng; phiếu khảo sát ngoại tuyến xuất JSON và có thể nhập vào form trực tuyến để kiểm tra, đồng ý gửi khi có mạng.
 
@@ -86,7 +86,7 @@ Slide QR mới ghi 30 mục / 6 tình huống / 15–18 phút. Tên tệp mới 
 
 Trang chủ dẫn nhanh vào Khóa học, Xưởng bộ môn, Kho tài nguyên và Khảo sát. Cả 13 chuyên trang tách Soạn học liệu/Trải nghiệm bộ môn, dùng ba tab Mẫu dùng ngay/Tạo biến thể/Hướng dẫn & kiểm tra. Có bộ xem lớn trong trang, liên kết ghi nhớ công việc–tab–tài liệu–trang, lịch sử Back/Forward và bản nháp theo môn.
 
-Bộ xưởng ngoại tuyến hiện tại đồng bộ giao diện mới. Bộ Office trước nâng cấp được giữ nguyên ở `Bo_san_pham_13_mon_v3_Office.zip`; danh mục `docs/versions/index.html` liên kết trang chủ trước nâng cấp, các bộ V1/V2/V3 và release khóa học cũ. Nội dung Word/PPTX/PDF, QR, phiếu và dịch vụ khảo sát không thay đổi trong đợt này. Xem `docs/deployment.md` để tái tạo và kiểm định giao diện.
+Bộ xưởng ngoại tuyến ở đợt nâng cấp 28/11/2026 đã đồng bộ giao diện mới. Bộ Office trước nâng cấp được giữ nguyên ở `Bo_san_pham_13_mon_v3_Office.zip`; danh mục `docs/versions/index.html` liên kết trang chủ trước nâng cấp, các bộ V1/V2/V3 và release khóa học cũ. Nội dung Word/PPTX/PDF, QR, phiếu và dịch vụ khảo sát không thay đổi trong đợt này. Xem `docs/deployment.md` để tái tạo và kiểm định giao diện.
 
 ## Không gian sáng tạo học liệu số Ngữ văn
 
@@ -96,11 +96,13 @@ Phân hệ có 60 tài nguyên thuộc 10 nhóm, gồm 12 mẫu tiêu biểu; m�
 
 Có 60 ảnh WebP xem trước thực tế, 120 PDF giáo viên/học sinh và 300 TXT prompt được dựng từ bộ dữ liệu/sản phẩm HTML, bên cạnh dữ liệu chỉnh sửa. Thay dữ kiện trong studio chỉ đổi prompt; website không gọi API AI hoặc giả nhận đã sinh một sản phẩm mới. Các nguồn, ngữ liệu tự biên soạn, tóm lược và dữ liệu hư cấu có nhãn riêng. Khối lớp là gợi ý hoạt động, cần giáo viên đối chiếu chương trình và SGK.
 
-Gói Ngữ văn hiện tại gồm cả studio sáu công việc và tệp Office gốc; bộ xưởng 13 môn được đồng bộ qua bộ tích hợp. Các bản trước giữ ở `Ngu_van_sang_tao_v1.zip`, `Bo_san_pham_13_mon_v4_UI.zip` và danh mục Phiên bản trước. Xem `docs/deployment.md` để tái tạo; hồ sơ kiểm định chỉ ghi kết quả có bằng chứng, không tự chứng nhận điểm chất lượng hay hiệu quả học tập.
+Không gian Ngữ văn trực tuyến tích hợp studio sáu công việc và bản xem tài liệu Office; bộ xưởng 13 môn được đồng bộ qua bộ tích hợp. Các bản trước giữ ở `Ngu_van_sang_tao_v1.zip`, `Bo_san_pham_13_mon_v4_UI.zip` và danh mục Phiên bản trước. Xem `docs/deployment.md` để tái tạo; hồ sơ kiểm định chỉ ghi kết quả có bằng chứng, không tự chứng nhận điểm chất lượng hay hiệu quả học tập.
 
-Sharing policy (03 December 2026): only the current Web Slide and its Web-only offline package are shared. Current synchronized course PPTX/PDF copies are local instructor files; their public files, ZIP, metadata and download controls were withdrawn. Old archived versions remain unchanged.
+Previous sharing policy (03 December 2026): only the current Web Slide and its Web-only offline package are shared. Current synchronized course PPTX/PDF copies are local instructor files; their public files, ZIP, metadata and download controls were withdrawn. Old archived versions remain unchanged.
 
-Không gian trực quan: `/truc-quan/` có 21 mẫu web tương tác thuộc 13 nhóm môn, từ Mầm non đến THPT. Mỗi mẫu gồm trải nghiệm, tổ chức lớp học, prompt và tự đối chiếu; tải từng HTML hoặc gói Web ngoại tuyến. Dựng lại bằng `scripts/build_visual_library.py`.
+Không gian trực quan: `/truc-quan/` có 21 mẫu web tương tác thuộc 13 nhóm môn, từ Mầm non đến THPT. Mỗi mẫu gồm trải nghiệm, tổ chức lớp học, prompt và tự đối chiếu; xem, thực hành và tùy chỉnh prompt trực tuyến. Dựng lại bằng `scripts/build_visual_library.py`.
+
+Sharing policy (04 December 2026): offline navigation and resource-copy download controls are hidden across the current Web course, visual space, subject studios and creative Studio. The four current offline packs were withdrawn and retained locally for the instructor. Online previews, prompt copy, personal-work exports and instructor statistics remain available. Older archives are retained outside the current navigation. Run `scripts/enforce_online_only.py` last when regenerating public files.
 
 ## Studio học liệu sáng tạo theo môn · 03/12/2026
 [Mở Studio](https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/) · mã nguồn `docs/studio/`, nội dung `scripts/studio_data/`, dựng bằng `scripts/build_studio.py` (cần Python 3.12+), kiểm thử bằng `scripts/qa_studio.mjs` (thêm `--thumbs` để chụp lại ảnh xem trước).

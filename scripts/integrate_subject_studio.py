@@ -40,3 +40,8 @@ integrate_literature()
 if (ROOT/'docs/truc-quan/index.html').exists():
     from build_visual_library import integrate as integrate_visual
     integrate_visual()
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()

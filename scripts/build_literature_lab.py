@@ -71,3 +71,8 @@ def build(draft=False):
     print(json.dumps(record,ensure_ascii=False))
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--draft',action='store_true');build(parser.parse_args().draft)
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()

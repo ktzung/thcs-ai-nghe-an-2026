@@ -88,3 +88,8 @@ def integrate(rows):
     if url not in s:s=s.replace('</urlset>','<url><loc>'+url+'</loc></url></urlset>')
     p.write_text(s)
 if __name__=='__main__':build()
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()

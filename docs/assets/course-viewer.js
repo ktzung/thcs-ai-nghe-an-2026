@@ -8,7 +8,7 @@
     if(chapter)select.value=String(chapter.webSlide);else select.value=String(number<=1?1:2);
     open.href='bai-giang/#'+number;
   }
-  select.addEventListener('change',()=>{const number=Number(select.value);if(!Number.isInteger(number))return;frame.src='bai-giang/?v=web-only-visuals-20261203#'+number;update(number);});
+  select.addEventListener('change',()=>{const number=Number(select.value);if(!Number.isInteger(number))return;frame.src='bai-giang/?v=online-only-20261204#'+number;update(number);});
   frame.addEventListener('load',()=>{navigationObserver?.disconnect();try{const win=frame.contentWindow;const sync=()=>update(Number(win.location.hash.slice(1))||1);win.addEventListener('hashchange',sync);
     // The slide renderer uses replaceState, which does not fire hashchange.
     const position=win.document.getElementById('pos');if(position){navigationObserver=new MutationObserver(sync);navigationObserver.observe(position,{childList:true,characterData:true,subtree:true});}sync();

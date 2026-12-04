@@ -45,3 +45,8 @@ def integrate():
     p.write_text(page)
     print('Integrated literature gallery, subject/home/hub entry, catalog, downloads and archives.')
 if __name__=='__main__':integrate()
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()
