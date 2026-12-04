@@ -17,10 +17,18 @@ def section(page, *, id=None, cls=None):
     raise ValueError(f'Missing section {id or cls}')
 
 def header(prefix='',active=''):
-    nav=[('khoa-hoc.html','Khóa học','course'),('mon-hoc/','Xưởng bộ môn','subjects'),('hoc-lieu.html','Kho tài nguyên','resources'),('khao-sat.html','Khảo sát','survey'),('de-thi/','Đề thi cuối khoá','exam')]
+    nav=[
+        ('khoa-hoc.html','Khóa học','course'),
+        ('studio/','Studio 13 môn','studio'),
+        ('truc-quan/','Trực quan','visual'),
+        ('mon-hoc/','Mẫu Word/PPT','subjects'),
+        ('hoc-lieu.html','Tài liệu & Prompt','resources'),
+        ('khao-sat.html','Khảo sát','survey'),
+        ('de-thi/','Đề thi','exam'),
+    ]
     mark='<svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M5 9c7-2 12-1 17 3 5-4 10-5 17-3v27c-7-2-12-1-17 3-5-4-10-5-17-3V9Z" stroke="currentColor" stroke-width="2.3"/><path d="M22 12v27M10 18h7m10 0h7M10 24h7m10 0h7" stroke="currentColor" stroke-width="2"/><circle cx="35" cy="8" r="6" fill="#e3b968" stroke="white" stroke-width="2"/></svg>'
     links=''.join(f'<a href="{prefix+p}" {"aria-current=\"page\"" if active==key else ""} data-online="{BASE+p}" {"data-local-subjects" if key=="subjects" else ""}>{label}</a>' for p,label,key in nav)
-    return f'''<a class="skip" href="#main">Đến nội dung chính</a><header class="app-header"><div class="app-header-inner"><a class="app-brand" href="{prefix}index.html" data-home>{mark}<span>Sư phạm số<small>THCS · NGHỆ AN 2026</small></span></a><button type="button" class="app-menu-toggle" aria-expanded="false" aria-controls="app-nav">Danh mục <span aria-hidden="true">☰</span></button><nav id="app-nav" aria-label="Điều hướng chính">{links}<a class="app-download" href="{prefix}hoc-lieu.html#tai-ve" data-online="{BASE}hoc-lieu.html#tai-ve">Tải ngoại tuyến</a></nav></div></header>'''
+    return f'''<a class="skip" href="#main">Đến nội dung chính</a><header class="app-header"><div class="app-header-inner"><a class="app-brand" href="{prefix}index.html" data-home>{mark}<span>Sư phạm số<small>THCS · NGHỆ AN 2026</small></span></a><button type="button" class="app-menu-toggle" aria-expanded="false" aria-controls="app-nav">Danh mục <span aria-hidden="true">☰</span></button><nav id="app-nav" aria-label="Điều hướng chính">{links}</nav></div></header>'''
 
 def footer(prefix=''):
     return f'''<footer class="app-footer"><div><a class="app-footer-brand" href="{prefix}index.html" data-home>Sư phạm số THCS</a><p>Nghệ An 2026 · Học liệu bồi dưỡng và thực hành</p></div><nav aria-label="Thông tin học liệu"><a href="{prefix}prompts.html" data-online="{BASE}prompts.html">Master Prompt</a><a href="{prefix}versions/index.html" data-online="{BASE}versions/">Phiên bản trước</a><a href="{prefix}resources/GHI_CHU_HOC_LIEU.txt" data-online="{BASE}resources/GHI_CHU_HOC_LIEU.txt">Nguồn & ghi chú</a><a href="https://github.com/ktzung/thcs-ai-nghe-an-2026">GitHub</a></nav><p class="app-local-note">Các mẫu giúp giáo viên chuẩn bị, đối chiếu và điều chỉnh cho lớp học. Nội dung trong xưởng chỉ lưu trên thiết bị; khảo sát trực tuyến có luồng gửi riêng.</p></footer>'''
