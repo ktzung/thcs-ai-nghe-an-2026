@@ -12,6 +12,5 @@ for item in resources:
 assert not (d/'resources/slides/web-20261203').exists()
 assert 'downloads.js' not in (d/'bai-giang/index.html').read_text()
 assert 'primary-files' not in (d/'khoa-hoc.html').read_text()
-with zipfile.ZipFile(d/'resources/slides/Bai_giang_Web_THCS_2026.zip') as z:
- assert not any('downloads' in n or n.endswith(('.pptx','.pdf')) for n in z.namelist())
+assert not (d/'resources/slides/Bai_giang_Web_THCS_2026.zip').exists()
 print(json.dumps({'passed':True,'sharing':'Web slides only','chapters':len(modules),'slideFileDownloadLinks':0,'currentOfficeExportsPublished':False}))

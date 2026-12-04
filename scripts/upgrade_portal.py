@@ -47,3 +47,8 @@ for mod in ['CD01','CD02','CD03','CD04','CD05','CD06']:
 (DOCS/'data/slides.js').write_text('window.COURSE_SLIDES = '+json.dumps(S,ensure_ascii=False)+';\n')
 if not (DOCS/'data/lecturer.js').exists(): (DOCS/'data/lecturer.js').write_text('window.COURSE_LECTURER = {};\n')
 print('Portal sections and survey shell prepared')
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()

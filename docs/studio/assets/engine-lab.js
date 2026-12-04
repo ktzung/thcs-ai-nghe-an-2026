@@ -120,5 +120,175 @@ function comic(show,root){head(show,root);var board=h('div',{class:'sx-comic'}),
  if(order.every(function(v,i){return v===i}))order.reverse();rn(false);
  root.appendChild(h('details',{class:'sx-tasks'},[h('summary',{text:'Thử thách: sắp xếp lại các khung truyện'}),ul,h('div',{class:'sx-actions'},[h('button',{type:'button',class:'btn',text:'Kiểm tra thứ tự',onclick:function(){var n=order.filter(function(v,i){return v===i}).length;rn(true);ores.textContent=n===order.length?'Đúng thứ tự cả '+n+' khung.':'Đúng '+n+'/'+order.length+' khung. Hãy tìm dấu hiệu nguyên nhân – kết quả giữa các khung.'}})]),ores]));tasks(show,root)}
 
-E.register('solid3d',solid3d);E.register('algo',algo);E.register('evidence',evidence);E.register('cloze',cloze);E.register('matrix',matrix);E.register('pixel',pixel);E.register('comic',comic);
+/* ---------- INTERACTIVE INFOGRAPHIC ---------- */
+function infographic(show,root){head(show,root);
+ var mode=(show.modes&&show.modes[0]&&show.modes[0].id)||'all';
+ var selIdx=0;
+ if(show.kpis&&show.kpis.length){
+  var krow=h('div',{class:'sx-info-kpis'});
+  show.kpis.forEach(function(k){krow.appendChild(h('div',{class:'sx-info-kpi'+(k.tone?' '+k.tone:'')},[h('b',{text:k.value}),h('span',{text:k.label}),k.note?h('small',{text:k.note}):null]))});
+  root.appendChild(krow);
+ }
+ var modesBox=h('div',{class:'sx-filters',role:'group','aria-label':'Góc nhìn Infographic'});
+ if(show.modes&&show.modes.length){
+  show.modes.forEach(function(m,i){modesBox.appendChild(h('button',{type:'button',class:'chip','aria-pressed':i===0?'true':'false',text:m.label,onclick:function(e){mode=m.id;Array.prototype.forEach.call(modesBox.children,function(c){c.setAttribute('aria-pressed','false')});e.currentTarget.setAttribute('aria-pressed','true');render()}}))});
+  root.appendChild(modesBox);
+ }
+ var grid=h('div',{class:'sx-info-grid'}),detail=h('div',{class:'dg-detail','aria-live':'polite'});
+ root.appendChild(grid);root.appendChild(detail);
+ function render(){
+  grid.innerHTML='';
+  var vis=show.blocks.filter(function(b){return mode==='all'||!b.modes||b.modes.indexOf(mode)>=0});
+  if(selIdx>=vis.length)selIdx=0;
+  vis.forEach(function(b,i){
+   var card=h('button',{type:'button',class:'sx-info-card'+(i===selIdx?' sel':''),'aria-pressed':i===selIdx?'true':'false',onclick:function(){selIdx=i;render()}},[
+    h('div',{class:'sx-info-top'},[h('span',{class:'sx-info-ico','aria-hidden':'true',text:b.icon||'◆'}),b.tag?h('span',{class:'sx-info-tag',text:b.tag}):null]),
+    h('h4',{text:b.title}),
+    h('p',{text:b.summary}),
+    typeof b.pct==='number'?h('div',{class:'sx-info-bar','aria-hidden':'true'},[h('i',{style:'width:'+Math.max(4,Math.min(100,b.pct))+'%'})]):null
+   ]);
+   grid.appendChild(card);
+  });
+  var cur=vis[selIdx];
+  detail.innerHTML='';
+  if(cur){
+   detail.appendChild(h('h4',{text:(cur.icon?cur.icon+' ':'')+cur.title}));
+   detail.appendChild(h('p',{text:cur.detail}));
+   if(cur.misconception)detail.appendChild(h('p',{class:'sx-note warn',text:'Hiểu nhầm thường gặp: '+cur.misconception}));
+  }
+ }
+ render();
+ if(show.check){
+  var q=show.check,box=h('div',{class:'sx-q'}),gid=nid('iq'),fb=h('p',{class:'fb','aria-live':'polite'});
+  box.appendChild(h('h4',{text:'Kiểm tra nhanh: '+q.q}));
+  q.options.forEach(function(o,oi){var id=nid('io');box.appendChild(h('div',{class:'opt'},[h('input',{type:'radio',name:gid,id:id,value:oi}),h('label',{for:id,text:o})]))});
+  box.appendChild(h('button',{type:'button',class:'btn',text:'Kiểm tra',onclick:function(){var ch=box.querySelector('input:checked');if(!ch){fb.className='fb bad';fb.textContent='Hãy chọn một phương án.';return}var ok=+ch.value===q.answer;fb.className='fb '+(ok?'ok':'bad');fb.textContent=(ok?'Chính xác. ':'Chưa đúng. ')+(q.why||'')}}));
+  box.appendChild(fb);root.appendChild(box);
+ }
+ tasks(show,root)}
+
+/* ---------- DC CIRCUIT LAB ---------- */
+function circuit(show,root){head(show,root);
+ var st={topo:show.topology||'series',closed:true,U:show.U||6,R1:show.R1||6,R2:show.R2||12};
+ var topoBox=h('div',{class:'sx-filters',role:'group','aria-label':'Kiểu mắc mạch'});
+ [['series','Mắc nối tiếp'],['parallel','Mắc song song']].forEach(function(t){
+  topoBox.appendChild(h('button',{type:'button',class:'chip','aria-pressed':st.topo===t[0]?'true':'false',text:t[1],onclick:function(e){st.topo=t[0];Array.prototype.forEach.call(topoBox.children,function(c){c.setAttribute('aria-pressed','false')});e.currentTarget.setAttribute('aria-pressed','true');draw()}}));
+ });
+ var swBtn=h('button',{type:'button',class:'btn','aria-pressed':'true',text:'Công tắc K: ĐANG ĐÓNG',onclick:function(){st.closed=!st.closed;swBtn.setAttribute('aria-pressed',st.closed?'true':'false');swBtn.textContent=st.closed?'Công tắc K: ĐANG ĐÓNG':'Công tắc K: ĐANG NGẮT';draw()}});
+ var ctl=h('div',{class:'sx-controls'});
+ ctl.appendChild(slider('Hiệu điện thế nguồn U',1.5,12,0.5,st.U,'V',function(v){st.U=v;draw()},1));
+ ctl.appendChild(slider('Điện trở đèn / tải R₁',2,20,1,st.R1,'Ω',function(v){st.R1=v;draw()},0));
+ ctl.appendChild(slider('Điện trở đèn / tải R₂',2,20,1,st.R2,'Ω',function(v){st.R2=v;draw()},0));
+ var svgBox=h('div',{class:'sx-circ'}),read=h('dl',{class:'sx-read','aria-live':'polite'}),note=h('p',{class:'sx-note','aria-live':'polite'});
+ root.appendChild(topoBox);root.appendChild(h('div',{class:'sx-actions'},[swBtn]));root.appendChild(ctl);
+ root.appendChild(h('div',{class:'sx-out'},[svgBox,read,note]));
+ function calc(){
+  var U=st.U,R1=st.R1,R2=st.R2,Req,I,I1,I2,U1,U2;
+  if(st.topo==='series'){Req=R1+R2;I=st.closed?U/Req:0;I1=I;I2=I;U1=I*R1;U2=I*R2}
+  else{Req=(R1*R2)/(R1+R2);I1=st.closed?U/R1:0;I2=st.closed?U/R2:0;I=I1+I2;U1=st.closed?U:0;U2=st.closed?U:0}
+  return{Req:Req,I:I,I1:I1,I2:I2,U1:U1,U2:U2,P:U*I}
+ }
+ function bulb(cx,cy,label,Ival){
+  var b=st.closed?Math.min(1,Ival/1.0):0;
+  var g=s('g',null,[
+   s('circle',{cx:cx,cy:cy,r:24+b*10,fill:'#fde047',opacity:(b*0.42).toFixed(2)}),
+   s('circle',{cx:cx,cy:cy,r:18,fill:b>0.05?'#fef08a':'#f1f5f9',stroke:'#0f2434','stroke-width':2.2}),
+   s('path',{d:'M'+(cx-7)+' '+(cy-4)+' L'+(cx+7)+' '+(cy+4)+' M'+(cx-7)+' '+(cy+4)+' L'+(cx+7)+' '+(cy-4),stroke:'#92400e','stroke-width':1.8}),
+   s('text',{x:cx,y:cy+33,'text-anchor':'middle',class:'axl',textContent:label})
+  ]);
+  return g;
+ }
+ function draw(){
+  var v=calc();
+  var svg=s('svg',{viewBox:'0 0 560 300',role:'img',class:'dg','aria-label':'Sơ đồ mạch điện '+(st.topo==='series'?'nối tiếp':'song song')});
+  var wcol=st.closed?'#0e7490':'#64748b';
+  if(st.topo==='series'){
+   svg.appendChild(s('rect',{x:70,y:60,width:420,height:180,rx:12,fill:'none',stroke:wcol,'stroke-width':3.5}));
+   svg.appendChild(bulb(220,60,'Đèn 1 (R₁='+st.R1+'Ω)',v.I1));
+   svg.appendChild(bulb(370,60,'Đèn 2 (R₂='+st.R2+'Ω)',v.I2));
+  }else{
+   svg.appendChild(s('rect',{x:70,y:50,width:420,height:200,rx:12,fill:'none',stroke:wcol,'stroke-width':3.5}));
+   svg.appendChild(s('line',{x1:170,y1:145,x2:410,y2:145,stroke:wcol,'stroke-width':3.5}));
+   svg.appendChild(s('line',{x1:170,y1:50,x2:170,y2:145,stroke:wcol,'stroke-width':3.5}));
+   svg.appendChild(s('line',{x1:410,y1:50,x2:410,y2:145,stroke:wcol,'stroke-width':3.5}));
+   svg.appendChild(bulb(290,50,'Đèn 1 (R₁='+st.R1+'Ω)',v.I1));
+   svg.appendChild(bulb(290,145,'Đèn 2 (R₂='+st.R2+'Ω)',v.I2));
+  }
+  /* Battery at bottom */
+  svg.appendChild(s('rect',{x:235,y:226,width:90,height:36,rx:6,fill:'#fff'}));
+  svg.appendChild(s('line',{x1:266,y1:228,x2:266,y2:256,stroke:'#0f2434','stroke-width':4}));
+  svg.appendChild(s('line',{x1:284,y1:235,x2:284,y2:249,stroke:'#0f2434','stroke-width':2.5}));
+  svg.appendChild(s('text',{x:280,y:276,'text-anchor':'middle',class:'axl',textContent:'Nguồn U = '+fmt(st.U,1)+' V'}));
+  /* Switch K at left */
+  svg.appendChild(s('rect',{x:54,y:135,width:32,height:42,fill:'#fff'}));
+  svg.appendChild(s('circle',{cx:70,cy:138,r:4,fill:'#0f2434'}));
+  svg.appendChild(s('circle',{cx:70,cy:174,r:4,fill:'#0f2434'}));
+  svg.appendChild(s('line',{x1:70,y1:174,x2:st.closed?70:94,y2:140,stroke:st.closed?'#0e7490':'#c0392b','stroke-width':3.5}));
+  svg.appendChild(s('text',{x:46,y:160,'text-anchor':'end',class:'axl',textContent:'K'}));
+  /* Ammeter on right */
+  svg.appendChild(s('circle',{cx:490,cy:150,r:17,fill:'#fff',stroke:'#1d4ed8','stroke-width':2.5}));
+  svg.appendChild(s('text',{x:490,y:155,'text-anchor':'middle',class:'axl',fill:'#1d4ed8',textContent:'A'}));
+  svgBox.innerHTML='';svgBox.appendChild(svg);
+  read.innerHTML='';
+  [['R tương đương',fmt(v.Req,2)+' Ω'],['Cường độ chính I',fmt(v.I,2)+' A'],['I qua R₁ / R₂',fmt(v.I1,2)+' A / '+fmt(v.I2,2)+' A'],['Hiệu điện thế U₁ / U₂',fmt(v.U1,2)+' V / '+fmt(v.U2,2)+' V'],['Công suất tổng P',fmt(v.P,2)+' W']].forEach(function(q){
+   read.appendChild(h('div',{class:'sx-r'},[h('dt',{text:q[0]}),h('dd',{text:q[1]})]));
+  });
+  if(!st.closed){note.className='sx-note';note.textContent='Công tắc K đang ngắt: mạch hở nên cường độ dòng điện I = 0 A, cả hai đèn tắt.'}
+  else if(v.I>2.5){note.className='sx-note warn';note.textContent='Cảnh báo quá tải (> 2,5 A): dòng điện lớn dễ nóng dây hoặc cháy cầu chì thí nghiệm! Hãy giảm U hoặc tăng R.'}
+  else{note.className='sx-note good';note.textContent=st.topo==='series'?'Mạch nối tiếp: I₁ = I₂ = I và U = U₁ + U₂. Hai đèn chia nhau hiệu điện thế nguồn.':'Mạch song song: U₁ = U₂ = U và I = I₁ + I₂. Các nhánh hoạt động độc lập theo tỉ lệ nghịch với R.'}
+ }
+ draw();tasks(show,root)}
+
+/* ---------- DATA CHART / DATA STORYTELLING ---------- */
+function datachart(show,root){head(show,root);
+ var mode=show.views&&show.views[0]?show.views[0].id:'all',sel=0,sortAsc=false;
+ var ctrls=h('div',{class:'sx-filters',role:'group','aria-label':'Chế độ xem dữ liệu'});
+ if(show.views){
+  show.views.forEach(function(vw,i){ctrls.appendChild(h('button',{type:'button',class:'chip','aria-pressed':i===0?'true':'false',text:vw.label,onclick:function(e){mode=vw.id;Array.prototype.forEach.call(ctrls.children,function(c){c.setAttribute('aria-pressed','false')});e.currentTarget.setAttribute('aria-pressed','true');draw()}}))});
+ }
+ var sortBtn=h('button',{type:'button',class:'btn ghost',text:'Sắp xếp theo giá trị',onclick:function(){sortAsc=!sortAsc;sel=0;draw()}});
+ var svgBox=h('div',{class:'sx-dchart'}),stats=h('dl',{class:'sx-read','aria-live':'polite'}),detail=h('div',{class:'dg-detail','aria-live':'polite'});
+ root.appendChild(ctrls);root.appendChild(h('div',{class:'sx-actions'},[sortBtn]));
+ root.appendChild(h('div',{class:'sx-out'},[svgBox,stats,detail]));
+ function draw(){
+  var rows=show.items.slice();
+  if(mode!=='all')rows=rows.filter(function(r){return !r.group||r.group===mode});
+  if(sortAsc)rows.sort(function(a,b){return b.value-a.value});
+  if(sel>=rows.length)sel=0;
+  var maxV=Math.max.apply(null,rows.map(function(r){return r.value}).concat([1]));
+  var minV=Math.min.apply(null,rows.map(function(r){return r.value}));
+  var sumV=rows.reduce(function(a,b){return a+b.value},0);
+  var avgV=rows.length?sumV/rows.length:0;
+  var W=560,H=300,padL=54,padB=52,padT=24,padR=20,cw=W-padL-padR,ch=H-padT-padB;
+  var svg=s('svg',{viewBox:'0 0 '+W+' '+H,role:'img',class:'sx-svg','aria-label':show.title});
+  for(var g=0;g<=4;g++){
+   var gy=padT+ch*(1-g/4),gv=maxV*g/4;
+   svg.appendChild(s('line',{x1:padL,x2:W-padR,y1:gy,y2:gy,class:'grid'}));
+   svg.appendChild(s('text',{x:padL-6,y:gy+4,'text-anchor':'end',class:'tick',textContent:fmt(gv,0)}));
+  }
+  var bw=cw/Math.max(1,rows.length),barW=Math.min(44,bw*0.66);
+  rows.forEach(function(r,i){
+   var bh=(r.value/maxV)*ch,bx=padL+i*bw+(bw-barW)/2,by=padT+ch-bh;
+   var rect=s('rect',{x:bx,y:by,width:barW,height:Math.max(2,bh),rx:5,fill:i===sel?'#b45309':'#0e7490',class:'dc-bar',tabindex:0,role:'button','aria-label':r.label+': '+fmt(r.value,1)+' '+(show.unit||'')});
+   rect.addEventListener('click',function(){sel=i;draw()});
+   rect.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();sel=i;draw()}});
+   svg.appendChild(rect);
+   svg.appendChild(s('text',{x:bx+barW/2,y:H-padB+16,'text-anchor':'middle',class:'tick',textContent:r.short||r.label}));
+   if(i===sel)svg.appendChild(s('text',{x:bx+barW/2,y:Math.max(14,by-6),'text-anchor':'middle',class:'axl',textContent:fmt(r.value,1)}));
+  });
+  svgBox.innerHTML='';svgBox.appendChild(svg);
+  stats.innerHTML='';
+  [['Cao nhất',fmt(maxV,1)+' '+(show.unit||'')],['Thấp nhất',fmt(minV,1)+' '+(show.unit||'')],['Trung bình',fmt(avgV,1)+' '+(show.unit||'')],['Tổng cộng',fmt(sumV,1)+' '+(show.unit||'')]].forEach(function(q){
+   stats.appendChild(h('div',{class:'sx-r'},[h('dt',{text:q[0]}),h('dd',{text:q[1]})]));
+  });
+  var cur=rows[sel];
+  detail.innerHTML='';
+  if(cur){
+   detail.appendChild(h('h4',{text:cur.label+' — '+fmt(cur.value,1)+' '+(show.unit||'')}));
+   detail.appendChild(h('p',{text:cur.detail||'Tỉ trọng: '+fmt(sumV?cur.value/sumV*100:0,1)+'% tổng số liệu đang xem.'}));
+  }
+ }
+ draw();tasks(show,root)}
+
+E.register('solid3d',solid3d);E.register('algo',algo);E.register('evidence',evidence);E.register('cloze',cloze);E.register('matrix',matrix);E.register('pixel',pixel);E.register('comic',comic);E.register('infographic',infographic);E.register('circuit',circuit);E.register('datachart',datachart);
 })();

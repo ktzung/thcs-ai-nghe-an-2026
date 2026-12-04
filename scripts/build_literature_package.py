@@ -86,3 +86,8 @@ def build():
     print(json.dumps(report,ensure_ascii=False))
 
 if __name__=='__main__':build()
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()

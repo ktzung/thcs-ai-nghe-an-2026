@@ -30,13 +30,16 @@ async function interact(type){
   if(type==='matrix'){if(!/Phương án dẫn đầu/.test(r.innerText))log.push('no matrix leader');const sl=r.querySelector('input[type=range]');sl.value=0;fire(sl);if(r.querySelectorAll('.sx-sens li').length<2)log.push('no sensitivity')}
   if(type==='pixel'){const b=r.querySelectorAll('.sx-pixel .px');b[0].dispatchEvent(new PointerEvent('pointerdown',{bubbles:true}));document.dispatchEvent(new PointerEvent('pointerup'));if(!/Đối xứng trục dọc\s*Có/.test(r.innerText))log.push('mirror symmetry not detected: '+r.querySelector('.sx-read').innerText.replace(/\n/g,' '))}
   if(type==='comic'){r.querySelectorAll('.cm-bubble select').forEach(s=>{for(const o of [...s.options].slice(1)){s.value=o.value;s.dispatchEvent(new Event('change'));if(s.parentNode.querySelector('.fb.ok'))break}});const sel=r.querySelectorAll('.cm-bubble select').length;if(sel&&!new RegExp('Đã hoàn thành '+sel+'/'+sel).test(r.innerText))log.push('comic not completable '+sel)}
+  if(type==='infographic'){const cards=[...r.querySelectorAll('.sx-info-card')];if(!cards.length)log.push('no infographic cards');if(cards[1]){cards[1].click();if(!r.querySelector('.dg-detail h4'))log.push('no infographic detail')}const q=r.querySelector('.sx-q');if(q){q.querySelector('input').click();q.querySelector('.btn').click();if(!q.querySelector('.fb.ok,.fb.bad'))log.push('no infographic check fb')}}
+  if(type==='circuit'){const ch=[...r.querySelectorAll('.sx-filters .chip')];ch.forEach(c=>c.click());const sw=[...r.querySelectorAll('.sx-actions .btn')].find(b=>/Công tắc/.test(b.textContent));if(sw){sw.click();if(!/0 A/.test(r.innerText))log.push('open switch not 0 A');sw.click()}if(/NaN|undefined|Infinity/.test(r.innerText))log.push('circuit NaN')}
+  if(type==='datachart'){const bars=[...r.querySelectorAll('.sx-dchart .dc-bar')];if(!bars.length)log.push('no datachart bars');if(bars[1])bars[1].dispatchEvent(new Event('click'));if(!r.querySelector('.dg-detail h4'))log.push('no datachart detail');const sb=[...r.querySelectorAll('.sx-actions .btn')].find(b=>/Sắp xếp/.test(b.textContent));if(sb)sb.click();if(/NaN|undefined/.test(r.innerText))log.push('datachart NaN')}
   return log},type)}
 for(const it of list){cur=it.uid;await page.goto(BASE+it.file,{waitUntil:'load'});await page.evaluate(()=>document.fonts.ready);
  const empty=await page.evaluate(()=>document.querySelector('.sx').children.length);ok(empty>0,it.uid+' showcase empty');
  const logs=await interact(it.type);logs.forEach(l=>problems.push(it.uid+' '+l));checks+=1;
  if(THUMBS){await page.goto(BASE+it.file,{waitUntil:'load'});await page.addStyleTag({content:'.sx-predict,.st-aim,.sx-intro{display:none!important}'});await page.evaluate(()=>document.fonts.ready);const box=await page.locator('body').boundingBox();await page.screenshot({path:path.join(site,it.thumb),type:'jpeg',quality:82,clip:{x:0,y:0,width:1100,height:Math.min(690,Math.max(400,box.height))}})}}
 // application
-cur='app';await page.goto(BASE,{waitUntil:'load'});await page.waitForSelector('.st-subj');ok(await page.locator('.st-subj').count()===13,'hub: 13 subject tiles');
+cur='app';await page.goto(BASE,{waitUntil:'load'});await page.waitForSelector('.st-subj');ok(await page.locator('.st-subj').count()===14,'hub: 14 subject tiles');
 ok(await page.locator('.st-card').count()>=108,'hub gallery shows 108+ cards');
 await page.fill('input[type=search]','nhị phân');ok(await page.locator('.st-grid .st-card').count()>=1,'search finds nhị phân');
 const slugs=[...new Set(list.map(x=>x.uid.split('.')[0]))];

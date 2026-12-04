@@ -60,3 +60,8 @@ def package():
   info=zipfile.ZipInfo('HUONG_DAN.txt',(2026,12,3,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;z.writestr(info,'KHÔNG GIAN TRỰC QUAN\nGiải nén toàn bộ ZIP rồi mở BAT_DAU.html. Các mô hình, prompt và tự đối chiếu chạy ngoại tuyến. Liên kết nguồn và các xưởng bộ môn ngoài gói cần mạng. Ghi chú chỉ lưu trên trình duyệt; chế độ file có thể không lưu được ghi chú trên một số trình duyệt.\n')
  print(json.dumps({'samples':len(SAMPLES),'subjects':len(SUBJECT_NAMES),'levels':4,'offlineBytes':p.stat().st_size}))
 if __name__=='__main__':build();package()
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()

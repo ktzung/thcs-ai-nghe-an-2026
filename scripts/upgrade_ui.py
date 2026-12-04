@@ -132,3 +132,8 @@ def upgrade():
         integrate_visual()
     print('Task-first UI applied; primary Web slides promoted and older versions archived.')
 if __name__=='__main__':upgrade()
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()

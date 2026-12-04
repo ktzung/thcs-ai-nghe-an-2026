@@ -65,7 +65,7 @@ def build():
         (OUT/f"data/r-{s['slug']}.js").write_text('window.STUDIO_RES=window.STUDIO_RES||{};Object.assign(window.STUDIO_RES,'+js(part)+');\n')
     by={s['slug']:s for s in SUBJECTS}
     for r in rows:(OUT/'san-pham'/(r['uid']+'.html')).write_text(standalone(r,by[r['slug']]))
-    head=f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio học liệu sáng tạo theo môn · Sư phạm số THCS</title><meta name="description" content="{len(rows)} học liệu tương tác theo 12 môn: mô phỏng, dòng thời gian, tình huống, trò chơi và phiếu đánh giá, kèm Master Prompt chuyên biệt, Prompt Builder và hướng dẫn tổ chức lớp học."><meta name="theme-color" content="#153553"><link rel="canonical" href="https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/"><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/ui.css?v={V}"><link rel="stylesheet" href="assets/studio.css?v={V}"><script defer src="../assets/ui.js?v={V}"></script><script defer src="data/catalog.js?v={V}"></script><script defer src="assets/engine.js?v={V}"></script><script defer src="assets/engine-lab.js?v={V}"></script><script defer src="assets/app.js?v={V}"></script></head>'''
+    head=f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio học liệu sáng tạo theo môn · Sư phạm số THCS</title><meta name="description" content="{len(rows)} học liệu tương tác theo {len(SUBJECTS)} môn: mô phỏng, dòng thời gian, tình huống, trò chơi và phiếu đánh giá, kèm Master Prompt chuyên biệt, Prompt Builder và hướng dẫn tổ chức lớp học."><meta name="theme-color" content="#153553"><link rel="canonical" href="https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/"><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/ui.css?v={V}"><link rel="stylesheet" href="assets/studio.css?v={V}"><script defer src="../assets/ui.js?v={V}"></script><script defer src="data/catalog.js?v={V}"></script><script defer src="assets/engine.js?v={V}"></script><script defer src="assets/engine-lab.js?v={V}"></script><script defer src="assets/app.js?v={V}"></script></head>'''
     fallback='<noscript><section class="st-noscript"><h1>Studio học liệu sáng tạo</h1><p>Bật JavaScript để xem thư viện và tùy chỉnh Prompt. Các sản phẩm vẫn mở độc lập:</p><ul>'+''.join(f'<li><a href="san-pham/{E(r["uid"])}.html">{E(by[r["slug"]]["name"])} · {E(r["t"])}</a></li>' for r in rows)+'</ul></section></noscript>'
     (OUT/'index.html').write_text(head+'<body>'+header('../','resources')+'<main id="main"><div id="studio-app" class="st-app" aria-live="polite"></div>'+fallback+'</main><div id="st-toast" class="st-toast" role="status" aria-live="polite" hidden></div>'+footer('../')+'</body></html>')
     tmp=ROOT/'.build/studio';tmp.mkdir(parents=True,exist_ok=True)
@@ -76,13 +76,15 @@ def build():
 def integrate(rows):
     marker='STUDIO-ENTRY';n=len(rows)
     card=lambda href,title,text,btn:f'<!--{marker}:START--><aside class="visual-entry wrap"><div><p class="eyebrow">STUDIO HỌC LIỆU SÁNG TẠO</p><h2>{title}</h2><p>{text}</p></div><a class="button primary sh-button" href="{href}">{btn}</a></aside><!--{marker}:END-->'
-    p=D/'hoc-lieu.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S);s=s.replace('<div data-library-area="find">',card('studio/',f'{n} học liệu tương tác cho 12 môn.','Mô phỏng, dòng thời gian, tình huống, trò chơi và phiếu đánh giá; mỗi sản phẩm có Master Prompt, Prompt Builder và hướng dẫn tổ chức lớp.','Mở Studio học liệu')+'<div data-library-area="find">',1);p.write_text(s)
-    p=D/'index.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S);s=s.replace('</main>',card('studio/',f'Studio học liệu: {n} sản phẩm cho 12 môn.','Xem, thử và tạo biến thể bằng Master Prompt chuyên biệt.','Mở Studio')+'</main>',1);p.write_text(s)
+    p=D/'hoc-lieu.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S);s=s.replace('<div data-library-area="find">',card('studio/',f'{n} học liệu tương tác cho {len(SUBJECTS)} môn.','Mô phỏng, dòng thời gian, tình huống, trò chơi và phiếu đánh giá; mỗi sản phẩm có Master Prompt, Prompt Builder và hướng dẫn tổ chức lớp.','Mở Studio học liệu')+'<div data-library-area="find">',1);p.write_text(s)
+    p=D/'index.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S);s=s.replace('</main>',card('studio/',f'Studio học liệu: {n} sản phẩm cho {len(SUBJECTS)} môn.','Xem, thử và tạo biến thể bằng Master Prompt chuyên biệt.','Mở Studio')+'</main>',1);p.write_text(s)
     p=D/'mon-hoc/index.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S)
-    ent=f'<!--{marker}:START--><aside class="visual-entry"><div><b>Studio học liệu sáng tạo theo môn</b><p>{n} sản phẩm tương tác, Master Prompt và Prompt Builder cho 12 môn.</p></div><a class="sh-button secondary" href="../studio/">Mở Studio</a></aside><!--{marker}:END-->'
+    ent=f'<!--{marker}:START--><aside class="visual-entry"><div><b>Studio học liệu sáng tạo theo môn</b><p>{n} sản phẩm tương tác, Master Prompt và Prompt Builder cho {len(SUBJECTS)} môn.</p></div><a class="sh-button secondary" href="../studio/">Mở Studio</a></aside><!--{marker}:END-->'
     s=s.replace('</section>','</section>'+ent,1);p.write_text(s)
     for sub in SUBJECTS+[dict(slug='ngu-van',name='Ngữ văn')]:
-        slug=sub['slug'];p=D/'mon-hoc'/slug/'index.html';s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S)
+        slug=sub['slug'];p=D/'mon-hoc'/slug/'index.html'
+        if not p.exists():continue
+        s=p.read_text();s=re.sub(r'<!--'+marker+r':START-->.*?<!--'+marker+r':END-->','',s,flags=re.S)
         if slug=='ngu-van':block=f'<!--{marker}:START--><aside class="visual-entry"><div><b>Studio học liệu sáng tạo Ngữ văn</b><p>60 sản phẩm có Master Prompt, studio tùy chỉnh và hướng dẫn lớp.</p></div><a class="sh-button secondary" href="sang-tao/">Mở Không gian sáng tạo Ngữ văn</a></aside><!--{marker}:END-->'
         else:
             c=sum(1 for r in rows if r['slug']==slug);block=f'<!--{marker}:START--><aside class="visual-entry"><div><b>Studio học liệu {E(sub["name"])}</b><p>{c} sản phẩm tương tác, Master Prompt chuyên biệt và hướng dẫn lớp học.</p></div><a class="sh-button secondary" href="../../studio/#/mon/{slug}">Mở Studio môn này</a></aside><!--{marker}:END-->'
@@ -93,3 +95,8 @@ def integrate(rows):
     if url not in s:s=s.replace('</urlset>','<url><loc>'+url+'</loc></url></urlset>')
     p.write_text(s)
 if __name__=='__main__':build()
+
+# Instructor policy: keep web resources online and omit offline copies.
+if __name__ == "__main__":
+    from enforce_online_only import enforce
+    enforce()
