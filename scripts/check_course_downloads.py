@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Verify the instructor's Web-only slide sharing policy."""
-import json,zipfile
+import json
 from pathlib import Path
 from promote_web_slides import assignment
+from enforce_online_only import PACKS,resource_copy
 r=Path(__file__).resolve().parents[1];d=r/'docs'
 s=(d/'data/catalog.js').read_text();modules=assignment(s,'COURSE_MODULES')[0];resources=assignment(s,'COURSE_RESOURCES')[0]
 assert all(m.get('web') and not any(m.get(k) for k in ['downloads','pptx','pdf']) for m in modules)

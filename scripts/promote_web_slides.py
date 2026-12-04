@@ -119,7 +119,7 @@ def promote(source=None):
     library_path.write_text(library)
     versions_path = DOCS/'versions/index.html';versions = versions_path.read_text()
     archive_card = '<article><h2>Bài giảng trước ngày 03/12/2026</h2><p>Các bộ V5/TRAINING đã được thay bằng bài giảng Web chính và ẩn khỏi danh mục hiện hành.</p><a href="khoa-hoc-truoc-20261203.html">Mở bài giảng cũ để đối chiếu</a><a href="../bai-giang/">Mở bài giảng hiện hành</a></article>'
-    versions = versions.replace(archive_card, '')
+    versions = re.sub(r'<article><h2>Bài giảng trước ngày 03/12/2026</h2>.*?</article>', '', versions, flags=re.S)
     versions = versions.replace('<section class="archive-list wrap">', '<section class="archive-list wrap">'+archive_card, 1)
     versions_path.write_text(versions)
     old_home = DOCS/'versions/ui-v2/index.html'
