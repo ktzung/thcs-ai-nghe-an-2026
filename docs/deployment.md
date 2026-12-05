@@ -1,5 +1,77 @@
 # Deployment
 
+Platform: GitHub Pages, repository `ktzung/thcs-ai-nghe-an-2026`; branch `main`, published directory `/docs`. The recorded survey and Olympia service is a separate ChatGPT Site. Static files have no runtime API secret.
+
+## Current release candidate · 6 December 2026
+
+**Implementation, local tests and review are complete; publication is pending.** Final secret scan, commit/push, native Site publication and a matching-commit Pages receipt remain release gates. The URLs here identify intended destinations; they do not assert that this candidate is live.
+
+| Entry | Contract |
+| --- | --- |
+| [Studio](https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/) | 161 resources / 14 groups / 21 product types; levels `mn=8`, `th=14`, `thcs=124`, `thpt=15`. Preserve the latest 124-resource set including STEM and add the 37 all-level resources. Seven tabs per product, with a 12–22-question assessment pool and 8 questions per round. |
+| [Course knowledge check](https://ktzung.github.io/thcs-ai-nghe-an-2026/kiem-tra-cuoi-khoa/) | Source bank: 120 questions, 20 per module, comprising 119 MCQs and one keyword. The static practice UI uses the 119 MCQs; its default round balances 36 questions at six per module and scores out of 100. Drafts, answers and review stay browser-local; practice is not a submitted class result. |
+| [Recorded Olympia](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#olympia) | Separate native service: 20 questions in four rounds, maximum 400 points. Candidate game version 4 freezes the 47-question v3 bank for historic attempts; keep version-specific grading, records, access rules and attempt limits. |
+| [Practical assignments](https://ktzung.github.io/thcs-ai-nghe-an-2026/de-thi/) | Preserve the subject product briefs. The homepage hero and shared navigation now target the knowledge-check route; practical assignments remain separately linked. |
+| [Primary Web slides](https://ktzung.github.io/thcs-ai-nghe-an-2026/bai-giang/) | Preserve all 132 canonical content slides / 140 viewer screens, 72 lesson mappings, 13 document readers and the current 25 SVG models. |
+
+Authenticated instructor destinations: [Olympia/statistics admin](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#admin) and [survey management](https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt.site/quan-ly). Keep credentials, PINs and tokens out of documentation and public files. Deploying Pages alone does not update the native Site.
+
+## Current rebuild order
+
+Run from the repository root with Python 3.12+. Serialize the generators because they share portal navigation and integration files:
+
+```sh
+python3.12 scripts/build_studio.py
+python3.12 scripts/build_course_assessment.py
+python3.12 scripts/enforce_online_only.py
+```
+
+The order is **Studio → course assessment → online-only finalizer**. The finalizer must be the last generation step even when a builder invokes it internally. With source inputs fixed, repeated generation has been checked for stable output; compare the generated-file hashes when changing a builder. Runtime QA or thumbnail rendering may update private `.build` evidence and should not be confused with a change to published source. Do not restore old offline-pack commands from the historical sections as current release steps.
+
+The current learner interface provides online viewing and interaction without resource download, print or export controls. Prompt copy, browser-local drafts and authenticated instructor statistics/exports retain their existing functions. Preserve old packages/history privately or in their established archives, without advertising withdrawn resource copies in current navigation. This interface policy does not claim that a browser prevents copying visible content.
+
+The bank sources are `scripts/assessment/course-questions.json`, `reference-map.json` and the historic comparison snapshot `course-questions-v3.json`. The historic question files are repository source and are not a confidential bank; do not copy them into the Pages assets. Actual learner results reside in the native Site’s private database, outside this repository. The two 4C corrections, `w31` and `s32`, belong to the new bank; historic attempts continue to receive v3 wording and answers. Root integration converts relative slide references for the target service. In source `canonicalReferences`, `slideNumber` is chapter-local; `reference-map.json.globalSlide` and the rendered Web Slide labels use the global viewer screen.
+
+## Verified checks
+
+Serve the candidate locally, then use the distinct base paths expected by the suites:
+
+```sh
+python3 -m http.server 8765 --directory docs
+```
+
+In another terminal:
+
+```sh
+BASE_URL=http://127.0.0.1:8765/studio/ node scripts/qa_studio.mjs
+BASE_URL=http://127.0.0.1:8765/ node scripts/qa_all_levels.mjs
+BASE_URL=http://127.0.0.1:8765/ node scripts/qa_course_assessment.mjs
+```
+
+Set `PLAYWRIGHT_MODULE` and `BROWSER_EXECUTABLE` to the local Playwright module and browser when required. Add `--thumbs` to Studio QA only when intentionally regenerating its preview images.
+
+| Evidence | Result |
+| --- | --- |
+| `.build/studio/qa-report.json` | PASS, 6,296 checks across 161 resources; zero unexpected downloads. |
+| `.build/studio/all-levels-report.json` | PASS, 1,358 checks; zero page errors, failed local assets or downloads. |
+| `.build/assessment/qa-course-report.json` | PASS, 565 checks over 119 practice MCQs sourced from 120 authored questions; zero errors or non-GET requests. Recorded-service navigation was intercepted, with no production result submission. |
+| Native content and scoring review | PASS: 120 questions, 357 wrong-option feedback entries, 287 references, 400-point rules and V1–V3 grading/data preservation. |
+
+The combined browser count is **8,219 PASS**. Code review is **READY**. These receipts cover implementation and regression behavior, not classroom effectiveness. They do not replace the pending deployment receipt.
+
+## Remaining release gates
+
+1. Scan the final diff for secrets and confirm only intended release files are staged; keep QA receipts and historical comparison snapshots out of Pages assets, and never stage credentials.
+2. Commit the verified source, push the intended `main:/docs` release, and publish the corresponding native Site candidate through its service workflow. Preserve native records and settings.
+3. Inspect `gh api repos/ktzung/thcs-ai-nghe-an-2026/pages/builds/latest` until the build succeeds and its commit equals the pushed release SHA.
+4. Smoke-test the live homepage links, knowledge check, Studio, canonical slides and recorded-service navigation without creating a production attempt or sending test results. Record the exact deployed commit before declaring publication complete.
+
+Rollback uses a new revert commit, not history rewriting. Keep the latest STEM/all-level union, old learning URLs and version-specific question banks when diagnosing a release; do not replace them wholesale with older source snapshots.
+
+## Historical deployment notes · superseded where stated above
+
+The following sections preserve previous build and release history. Older downloads, print/export instructions, resource counts and offline checks apply to those historical releases only. The current rebuild order, online-only sharing contract and pending publication state above take precedence.
+
 Platform: GitHub Pages, repository `ktzung/thcs-ai-nghe-an-2026`.
 
 URL: https://ktzung.github.io/thcs-ai-nghe-an-2026/
@@ -24,7 +96,7 @@ Preview: serve `docs` locally. Run `scripts/qa_subject_studios.mjs` with Node an
 Rollback: revert the relevant published commit and push a new commit. Do not rewrite branch history or delete earlier learning resources/releases. The survey data service is a separate ChatGPT Site; it is unaffected by static subject pages.
 
 
-## Task-first interface · 28 November 2026
+### Task-first interface · 28 November 2026
 
 The homepage is a compact starting screen. Full slide viewing is at `khoa-hoc.html`; `hoc-lieu.html` separates resource search, live examples and downloads. Existing homepage fragments route to their corresponding destinations. Shared navigation and styling are in `docs/assets/ui.js` and `ui.css`.
 
@@ -43,7 +115,7 @@ python3 scripts/integrate_subject_studio.py
 Validation: `qa_task_ui.mjs` exercises the task navigation, three panes, Office previews, draft/route restoration, legacy URLs, shared headers and 5 responsive widths. `qa_subject_studios.mjs` covers the original lab calculations and interactions; `qa_teacher_workspaces.mjs` covers all 78 prompts, guides, authored quizzes and storyboards. `qa_ui_integrity.py` checks local links and package contents; when `.build/ui-v3/baseline.json` exists it also verifies pre-upgrade path and file preservation. Set `BASE_URL`, `PLAYWRIGHT_MODULE` and `BROWSER_EXECUTABLE` as needed for the browser checks.
 
 
-## AI Creative Teaching Lab for Literature · 28 November 2026
+### AI Creative Teaching Lab for Literature · 28 November 2026
 
 `docs/mon-hoc/ngu-van/sang-tao/` adds 60 resources across ten categories, six each, with twelve flagship examples. The static gallery separates authored showcase data, source records, prompt specifications, rendering families and application state. Existing six-job studios, Office/PDF/MD/TXT URLs, QR slides and the survey service retain their contracts.
 
@@ -78,7 +150,7 @@ Run evidence lives in `.build/literature/`; `docs/mon-hoc/ngu-van/sang-tao/KIEM_
 Both current ZIP packers use fixed entry metadata and sorted files through `scripts/deterministic_zip.py`. Identical source-file bytes produce identical ZIP bytes; the release check compares two package runs by SHA256. This does not promise a byte-identical end-to-end render: Chromium-generated PDFs can carry their own metadata before packaging.
 
 
-## Practical exam interface · 28 November 2026
+### Practical exam interface · 28 November 2026
 
 The module at `/de-thi/` retains its index and thirteen subject URLs, three product groups per subject, the 100-point weighting (30/25/20/15/10), pass threshold 50 and criterion floors 15/30 and 12.5/25. Its new interface uses the existing local course font, navy/teal palette and thirteen authored subject illustrations. The subject catalogue adds accent-insensitive search and category filters. Subject pages add a persistent product choice, optional lesson-context fields, collapsible prompts, progress and a Markdown self-check export. These are browser-local functions; this module does not receive submissions, call an AI service or award grades.
 
@@ -97,7 +169,7 @@ node scripts/qa_de_thi.mjs
 Local verification: 260 browser assertions across fourteen pages at 375/768/1024/1440px, 43 unique local links, search/empty/reset states, group and draft persistence, TXT equality, partial/completed self-check exports, blocked clipboard selection, keyboard skip link, no-JavaScript content and malformed storage. No page errors or horizontal overflow were detected. A representative ten-page Toán print was text-checked for all three prompts and visually inspected; this does not assert that every subject's printed pages were visually reviewed. Run evidence is under `.build/de-thi/`. Publishing requires a matching-commit GitHub Pages build and a live smoke check.
 
 
-## Primary Web slides · 3 December 2026
+### Primary Web slides · 3 December 2026
 
 `/bai-giang/` is the primary lecture, copied byte-for-byte from `THCS_AI_PEDAGOGY_TRAINING/10_WEB_SLIDES/index.html` and `assets/`. The extractor under `build/` is not public. It contains 132 content slides and 140 viewer screens, with chapter entry screens 3, 26, 49, 74, 97, 120. The homepage, course iframe, chapter cards and resource catalog use this deck. The ZIP `resources/slides/Bai_giang_Web_THCS_2026.zip` contains the same runtime and local fonts; unzip and open `index.html`. The Web-only ZIP contains the viewer and fonts. Current editable PowerPoint/PDF exports are retained locally for the instructor and are not published.
 
@@ -116,15 +188,15 @@ Older course pages, the V5 resource catalog, PDFs, slide previews and releases a
 Validate with `python3 scripts/check_primary_course.py`, JS syntax checks, and browser checks for the homepage, embedded/standalone presentation, all six chapter links, search/keyboard controls, mobile layout and current resource filters. Publish through the existing `main` → `/docs` Pages build, and require its commit to match the pushed commit before declaring success.
 
 
-## Local synchronized PowerPoint/PDF copies · 3 December 2026
+### Local synchronized PowerPoint/PDF copies · 3 December 2026
 
 The six native exports remain in the instructor's local `02_PRESENTATIONS/Ban_dong_bo_Web_20261203` folder outside this repository's Pages source. Page counts including chapter dividers are 23/23/25/23/23/21. The authoring and parity-check scripts remain available for local maintenance; public publication through `publish_course_exports.py --publish` is disabled. Never restore the former `resources/slides/web-20261203/` folder or download controls without a new instructor instruction.
 
-## Web-only course sharing · 03 December 2026
+### Web-only course sharing · 03 December 2026
 
 Instructor correction supersedes the native export publication instructions above. The current course exposes only Web Slide links and its Web-only ZIP. Current synchronized PPTX/PDF exports and their bundle/manifest were removed from `/docs`; local instructor copies are retained outside the Pages source. `publish_course_exports.py --publish` refuses public export. Do not reintroduce Office/PDF controls or bundle links when rebuilding. Older archive files and Git history are not erased; hiding/withdrawing current files does not revoke previously downloaded copies. Run `check_course_downloads.py` to verify this contract and `check_primary_course.py` to verify the current Web course.
 
-## Visual Web learning space · 03 December 2026
+### Visual Web learning space · 03 December 2026
 
 `/truc-quan/` adds 21 authored SVG models across 13 subject groups and four suggested school stages (3 Mầm non, 6 Tiểu học, 6 THCS, 6 THPT). Each has an interactive model, input/output, a short classroom sequence, reference outcome, self-comparison and an editable prompt. Calculations run locally; prompts do not call an AI service. Notes/criteria are browser-local, not instructor statistics or automatic marking. Sources for water, runoff, circuits and historical dates appear inside the applicable examples. Hypothetical data and model limits are explicit.
 
@@ -132,7 +204,7 @@ Content is in `scripts/visual_content.py`; models/UI are maintained under `docs/
 
 Checks: `node scripts/qa_visual_models.mjs` exercises 24 numerical scenarios and all 21 self-contained exports. `python3 scripts/qa_visual_web.py` uses an isolated agent-browser session to exercise 21 deep links at desktop/mobile widths, filters, tabs, browser-local notes, custom-prompt provenance, actual downloads and the extracted offline ZIP with networking disabled. Its paths/session can be adapted for another machine. Private screenshots/reports remain under `.build/visual-web`; they are not public learning assets. Re-run current Web-only course checks after integration.
 
-## Online-only learning resources · 04 December 2026
+### Online-only learning resources · 04 December 2026
 
 The instructor withdrew offline downloads for learning resources that already have Web versions. `scripts/enforce_online_only.py` removes the four current public packs (Web Slide, 21 visual models, 13-subject studio, Literature creative space) after preserving identical local copies in the instructor workspace. It sanitizes static controls/catalog links and installs `assets/online-only.js` to hide dynamically rendered resource-copy controls. The policy covers offline navigation, HTML/ZIP copies, and Office/PDF/Markdown copies of subject/slide resources; original web viewers and teacher/student interaction stay available. Source-reference links, native-only guides, prompt copy, personal JSON/TXT/CSV work exports and instructor statistics are outside this resource-copy restriction. This is the website's sharing interface, not a claim that browser content cannot be copied.
 

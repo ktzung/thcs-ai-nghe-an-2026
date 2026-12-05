@@ -1,0 +1,30 @@
+---
+title: Kiểm tra tổng kết và hợp nhất Studio đa cấp
+status: verified-awaiting-publication
+created: 2026-12-06
+scope: course assessment, Studio content preservation, native game compatibility
+---
+
+# Kiểm tra tổng kết và Studio đa cấp · 06/12/2026
+
+## Bối cảnh và kết quả
+
+Lối vào “kiểm tra cuối khóa” từng dẫn tới đề sản phẩm theo môn, khiến học viên không thấy phần câu hỏi kiến thức. Bản ứng viên đã sửa hero/điều hướng sang `/kiem-tra-cuoi-khoa/`, giữ `/de-thi/` cho thực hành và hợp nhất 124 mẫu mới nhất, gồm STEM, với 37 mẫu đa cấp thành 161 tài nguyên / 14 nhóm / 21 kiểu. Bảo toàn 25 mô hình SVG, slide chuẩn và các reader.
+
+## Ba quyết định duy trì
+
+| Quyết định | Lý do và hệ quả |
+| --- | --- |
+| Phân biệt ôn cục bộ với bài thi có lưu kết quả | Ôn GitHub mặc định 36 câu cân bằng sáu chuyên đề, điểm 100 và lưu nháp trong trình duyệt; chưa gửi giảng viên. Native Olympia riêng có 20 câu / 4 vòng / tối đa 400 điểm và quản lý lượt/ghi nhận kết quả. Đề thực hành theo môn giữ địa chỉ riêng, tránh đồng nhất ba nhiệm vụ. |
+| Bảo toàn phiên bản câu hỏi cũ | Bank mới có 120 câu, 20/chuyên đề, đủ giải thích và 72 mapping canonical; hai câu 4C được sửa cho Web Slide. Native version 4 giữ snapshot 47 câu v3 và chấm theo phiên bản, bảo toàn lượt đã bắt đầu và dữ liệu cũ. Snapshot là nguồn đối chiếu trong repository; kết quả học viên nằm riêng trong cơ sở dữ liệu native. |
+| Hợp nhất nguồn mới nhất thay vì dựng từ snapshot cũ | Giữ trọn bộ STEM/THCS hiện hành rồi thêm mẫu đa cấp; không mất nội dung đã cập nhật. Dựng tuần tự Studio → course assessment → finalizer trực tuyến để không khôi phục nhầm lối vào hoặc nút tải cũ. |
+
+## Phản tỉnh và kiểm chứng
+
+Cần kiểm cả đường đi của người học lẫn tính đúng của bank; tăng số câu không tự sửa được lối vào sai. Phản hồi từng phương án, ví dụ và nguồn giúp học viên biết cần sửa cách nghĩ nào. Studio có pool 12–22 câu và 8 câu/lượt; nguồn course gồm 119 MCQ và một keyword.
+
+Browser QA PASS **8.219 kiểm tra** (6.296 Studio + 1.358 đa cấp + 565 course), không lỗi JavaScript, tải tệp ngoài dự kiến hoặc POST production. Native content/scoring PASS 120 câu, 357 phản hồi nhiễu, 287 tham chiếu và quy tắc 400 điểm; review **READY**. Các kết quả này xác nhận hành vi phần mềm trong phạm vi đã thử, không đo hiệu quả học tập.
+
+## Tiếp theo
+
+Dịch vụ native đã triển khai Site version13 (game version4), giữ dữ liệu và cách chấm lượt cũ. **GitHub Pages còn chờ cập nhật.** Tiếp tục quét bí mật cuối, commit/push và kiểm Pages đúng SHA, rồi kiểm link thật không tạo kết quả thử. [Kế hoạch](../../plans/2026-12-06-course-assessment/plan.md) tiếp tục `in-progress`; [hướng dẫn triển khai](../deployment.md) giữ các gate và URL quản lý có xác thực, không chứa PIN/token.

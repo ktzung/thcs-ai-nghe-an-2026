@@ -1,10 +1,51 @@
 # Sư phạm số THCS · Nghệ An 2026
 
-Website giới thiệu và cung cấp học liệu cho chương trình **Phát triển năng lực số và sư phạm số thích ứng dành cho giáo viên THCS trong thời đại trí tuệ nhân tạo**.
+Website học liệu cho chương trình **Phát triển năng lực số và sư phạm số thích ứng dành cho giáo viên THCS trong thời đại trí tuệ nhân tạo**, có mẫu chuyển giao từ Mầm non đến THPT.
 
-**Website:** https://ktzung.github.io/thcs-ai-nghe-an-2026/
+**Website:** [ktzung.github.io/thcs-ai-nghe-an-2026](https://ktzung.github.io/thcs-ai-nghe-an-2026/).
 
-## Nội dung
+## Bản cập nhật 06/12/2026 · đã kiểm định, chờ cập nhật GitHub Pages
+
+Đây là trạng thái của bản ứng viên trong checkout. Lập trình, kiểm thử và review đã hoàn tất; dịch vụ bài thi có lưu kết quả đã triển khai Site version13 (game version4). Quét bí mật cuối, commit/push và cập nhật GitHub Pages còn chờ. Các đường dẫn dưới đây là đích sử dụng của bản cập nhật, chưa phải biên nhận triển khai.
+
+| Phân hệ | Nội dung và cách sử dụng |
+| --- | --- |
+| [Studio đa cấp](https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/) | **161 tài nguyên / 14 nhóm / 21 kiểu sản phẩm**: Mầm non 8, Tiểu học 14, THCS 124, THPT 15. Hợp nhất 124 mẫu hiện hành, gồm STEM, với 37 mẫu đa cấp. Mỗi sản phẩm có 7 tab; phần tự kiểm có ngân hàng **12–22 câu**, **8 câu/lượt**. |
+| [Kiểm tra cuối khóa](https://ktzung.github.io/thcs-ai-nghe-an-2026/kiem-tra-cuoi-khoa/) | Ngân hàng nguồn **120 câu / 20 câu mỗi chuyên đề**; 119 trắc nghiệm và 1 từ khóa. Ôn tổng hợp mặc định **36 câu, 6 câu/chuyên đề**, điểm **100**, trộn câu và phương án; giải thích, xem lại, làm lại và lưu nháp trong trình duyệt. **Lượt ôn cục bộ chưa gửi kết quả cho giảng viên.** |
+| [Bài thi có lưu kết quả](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#olympia) | Dịch vụ native riêng: **20 câu / 4 vòng / tối đa 400 điểm**. Bản ứng viên dùng game version 4; giữ snapshot 47 câu v3 và cách chấm theo phiên bản để bảo toàn lượt cũ. Giới hạn lượt, khóa/mở và dữ liệu lớp tiếp tục theo dịch vụ này. |
+| [Đề thực hành theo môn](https://ktzung.github.io/thcs-ai-nghe-an-2026/de-thi/) | Giữ nguyên nhiệm vụ sản phẩm thực hành. Lối vào tổng kết ở hero và điều hướng đã được sửa sang `/kiem-tra-cuoi-khoa/`, không còn dẫn nhầm tới đề thực hành. |
+| [Web Slide](https://ktzung.github.io/thcs-ai-nghe-an-2026/bai-giang/) | Bộ chuẩn 6 chuyên đề, **132 slide nội dung / 140 màn hình**; đủ **72 mapping lesson–slide** cho tham chiếu câu hỏi. Giữ 13 bộ đọc tài liệu theo môn và **25 mô hình SVG** đã cập nhật, không hạ về bản cũ. |
+
+**Học trực tuyến:** bản hiện hành không cung cấp nút tải, in hoặc xuất bản sao tài nguyên cho học viên. Duy trì xem và tương tác trên web, sao chép prompt, lưu nháp tại thiết bị và quyền thống kê/xuất dữ liệu của giảng viên. Các gói và hướng dẫn ngoại tuyến trong phần lịch sử phía dưới không định nghĩa chính sách hiện tại; không khôi phục các nút đó khi dựng lại.
+
+## Chạy và dựng bản hiện hành
+
+Website tĩnh HTML/CSS/JavaScript, không cần khóa API. Chạy từ thư mục gốc repository, dùng Python 3.12+ cho các bộ dựng:
+
+```sh
+python3.12 scripts/build_studio.py
+python3.12 scripts/build_course_assessment.py
+python3.12 scripts/enforce_online_only.py
+python3 -m http.server 8765 --directory docs
+```
+
+Mở [bản xem cục bộ](http://localhost:8765/). Thứ tự **Studio → kiểm tra cuối khóa → finalizer trực tuyến** là bắt buộc vì các bộ dựng cùng cập nhật lối vào. Sinh lại hai lần với cùng nguồn đã được đối chiếu đầu ra ổn định; không chạy các bộ dựng song song trên cùng checkout. Chi tiết vận hành và bước phát hành tại [docs/deployment.md](docs/deployment.md).
+
+## Kết quả kiểm định bản ứng viên
+
+**8.219 kiểm tra PASS**: Studio 6.296, đa cấp 1.358, kiểm tra cuối khóa 565. Các lượt kiểm không ghi nhận lỗi JavaScript, tải tệp ngoài dự kiến hoặc POST kết quả lên production. Kiểm nội dung native xác nhận 120 câu, **357 phản hồi phương án nhiễu**, 287 tham chiếu, quy tắc tối đa 400 điểm và bảo toàn cách chấm V1–V3. Review: **READY**. Đây là kiểm định nội dung và hành vi phần mềm, không phải số liệu hiệu quả học tập.
+
+Bằng chứng cục bộ nằm ở `.build/studio/qa-report.json`, `.build/studio/all-levels-report.json`, `.build/assessment/qa-course-report.json`; ngân hàng và mapping nguồn tại `scripts/assessment/`. [Kế hoạch](plans/2026-12-06-course-assessment/plan.md) còn mở đến khi có biên nhận xuất bản đúng commit; [nhật ký quyết định](docs/journals/2026-12-06-course-assessment.md) ghi ba quyết định duy trì.
+
+Các tệp câu hỏi phiên bản cũ trong `scripts/assessment/` là nguồn đối chiếu có thể xem trong repository; chúng không được chép vào Pages và không phải ngân hàng bí mật. Kết quả học viên thực sự lưu trong cơ sở dữ liệu riêng của native Site, không nằm trong repository.
+
+Trang quản lý có xác thực: [thống kê học liệu/Olympia](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#admin) và [quản lý khảo sát](https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt.site/quan-ly). Không đưa PIN, token hoặc khóa truy cập vào repository.
+
+## Lịch sử nội dung và hướng dẫn trước bản 06/12/2026
+
+Các mục sau được giữ để truy nguyên những đợt phát triển và bản phát hành cũ. Số lượng mẫu, gói tải và lệnh đóng gói dưới đây thuộc đợt được mô tả; khi có khác biệt, trạng thái và thứ tự dựng bản hiện hành ở trên được ưu tiên. Không xóa lịch sử, bản lưu hoặc nội dung STEM để quay về bộ mẫu cũ.
+
+### Nội dung
 
 - **13 chuyên trang theo môn** tại [`/mon-hoc/`](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/): 78 bộ công việc mẫu và 78 Master Prompt cho giáo án, bài giảng, trò chơi, đề kiểm tra, phản hồi và sáng kiến. Có **78 Word, 13 PowerPoint, 91 PDF**, xem trực tiếp 325 trang/slide và tải riêng hoặc ZIP theo môn. Mỗi bộ có mẫu đã điền, hướng dẫn sáu bước và phép kiểm. Giữ 13 lab đặc trưng, nghiệp vụ riêng từng môn và xưởng công thức Toán dùng KaTeX cục bộ. [Hướng dẫn](docs/resources/subject-studio/TEP_WORD_POWERPOINT_PDF.md).
 - **Bài giảng chính:** [Web Slide 6 chuyên đề](https://ktzung.github.io/thcs-ai-nghe-an-2026/bai-giang/) từ `THCS_AI_PEDAGOGY_TRAINING/10_WEB_SLIDES`, gồm 132 slide nội dung và 140 màn hình có bìa/chuyển chuyên đề. Trang chủ và khóa học dẫn tới bộ này; có tìm kiếm, phím tắt, toàn màn hình và xem trực tiếp trên Web. Chỉ chia sẻ bản Web; PowerPoint/PDF đồng bộ giữ cục bộ cho giảng viên. Bộ V5/TRAINING cũ được ẩn khỏi danh mục hiện hành, giữ tại Phiên bản trước.
@@ -15,7 +56,7 @@ Website giới thiệu và cung cấp học liệu cho chương trình **Phát t
 - Giáo trình, sổ tay, biểu mẫu và công cụ Excel nền V3.
 - Kế hoạch chuyển hóa sau tập huấn trong 4 tuần.
 
-## Chạy và cập nhật
+### Chạy và cập nhật
 
 Trang tĩnh HTML/CSS/JavaScript, không cần build hay khóa API.
 
@@ -31,13 +72,13 @@ Các bản phát hành trước đã cung cấp PowerPoint và gói ngoại tuy�
 
 Các script trong `scripts/` hỗ trợ chuẩn bị bản sao từ bộ học liệu gốc, đóng gói ZIP và kiểm tra với Playwright. Kiểm tra giao diện cần cài `playwright`; có thể chọn browser qua biến `BROWSER_EXECUTABLE`, URL qua `BASE_URL`.
 
-### Dựng bộ Office theo môn
+#### Dựng bộ Office theo môn
 
 `build_office_samples.py` dùng python-docx, `subject_content.py`, `subject_workflows.py`, `office_content.py` để tạo DOCX và dữ liệu tác giả trong `.build/office`. `build_sample_slides.mjs` dùng `@oai/artifact-tool` và finalizer của runtime Presentations; truyền `PRESENTATIONS_SKILL_DIR`, `RUNTIME_NODE_MODULES`, `RUNTIME_PYTHON`, chạy từ thư mục dự án có module runtime. Mỗi lần dựng tạo đầu ra riêng và receipt kín trong `.build` trước khi sao chép bản đã kiểm định vào thư mục công khai.
 
 `render_office_samples.py` gọi renderer chuẩn của runtime Documents (biến `DOCUMENTS_SKILL_DIR`), xuất PDF và WebP từ chính DOCX/PPTX cuối. Xem ảnh từng trang trước khi chạy `integrate_office_samples.py` để dựng manifest, ZIP từng môn và gắn trình xem. Tệp công khai nằm tại `docs/mon-hoc/<môn>/tai-lieu/v1/`; không đưa PNG QA hoặc receipt vào website. Chạy `qa_office_samples.py`, `qa_office_viewer.mjs`, các bộ kiểm tra lab/kho công việc; đóng gói bằng `build_subject_studio.package()` và cập nhật danh mục bằng `integrate_subject_studio.py`. Giữ ZIP cũ trước khi thay gói tổng.
 
-## Nguồn và phạm vi
+### Nguồn và phạm vi
 
 Nội dung phát triển từ yêu cầu khóa tập huấn; kế thừa bài giảng V5, kho mẫu V4 và sổ tay/công cụ V3 của cùng bộ học liệu. Định hướng tham khảo: [SHD-AI](https://diavn.github.io/research/shd-ai/?lang=vi#content).
 
@@ -53,27 +94,27 @@ Tham khảo cách tổ chức nhiệm vụ, lab và thư viện prompt từ [Ng�
 
 Font Be Vietnam Pro: SIL Open Font License 1.1, kèm tại `docs/assets/fonts/OFL.txt`. Không sử dụng logo hay danh nghĩa cơ quan tổ chức để chứng thực website. Nguồn bên thứ ba giữ điều kiện sử dụng riêng; kho không áp dụng một giấy phép mở chung cho toàn bộ tài liệu.
 
-## Khảo sát có lưu dữ liệu
+### Khảo sát có lưu dữ liệu
 
 Form trực tuyến: https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt.site
 
 Trang quản lý: https://khao-sat-ai-thcs-nghe-an-2026.hieu-ta-chi-7423.chatgpt.site/quan-ly (tài khoản ChatGPT chủ sở hữu). Dữ liệu lưu trên D1 của Site, không nằm trong repository GitHub Pages. `docs/khao-sat.html` giới thiệu hai lựa chọn; bản xử lý cục bộ trước đây được giữ tại `docs/khao-sat-ngoai-tuyen.html`.
 
-## Lịch sử · mã QR khảo sát và slide mở đầu · v1.0.1
+### Lịch sử · mã QR khảo sát và slide mở đầu · v1.0.1
 
 Mã QR ở trang chủ và `khao-sat.html` dẫn thẳng tới form lưu dữ liệu trên ChatGPT Sites. Ảnh PNG/SVG tải từ `docs/assets/qr-khao-sat.*`. Trình xem toàn khóa bắt đầu bằng trang QR, tiếp theo là 156 slide V5; PDF và PPTX tổng hợp mới có 157 trang. Sáu tệp chuyên đề giữ nguyên. Slide QR riêng có PPTX/PDF để dùng trong các buổi khác.
 
 Release `v1.0.1` bổ sung bản bài giảng có QR; các tệp và ZIP ngoại tuyến trong `v1.0.0` được giữ nguyên.
 
-## Lịch sử · Đồng bộ QR ở cả 6 chuyên đề · v1.0.2
+### Lịch sử · Đồng bộ QR ở cả 6 chuyên đề · v1.0.2
 
 Mỗi CD01–CD06 có trang mở đầu ghi tên chuyên đề, mã QR và liên kết khảo sát. PowerPoint, PDF, bản xem trước và liên kết trang PDF thống nhất; từng bộ chuyên đề có thêm 1 trang. Bài giảng V5 tổng hợp có 163 trang (156 trang gốc + 6 trang mở đầu chuyên đề + QR chung), bản TRAINING tổng hợp có 139 trang. Bản gốc và v1.0.0/v1.0.1 giữ nguyên. Học viên đã có mã xác nhận không cần gửi lại cùng khảo sát ở các buổi sau.
 
-## Lịch sử · QR website học liệu ở cuối chuyên đề · v1.0.3
+### Lịch sử · QR website học liệu ở cuối chuyên đề · v1.0.3
 
 CD01–CD06 giữ QR khảo sát ở đầu, thêm trang cuối có QR và liên kết đến website học liệu. PowerPoint, PDF, bản xem trước, số trang và liên kết tải đồng bộ. V5 có 20/24/32/36/27/19 trang theo chuyên đề và 169 trang tổng hợp; TRAINING có 24/24/26/24/24/22 trang theo chuyên đề và 145 trang tổng hợp. Gói ZIP mới đủ PowerPoint/PDF và hai loại QR. Các bản trước và release v1.0.0–v1.0.2 giữ nguyên.
 
-## Lịch sử · Gói ngoại tuyến đầy đủ và khảo sát 2.0 · v1.1.0
+### Lịch sử · Gói ngoại tuyến đầy đủ và khảo sát 2.0 · v1.1.0
 
 Gói `Hoc_lieu_THCS_AI_Nghe_An_2026_Offline_QR_Dau_Cuoi.zip` gồm website chạy bằng `BAT_DAU.html`, 169 ảnh xem trước, hai bộ V5/TRAINING (14 cặp PPTX/PDF có QR đầu/cuối), 36 Master Prompt, 12 bộ sản phẩm, video/audio/phụ đề, sổ tay, biểu mẫu và công cụ Excel. Đường dẫn tải trên bản ngoại tuyến trỏ tới tệp nằm trong gói. QR và dịch vụ trực tuyến cần mạng; phiếu khảo sát ngoại tuyến xuất JSON và có thể nhập vào form trực tuyến để kiểm tra, đồng ý gửi khi có mạng.
 
@@ -82,13 +123,13 @@ Phiếu 2.0 có 30 mục (5 mục/chuyên đề), 6 tình huống, thông tin nh
 Slide QR mới ghi 30 mục / 6 tình huống / 15–18 phút. Tên tệp mới có `_v2`; PDF, PPTX và 7 ảnh mở đầu trong trình xem đồng bộ. Tất cả tệp/bản phát hành trước được giữ lại, có liên kết tải gói v1.0.0 trên website.
 
 
-## Giao diện theo công việc · 28/11/2026
+### Giao diện theo công việc · 28/11/2026
 
 Trang chủ dẫn nhanh vào Khóa học, Xưởng bộ môn, Kho tài nguyên và Khảo sát. Cả 13 chuyên trang tách Soạn học liệu/Trải nghiệm bộ môn, dùng ba tab Mẫu dùng ngay/Tạo biến thể/Hướng dẫn & kiểm tra. Có bộ xem lớn trong trang, liên kết ghi nhớ công việc–tab–tài liệu–trang, lịch sử Back/Forward và bản nháp theo môn.
 
 Bộ xưởng ngoại tuyến ở đợt nâng cấp 28/11/2026 đã đồng bộ giao diện mới. Bộ Office trước nâng cấp được giữ nguyên ở `Bo_san_pham_13_mon_v3_Office.zip`; danh mục `docs/versions/index.html` liên kết trang chủ trước nâng cấp, các bộ V1/V2/V3 và release khóa học cũ. Nội dung Word/PPTX/PDF, QR, phiếu và dịch vụ khảo sát không thay đổi trong đợt này. Xem `docs/deployment.md` để tái tạo và kiểm định giao diện.
 
-## Không gian sáng tạo học liệu số Ngữ văn
+### Không gian sáng tạo học liệu số Ngữ văn
 
 [Mở phân hệ Ngữ văn](https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/ngu-van/sang-tao/) · [Hồ sơ kiểm định](docs/mon-hoc/ngu-van/sang-tao/KIEM_DINH.md)
 
@@ -102,7 +143,7 @@ Previous sharing policy (03 December 2026): only the current Web Slide and its W
 
 Không gian trực quan: `/truc-quan/` có 21 mẫu web tương tác thuộc 13 nhóm môn, từ Mầm non đến THPT. Mỗi mẫu gồm trải nghiệm, tổ chức lớp học, prompt và tự đối chiếu; xem, thực hành và tùy chỉnh prompt trực tuyến. Dựng lại bằng `scripts/build_visual_library.py`.
 
-## Studio học liệu sáng tạo theo môn · 03/12/2026
+### Studio học liệu sáng tạo theo môn · 03/12/2026
 [Mở Studio](https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/) · mã nguồn `docs/studio/`, nội dung `scripts/studio_data/`, dựng bằng `scripts/build_studio.py` (cần Python 3.12+), kiểm thử bằng `scripts/qa_studio.mjs` (thêm `--thumbs` để chụp lại ảnh xem trước).
 
 Bộ Essential gồm **60 học liệu tương tác cho 12 môn** (mỗi môn 5, Ngữ văn giữ không gian riêng 60 tài nguyên), dùng 11 kiểu sản phẩm: mô phỏng tham số, dòng thời gian, tình huống rẽ nhánh, phân loại, dự đoán, sơ đồ, quy trình, thẻ ghi nhớ, xưởng nhịp điệu, phối màu và phiếu đánh giá. Mỗi sản phẩm có trang chạy riêng (`studio/san-pham/`), ảnh chụp thật, 5 loại Prompt viết riêng (Quick, Master 15 phần, Filled, Refinement, Verification), Prompt Builder có báo trường thiếu, hướng dẫn tổ chức lớp, ba biến thể, checklist kiểm chứng theo môn, nguồn và giới hạn.
