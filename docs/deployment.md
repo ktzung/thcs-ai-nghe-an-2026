@@ -2,6 +2,22 @@
 
 Platform: GitHub Pages, repository `ktzung/thcs-ai-nghe-an-2026`; branch `main`, published directory `/docs`. The recorded survey and Olympia service is a separate ChatGPT Site. Static files have no runtime API secret.
 
+## Survey V3 entry-point contract
+
+The [survey landing](https://ktzung.github.io/thcs-ai-nghe-an-2026/khao-sat.html) keeps the existing native survey origin and QR code. The public form is not hosted by GitHub Pages; publish its matching native Site version before updating this entry point.
+
+- Entry V3: 53 questions in four sections (16 context/infrastructure, 20 competency self-ratings, eight AI/safety, nine needs/product questions), followed by review and consent; 50 questions are required. The learner provides name, unit, training class and school level without signing into ChatGPT. Pairing code, completion conditions and contact email are optional.
+- End V3: /cuoi-khoa, 58 questions, reusing the 20 V3 self-ratings plus reflection. Learners use the same assigned code and training class when a paired comparison is intended.
+- Historic pairing: /phieu-cu/cuoi-khoa serves the retained V2 instrument for learners whose entry response used V1/V2. Keep old definitions and results; V3 uses distinct F item IDs and must not be converted to the legacy CD scores.
+- Privacy: instructor management and exports remain behind /quan-ly; no learner records or credentials are stored in this repository. Drafts stay in the active form tab until submission. A receipt is issued only after the native service confirms storage.
+- Online-only: do not reintroduce learner download, print, offline-file or export controls. Keep the native-origin links and assets/qr-khao-sat.png unchanged so previously shared links and QR codes continue to open the upgraded form.
+
+Native survey publication: Site version **6**, questionnaire **3.0**, source commit **92cc8941fecade278fac08c97eaef7c2756cfb5e**; the Sites deployment returned **succeeded** at the existing public origin. The original DB binding and instructor access were retained; deployment packaging excluded local development variables, fixtures and build evidence.
+
+Landing validation passed **46 checks** at 390/768/1280/1440 px: the four section counts, native entry/post/legacy/admin destinations, keyboard skip target, online-only controls and responsive width. No JavaScript errors, downloads or non-GET requests occurred. The QR PNG/SVG, Studio catalog, course question bank and canonical slide data matched the previous committed bytes.
+
+Verify the exact resulting Pages commit and live file hashes at publication; deploying Pages alone does not update the native service.
+
 ## Published release · 6 December 2026
 
 **Published and verified.** GitHub Pages built commit `e74f58f51e32747ef7b09c72f53953f4692d281a` successfully at `2026-12-05T17:52:45Z` (6 December, 00:52:45 UTC+7). The matching Pages receipt and 26-path live SHA-256 comparison are recorded below. The recorded assessment service independently deployed Site version 13 / game version 4.
