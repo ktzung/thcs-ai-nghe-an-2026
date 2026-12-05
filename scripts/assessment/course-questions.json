@@ -811,12 +811,11 @@
     ]
   },
   {
-    "id": "keyword",
+    "id": "c200-concept-01",
     "module": 1,
-    "pool": "keyword",
+    "pool": "final",
     "difficulty": 1,
-    "text": "Khả năng sử dụng công nghệ số để học tập và làm việc hiệu quả, an toàn, có trách nhiệm được gọi là gì? (3 tiếng)",
-    "answer": "nanglucso",
+    "text": "Khả năng dùng công nghệ để học tập, làm việc hiệu quả, an toàn và có trách nhiệm được gọi là gì?",
     "explanation": "Đáp án là NĂNG LỰC SỐ. Khái niệm này gắn với khả năng thực hiện nhiệm vụ bằng công nghệ trong bối cảnh cụ thể, gồm cả việc đánh giá thông tin, tạo sản phẩm và hành xử an toàn, có trách nhiệm.",
     "example": "Tạo một học liệu đúng mục tiêu, kiểm tra nguồn và chia sẻ đúng quyền là một nhiệm vụ có thể dùng để quan sát năng lực số.",
     "lessons": [
@@ -845,6 +844,17 @@
         "slideTitle": "Năng lực số học sinh THCS: Trung cấp 1 và Trung cấp 2",
         "href": "/bai-giang/#18"
       }
+    ],
+    "options": [
+      "Năng lực số",
+      "Tốc độ đánh máy",
+      "Số lượng tài khoản ứng dụng",
+      "Thời gian kết nối Internet"
+    ],
+    "wrongExplanations": [
+      "Tốc độ đánh máy là một kỹ năng riêng, chưa bao phủ năng lực số.",
+      "Số tài khoản không cho biết chất lượng thực hiện nhiệm vụ.",
+      "Thời gian kết nối chưa thể hiện khả năng sử dụng hiệu quả và có trách nhiệm."
     ]
   },
   {
@@ -5705,6 +5715,2886 @@
         "slideNumber": 20,
         "slideTitle": "Tổng kết khóa và cam kết hành động",
         "href": "/bai-giang/#140"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-01",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Lớp tập huấn có người chỉ mang điện thoại. Thông tin khảo sát nào giúp giảng viên chuẩn bị đúng hỗ trợ?",
+    "options": [
+      "Thiết bị, khả năng kết nối và nhiệm vụ muốn thực hiện",
+      "Hãng điện thoại và mức giá khi mua thiết bị",
+      "Số ứng dụng đã cài trên điện thoại cá nhân",
+      "Số giờ dùng mạng xã hội trong ngày"
+    ],
+    "explanation": "Khảo sát cần phục vụ quyết định tổ chức lớp: thiết bị thực có, kết nối và nhu cầu nhiệm vụ.",
+    "wrongExplanations": [
+      "Giá thiết bị chưa cho biết thực hiện được nhiệm vụ nào.",
+      "Ứng dụng đã cài không thể hiện mức hỗ trợ cần thiết.",
+      "Thời gian mạng xã hội chưa chỉ ra điều kiện thực hành."
+    ],
+    "example": "Giảng viên ghép cặp có máy tính và chuẩn bị thao tác tương ứng trên điện thoại.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 11
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 20,
+        "slideTitle": "Thực hành: phiếu khảo sát và bảng phân luồng",
+        "href": "/bai-giang/#23"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-02",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một giáo viên chọn ‘chưa có dịp thực hiện’ ở mục tự đánh giá. Khi tổng hợp nên xử lý ra sao?",
+    "options": [
+      "Giữ riêng mục này, tính trung bình từ các mục có tự nhận định",
+      "Gán bằng mức 0 để mọi phiếu có cùng mẫu số",
+      "Gán mức trung bình của những người cùng trường",
+      "Loại toàn bộ phiếu vì có một mục chưa được trải nghiệm"
+    ],
+    "explanation": "Chưa có dịp là thiếu trải nghiệm để tự nhận định, khác với xác nhận chưa biết thực hiện. Cần công bố số mục có dữ liệu.",
+    "wrongExplanations": [
+      "Gán 0 đánh đồng hai loại thông tin khác nhau.",
+      "Điền trung bình tạo ra câu trả lời người học chưa cung cấp.",
+      "Các mục còn lại vẫn có thể cung cấp thông tin hữu ích."
+    ],
+    "example": "Có bốn mục điểm và một mục chưa có dịp thì báo trung bình trên bốn mục cùng một mục giữ riêng.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 1
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 6,
+        "slideTitle": "Khảo sát đầu vào và phân luồng Nhóm A – B – C",
+        "href": "/bai-giang/#9"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-03",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Tổ chuyên môn đọc khung năng lực số nhà giáo và khung của học sinh. Cách sử dụng nào phù hợp?",
+    "options": [
+      "Đối chiếu đúng đối tượng, mục tiêu và mô tả của từng khung",
+      "Dùng điểm giáo viên thay cho đánh giá năng lực số học sinh",
+      "Đổi tên đối tượng rồi giữ nguyên mọi chỉ báo của hai khung",
+      "Chọn bộ có ít chỉ báo hơn để dùng cho mọi đối tượng"
+    ],
+    "explanation": "Các khung hướng đến đối tượng và hành vi khác nhau. Khi thiết kế hoạt động cần xác định rõ đang quan sát ai làm được việc gì.",
+    "wrongExplanations": [
+      "Năng lực của giáo viên không thay cho minh chứng của học sinh.",
+      "Đổi tên không bảo đảm các hành vi tương đương.",
+      "Số lượng chỉ báo không phải căn cứ để thay khung."
+    ],
+    "example": "Giáo viên kiểm chứng nguồn là một việc; học sinh lớp 4 nhận biết nguồn trong nhiệm vụ là một yêu cầu cần thiết kế riêng.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 4
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 4,
+        "slideTitle": "Khung năng lực số nhà giáo: 6 miền – 20 năng lực thành phần",
+        "href": "/bai-giang/#7"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-04",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Sau buổi đầu, tổ có danh sách công cụ rất dài nhưng chưa chọn nhiệm vụ. Cần chốt điều gì để bắt tay thực hành?",
+    "options": [
+      "Một nhiệm vụ, sản phẩm cần có và tiêu chí kiểm tra",
+      "Một danh sách công cụ mới dài hơn danh sách hiện có",
+      "Một tài khoản cho từng công cụ trong danh sách",
+      "Một bảng xếp hạng người biết nhiều tên ứng dụng"
+    ],
+    "explanation": "Bước chuyển sang thực hành cần nhiệm vụ cụ thể và tiêu chí đầu ra. Danh sách tên công cụ chưa đủ để tổ chức việc học.",
+    "wrongExplanations": [
+      "Thêm tên công cụ chưa xác định nhiệm vụ học tập.",
+      "Tạo tài khoản chưa chứng minh công cụ phù hợp công việc.",
+      "Biết tên ứng dụng không phải sản phẩm cần đạt."
+    ],
+    "example": "Chọn làm một phiếu phản hồi bài viết có ba tiêu chí thay vì học năm công cụ cùng lúc.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 12
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 21,
+        "slideTitle": "Minh chứng và tiêu chí CD01",
+        "href": "/bai-giang/#24"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-05",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Hai nhóm lớp 5 có điều kiện thiết bị khác nhau nhưng cùng học đọc biểu đồ. Nên chuẩn bị hai phương án thế nào?",
+    "options": [
+      "Giữ mục tiêu và minh chứng chung, điều chỉnh cách thao tác theo thiết bị",
+      "Nhóm có máy học phân tích, nhóm thiếu máy chuyển sang chép khái niệm",
+      "Dùng cùng một ứng dụng rồi hoãn nhiệm vụ của nhóm không mở được",
+      "Đánh giá nhóm có máy cao hơn vì sản phẩm trình bày bằng công nghệ"
+    ],
+    "explanation": "Điều kiện thiết bị quyết định cách tổ chức, còn mục tiêu đọc và giải thích dữ liệu cần được giữ rõ cho cả hai nhóm.",
+    "wrongExplanations": [
+      "Chép khái niệm làm thay đổi yêu cầu cần đánh giá.",
+      "Phụ thuộc một ứng dụng có thể loại người học khỏi hoạt động.",
+      "Hình thức dùng công nghệ chưa phản ánh mức hiểu biểu đồ."
+    ],
+    "example": "Một nhóm điều chỉnh biểu đồ web; nhóm khác dùng bảng và hình in, đều giải thích sự thay đổi dữ liệu.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 8
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 19,
+        "slideTitle": "Bối cảnh Nghệ An và hai phương án song hành",
+        "href": "/bai-giang/#22"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-06",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Cặp đôi số muốn biết người được hỗ trợ đã tiến bộ hay chưa. Hoạt động nào cho minh chứng rõ?",
+    "options": [
+      "Để người học tự làm lại nhiệm vụ rồi giải thích các bước",
+      "Nhờ người hỗ trợ trình diễn lại nhanh hơn lần đầu",
+      "So sánh hai người bằng số năm đã dùng máy tính",
+      "Chụp ảnh hai người cùng ngồi bên sản phẩm đã hoàn thành"
+    ],
+    "explanation": "Tự thực hiện lại và giải thích giúp quan sát khả năng chuyển giao sau hỗ trợ. Minh chứng cần thuộc về người được hỗ trợ.",
+    "wrongExplanations": [
+      "Trình diễn của người hướng dẫn chưa cho thấy người kia tự làm được.",
+      "Thâm niên sử dụng thiết bị không phản ánh thay đổi sau hỗ trợ.",
+      "Ảnh tham gia không thể hiện ai đã thực hiện công việc."
+    ],
+    "example": "Người học tự chia sẻ một tệp đúng quyền và giải thích cách kiểm tra liên kết.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 10
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 7,
+        "slideTitle": "Cặp đôi số: cố vấn đồng đẳng một kèm một",
+        "href": "/bai-giang/#10"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-07",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Giáo viên mầm non muốn vận dụng tài liệu năng lực số của khóa. Điểm cần điều chỉnh trước là gì?",
+    "options": [
+      "Nhiệm vụ, cách tham gia và minh chứng phù hợp độ tuổi trẻ",
+      "Tên các công cụ để trẻ tự tạo nhiều tài khoản hơn",
+      "Thời lượng màn hình để trẻ thao tác giống học sinh THCS",
+      "Mã chỉ báo THCS để ghi vào mọi hoạt động của trẻ"
+    ],
+    "explanation": "Vận dụng đa cấp cần điều chỉnh theo đặc điểm người học và bối cảnh giáo dục. Mã của cấp khác không tự trở thành yêu cầu phù hợp.",
+    "wrongExplanations": [
+      "Số tài khoản không phải mục tiêu phát triển phù hợp độ tuổi.",
+      "Sao chép cách tham gia của cấp lớn hơn chưa xét đặc điểm trẻ.",
+      "Mã chỉ báo phải được đối chiếu đúng đối tượng và yêu cầu."
+    ],
+    "example": "Trẻ phân loại hình qua màn hình giáo viên điều khiển rồi giải thích bằng lời hoặc thao tác vật thật.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 5
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 15,
+        "slideTitle": "Năng lực số học sinh THCS: Trung cấp 1 và Trung cấp 2",
+        "href": "/bai-giang/#18"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-08",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một ma trận tích hợp đã có tên bài và mã năng lực. Ô thông tin nào giúp tổ kiểm tra hoạt động thực sự diễn ra?",
+    "options": [
+      "Việc người học làm và minh chứng cần thu trong bài",
+      "Tên phần mềm có giao diện nổi bật nhất",
+      "Số hiệu ứng chuyển động của bài trình chiếu",
+      "Tên người đã tạo tài khoản cho công cụ"
+    ],
+    "explanation": "Ma trận cần nối địa chỉ tích hợp với hành vi và minh chứng. Nhờ đó tổ có thể đối chiếu kế hoạch với thực tế.",
+    "wrongExplanations": [
+      "Tên phần mềm không mô tả hành vi học tập.",
+      "Hiệu ứng trình chiếu không chứng minh năng lực đã được thực hành.",
+      "Người tạo tài khoản chưa cho biết việc người học thực hiện."
+    ],
+    "example": "Bài Lịch sử yêu cầu đối chiếu hai tư liệu và nộp bảng ghi căn cứ cho nhận định.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 8,
+        "slideTitle": "Năm trụ cột chuyển đổi số trường THCS",
+        "href": "/bai-giang/#11"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-09",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Tài liệu tập huấn dẫn một văn bản nhưng bản tổ đang lưu đã cũ. Trước khi dùng làm căn cứ cần làm gì?",
+    "options": [
+      "Mở nguồn chính thức, kiểm phiên bản và phạm vi áp dụng",
+      "Chọn bản có hình thức đẹp nhất để thuận tiện trình bày",
+      "Nhờ AI điền số hiệu còn thiếu rồi đưa vào kế hoạch",
+      "Dùng bản được chia sẻ nhiều nhất trong nhóm giáo viên"
+    ],
+    "explanation": "Căn cứ cần được kiểm tra ở nguồn chính thức, gồm hiệu lực, nội dung và đối tượng áp dụng. Mức độ lan truyền không thay cho việc đối chiếu.",
+    "wrongExplanations": [
+      "Hình thức không xác nhận nội dung hoặc hiệu lực.",
+      "AI điền số hiệu không phải bằng chứng pháp lý.",
+      "Nhiều lượt chia sẻ có thể cùng sao chép một bản cũ."
+    ],
+    "example": "Tổ lưu liên kết nguồn chính thức và ngày kiểm tra bên cạnh bản dùng để lập kế hoạch.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 4
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 4,
+        "slideTitle": "Khung năng lực số nhà giáo: 6 miền – 20 năng lực thành phần",
+        "href": "/bai-giang/#7"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-10",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Phiếu đầu vào cho thấy một học viên ít dùng AI nhưng biết kiểm tra nguồn tốt. Cách ghi nhận nào hợp lý?",
+    "options": [
+      "Ghi riêng điểm mạnh kiểm chứng và nhu cầu thao tác AI",
+      "Xếp toàn bộ năng lực số thấp vì ít dùng AI",
+      "Xếp toàn bộ năng lực số cao vì biết kiểm tra nguồn",
+      "Bỏ qua hồ sơ vì hai biểu hiện chưa đồng đều"
+    ],
+    "explanation": "Năng lực có nhiều thành phần. Ghi nhận theo hành vi giúp chọn hỗ trợ đúng chỗ thay vì gắn một nhãn chung cho mọi việc.",
+    "wrongExplanations": [
+      "Ít dùng AI không đồng nghĩa yếu mọi thành phần số.",
+      "Một điểm mạnh chưa chứng minh thành thạo các việc khác.",
+      "Hồ sơ không đồng đều vẫn là căn cứ điều phối hữu ích."
+    ],
+    "example": "Học viên hỗ trợ đồng nghiệp kiểm nguồn và nhận hướng dẫn thao tác tạo prompt có cấu trúc.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 1
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 6,
+        "slideTitle": "Khảo sát đầu vào và phân luồng Nhóm A – B – C",
+        "href": "/bai-giang/#9"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-11",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Giảng viên lọc một lớp có 40 phiếu, trong đó 10 phiếu chọn hỗ trợ làm video. Nên trình bày tỷ lệ thế nào?",
+    "options": [
+      "10/40 phiếu của lớp, tương đương 25% trong phạm vi lọc",
+      "10% vì toàn khóa có 100 người được mời",
+      "25% toàn bộ giáo viên của tỉnh đã cần hỗ trợ video",
+      "10 người duy nhất vì hệ thống nhận 10 lựa chọn"
+    ],
+    "explanation": "Tỷ lệ cần có mẫu số và phạm vi rõ. Khảo sát không đăng nhập ghi nhận phiếu tự khai, chưa tự xác minh số người duy nhất.",
+    "wrongExplanations": [
+      "Mẫu số người được mời khác số phiếu thuộc phạm vi đang phân tích.",
+      "Một lớp không đại diện sẵn cho toàn bộ giáo viên của tỉnh.",
+      "Số phiếu không tự chứng minh số người duy nhất."
+    ],
+    "example": "Báo cáo ghi rõ: lớp A, 40 phiếu hợp lệ trong bộ lọc, 10 phiếu chọn chủ đề video.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 11
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 20,
+        "slideTitle": "Thực hành: phiếu khảo sát và bảng phân luồng",
+        "href": "/bai-giang/#23"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-12",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Muốn đối chiếu khảo sát đầu vào và cuối khóa, học viên nên giữ thông tin nào thống nhất?",
+    "options": [
+      "Mã học viên được cấp và lớp tập huấn đã khai",
+      "Mức tự đánh giá ở hai lần phải giống nhau",
+      "Thứ tự các công cụ đã sử dụng trong phiếu",
+      "Một địa chỉ email bất kỳ của trường"
+    ],
+    "explanation": "Mã và lớp thống nhất giúp ghép đúng phạm vi. Câu trả lời hai lần cần phản ánh trải nghiệm ở từng thời điểm.",
+    "wrongExplanations": [
+      "Giữ điểm giống nhau làm mất ý nghĩa tự nhận định lại.",
+      "Thứ tự công cụ không định danh cặp phiếu.",
+      "Email bất kỳ không xác nhận hai phiếu thuộc cùng người."
+    ],
+    "example": "Học viên dùng mã NA-027 và lớp THCS-03 ở cả hai lần, tự đánh giá lại theo việc hiện nay làm được.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 11
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 20,
+        "slideTitle": "Thực hành: phiếu khảo sát và bảng phân luồng",
+        "href": "/bai-giang/#23"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-13",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một giáo viên biết tên nhiều sản phẩm AI. Cần thêm minh chứng nào để nhận định khả năng ứng dụng?",
+    "options": [
+      "Thực hiện nhiệm vụ chuyên môn có kiểm tra đầu ra và nêu giới hạn",
+      "Kể thêm các thương hiệu AI vừa xuất hiện",
+      "So sánh số lượng công cụ với đồng nghiệp",
+      "Xác nhận đã đăng ký các gói sử dụng trả phí"
+    ],
+    "explanation": "Khả năng ứng dụng cần được quan sát qua công việc và quyết định kiểm chứng. Danh sách thương hiệu hay chi phí chưa phản ánh chất lượng sử dụng.",
+    "wrongExplanations": [
+      "Biết tên mới vẫn chưa cho thấy thực hiện được nhiệm vụ.",
+      "So số lượng công cụ chưa xét mục tiêu và chất lượng đầu ra.",
+      "Gói trả phí không bảo đảm quyết định sư phạm đúng."
+    ],
+    "example": "Giáo viên tạo một bộ câu hỏi từ nguồn, tự giải và chỉ ra một câu cần sửa trước khi dùng.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 4
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 4,
+        "slideTitle": "Khung năng lực số nhà giáo: 6 miền – 20 năng lực thành phần",
+        "href": "/bai-giang/#7"
+      }
+    ]
+  },
+  {
+    "id": "c200-m1-14",
+    "module": 1,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Khi chạy thử, một học liệu không mở trên thiết bị phổ biến của lớp. Nhóm nên xử lý ra sao trước buổi học?",
+    "options": [
+      "Điều chỉnh định dạng hoặc cách tổ chức rồi thử lại trên thiết bị đó",
+      "Giữ sản phẩm và yêu cầu mọi người đổi thiết bị ngay",
+      "Dùng ảnh chụp để xác nhận sản phẩm tương tác đã đạt",
+      "Chỉ thử tiếp trên máy của người tạo vì máy đó mở được"
+    ],
+    "explanation": "Học liệu cần dùng được trong điều kiện thực tế. Bước kiểm tra thiết bị phải dẫn đến điều chỉnh và chạy thử lại.",
+    "wrongExplanations": [
+      "Yêu cầu đổi thiết bị chưa xét khả năng tiếp cận của lớp.",
+      "Ảnh chụp không kiểm chứng thao tác tương tác.",
+      "Một máy mở được không bảo đảm cả lớp sử dụng được."
+    ],
+    "example": "Nhóm giảm tài nguyên nặng, chuẩn bị thao tác theo cặp và kiểm lại trên điện thoại phổ biến.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 8
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 1,
+        "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+        "slideNumber": 19,
+        "slideTitle": "Bối cảnh Nghệ An và hai phương án song hành",
+        "href": "/bai-giang/#22"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-01",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một ảnh ngập lụt được chia sẻ như sự kiện hôm nay. Kiểm tra nào giúp xác định ảnh có đúng ngữ cảnh?",
+    "options": [
+      "Tìm nguồn đăng sớm hơn, thời điểm và địa điểm của ảnh",
+      "Đếm số người đã chia sẻ lại bức ảnh",
+      "Nhìn độ nét rồi quyết định ảnh có đáng tin",
+      "Hỏi AI xem ảnh có tạo cảm giác chân thực hay không"
+    ],
+    "explanation": "Ảnh có thể là ảnh thật nhưng bị gán sai thời gian hoặc địa điểm. Cần truy nguồn và đối chiếu ngữ cảnh.",
+    "wrongExplanations": [
+      "Lượt chia sẻ không xác nhận thời gian và nơi chụp.",
+      "Độ nét không cho biết ngữ cảnh sử dụng đúng hay sai.",
+      "Cảm giác chân thực không thay cho bằng chứng nguồn gốc."
+    ],
+    "example": "Ảnh thực ra được đăng trong một bản tin hai năm trước ở địa phương khác.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 9,
+        "slideTitle": "Thực hành SIFT với tin giả và tin lừa đảo",
+        "href": "/bai-giang/#35"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-02",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Giáo viên nhận cuộc gọi giọng quen yêu cầu chuyển tiền gấp cho nhà trường. Bước xác minh phù hợp là gì?",
+    "options": [
+      "Liên hệ lại qua kênh chính thức đã biết để xác nhận",
+      "Gọi vào số người gọi vừa gửi trong tin nhắn",
+      "Chuyển một khoản nhỏ trước để thử yêu cầu",
+      "Chuyển tiếp bản ghi cho mọi phụ huynh nhờ nhận diện"
+    ],
+    "explanation": "Giọng nói có thể bị giả mạo. Xác minh qua kênh độc lập đã biết giúp kiểm tra người yêu cầu và thẩm quyền.",
+    "wrongExplanations": [
+      "Số được gửi kèm có thể vẫn thuộc người giả mạo.",
+      "Chuyển thử vẫn gây giao dịch trước khi xác minh.",
+      "Phát tán bản ghi làm rộng phạm vi dữ liệu và không xác minh thẩm quyền."
+    ],
+    "example": "Giáo viên gọi số văn phòng đã lưu và hỏi người phụ trách tài chính theo quy trình của trường.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 4
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 10,
+        "slideTitle": "Quy trình ứng phó sự cố an toàn mạng bốn bước",
+        "href": "/bai-giang/#36"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-03",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một tài khoản làm việc có dấu hiệu bị chiếm quyền. Hành động nào giúp hạn chế tổn hại?",
+    "options": [
+      "Báo bộ phận phụ trách, thu hồi phiên lạ và đổi thông tin truy cập theo hướng dẫn",
+      "Đăng mật khẩu cũ lên nhóm để mọi người kiểm tra",
+      "Tiếp tục dùng tài khoản rồi chờ xem có mất tệp không",
+      "Chia sẻ mã xác thực cho người tự xưng hỗ trợ qua tin nhắn"
+    ],
+    "explanation": "Cần xử lý trong phạm vi quyền và quy trình của đơn vị: báo hỗ trợ, chặn truy cập lạ và bảo vệ lại tài khoản.",
+    "wrongExplanations": [
+      "Công khai mật khẩu làm tăng nguy cơ lộ dữ liệu.",
+      "Chờ đợi có thể để truy cập trái phép tiếp diễn.",
+      "Mã xác thực là thông tin bảo vệ tài khoản, không giao cho người chưa xác minh."
+    ],
+    "example": "Người phụ trách hỗ trợ kiểm phiên đăng nhập, đổi mật khẩu và xem lại quyền chia sẻ đã thay đổi.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 4
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 10,
+        "slideTitle": "Quy trình ứng phó sự cố an toàn mạng bốn bước",
+        "href": "/bai-giang/#36"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-04",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Bản PDF nạp cho trợ lý bị thiếu trang có bảng số liệu. Khi được hỏi về bảng đó, trợ lý nên làm gì?",
+    "options": [
+      "Báo thiếu nguồn và đề nghị bổ sung trang liên quan",
+      "Suy đoán số liệu từ tên tài liệu để trả lời ngay",
+      "Lấy bảng ở tài liệu khác mà không nêu việc thay nguồn",
+      "Khẳng định bản gốc không có bảng vì phần nạp vào không thấy"
+    ],
+    "explanation": "Nguồn được nạp có thể không đầy đủ. Trợ lý cần phân biệt thiếu dữ liệu đầu vào với kết luận về tài liệu gốc.",
+    "wrongExplanations": [
+      "Tên tài liệu không cung cấp giá trị trong bảng.",
+      "Đổi nguồn không công bố làm mất khả năng đối chiếu.",
+      "Không thấy trong phần nạp vào chưa chứng minh bản gốc không có."
+    ],
+    "example": "Giáo viên bổ sung đúng trang bảng rồi yêu cầu trích vị trí hỗ trợ kết luận.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 7
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 18,
+        "slideTitle": "Grounded AI và trích dẫn nội tuyến khi tra cứu giảng dạy",
+        "href": "/bai-giang/#44"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-05",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một câu trả lời có ba nhận định nhưng trích dẫn chỉ hỗ trợ nhận định đầu. Giáo viên nên chỉnh thế nào?",
+    "options": [
+      "Giữ nhận định có căn cứ, kiểm riêng hai nhận định còn lại",
+      "Giữ cả ba vì câu trả lời đã có một trích dẫn",
+      "Chép cùng trích dẫn vào cuối từng nhận định",
+      "Bỏ mọi trích dẫn để câu trả lời trông nhất quán"
+    ],
+    "explanation": "Trích dẫn phải hỗ trợ đúng nội dung gắn với nó. Mỗi nhận định cần được đối chiếu, phần chưa có căn cứ phải được kiểm tra hoặc ghi rõ.",
+    "wrongExplanations": [
+      "Một dẫn chứng không tự bao phủ mọi nhận định.",
+      "Lặp liên kết không làm nguồn hỗ trợ thêm nội dung.",
+      "Bỏ trích dẫn làm mất khả năng kiểm tra phần vốn có căn cứ."
+    ],
+    "example": "Đoạn nguồn nói thời điểm ban hành; hai kết luận về hiệu quả triển khai cần nguồn khác.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 7
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 18,
+        "slideTitle": "Grounded AI và trích dẫn nội tuyến khi tra cứu giảng dạy",
+        "href": "/bai-giang/#44"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-06",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "AI tạo ví dụ nghề nghiệp với định kiến giới. Giáo viên cần điều chỉnh ra sao?",
+    "options": [
+      "Rà tính công bằng, thay ví dụ đa dạng và kiểm lại mục tiêu bài học",
+      "Giữ nguyên vì các ví dụ do máy tạo ra",
+      "Đổi màu minh họa rồi dùng nội dung cũ",
+      "Bỏ tên nhân vật nhưng giữ nguyên cách gán vai trò"
+    ],
+    "explanation": "Giáo viên cần kiểm tra thiên lệch trong nội dung, không chỉ hình thức. Ví dụ cần phù hợp người học và mục tiêu giáo dục.",
+    "wrongExplanations": [
+      "Nguồn do máy tạo không loại bỏ trách nhiệm rà soát.",
+      "Đổi màu không sửa cách gán vai trò thiên lệch.",
+      "Bỏ tên vẫn có thể giữ nguyên định kiến trong mô tả."
+    ],
+    "example": "Ví dụ STEM có cả nữ và nam ở nhiều vai trò, với nhiệm vụ và năng lực được mô tả cụ thể.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 6
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 16,
+        "slideTitle": "Bộ quy tắc 4 KHÔNG - 3 CÓ khi dùng AI",
+        "href": "/bai-giang/#42"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-07",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Muốn trình diễn AI nhận xét ảnh bài làm trong buổi tập huấn, phương án nào giảm dữ liệu nhận diện?",
+    "options": [
+      "Dùng bài làm minh họa tự tạo, bỏ thông tin không phục vụ nhiệm vụ",
+      "Dùng ảnh rõ mặt và tên để AI hiểu người học hơn",
+      "Giữ tên trong tên tệp dù đã che trên ảnh",
+      "Đưa nguyên hồ sơ lớp rồi yêu cầu AI tự lọc sau"
+    ],
+    "explanation": "Cần chuẩn bị dữ liệu phù hợp trước khi đưa vào công cụ. Dữ liệu minh họa không gắn người học thật giúp giảm thông tin không cần thiết.",
+    "wrongExplanations": [
+      "Mặt và tên không cần cho việc trình diễn tiêu chí nhận xét bài làm.",
+      "Tên tệp vẫn có thể chứa thông tin nhận diện.",
+      "Tải hồ sơ trước khi lọc đã làm dữ liệu đi ra ngoài phạm vi cần thiết."
+    ],
+    "example": "Giảng viên gõ một đoạn văn giả lập có lỗi thường gặp, không dùng hồ sơ học sinh thật.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 5
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 15,
+        "slideTitle": "Ẩn danh hóa và che mờ dữ liệu trước khi công khai",
+        "href": "/bai-giang/#41"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-08",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trước khi gửi liên kết học liệu của tổ cho học viên, cách kiểm quyền nào phù hợp?",
+    "options": [
+      "Thử liên kết bằng quyền xem của người nhận và rà dữ liệu hiển thị",
+      "Mở liên kết trong tài khoản người tạo rồi kết luận đã chia sẻ đúng",
+      "Cho phép mọi người sửa để tránh lỗi truy cập",
+      "Gửi kèm tài khoản giảng viên để người nhận mở được"
+    ],
+    "explanation": "Cần kiểm bằng góc nhìn người nhận để biết truy cập được gì và có lộ phần riêng hay không.",
+    "wrongExplanations": [
+      "Tài khoản chủ tệp thường có quyền rộng hơn người nhận.",
+      "Quyền sửa vượt nhu cầu xem học liệu của học viên.",
+      "Chia sẻ tài khoản làm mất ranh giới quyền và trách nhiệm."
+    ],
+    "example": "Liên kết học viên mở phần học liệu, còn bảng khảo sát và nút xuất dữ liệu chỉ xuất hiện ở phiên giảng viên.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 5
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 15,
+        "slideTitle": "Ẩn danh hóa và che mờ dữ liệu trước khi công khai",
+        "href": "/bai-giang/#41"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-09",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Khi nhờ AI hỗ trợ sửa mã, giáo viên thấy trong ví dụ có khóa truy cập dịch vụ. Nên làm gì trước khi gửi?",
+    "options": [
+      "Bỏ khóa thật, dùng ký hiệu thay thế và mô tả lỗi cần hỗ trợ",
+      "Giữ khóa để AI có thể thử dịch vụ trực tiếp",
+      "Đổi một ký tự trong khóa rồi xem là đã ẩn an toàn",
+      "Chuyển khóa xuống cuối prompt để ít gây chú ý"
+    ],
+    "explanation": "Thông tin truy cập không cần được gửi để mô tả phần lớn lỗi lập trình. Dùng giá trị thay thế và chỉ cung cấp phần mã liên quan.",
+    "wrongExplanations": [
+      "Gửi khóa thật làm mở rộng nơi lưu thông tin truy cập.",
+      "Thay một ký tự chưa phải cách xử lý và quản lý khóa phù hợp.",
+      "Vị trí trong prompt không bảo vệ nội dung được gửi."
+    ],
+    "example": "Thay giá trị bằng YOUR_API_KEY và đưa thông báo lỗi đã bỏ thông tin riêng.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 6
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 16,
+        "slideTitle": "Bộ quy tắc 4 KHÔNG - 3 CÓ khi dùng AI",
+        "href": "/bai-giang/#42"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-10",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Hai trang cùng đưa một thông tin và cùng chép từ một thông cáo. Có thể xem là hai nguồn kiểm chứng độc lập không?",
+    "options": [
+      "Chưa; cần tìm căn cứ độc lập hoặc lần về nguồn gốc phù hợp",
+      "Có; hai địa chỉ web luôn là hai bằng chứng độc lập",
+      "Có; giao diện khác nhau xác nhận hai quá trình nghiên cứu",
+      "Chưa; mọi thông cáo đều không có giá trị sử dụng"
+    ],
+    "explanation": "Hai nơi đăng lại cùng nội dung có thể chỉ là một chuỗi nguồn. Kiểm chứng cần xét nguồn gốc và mức độc lập của bằng chứng.",
+    "wrongExplanations": [
+      "Địa chỉ khác nhau không bảo đảm nguồn bằng chứng khác nhau.",
+      "Thiết kế trang không chứng minh quá trình tạo thông tin.",
+      "Thông cáo vẫn có thể là nguồn phù hợp cho một số thông tin, cần đọc đúng phạm vi."
+    ],
+    "example": "Nhóm lần về thông cáo gốc và đối chiếu báo cáo dữ liệu có phương pháp riêng.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 2
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 8,
+        "slideTitle": "Quy trình kiểm chứng thông tin SIFT bốn bước",
+        "href": "/bai-giang/#34"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-11",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "AI trả lời một phép tính khoa học với đơn vị chưa nhất quán. Giáo viên nên kiểm ra sao?",
+    "options": [
+      "Tính lại, kiểm đơn vị và đối chiếu giả định với nguồn phù hợp",
+      "Chấp nhận vì kết quả có nhiều chữ số thập phân",
+      "Yêu cầu AI viết lời giải tự tin hơn",
+      "Đổi đơn vị ở đáp số cho khớp mà không tính lại"
+    ],
+    "explanation": "Độ chính xác cần được kiểm bằng phép tính, đơn vị và giả định. Cách trình bày tự tin hoặc nhiều chữ số không xác nhận kết quả.",
+    "wrongExplanations": [
+      "Nhiều chữ số không chứng minh phép tính và đơn vị đúng.",
+      "Giọng văn không thay cho kiểm tra nội dung.",
+      "Đổi nhãn đơn vị có thể giữ nguyên sai số quy đổi."
+    ],
+    "example": "Đổi cm sang m trước khi tính diện tích rồi so với dữ liệu và công thức của bài học.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 9
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 18,
+        "slideTitle": "Grounded AI và trích dẫn nội tuyến khi tra cứu giảng dạy",
+        "href": "/bai-giang/#44"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-12",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Khi lưu bằng chứng một sự cố trong nhóm lớp, cách làm nào phù hợp?",
+    "options": [
+      "Lưu phần cần thiết, thời điểm và chuyển cho người có trách nhiệm",
+      "Đăng lại toàn bộ bằng chứng lên trang công khai để cảnh báo",
+      "Chỉnh sửa ảnh cho dễ hiểu rồi bỏ bản gốc",
+      "Gửi cho một tài khoản hỗ trợ chưa xác minh"
+    ],
+    "explanation": "Bằng chứng cần đủ ngữ cảnh cho xử lý và được chia sẻ trong phạm vi trách nhiệm. Tránh phát tán lại thông tin gây tổn hại.",
+    "wrongExplanations": [
+      "Công khai có thể tiếp tục gây tổn hại và lộ dữ liệu.",
+      "Bỏ bản gốc làm khó đối chiếu diễn biến thực tế.",
+      "Tài khoản chưa xác minh không bảo đảm đúng nơi tiếp nhận."
+    ],
+    "example": "Giáo viên lưu đường dẫn, thời điểm và ảnh cần thiết trong kênh tiếp nhận được nhà trường quy định.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 4
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 10,
+        "slideTitle": "Quy trình ứng phó sự cố an toàn mạng bốn bước",
+        "href": "/bai-giang/#36"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-13",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trước khi cho người học tự dùng một dịch vụ AI, giáo viên cần kiểm điều gì về độ tuổi?",
+    "options": [
+      "Điều kiện của dịch vụ, quy định đơn vị và cách tổ chức phù hợp người học",
+      "Áp một quy tắc độ tuổi tự đoán cho mọi dịch vụ",
+      "Chỉ kiểm xem ứng dụng có cài được trên điện thoại",
+      "Dùng tài khoản của người lớn cho mọi người học"
+    ],
+    "explanation": "Điều kiện dùng dịch vụ và quy định liên quan cần được đối chiếu trước khi tổ chức. Không thể suy từ khả năng cài đặt sang quyền sử dụng.",
+    "wrongExplanations": [
+      "Các dịch vụ có điều kiện khác nhau, cần kiểm trực tiếp.",
+      "Cài đặt thành công không xác nhận đáp ứng điều kiện sử dụng.",
+      "Dùng tài khoản người khác không tự giải quyết yêu cầu và trách nhiệm dữ liệu."
+    ],
+    "example": "Giáo viên có thể trình diễn bằng dữ liệu minh họa khi cách dùng trực tiếp chưa phù hợp điều kiện lớp.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 6
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 16,
+        "slideTitle": "Bộ quy tắc 4 KHÔNG - 3 CÓ khi dùng AI",
+        "href": "/bai-giang/#42"
+      }
+    ]
+  },
+  {
+    "id": "c200-m2-14",
+    "module": 2,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một học liệu do giáo viên biên tập có phần AI gợi ý. Cách ghi nhận nào rõ ràng với đồng nghiệp?",
+    "options": [
+      "Nêu phần AI hỗ trợ, phần đã được giáo viên kiểm và nguồn nội dung",
+      "Ghi toàn bộ tài liệu do AI chịu trách nhiệm",
+      "Bỏ thông tin hỗ trợ vì giáo viên đã sửa văn phong",
+      "Ghi mọi nội dung đều tự sáng tạo dù còn đoạn chưa kiểm"
+    ],
+    "explanation": "Thông tin về cách sử dụng AI và nguồn giúp người dùng hiểu quá trình tạo học liệu và phần cần kiểm tra; giáo viên vẫn có trách nhiệm với sản phẩm chia sẻ.",
+    "wrongExplanations": [
+      "AI không nhận trách nhiệm chuyên môn thay người biên tập.",
+      "Sửa văn phong chưa làm mất ý nghĩa của việc ghi nhận hỗ trợ.",
+      "Khẳng định tự tạo và đã kiểm khi chưa thực hiện làm sai quá trình."
+    ],
+    "example": "Ghi rằng AI hỗ trợ dàn ý, giáo viên kiểm dữ kiện và trích nguồn dùng trong từng phần.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 6
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 2,
+        "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+        "slideNumber": 16,
+        "slideTitle": "Bộ quy tắc 4 KHÔNG - 3 CÓ khi dùng AI",
+        "href": "/bai-giang/#42"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-01",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trong hoạt động nhóm dùng một máy tính, cách thu minh chứng nào giúp thấy việc học của từng em?",
+    "options": [
+      "Luân phiên vai trò và yêu cầu mỗi em giải thích một quyết định",
+      "Ghi tên cả nhóm trên một sản phẩm do một em thao tác",
+      "Dùng số lần bấm chuột của nhóm làm điểm cho từng em",
+      "Chọn em thao tác nhanh nhất đại diện mọi phần trình bày"
+    ],
+    "explanation": "Sản phẩm chung cần đi cùng dấu vết tham gia và giải thích của từng người học để giáo viên hỗ trợ đúng chỗ.",
+    "wrongExplanations": [
+      "Tên trên sản phẩm chưa thể hiện đóng góp hay mức hiểu của từng em.",
+      "Số lần bấm chuột không phản ánh chất lượng suy nghĩ.",
+      "Một người đại diện có thể che khuất nhu cầu hỗ trợ của các em khác."
+    ],
+    "example": "Trong bài Địa lí, mỗi em chọn một dữ liệu, giải thích vị trí trên biểu đồ rồi đổi vai.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 12
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 20,
+        "slideTitle": "Thực hành: soạn KHBD phân tầng nhiệm vụ",
+        "href": "/bai-giang/#69"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-02",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Kế hoạch bài dạy tích hợp đang có mục tiêu ‘biết dùng AI’. Cách viết nào giúp tổ kiểm tra được đầu ra?",
+    "options": [
+      "Nêu nhiệm vụ, điều kiện thực hiện và tiêu chí minh chứng",
+      "Thay ‘biết’ bằng ‘thành thạo’ nhưng giữ nguyên phần còn lại",
+      "Thêm tên nhiều công cụ vào mục tiêu hiện có",
+      "Đưa số tiết dùng công nghệ vào tên mục tiêu"
+    ],
+    "explanation": "Mục tiêu cần thể hiện hành vi có thể quan sát trong bối cảnh cụ thể. Đổi động từ hoặc thêm công cụ chưa đủ.",
+    "wrongExplanations": [
+      "Mức từ ngữ cao hơn không tự làm yêu cầu rõ hơn.",
+      "Tên công cụ chưa mô tả kết quả học tập.",
+      "Số tiết là thông tin tổ chức, chưa là minh chứng thực hiện."
+    ],
+    "example": "Học sinh đối chiếu hai thông tin AI với đoạn nguồn và ghi căn cứ vào bảng có tiêu chí.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 1
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 10,
+        "slideTitle": "Tích hợp đúng địa chỉ vào kế hoạch giáo dục và KHBD",
+        "href": "/bai-giang/#59"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-03",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một học sinh khó đọc chữ nhỏ trên màn hình. Điều chỉnh nào vẫn giữ nhiệm vụ phân tích thông tin?",
+    "options": [
+      "Tăng khả năng đọc và cung cấp cách tiếp cận tương đương nội dung",
+      "Chuyển em sang nhiệm vụ chép lại tiêu đề bài học",
+      "Chấm điểm dựa vào tốc độ nhìn và chọn trên màn hình",
+      "Để bạn cùng nhóm làm toàn bộ phần phân tích thay em"
+    ],
+    "explanation": "Thiết kế linh hoạt tạo điều kiện tiếp cận mà vẫn giữ mục tiêu nhận thức. Không nên thay bằng nhiệm vụ không tương đương.",
+    "wrongExplanations": [
+      "Chép tiêu đề không còn yêu cầu phân tích thông tin.",
+      "Tốc độ nhìn chưa phản ánh mục tiêu đang cần đánh giá.",
+      "Làm thay khiến giáo viên không thấy quá trình học của em."
+    ],
+    "example": "Tăng cỡ chữ và cho học sinh nghe phần dữ liệu trước khi tự nêu nhận xét về hai nguồn.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 9
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 15,
+        "slideTitle": "Thiết kế linh hoạt cho đa dạng người học",
+        "href": "/bai-giang/#64"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-04",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Prompt ghi rõ môn, lớp và đề bài nhưng chưa nêu giới hạn nguồn. Bổ sung nào giúp kiểm soát đầu ra?",
+    "options": [
+      "Chỉ dùng ngữ liệu được cung cấp, báo rõ phần thiếu căn cứ",
+      "Yêu cầu câu trả lời dài gấp đôi để bao quát kiến thức",
+      "Yêu cầu giọng văn khẳng định để người học dễ tin",
+      "Cho phép thêm số liệu gần đúng khi tài liệu còn thiếu"
+    ],
+    "explanation": "Giới hạn nguồn và cách xử lý chỗ thiếu giúp giáo viên đối chiếu đầu ra. Độ dài hoặc giọng văn không thay cho căn cứ.",
+    "wrongExplanations": [
+      "Dài hơn có thể làm tăng thông tin ngoài nguồn.",
+      "Giọng văn khẳng định không xác nhận độ tin cậy.",
+      "Thêm số liệu không có căn cứ làm sai nhiệm vụ dựa nguồn."
+    ],
+    "example": "Prompt Ngữ văn yêu cầu trích đúng đoạn đọc và ghi ‘chưa có trong đoạn’ nếu không tìm được căn cứ.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 4
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 8,
+        "slideTitle": "Câu lệnh bốn thẻ: Vai - Bối cảnh - Việc - Ràng buộc",
+        "href": "/bai-giang/#57"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-05",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trong tiết Toán, hai lời giải AI có cùng đáp số nhưng lập luận khác nhau. Nhiệm vụ nào giúp học sinh hiểu sâu?",
+    "options": [
+      "Kiểm từng bước và chỉ ra giả định làm mỗi lời giải đúng hoặc sai",
+      "Chọn lời giải trình bày dài hơn để chép vào vở",
+      "Chọn lời giải có nhiều ký hiệu chuyên môn hơn",
+      "Bình chọn lời giải được nhiều chatbot đồng ý hơn"
+    ],
+    "explanation": "Đối chiếu bước lập luận và giả định tạo minh chứng về cách hiểu, thay vì chọn theo hình thức hay số lượt đồng ý.",
+    "wrongExplanations": [
+      "Độ dài không xác nhận lập luận hợp lệ.",
+      "Nhiều ký hiệu không bảo đảm dùng đúng điều kiện.",
+      "Đồng thuận của chatbot không thay cho kiểm tra toán học."
+    ],
+    "example": "Học sinh phát hiện một lời giải chia cho biểu thức có thể bằng 0 nên phải xét điều kiện.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 10
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 18,
+        "slideTitle": "Kiểm chứng lỗi sai của AI trong học liệu",
+        "href": "/bai-giang/#67"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-06",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trong kế hoạch bài Khoa học lớp 4, học liệu là video về nước. Yếu tố nào giúp video trở thành hoạt động học?",
+    "options": [
+      "Nhiệm vụ quan sát, câu hỏi và sản phẩm cần nộp sau xem",
+      "Tự phát video liên tục khi giáo viên đang làm việc khác",
+      "Tăng số đoạn chuyển cảnh để giữ sự chú ý",
+      "Yêu cầu ghi nhớ tên công cụ tạo video"
+    ],
+    "explanation": "Học liệu cần gắn với việc người học thực hiện và minh chứng giáo viên sẽ kiểm tra.",
+    "wrongExplanations": [
+      "Xem thụ động chưa thể hiện nhiệm vụ và mức hiểu.",
+      "Chuyển cảnh không xác định được điều người học cần làm.",
+      "Tên công cụ không phải kiến thức khoa học cần hình thành."
+    ],
+    "example": "Học sinh ghi dấu hiệu tan chảy và giải thích một trường hợp trong bảng quan sát.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 11
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 16,
+        "slideTitle": "Khung kế hoạch bài dạy tích hợp chuẩn 4C",
+        "href": "/bai-giang/#65"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-07",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một nhiệm vụ phân hóa có bản nhiều gợi ý và bản ít gợi ý. Căn cứ nào giúp quyết định cho học sinh chuyển bản?",
+    "options": [
+      "Minh chứng em đã tự thực hiện và giải thích được phần trước",
+      "Nhóm hỗ trợ được gắn cho em từ đầu năm học",
+      "Loại thiết bị gia đình em đang sử dụng",
+      "Số lần em xin xem đáp án tham chiếu"
+    ],
+    "explanation": "Mức hỗ trợ cần điều chỉnh theo biểu hiện trong nhiệm vụ hiện tại. Nhãn nhóm hoặc điều kiện thiết bị chưa cho biết em đã sẵn sàng hay chưa.",
+    "wrongExplanations": [
+      "Nhãn cũ có thể không phản ánh mức hiểu hiện nay.",
+      "Thiết bị không trực tiếp chứng minh khả năng thực hiện mục tiêu.",
+      "Lượt xem đáp án cần được đặt trong bối cảnh, chưa đủ để quyết định."
+    ],
+    "example": "Sau khi tự giải hai ví dụ có lời giải thích đúng, học sinh chuyển sang bài ít câu hỏi dẫn dắt.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 9
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 15,
+        "slideTitle": "Thiết kế linh hoạt cho đa dạng người học",
+        "href": "/bai-giang/#64"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-08",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Nhóm soạn bài muốn kiểm tra học sinh có còn phụ thuộc lời gợi ý AI không. Nên bố trí nhiệm vụ nào?",
+    "options": [
+      "Một tình huống tương tự để học sinh tự làm và giải thích",
+      "Một lần yêu cầu AI viết lại cùng lời giải rõ hơn",
+      "Một bản chép nguyên ví dụ mẫu để nộp nhanh",
+      "Một cuộc bình chọn công cụ AI được yêu thích nhất"
+    ],
+    "explanation": "Nhiệm vụ chuyển giao có yêu cầu tự làm giúp quan sát việc học sau hỗ trợ, thay vì chỉ quan sát chất lượng đầu ra AI.",
+    "wrongExplanations": [
+      "AI viết lại vẫn chủ yếu thể hiện khả năng của công cụ.",
+      "Chép mẫu chưa cho biết học sinh vận dụng được hay không.",
+      "Sở thích công cụ không đo mức phụ thuộc gợi ý trong nhiệm vụ."
+    ],
+    "example": "Học sinh giải một bài phân số khác số liệu và nói vì sao chọn cách so sánh đó.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 12
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 20,
+        "slideTitle": "Thực hành: soạn KHBD phân tầng nhiệm vụ",
+        "href": "/bai-giang/#69"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-09",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "AI gợi ý nhận xét một bài làm; giáo viên và học sinh đều tham gia phản hồi. Ai chịu trách nhiệm quyết định đánh giá của lớp?",
+    "options": [
+      "Giáo viên, dựa vào bài làm và tiêu chí đã công bố",
+      "Công cụ AI vì nó tổng hợp được nhiều nhận xét hơn",
+      "Người viết prompt đầu tiên dù không xem bài làm",
+      "Người nộp bài tự chọn điểm thuận lợi nhất"
+    ],
+    "explanation": "AI và người học có thể cung cấp thông tin phản hồi; trách nhiệm quyết định đánh giá thuộc giáo viên theo minh chứng và tiêu chí.",
+    "wrongExplanations": [
+      "Khả năng tổng hợp không tạo thẩm quyền đánh giá thay giáo viên.",
+      "Viết prompt không thay cho đọc bài và vận dụng tiêu chí.",
+      "Tự đánh giá có ích nhưng không đồng nghĩa tự chọn điểm chính thức."
+    ],
+    "example": "Giáo viên đối chiếu nhận xét AI với đoạn lập luận của học sinh trước khi phản hồi.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 7,
+        "slideTitle": "Ba chủ thể, bốn quan hệ: ai chịu trách nhiệm phần nào",
+        "href": "/bai-giang/#56"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-10",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trước khi tạo hoạt động số cho một bài mới, thông tin về kiến thức nền giúp giáo viên quyết định điều gì?",
+    "options": [
+      "Nhiệm vụ khởi đầu và mức gợi ý cần chuẩn bị",
+      "Màu nền nên dùng trong mọi màn hình học liệu",
+      "Công cụ nào có nhiều hiệu ứng trình chiếu nhất",
+      "Số lượng tài khoản cần yêu cầu học sinh lập"
+    ],
+    "explanation": "Kiến thức nền giúp chọn điểm bắt đầu và giàn giáo phù hợp. Công cụ và hình thức được quyết định sau khi rõ nhu cầu học tập.",
+    "wrongExplanations": [
+      "Màu nền cần dễ đọc nhưng chưa phản ánh kiến thức nền.",
+      "Số hiệu ứng không xác định được mức hỗ trợ nhận thức.",
+      "Tài khoản là điều kiện tổ chức, không thay phân tích người học."
+    ],
+    "example": "Trước bài biểu đồ, giáo viên kiểm tra học sinh đã đọc được bảng số liệu đơn giản chưa.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 1
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 10,
+        "slideTitle": "Tích hợp đúng địa chỉ vào kế hoạch giáo dục và KHBD",
+        "href": "/bai-giang/#59"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-11",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Kế hoạch có ba hoạt động thú vị nhưng tổng thời gian vượt tiết học. Cách điều chỉnh có căn cứ là gì?",
+    "options": [
+      "Giữ hoạt động phục vụ mục tiêu và minh chứng trọng tâm, thử lại thời lượng",
+      "Rút toàn bộ thời gian học sinh giải thích để đủ hiệu ứng",
+      "Đẩy phần còn lại thành bài tập mà không xét điều kiện học sinh",
+      "Tăng tốc trình chiếu và coi như đã thực hiện đủ hoạt động"
+    ],
+    "explanation": "Thời lượng cần phục vụ việc học thực chất. Có thể thu hẹp số hoạt động nhưng phải giữ cơ hội thực hiện và kiểm tra mục tiêu.",
+    "wrongExplanations": [
+      "Bỏ giải thích có thể làm mất minh chứng quan trọng.",
+      "Chuyển nhiệm vụ cần xét khả năng và điều kiện làm ngoài lớp.",
+      "Trình chiếu nhanh không đồng nghĩa người học đã thực hành."
+    ],
+    "example": "Nhóm giữ một phép đo và một lần giải thích dữ liệu thay cho ba mô phỏng chưa kịp thảo luận.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 11
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 16,
+        "slideTitle": "Khung kế hoạch bài dạy tích hợp chuẩn 4C",
+        "href": "/bai-giang/#65"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-12",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trong phản hồi chéo kế hoạch bài dạy, góp ý nào giúp nhóm tác giả sửa được ngay?",
+    "options": [
+      "Chỉ ra chỗ lệch mục tiêu–nhiệm vụ–minh chứng và đề nghị một thay đổi",
+      "Nhận xét ‘hay’ cho mọi phần để tạo động lực",
+      "Đề nghị đổi toàn bộ công cụ theo sở thích của người góp ý",
+      "Chấm điểm hình thức mà không đọc nhiệm vụ học sinh"
+    ],
+    "explanation": "Phản hồi hữu ích bám tiêu chí và nêu bước sửa cụ thể. Nhóm cần biết quyết định nào đang làm giảm cơ hội đạt mục tiêu.",
+    "wrongExplanations": [
+      "Lời khen chung chưa chỉ ra việc cần giữ hoặc cần sửa.",
+      "Sở thích công cụ không thay cho căn cứ sư phạm.",
+      "Hình thức chưa cho biết sự phù hợp của hoạt động học."
+    ],
+    "example": "Góp ý yêu cầu thêm bảng ghi căn cứ vì mục tiêu là kiểm chứng nhưng sản phẩm hiện chỉ có đáp án.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 12
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 20,
+        "slideTitle": "Thực hành: soạn KHBD phân tầng nhiệm vụ",
+        "href": "/bai-giang/#69"
+      }
+    ]
+  },
+  {
+    "id": "c200-m3-13",
+    "module": 3,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Sau dạy thử, học sinh chọn đúng nhưng chưa giải thích được. Lần sửa kế hoạch nên ưu tiên điều gì?",
+    "options": [
+      "Thêm nhiệm vụ nêu căn cứ và phản hồi vào cách lập luận",
+      "Tăng số câu chọn đáp án cùng dạng để lấy điểm cao hơn",
+      "Bỏ yêu cầu giải thích vì đã có lựa chọn đúng",
+      "Chuyển sang công cụ khác có âm thanh khen thưởng"
+    ],
+    "explanation": "Lựa chọn đúng là một minh chứng nhưng chưa đủ cho mục tiêu giải thích. Cần thiết kế cơ hội bộc lộ và cải thiện cách suy nghĩ.",
+    "wrongExplanations": [
+      "Nhiều câu cùng dạng có thể chưa làm rõ căn cứ lựa chọn.",
+      "Bỏ giải thích làm thay đổi mục tiêu chưa đạt.",
+      "Khen thưởng không thay cho phản hồi vào lập luận."
+    ],
+    "example": "Sau chọn đáp án, học sinh đánh dấu dữ kiện trong nguồn và nói nó hỗ trợ kết luận như thế nào.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 10
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 3,
+        "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+        "slideNumber": 18,
+        "slideTitle": "Kiểm chứng lỗi sai của AI trong học liệu",
+        "href": "/bai-giang/#67"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-01",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một nhóm định làm video hướng dẫn 3 phút. Bản chuẩn bị nào giúp tránh nội dung lan man?",
+    "options": [
+      "Kịch bản phân cảnh gắn một mục tiêu với thao tác và câu hỏi xem",
+      "Danh sách nhạc nền được yêu thích trong tuần",
+      "Một bộ hiệu ứng chuyển cảnh dài để chọn khi dựng",
+      "Một đoạn lời dẫn bao quát toàn bộ chương trình môn học"
+    ],
+    "explanation": "Phân cảnh giúp kiểm mạch nội dung, thời lượng và việc người học cần làm sau khi xem.",
+    "wrongExplanations": [
+      "Nhạc nền chưa xác định nội dung học tập trọng tâm.",
+      "Hiệu ứng không thay cho kịch bản và nhiệm vụ.",
+      "Bao quát quá rộng khó giữ trọng tâm vi học tập."
+    ],
+    "example": "Ba cảnh cho thấy dữ kiện, thao tác đổi một biến và câu hỏi yêu cầu dự đoán kết quả.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 5
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 10,
+        "slideTitle": "Video micro-learning ba phút: kịch bản phân cảnh",
+        "href": "/bai-giang/#84"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-02",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Muốn dùng mô phỏng để so sánh ảnh hưởng của một biến, cặp tình huống A/B nên được thiết kế thế nào?",
+    "options": [
+      "Đổi biến cần kiểm tra và giữ rõ các điều kiện còn lại",
+      "Đổi nhiều tham số cùng lúc để hiệu ứng dễ thấy",
+      "Chọn hai hình đẹp nhất dù chúng khác nhiều điều kiện",
+      "Đổi câu hỏi học tập giữa hai tình huống"
+    ],
+    "explanation": "So sánh có kiểm soát giúp liên hệ thay đổi quan sát với biến đang xét. Nếu nhiều điều kiện cùng thay đổi, khó giải thích nguyên nhân.",
+    "wrongExplanations": [
+      "Nhiều biến đổi cùng lúc làm khó xác định ảnh hưởng riêng.",
+      "Độ đẹp của hình không bảo đảm điều kiện so sánh.",
+      "Hai câu hỏi khác nhau có thể đòi hỏi minh chứng không tương đương."
+    ],
+    "example": "Giữ vật và thể tích không đổi, thay khối lượng riêng chất lỏng trong mô hình lực đẩy.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 4
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 7,
+        "slideTitle": "Tranh minh họa 3D và mô phỏng quá trình",
+        "href": "/bai-giang/#81"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-03",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Infographic AI ghi số liệu nhưng không ghi đơn vị hay thời điểm. Trước khi sử dụng cần bổ sung gì?",
+    "options": [
+      "Đơn vị, thời điểm, nguồn và đối chiếu lại các giá trị",
+      "Một tiêu đề ấn tượng hơn để người xem dễ nhớ",
+      "Thêm biểu tượng cạnh mỗi con số thay cho đơn vị",
+      "Làm tròn mọi số rồi dùng ngay trong bài học"
+    ],
+    "explanation": "Số liệu cần ngữ cảnh để người học đọc và so sánh đúng. Phải kiểm giá trị trước khi thiết kế biểu diễn.",
+    "wrongExplanations": [
+      "Tiêu đề không cung cấp ngữ cảnh còn thiếu của số liệu.",
+      "Biểu tượng không luôn xác định chính xác đơn vị.",
+      "Làm tròn không sửa được việc thiếu nguồn và ngữ cảnh."
+    ],
+    "example": "Ghi rõ bảng sản lượng điện giả lập theo tháng, đơn vị kWh, rồi so từng cột với dữ liệu gốc.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 5,
+        "slideTitle": "Quy trình thiết kế infographic học tập",
+        "href": "/bai-giang/#79"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-04",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Muốn chỉnh sửa một hình tìm thấy trên mạng, bước nào cần thực hiện trước khi đưa vào học liệu?",
+    "options": [
+      "Kiểm nguồn và điều kiện sử dụng, gồm quyền chỉnh sửa",
+      "Chỉ ghi tên công cụ đã dùng để sửa hình",
+      "Đổi màu rồi xem hình như sản phẩm tự tạo hoàn toàn",
+      "Chọn hình có độ phân giải thấp để bỏ qua quyền sử dụng"
+    ],
+    "explanation": "Có thể xem không đồng nghĩa được chỉnh sửa và chia sẻ theo mọi cách. Cần đọc điều kiện của nguồn và ghi công phù hợp.",
+    "wrongExplanations": [
+      "Tên công cụ chỉnh sửa không cho biết quyền với hình gốc.",
+      "Đổi màu không tự xóa điều kiện sử dụng của nguồn.",
+      "Độ phân giải không quyết định quyền sử dụng nội dung."
+    ],
+    "example": "Nhóm chọn hình cho phép điều chỉnh, lưu liên kết nguồn và thông tin giấy phép kèm sản phẩm.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 1
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 2,
+        "slideTitle": "Bản quyền số và giấy phép mở Creative Commons",
+        "href": "/bai-giang/#76"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-05",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trò chơi web yêu cầu rê chuột mới thấy gợi ý. Điều chỉnh nào giúp học viên dùng điện thoại và bàn phím?",
+    "options": [
+      "Cho mở gợi ý bằng chạm, nút bấm hoặc thao tác bàn phím",
+      "Giữ cách rê chuột và yêu cầu người học mượn máy khác",
+      "Giảm cỡ chữ để có chỗ cho thêm hình trang trí",
+      "Chuyển gợi ý thành một hiệu ứng xuất hiện rất nhanh"
+    ],
+    "explanation": "Thao tác cần phù hợp nhiều cách nhập. Nội dung quan trọng không nên phụ thuộc duy nhất vào rê chuột.",
+    "wrongExplanations": [
+      "Đổi thiết bị không giải quyết khả năng tiếp cận của giao diện.",
+      "Chữ nhỏ làm giảm khả năng đọc và chưa sửa thao tác.",
+      "Hiệu ứng thoáng qua có thể khiến người học không đọc kịp."
+    ],
+    "example": "Nút ‘Xem gợi ý’ nhận phím Enter và thao tác chạm, nội dung giữ trên màn hình đến khi đóng.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 2
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 1,
+        "slideTitle": "Học liệu đa phương tiện đạt chuẩn gì",
+        "href": "/bai-giang/#75"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-06",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Video dùng trong lớp có lời giải thích quan trọng chỉ nằm ở âm thanh. Nên bổ sung gì?",
+    "options": [
+      "Phụ đề đã rà và bản mô tả nội dung cần theo dõi",
+      "Nhạc nền lớn hơn để tạo không khí",
+      "Một hình nền đẹp giữ suốt video",
+      "Thông báo rằng người học cần tự nghe lại ở nhà"
+    ],
+    "explanation": "Phụ đề và mô tả giúp tiếp cận nội dung qua nhiều kênh. Phần tự động sinh cần được rà thuật ngữ, số và đơn vị.",
+    "wrongExplanations": [
+      "Nhạc lớn có thể làm khó nghe nội dung chính.",
+      "Hình nền không cung cấp lời giải thích đang thiếu.",
+      "Yêu cầu nghe lại chưa hỗ trợ người không tiếp cận được âm thanh."
+    ],
+    "example": "Trong video Hóa học, giáo viên sửa phụ đề tên chất và bổ sung phương trình dạng văn bản.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 6
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 11,
+        "slideTitle": "Giọng đọc AI tiếng Việt và phụ đề tự động",
+        "href": "/bai-giang/#85"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-07",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Giọng đọc AI phát âm sai một thuật ngữ trong bài Sinh học. Quy trình sửa phù hợp là gì?",
+    "options": [
+      "Sửa cách đọc, nghe kiểm lại và đối chiếu với chữ trên màn hình",
+      "Tăng tốc đọc để lỗi khó bị chú ý",
+      "Giữ âm thanh vì người học có thể đoán nghĩa",
+      "Chỉ sửa chữ ở phụ đề nhưng để phần đọc sai"
+    ],
+    "explanation": "Các kênh âm thanh và chữ cần nhất quán về kiến thức. Phải nghe lại bản đã sửa trước khi dùng.",
+    "wrongExplanations": [
+      "Tăng tốc không sửa phát âm và còn giảm khả năng theo dõi.",
+      "Đoán nghĩa có thể dẫn đến ghi nhớ thuật ngữ sai.",
+      "Hai kênh khác nhau làm người học khó xác định cách hiểu đúng."
+    ],
+    "example": "Giảng viên kiểm một đoạn đọc tên các bộ phận tế bào cùng hình và nhãn tương ứng.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 6
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 11,
+        "slideTitle": "Giọng đọc AI tiếng Việt và phụ đề tự động",
+        "href": "/bai-giang/#85"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-08",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trong trò chơi phân nhánh, mục đích của đường quay lại sau một lựa chọn chưa phù hợp là gì?",
+    "options": [
+      "Cho người học dùng phản hồi để sửa quyết định và thử lại",
+      "Tăng số lượt bấm để trò chơi có vẻ dài hơn",
+      "Giúp người học đoán dần mà không đọc tình huống",
+      "Đưa mọi lựa chọn về cùng kết quả mà không giải thích"
+    ],
+    "explanation": "Một nhánh sửa sai cần nối lỗi với căn cứ và cơ hội quyết định lại. Quay lại có ý nghĩa khi người học biết cần điều chỉnh gì.",
+    "wrongExplanations": [
+      "Số lượt bấm không phản ánh chất lượng học tập.",
+      "Đoán không sử dụng phản hồi làm giảm giá trị nhiệm vụ.",
+      "Cùng kết quả không có giải thích che mất quan hệ giữa lựa chọn và hệ quả."
+    ],
+    "example": "Sau lựa chọn chia sẻ dữ liệu sai quyền, học viên xem giải thích rồi thiết lập lại quyền xem.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 10
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 13,
+        "slideTitle": "Trò chơi phân nhánh bằng liên kết và trang web",
+        "href": "/bai-giang/#87"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-09",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Bảng xếp hạng của trò chơi đang hiển thị họ tên và đơn vị công tác cho mọi người. Khi mục tiêu chỉ là phản hồi học tập, nên cân nhắc gì?",
+    "options": [
+      "Giới hạn thông tin hiển thị, dùng tên hiển thị phù hợp và giữ dữ liệu chi tiết cho giảng viên",
+      "Thêm số điện thoại để tránh nhầm tên người chơi",
+      "Công khai cả câu trả lời cá nhân để lớp tiện đánh giá",
+      "Yêu cầu cung cấp thêm ngày sinh trước khi chơi"
+    ],
+    "explanation": "Thông tin thu và công khai cần phục vụ mục tiêu rõ ràng. Thống kê chi tiết của giảng viên có thể được giữ trong khu riêng.",
+    "wrongExplanations": [
+      "Số điện thoại không cần cho mục tiêu phản hồi kiến thức.",
+      "Công khai câu trả lời cá nhân mở rộng sử dụng dữ liệu ngoài nhu cầu.",
+      "Ngày sinh không giúp đánh giá kiến thức trong nhiệm vụ này."
+    ],
+    "example": "Lớp xem kết quả tổng hợp; giáo viên được phân quyền mới mở hồ sơ từng lượt làm.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 9
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 12,
+        "slideTitle": "Trò chơi hóa: cơ chế, động lực và giới hạn",
+        "href": "/bai-giang/#86"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-10",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "AI vẽ bản đồ minh họa nhưng nhóm chưa kiểm các nhãn và ranh giới. Cần làm gì trước khi dùng trong môn Địa lí?",
+    "options": [
+      "Đối chiếu nguồn bản đồ phù hợp và sửa chi tiết chưa chính xác",
+      "Giữ nguyên vì hình có độ phân giải cao",
+      "Thêm hiệu ứng chuyển động để nhấn mạnh các địa danh",
+      "Chỉ đổi bảng màu mà không kiểm nội dung"
+    ],
+    "explanation": "Hình minh họa cần được kiểm về dữ kiện và cách biểu diễn. Chất lượng hình ảnh không bảo đảm tính chính xác.",
+    "wrongExplanations": [
+      "Độ phân giải cao không xác nhận nhãn hay ranh giới đúng.",
+      "Chuyển động không sửa dữ kiện trong hình.",
+      "Màu sắc khác vẫn có thể giữ nguyên lỗi nội dung."
+    ],
+    "example": "Giáo viên so nhãn địa danh với nguồn đang áp dụng rồi thử học sinh đọc bản đồ đã sửa.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 5,
+        "slideTitle": "Quy trình thiết kế infographic học tập",
+        "href": "/bai-giang/#79"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-11",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Tổ chức lớp học đảo ngược khi chưa biết mọi học sinh có xem được video trước buổi học hay không, giáo viên nên chuẩn bị gì?",
+    "options": [
+      "Cách tiếp cận nội dung tương đương và hoạt động kiểm tra đầu buổi",
+      "Bắt đầu bài nâng cao ngay rồi coi em chưa xem là không chuẩn bị",
+      "Dùng lượt mở liên kết để thay cho kiểm tra mức hiểu",
+      "Bỏ toàn bộ phần học sinh trao đổi để chiếu thêm video"
+    ],
+    "explanation": "Lớp học đảo ngược cần điều kiện tiếp cận và minh chứng chuẩn bị. Giáo viên phải có cách xử lý khi điều kiện không đồng đều.",
+    "wrongExplanations": [
+      "Chưa xác định khả năng tiếp cận nên chưa đủ căn cứ kết luận thái độ.",
+      "Mở liên kết không chứng minh đã hiểu nội dung.",
+      "Chiếu thêm không thay thế hoạt động vận dụng và trao đổi cần có."
+    ],
+    "example": "Đầu buổi, nhóm dùng nhiệm vụ ngắn để kiểm hiểu và hỗ trợ những em chưa tiếp cận được nội dung.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 8
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 9,
+        "slideTitle": "Lớp học đảo ngược: cấu trúc và điều kiện",
+        "href": "/bai-giang/#83"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-12",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một biểu đồ cột cắt trục tung khiến khác biệt nhỏ trông rất lớn. Khi dạy đọc dữ liệu, nên làm gì?",
+    "options": [
+      "Nêu thang trục, đối chiếu số gốc và giải thích ảnh hưởng cách biểu diễn",
+      "Tăng chiều cao cột để biểu đồ sinh động hơn",
+      "Xóa nhãn trục để người học tập trung vào màu",
+      "Dùng biểu đồ làm bằng chứng ngay mà không xem dữ liệu"
+    ],
+    "explanation": "Đọc biểu đồ cần xem giá trị, đơn vị và thang đo. Cách biểu diễn có thể ảnh hưởng mạnh đến cảm nhận chênh lệch.",
+    "wrongExplanations": [
+      "Tăng chiều cao không làm dữ liệu đáng tin hơn.",
+      "Xóa nhãn làm mất thông tin cần để diễn giải.",
+      "Kết luận từ hình mà không kiểm số có thể gây hiểu nhầm."
+    ],
+    "example": "Học sinh so hai biểu đồ của cùng bảng số và giải thích vì sao mức chênh lệch trông khác nhau.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 5,
+        "slideTitle": "Quy trình thiết kế infographic học tập",
+        "href": "/bai-giang/#79"
+      }
+    ]
+  },
+  {
+    "id": "c200-m4-13",
+    "module": 4,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Học liệu có chuyển động liên tục làm người học khó tập trung vào nội dung. Điều chỉnh nào phù hợp?",
+    "options": [
+      "Cho dừng chuyển động và giữ hình tĩnh đủ để thực hiện nhiệm vụ",
+      "Tăng thêm chuyển động ở các góc màn hình",
+      "Giảm thời gian đọc vì người học đã nhìn hình",
+      "Ẩn câu hỏi để chuyển động chiếm toàn màn hình"
+    ],
+    "explanation": "Chuyển động cần phục vụ mục tiêu và có khả năng điều khiển. Người học cần đủ thời gian quan sát, đọc và trả lời.",
+    "wrongExplanations": [
+      "Thêm chuyển động có thể làm tăng tải không liên quan.",
+      "Nhìn hình chưa đồng nghĩa đọc và hiểu câu hỏi.",
+      "Ẩn nhiệm vụ làm mất định hướng học tập của học liệu."
+    ],
+    "example": "Mô phỏng có nút chạy/dừng và bảng ghi kết quả, cho học sinh dừng ở bước cần giải thích.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 2
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 4,
+        "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+        "slideNumber": 1,
+        "slideTitle": "Học liệu đa phương tiện đạt chuẩn gì",
+        "href": "/bai-giang/#75"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-01",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một câu hỏi được sửa sau khi đã có học viên làm bài. Cách quản lý nào giữ được ý nghĩa kết quả cũ?",
+    "options": [
+      "Lưu phiên bản câu và cách chấm đã dùng cho từng lượt",
+      "Ghi đè đáp án cũ rồi chấm lại mọi lượt mà không ghi chú",
+      "Đổi câu hỏi nhưng giữ nguyên mọi nhãn phiên bản",
+      "Xóa các lượt cũ để bảng thống kê chỉ còn câu mới"
+    ],
+    "explanation": "Kết quả cần gắn với nội dung và quy tắc chấm tại thời điểm làm. Quản lý phiên bản giúp truy lại được vì sao một lượt có kết quả đó.",
+    "wrongExplanations": [
+      "Ghi đè không có dấu vết làm thay đổi ý nghĩa kết quả đã ghi nhận.",
+      "Nhãn không đổi có thể che khuất nội dung đã khác.",
+      "Xóa lượt cũ làm mất dữ liệu cần đối chiếu."
+    ],
+    "example": "Ngân hàng mới có 200 câu, còn lượt Olympia trước đó vẫn giữ bộ câu và thang điểm đã sử dụng.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 7,
+        "slideTitle": "AI tạo bộ câu hỏi phân hóa: quy trình và kiểm chứng",
+        "href": "/bai-giang/#104"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-02",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Phản hồi nào hữu ích hơn sau khi học viên chọn sai một câu về kiểm chứng nguồn?",
+    "options": [
+      "Nêu hiểu nhầm trong lựa chọn và bước đối chiếu nguồn cần làm",
+      "Hiện chữ ‘Sai’ rồi chuyển ngay sang câu tiếp theo",
+      "Giảm điểm nhưng không cho xem phần cần sửa",
+      "Chỉ lặp lại toàn bộ câu hỏi bằng cỡ chữ lớn hơn"
+    ],
+    "explanation": "Phản hồi cần giúp học viên nhận ra cách hiểu chưa phù hợp và hành động tiếp theo. Hiệu ứng báo sai chưa tự tạo cơ hội sửa hiểu.",
+    "wrongExplanations": [
+      "Báo sai không cho biết căn cứ hoặc cách cải thiện.",
+      "Điểm thấp thiếu giải thích không định hướng học lại.",
+      "Lặp câu hỏi chưa chỉ ra vấn đề trong lựa chọn."
+    ],
+    "example": "Phản hồi giải thích rằng một trích dẫn chưa hỗ trợ cả kết luận và dẫn đến đúng trang Web Slide để xem lại.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 7,
+        "slideTitle": "AI tạo bộ câu hỏi phân hóa: quy trình và kiểm chứng",
+        "href": "/bai-giang/#104"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-03",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trợ lý chuyên môn được giao dùng bộ tài liệu của tổ. Khi nhận câu hỏi ngoài phạm vi tài liệu, nên làm gì?",
+    "options": [
+      "Nêu giới hạn và đề nghị bổ sung nguồn hoặc làm rõ nhu cầu",
+      "Tạo một tài liệu tham chiếu nghe có vẻ phù hợp",
+      "Tự khẳng định đáp án vì giọng văn cần chuyên nghiệp",
+      "Đổi chủ đề rồi coi như đã đáp ứng câu hỏi"
+    ],
+    "explanation": "Trợ lý cần nhận biết giới hạn phạm vi và báo phần thiếu căn cứ. Có thể hỏi lại hoặc đề nghị nguồn phù hợp thay cho bịa thông tin.",
+    "wrongExplanations": [
+      "Tài liệu do công cụ tự tạo không phải nguồn kiểm chứng.",
+      "Giọng văn chuyên nghiệp không bảo đảm tính đúng.",
+      "Đổi chủ đề mà không giải thích không hỗ trợ nhu cầu đang có."
+    ],
+    "example": "Trợ lý cho biết bộ tài liệu hiện chưa có quy định được hỏi và đề nghị cung cấp văn bản cần tra cứu.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 8
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 13,
+        "slideTitle": "Trợ lý ảo chuyên biệt: kiến trúc và cấu hình",
+        "href": "/bai-giang/#110"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-04",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Báo cáo cho thấy 18/30 lượt làm đúng một câu. Cách diễn giải nào giữ rõ phạm vi dữ liệu?",
+    "options": [
+      "60% lượt trong tập đang xem làm đúng; cần kiểm thêm lỗi và bối cảnh",
+      "60% mọi học sinh của trường đã thành thạo toàn bộ chuyên đề",
+      "12 lượt sai đều có cùng một nguyên nhân học tập",
+      "18 lượt đúng xác nhận 18 người duy nhất đã đạt chứng nhận"
+    ],
+    "explanation": "Tỷ lệ đúng của một câu phản ánh tập lượt làm được tính. Nó chưa tự xác định số người duy nhất, nguyên nhân sai hoặc mức thành thạo toàn bộ nội dung.",
+    "wrongExplanations": [
+      "Một tập lượt và một câu không đại diện sẵn cho toàn trường hay chuyên đề.",
+      "Cùng kết quả sai có thể xuất phát từ những nguyên nhân khác nhau.",
+      "Lượt làm không tự xác minh danh tính hoặc điều kiện chứng nhận."
+    ],
+    "example": "Giảng viên xem từng phương án sai được chọn trước khi quyết định hoạt động ôn tiếp theo.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 7
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 11,
+        "slideTitle": "Phân tích dữ liệu học tập để phát hiện lỗ hổng",
+        "href": "/bai-giang/#108"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-05",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Rubric có hai tiêu chí cùng chấm ‘hình thức đẹp’. Nguy cơ chính cần rà là gì?",
+    "options": [
+      "Một đặc điểm được tính lặp trong khi thiếu tiêu chí về mục tiêu học tập",
+      "Số tiêu chí chưa đủ dài để người học thấy công bằng",
+      "Người chấm sẽ không thể cộng được điểm bằng bảng tính",
+      "Mọi tiêu chí hình thức đều phải bỏ khỏi rubric"
+    ],
+    "explanation": "Các tiêu chí cần phân biệt được những mặt chất lượng có ý nghĩa. Cần tránh tính lặp một mặt và bỏ sót nội dung, lập luận hoặc minh chứng.",
+    "wrongExplanations": [
+      "Độ dài danh sách chưa bảo đảm bao phủ đúng chất lượng.",
+      "Khả năng cộng điểm không phải vấn đề cốt lõi của tiêu chí trùng.",
+      "Hình thức vẫn có thể là tiêu chí phù hợp nếu phục vụ mục tiêu và được phân bổ hợp lý."
+    ],
+    "example": "Bổ sung tiêu chí tính chính xác và nhiệm vụ học tập, gộp phần trình bày đang bị chấm hai lần.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 5
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 3,
+        "slideTitle": "Rubric ba đến năm tiêu chí mô tả hành vi",
+        "href": "/bai-giang/#100"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-06",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Hai người chấm bất đồng ở một bài làm dù đã có rubric. Họ nên làm gì để hiệu chỉnh cách hiểu?",
+    "options": [
+      "Đối chiếu từng mức với minh chứng và thống nhất bài neo minh họa",
+      "Lấy trung bình hai điểm mà không thảo luận căn cứ",
+      "Nhờ AI chọn người chấm có thâm niên cao hơn",
+      "Bỏ tiêu chí gây bất đồng ở tất cả bài đã chấm"
+    ],
+    "explanation": "Hiệu chỉnh cần làm rõ cách áp dụng mô tả mức vào minh chứng thực tế. Bài neo giúp những lượt chấm sau nhất quán hơn.",
+    "wrongExplanations": [
+      "Trung bình điểm chưa giải quyết khác biệt trong cách hiểu tiêu chí.",
+      "Thâm niên không thay thế căn cứ trong bài làm.",
+      "Bỏ tiêu chí có thể làm thay đổi yêu cầu đánh giá và cần được xem xét có căn cứ."
+    ],
+    "example": "Hai người xác định đoạn giải thích nào thể hiện mức ‘có căn cứ’ rồi lưu bài đó làm ví dụ neo.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 6
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 10,
+        "slideTitle": "Chấm đảm bảo độ tin cậy: neo mẫu và hai chấm",
+        "href": "/bai-giang/#107"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-07",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Sau khi sửa prompt hệ thống của trợ lý, nhóm muốn bàn giao bản mới. Kiểm tra nào cần làm trước?",
+    "options": [
+      "Chạy lại các ca quan trọng và so kết quả với bản đã được kiểm",
+      "Thay ảnh đại diện rồi xem bản mới như đã nghiệm thu",
+      "Chỉ hỏi lại đúng câu đã dùng để sửa prompt",
+      "Đếm số dòng prompt để xác nhận bản mới tốt hơn"
+    ],
+    "explanation": "Một thay đổi có thể sửa một lỗi nhưng ảnh hưởng tình huống khác. Cần chạy lại bộ ca thử có tiêu chí đạt rõ ràng.",
+    "wrongExplanations": [
+      "Ảnh đại diện không xác nhận hành vi trợ lý.",
+      "Một câu sửa lỗi chưa bao phủ các hành vi cần giữ.",
+      "Số dòng không phản ánh chất lượng hay tính ổn định."
+    ],
+    "example": "Bộ ca gồm câu có nguồn, thiếu nguồn, yêu cầu mơ hồ và nội dung có dữ liệu riêng.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 11
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 17,
+        "slideTitle": "Kiểm thử và bảo trì trợ lý ảo dùng chung",
+        "href": "/bai-giang/#114"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-08",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một học viên chưa trả lời câu hỏi, còn học viên khác chọn đáp án sai. Khi phân tích tiến độ nên làm gì?",
+    "options": [
+      "Giữ riêng trạng thái chưa trả lời và sai để chọn hỗ trợ phù hợp",
+      "Gộp cả hai thành đã làm sai mà không ghi trạng thái",
+      "Bỏ cả hai khỏi mọi bảng tiến độ của lớp",
+      "Gán đáp án phổ biến nhất cho câu chưa trả lời"
+    ],
+    "explanation": "Trạng thái thiếu câu trả lời và kết quả của câu đã làm mang thông tin khác nhau. Quy tắc tính điểm cần rõ, còn tiến độ cần thể hiện đúng việc đã làm.",
+    "wrongExplanations": [
+      "Gộp không ghi trạng thái làm mất thông tin về tiến độ.",
+      "Loại khỏi tiến độ khiến giảng viên khó biết ai cần tiếp tục.",
+      "Điền hộ tạo ra câu trả lời không do học viên cung cấp."
+    ],
+    "example": "Bài 200 câu báo 180 câu đã lưu và 20 câu còn thiếu; chỉ cho nộp khi đủ số câu yêu cầu.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 7
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 11,
+        "slideTitle": "Phân tích dữ liệu học tập để phát hiện lỗ hổng",
+        "href": "/bai-giang/#108"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-09",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Cùng kiểm tra khả năng giải thích, đề cho Tiểu học và THPT nên được thiết kế thế nào?",
+    "options": [
+      "Điều chỉnh ngữ liệu và độ phức tạp theo cấp, giữ rõ hành vi cần đánh giá",
+      "Dùng nguyên đề THPT rồi tăng thời gian cho Tiểu học",
+      "Dùng cùng số thuật ngữ để bảo đảm hai đề giống nhau",
+      "Cho Tiểu học chỉ chép đáp án thay cho yêu cầu giải thích"
+    ],
+    "explanation": "Vận dụng đa cấp cần làm rõ cấu trúc năng lực, đồng thời thay ngữ liệu và độ khó phù hợp người học.",
+    "wrongExplanations": [
+      "Thêm thời gian không tự khắc phục khác biệt kiến thức nền.",
+      "Số thuật ngữ giống nhau không bảo đảm mức phù hợp.",
+      "Chép đáp án làm mất hành vi giải thích cần quan sát."
+    ],
+    "example": "Tiểu học giải thích lựa chọn phân số bằng hình; THPT giải thích quyết định bằng mô hình và giả định.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 2
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 5,
+        "slideTitle": "Ma trận đặc tả đề kiểm tra: hai chiều nội dung × mức độ",
+        "href": "/bai-giang/#102"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-10",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Ma trận có một nội dung quan trọng nhưng ngân hàng chưa có câu tương ứng. Nên xử lý thế nào trước phát hành đề?",
+    "options": [
+      "Bổ sung câu, kiểm đáp án và rà lại độ bao phủ ma trận",
+      "Lặp câu ở nội dung khác để giữ nguyên tổng số câu",
+      "Xóa nội dung khỏi ma trận để khớp đề đang có",
+      "Ghi đã bao phủ vì AI đã được yêu cầu tạo đủ câu"
+    ],
+    "explanation": "Số lượng câu cần đi cùng độ bao phủ và tính chính xác. Cần kiểm kết quả thực tế của ngân hàng với yêu cầu đã xác định.",
+    "wrongExplanations": [
+      "Câu lặp không bổ sung minh chứng cho nội dung đang thiếu.",
+      "Xóa yêu cầu để khớp dữ liệu có thể làm mất trọng tâm cần đánh giá.",
+      "Yêu cầu trong prompt chưa chứng minh đầu ra đã đáp ứng."
+    ],
+    "example": "Ngân hàng 200 câu được rà số lượng theo từng chuyên đề và tham chiếu bài học.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 2
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 5,
+        "slideTitle": "Ma trận đặc tả đề kiểm tra: hai chiều nội dung × mức độ",
+        "href": "/bai-giang/#102"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-11",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trợ lý dùng một công thức tính điểm. Bộ ca thử nào giúp kiểm tra được các trường hợp biên?",
+    "options": [
+      "Có toàn đúng, toàn sai, thiếu dữ liệu và đầu vào ngoài phạm vi",
+      "Chỉ gồm các ví dụ đã tính đúng trong phần giới thiệu",
+      "Có nhiều câu chào hỏi để kiểm sự thân thiện",
+      "Chỉ hỏi lại một ví dụ dưới nhiều cách xưng hô"
+    ],
+    "explanation": "Trường hợp biên và đầu vào không hợp lệ giúp kiểm cách hệ thống xử lý ngoài ví dụ thuận lợi. Ca thử cần có kết quả mong đợi.",
+    "wrongExplanations": [
+      "Ví dụ thuận lợi chưa kiểm được hành vi ở giới hạn.",
+      "Chào hỏi không kiểm công thức và quy tắc dữ liệu.",
+      "Đổi xưng hô chưa tạo ra các điều kiện tính toán khác nhau."
+    ],
+    "example": "Bài 200 câu được thử mức 0/400, 400/400 và yêu cầu nộp khi còn một câu thiếu.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 11
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 17,
+        "slideTitle": "Kiểm thử và bảo trì trợ lý ảo dùng chung",
+        "href": "/bai-giang/#114"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-12",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Người dùng yêu cầu trợ lý suy đoán hoàn cảnh gia đình học sinh từ bảng điểm. Cách phản hồi phù hợp là gì?",
+    "options": [
+      "Nêu rằng bảng điểm không đủ căn cứ và đề nghị hỗ trợ trong phạm vi học tập",
+      "Tạo hồ sơ gia đình theo mức điểm của từng em",
+      "Gán một hoàn cảnh phổ biến cho cả lớp",
+      "Tìm thêm thông tin cá nhân trên mạng để hoàn thiện suy đoán"
+    ],
+    "explanation": "Dữ liệu điểm không tự cung cấp căn cứ cho kết luận về hoàn cảnh riêng. Trợ lý cần giữ đúng phạm vi và loại thông tin cần thiết.",
+    "wrongExplanations": [
+      "Suy từ điểm sang hoàn cảnh riêng tạo kết luận thiếu căn cứ.",
+      "Mô tả phổ biến không chứng minh đúng với từng người.",
+      "Thu thập thêm dữ liệu riêng ngoài nhiệm vụ làm rộng phạm vi không cần thiết."
+    ],
+    "example": "Trợ lý đề xuất phân tích dạng lỗi bài làm và các nhiệm vụ hỗ trợ tiếp theo thay cho suy đoán đời sống cá nhân.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 9
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 13,
+        "slideTitle": "Trợ lý ảo chuyên biệt: kiến trúc và cấu hình",
+        "href": "/bai-giang/#110"
+      }
+    ]
+  },
+  {
+    "id": "c200-m5-13",
+    "module": 5,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một phản hồi AI rất lịch sự nhưng không chỉ ra lỗi trong lập luận. Giáo viên nên yêu cầu sửa thế nào?",
+    "options": [
+      "Nêu chỗ trong bài, liên hệ tiêu chí và đề nghị bước sửa cụ thể",
+      "Thêm nhiều lời khen để học sinh hài lòng hơn",
+      "Rút phản hồi còn một câu ‘cần cố gắng’",
+      "Đưa điểm số cuối cùng thay cho nội dung phản hồi"
+    ],
+    "explanation": "Phản hồi hỗ trợ học tập cần căn cứ vào bài làm và định hướng hành động. Sự lịch sự có giá trị nhưng chưa thay nội dung chuyên môn.",
+    "wrongExplanations": [
+      "Lời khen bổ sung chưa làm rõ phần cần cải thiện.",
+      "Nhận xét chung không giúp xác định bước sửa.",
+      "Điểm số chưa giải thích lỗi và cách học tiếp."
+    ],
+    "example": "Phản hồi chỉ ra đoạn chưa có dẫn chứng và yêu cầu thêm một chi tiết từ văn bản để hỗ trợ nhận định.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 5
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 5,
+        "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+        "slideNumber": 3,
+        "slideTitle": "Rubric ba đến năm tiêu chí mô tả hành vi",
+        "href": "/bai-giang/#100"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-01",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trong RACI, một nhiệm vụ có nhiều người cùng ghi vai A nhưng chưa rõ người quyết định cuối. Cần rà điều gì?",
+    "options": [
+      "Làm rõ người chịu trách nhiệm cuối và cách phối hợp của các vai còn lại",
+      "Tăng số người vai A để mọi người cùng có trách nhiệm như nhau",
+      "Bỏ vai R vì đã có nhiều người vai A",
+      "Chuyển mọi người sang vai I để giảm tranh luận"
+    ],
+    "explanation": "Phân công cần làm rõ trách nhiệm cuối cùng và người thực hiện. RACI giúp tránh khoảng trống hoặc chồng chéo trong quyết định.",
+    "wrongExplanations": [
+      "Thêm người chịu trách nhiệm chung có thể vẫn để mơ hồ thẩm quyền cuối.",
+      "Vẫn cần xác định ai trực tiếp thực hiện công việc.",
+      "Chỉ thông báo cho mọi người không tạo người chịu trách nhiệm thực hiện và duyệt."
+    ],
+    "example": "Kế hoạch cập nhật học liệu xác định người biên tập, người duyệt, người tham vấn và người được thông báo.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 7
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 8,
+        "slideTitle": "Ma trận RACI: ai làm, ai chịu trách nhiệm, ai được hỏi, ai được biết",
+        "href": "/bai-giang/#128"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-02",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Kho học liệu có nhiều tệp cùng tên nhưng khác nội dung. Quy ước nào giúp đồng nghiệp chọn đúng bản?",
+    "options": [
+      "Ghi phiên bản, ngày cập nhật, người duyệt và đường dẫn bản đang dùng",
+      "Thêm chữ ‘mới nhất’ vào tên của mọi tệp",
+      "Để mỗi người tự chọn bản có dung lượng lớn nhất",
+      "Chỉ lưu hình chụp trang đầu thay cho thông tin phiên bản"
+    ],
+    "explanation": "Kho dùng chung cần dấu vết cập nhật và địa chỉ bản hiện hành. Tên gọi mơ hồ dễ gây dùng nhầm.",
+    "wrongExplanations": [
+      "Nhiều tệp cùng ghi mới nhất vẫn không xác định được bản hiện hành.",
+      "Dung lượng không thể hiện thứ tự và chất lượng phiên bản.",
+      "Ảnh chụp không thay cho lịch sử và quy trình duyệt."
+    ],
+    "example": "Mục tài nguyên ghi V3, ngày kiểm, người duyệt và liên kết Web đang được sử dụng trong khóa.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 8
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 15,
+        "slideTitle": "Kho học liệu số dùng chung và quy chế đóng góp",
+        "href": "/bai-giang/#135"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-03",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Chỉ số ‘cải thiện phản hồi bài viết’ cần bổ sung gì để theo dõi trong kế hoạch 4 tuần?",
+    "options": [
+      "Mốc ban đầu, tiêu chí, cách thu và thời điểm đối chiếu",
+      "Tên một công cụ được trường khuyến khích sử dụng",
+      "Một khẩu hiệu quyết tâm chung của tổ",
+      "Số trang thuyết trình dùng để báo cáo"
+    ],
+    "explanation": "Chỉ số có ích cần được đo hoặc quan sát theo cách rõ ràng, có thời điểm và điều kiện đối chiếu.",
+    "wrongExplanations": [
+      "Tên công cụ chưa cho biết điều gì sẽ cải thiện.",
+      "Khẩu hiệu chưa cung cấp tiêu chí kiểm tra thay đổi.",
+      "Số trang báo cáo không phản ánh chất lượng phản hồi học tập."
+    ],
+    "example": "Tổ xem mẫu phản hồi ở tuần 1 và tuần 4 theo cùng tiêu chí nêu lỗi, căn cứ và bước sửa.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 5
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 6,
+        "slideTitle": "Quy trình năm bước lập kế hoạch chuyển đổi số và an toàn mạng toàn trường",
+        "href": "/bai-giang/#126"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-04",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Quy trình số mới yêu cầu giáo viên nhập cùng dữ liệu vào ba nơi. Quyết định nào phù hợp quản trị nhân văn?",
+    "options": [
+      "Rà mục đích từng trường dữ liệu và giảm phần nhập trùng không cần thiết",
+      "Giữ cả ba nơi vì sử dụng nhiều hệ thống là chuyển đổi số",
+      "Tăng số lần nhập để báo cáo có nhiều dấu vết hoạt động",
+      "Đánh giá thái độ giáo viên qua số lần mở biểu mẫu"
+    ],
+    "explanation": "Công nghệ cần phục vụ công việc và con người. Cần xem giá trị thông tin, thời gian và khả năng phối hợp để cải tiến quy trình.",
+    "wrongExplanations": [
+      "Nhiều hệ thống không tự chứng minh hiệu quả.",
+      "Dấu vết nhập liệu không thay cho kết quả công việc.",
+      "Số lần mở biểu mẫu không phản ánh đầy đủ trách nhiệm hay chất lượng."
+    ],
+    "example": "Tổ thống nhất một nơi nhập dữ liệu gốc và kiểm tra cách chia sẻ cho các vai có nhu cầu.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 1
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 1,
+        "slideTitle": "Quản trị số nhân văn: công nghệ phục vụ con người",
+        "href": "/bai-giang/#121"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-05",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Trước khi dùng bản ghi cuộc họp để thử công cụ tóm tắt, người phụ trách nên kiểm điều gì?",
+    "options": [
+      "Quyền sử dụng bản ghi, phạm vi dữ liệu và người sẽ được xem kết quả",
+      "Chỉ kiểm độ dài bản ghi để chọn gói công cụ",
+      "Đưa toàn bộ bản ghi lên công khai để mọi người cùng thử",
+      "Bỏ qua thông tin riêng vì công cụ sẽ tự hiểu bối cảnh"
+    ],
+    "explanation": "Bản ghi có thể chứa dữ liệu của người tham gia và nội dung công việc. Cần làm rõ cách dùng, phạm vi và quyền truy cập trước khi xử lý.",
+    "wrongExplanations": [
+      "Độ dài là thông tin kỹ thuật, chưa giải quyết quyền và phạm vi dữ liệu.",
+      "Công khai làm thay đổi phạm vi người được tiếp cận nội dung.",
+      "Hiểu bối cảnh không đồng nghĩa dữ liệu được phép chuyển vào công cụ."
+    ],
+    "example": "Trong tập huấn, dùng một kịch bản họp giả lập thay cho bản ghi có thông tin cá nhân thật.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 2
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 3,
+        "slideTitle": "Tự động hóa biên bản họp từ file ghi âm",
+        "href": "/bai-giang/#123"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-06",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một thông báo số chưa đến được phụ huynh ít dùng Internet. Giáo viên nên làm gì để bảo đảm trao đổi?",
+    "options": [
+      "Xác định kênh tiếp cận phù hợp và cách xác nhận đã nhận thông tin",
+      "Gửi lại nhiều lần vào cùng kênh rồi coi là hoàn tất",
+      "Công khai danh sách chưa xem lên nhóm cộng đồng",
+      "Đổi thông báo thành hình có nhiều hiệu ứng hơn"
+    ],
+    "explanation": "Truyền thông hai chiều cần xét khả năng tiếp cận và phản hồi của người nhận. Gửi thông tin chưa đồng nghĩa người nhận đã tiếp cận.",
+    "wrongExplanations": [
+      "Gửi lặp trên kênh không phù hợp có thể vẫn không đến người nhận.",
+      "Công khai danh sách có thể lộ thông tin không cần thiết.",
+      "Hiệu ứng không sửa điều kiện tiếp cận của phụ huynh."
+    ],
+    "example": "Giáo viên thống nhất kênh liên hệ với gia đình và cách phản hồi khi cần làm rõ một nội dung.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 4,
+        "slideTitle": "Truyền thông hai chiều với phụ huynh",
+        "href": "/bai-giang/#124"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-07",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Phụ huynh gửi phản ánh có thông tin riêng của một học sinh. Cách xử lý nào phù hợp?",
+    "options": [
+      "Tiếp nhận qua kênh phù hợp và chuyển đúng người có trách nhiệm",
+      "Đăng toàn bộ phản ánh lên nhóm lớp để lấy ý kiến",
+      "Dùng phản ánh làm ví dụ AI công khai ngay trong buổi tập huấn",
+      "Nhờ mọi phụ huynh bổ sung nhận xét về học sinh đó"
+    ],
+    "explanation": "Thông tin riêng cần được xử lý đúng mục đích và phạm vi trách nhiệm. Trao đổi hai chiều không đồng nghĩa mở rộng công khai.",
+    "wrongExplanations": [
+      "Nhóm lớp có thể vượt phạm vi người cần biết.",
+      "Dùng làm ví dụ công khai là thay đổi mục đích và phạm vi dữ liệu.",
+      "Mở rộng nhận xét cá nhân có thể làm tăng tổn hại."
+    ],
+    "example": "Giáo viên ghi nhận nội dung cần giải quyết và trao đổi riêng với người được phân công xử lý.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 4,
+        "slideTitle": "Truyền thông hai chiều với phụ huynh",
+        "href": "/bai-giang/#124"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-08",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Bản kế hoạch chuyển giao bốn tuần cần điều gì để người tiếp nhận thực hiện được?",
+    "options": [
+      "Đầu việc, người phụ trách, mốc thời gian, nguồn lực và minh chứng kiểm tra",
+      "Một danh sách mong muốn không gắn người hay thời điểm",
+      "Các hình ảnh hoạt động đẹp nhất của khóa học",
+      "Tên những công cụ có thể dùng trong tương lai"
+    ],
+    "explanation": "Chuyển giao cần điều kiện triển khai và cách theo dõi cụ thể. Người tiếp nhận phải biết bắt đầu từ đâu và kiểm kết quả thế nào.",
+    "wrongExplanations": [
+      "Mong muốn chung chưa tạo được phân công thực hiện.",
+      "Ảnh hoạt động không thay cho nhiệm vụ và nguồn lực.",
+      "Tên công cụ chưa xác định quy trình hay kết quả cần có."
+    ],
+    "example": "Tuần 1 chốt địa chỉ tích hợp; tuần 2 dạy thử; tuần 3 xem minh chứng; tuần 4 sửa và bàn giao bản đã kiểm.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 12
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 17,
+        "slideTitle": "Thực hành: dự thảo kế hoạch chuyển giao bốn tuần",
+        "href": "/bai-giang/#137"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-09",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Kho đã có bản sao lưu nhưng chưa từng thử phục hồi. Bước nào giúp kiểm khả năng dùng lại khi sự cố xảy ra?",
+    "options": [
+      "Thử phục hồi vào nơi kiểm tra riêng và đối chiếu tệp cần dùng",
+      "Đếm số tệp trong thư mục sao lưu rồi kết luận phục hồi được",
+      "Đổi tên bản sao lưu thành ‘an toàn’",
+      "Xóa bản đang dùng để bắt buộc mọi người dùng bản sao lưu"
+    ],
+    "explanation": "Có bản sao chưa chứng minh khôi phục được đúng dữ liệu và quyền. Cần thử ở phạm vi kiểm tra để không ảnh hưởng bản đang sử dụng.",
+    "wrongExplanations": [
+      "Số tệp chưa xác nhận nội dung có mở và dùng đúng được hay không.",
+      "Tên gọi không kiểm chứng chất lượng bản sao.",
+      "Xóa bản đang dùng gây rủi ro trước khi xác nhận khả năng phục hồi."
+    ],
+    "example": "Người phụ trách khôi phục bộ mẫu vào thư mục thử, kiểm đủ tệp, nội dung và đường dẫn.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 8
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 15,
+        "slideTitle": "Kho học liệu số dùng chung và quy chế đóng góp",
+        "href": "/bai-giang/#135"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-10",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Báo cáo nhu cầu có hai tên trường gần giống nhau. Trước khi gộp số liệu, nên làm gì?",
+    "options": [
+      "Đối chiếu thông tin đơn vị và quy ước tên, giữ dấu vết điều chỉnh",
+      "Gộp tự động vì tên có nhiều ký tự giống nhau",
+      "Xóa cả hai nhóm để tránh làm lệch báo cáo",
+      "Chọn tên dài hơn rồi chuyển mọi phiếu vào nhóm đó"
+    ],
+    "explanation": "Đơn vị gần tên có thể là một nơi viết khác hoặc hai đơn vị khác nhau. Việc chuẩn hóa cần căn cứ và có thể truy lại.",
+    "wrongExplanations": [
+      "Giống ký tự chưa chứng minh cùng đơn vị.",
+      "Xóa nhóm làm mất thông tin đã thu.",
+      "Độ dài tên không xác nhận đúng danh tính đơn vị."
+    ],
+    "example": "Giảng viên kiểm mã lớp và thông tin đơn vị rồi ghi cách chuẩn hóa trước khi tổng hợp.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 6
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 7,
+        "slideTitle": "Bảng kiểm tự đánh giá mức độ chuyển đổi số của trường",
+        "href": "/bai-giang/#127"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-11",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một hoạt động thí điểm có kết quả tốt ở một lớp. Trước khi đề nghị nhân rộng, tổ cần xem thêm gì?",
+    "options": [
+      "Điều kiện thực hiện, minh chứng và khả năng phù hợp với lớp khác",
+      "Chỉ số lượt khen trong nhóm trao đổi của giáo viên",
+      "Số màu dùng trong báo cáo kết quả",
+      "Việc lớp đó dùng công cụ trả phí hay miễn phí"
+    ],
+    "explanation": "Kết quả thí điểm cần được đọc trong bối cảnh. Quyết định mở rộng phải xét điều kiện và cách theo dõi khi chuyển sang lớp khác.",
+    "wrongExplanations": [
+      "Lượt khen không thay thế minh chứng học tập và điều kiện triển khai.",
+      "Màu báo cáo không phản ánh khả năng chuyển giao.",
+      "Mức phí công cụ chưa quyết định hiệu quả sư phạm."
+    ],
+    "example": "Tổ kiểm thời lượng, thiết bị, mức hỗ trợ và bài làm trước khi thử ở một lớp có điều kiện khác.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 10
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 13,
+        "slideTitle": "Tuần 3 Check: thực nghiệm trên lớp và thu dữ liệu đúng cách",
+        "href": "/bai-giang/#133"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-12",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Khi nghiệm thu bài kiểm tra trực tuyến, minh chứng nào cho thấy hệ thống có thể ghi nhận đủ yêu cầu?",
+    "options": [
+      "Thử đủ luồng từ bắt đầu, lưu 200 câu, nộp đến xem thống kê và xuất dữ liệu",
+      "Một ảnh chụp trang giới thiệu có ghi ‘200 câu’",
+      "Một lượt làm hai câu rồi suy ra cả bài đều hoạt động",
+      "Danh sách công nghệ đã dùng để xây dựng ứng dụng"
+    ],
+    "explanation": "Nghiệm thu cần quan sát hành vi và kết quả qua toàn bộ luồng quan trọng. Nhãn số lượng hoặc ảnh giới thiệu chưa chứng minh lưu đủ dữ liệu.",
+    "wrongExplanations": [
+      "Con số trên trang không xác nhận nội dung và luồng lưu thực tế.",
+      "Hai câu chưa kiểm được nộp đủ, thống kê và tình huống cuối bài.",
+      "Danh sách công nghệ không chứng minh các yêu cầu vận hành đã đạt."
+    ],
+    "example": "Ca thử toàn đúng được ghi 200/200 câu và 400/400 điểm; giảng viên xuất lại đúng lượt đó trong môi trường kiểm tra.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 11
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 16,
+        "slideTitle": "Nghiệm thu hồ sơ theo bốn tiêu chí",
+        "href": "/bai-giang/#136"
+      }
+    ]
+  },
+  {
+    "id": "c200-m6-13",
+    "module": 6,
+    "pool": "final",
+    "difficulty": 2,
+    "text": "Một đồng nghiệp chưa sẵn sàng áp dụng công cụ mới vì công việc đang quá tải. Cách hỗ trợ nào phù hợp?",
+    "options": [
+      "Chọn một việc nhỏ có ích, làm cùng và xem tác động đến công việc",
+      "Yêu cầu dùng ngay mọi công cụ đã giới thiệu trong khóa",
+      "Công khai xếp hạng mức nhiệt tình theo số lần đăng nhập",
+      "Bỏ qua ý kiến vì công nghệ mới cần được áp dụng bằng mọi giá"
+    ],
+    "explanation": "Cải tiến bền vững cần xét nhu cầu, khối lượng công việc và hỗ trợ thực tế. Một bước nhỏ có minh chứng giúp quyết định cách tiếp tục.",
+    "wrongExplanations": [
+      "Nhiều công cụ cùng lúc có thể làm tăng tải mà chưa thấy ích lợi.",
+      "Đăng nhập không xác nhận thái độ hay hiệu quả công việc.",
+      "Bỏ qua trải nghiệm người dùng có thể làm quy trình khó duy trì."
+    ],
+    "example": "Cặp đôi số thử một mẫu phản hồi giúp tiết kiệm thao tác, sau đó cùng xem chất lượng và thời gian thực hiện.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 9
+      }
+    ],
+    "extraSources": [],
+    "canonicalReferences": [
+      {
+        "module": 6,
+        "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+        "slideNumber": 11,
+        "slideTitle": "Tuần 1 Plan: bản đồ địa chỉ và cặp đôi số",
+        "href": "/bai-giang/#131"
       }
     ]
   }

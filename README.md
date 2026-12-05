@@ -4,15 +4,18 @@ Website học liệu cho chương trình **Phát triển năng lực số và s�
 
 **Website:** [ktzung.github.io/thcs-ai-nghe-an-2026](https://ktzung.github.io/thcs-ai-nghe-an-2026/).
 
-## Bản cập nhật 06/12/2026 · đã phát hành
+## Bản hiện hành · khảo sát V3 và bài tổng kết 200 câu
 
-GitHub Pages đã phát hành commit [`e74f58f`](https://github.com/ktzung/thcs-ai-nghe-an-2026/commit/e74f58f51e32747ef7b09c72f53953f4692d281a) thành công lúc **00:52:45 ngày 06/12/2026 (UTC+7)**; [run 47550309355](https://github.com/ktzung/thcs-ai-nghe-an-2026/actions/runs/47550309355) và Pages build `1435144681` cùng xác nhận đúng SHA. Kiểm tra live lúc 00:53:07 đối chiếu **26 đường dẫn/tệp chính**, đều HTTP 200 và khớp SHA-256 với bản đã kiểm định. Dịch vụ bài thi có lưu kết quả đã triển khai **Site version 13 / game version 4** riêng biệt.
+Khảo sát mới V3 đã phát hành ở dịch vụ hiện có: **53 câu đầu vào, 4 phần, dùng cho mọi cấp học**, khai báo họ tên/đơn vị/lớp/cấp học và không cần đăng nhập ChatGPT. Trang quản lý giữ dữ liệu V1/V2, lọc lớp/cấp học và xuất CSV/Excel/PDF riêng cho giảng viên.
+
+Bài tổng kết được nâng lên **đủ 200 câu mỗi lượt**, 34–34–33–33–33–33 theo 6 chuyên đề. Máy chủ lưu từng câu và chỉ cho nộp khi đã trả lời đủ 200; tối đa **400 điểm**. Phần ôn tập mặc định 200 câu, có thể chọn lượt ngắn; lượt ôn cục bộ quy đổi 100 điểm và chưa gửi thống kê. Có 200 lời giải, **600 giải thích phương án nhiễu** và 367 liên kết bài học.
 
 | Phân hệ | Nội dung và cách sử dụng |
 | --- | --- |
 | [Studio đa cấp](https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/) | **161 tài nguyên / 14 nhóm / 21 kiểu sản phẩm**: Mầm non 8, Tiểu học 14, THCS 124, THPT 15. Hợp nhất 124 mẫu hiện hành, gồm STEM, với 37 mẫu đa cấp. Mỗi sản phẩm có 7 tab; phần tự kiểm có ngân hàng **12–22 câu**, **8 câu/lượt**. |
-| [Kiểm tra cuối khóa](https://ktzung.github.io/thcs-ai-nghe-an-2026/kiem-tra-cuoi-khoa/) | Ngân hàng nguồn **120 câu / 20 câu mỗi chuyên đề**; 119 trắc nghiệm và 1 từ khóa. Ôn tổng hợp mặc định **36 câu, 6 câu/chuyên đề**, điểm **100**, trộn câu và phương án; giải thích, xem lại, làm lại và lưu nháp trong trình duyệt. **Lượt ôn cục bộ chưa gửi kết quả cho giảng viên.** |
-| [Bài thi có lưu kết quả](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#olympia) | Dịch vụ native riêng: **20 câu / 4 vòng / tối đa 400 điểm**. Bản đã triển khai dùng game version 4; giữ snapshot 47 câu v3 và cách chấm theo phiên bản để bảo toàn lượt cũ. Giới hạn lượt, khóa/mở và dữ liệu lớp tiếp tục theo dịch vụ này. |
+| [Kiểm tra cuối khóa](https://ktzung.github.io/thcs-ai-nghe-an-2026/kiem-tra-cuoi-khoa/) | **200 câu trắc nghiệm**, 33–34 câu/chuyên đề. Ôn tập mặc định đủ 200 câu, có lượt ngắn/riêng chuyên đề, giải thích từng phương án, lưu nháp và xem lại. Bấm **“Làm đủ 200 câu và lưu kết quả”** để mở bài ghi nhận kết quả. |
+| [Bài tổng kết đủ 200 câu](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/kiem-tra-200) | **200 câu/lượt, 2 điểm/câu, tối đa 400**; lưu từng câu, tiếp tục trong cùng trình duyệt tối đa 7 ngày; chỉ nộp khi đủ câu. Thống kê, chi tiết và CSV trong khu giảng viên có xác thực. |
+| [Trò chơi Olympia](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#olympia) | Dịch vụ native riêng: **20 câu / 4 vòng / tối đa 400 điểm**. Bản đã triển khai dùng game version 4; giữ snapshot 47 câu v3 và cách chấm theo phiên bản để bảo toàn lượt cũ. Giới hạn lượt, khóa/mở và dữ liệu lớp tiếp tục theo dịch vụ này. |
 | [Đề thực hành theo môn](https://ktzung.github.io/thcs-ai-nghe-an-2026/de-thi/) | Giữ nguyên nhiệm vụ sản phẩm thực hành. Lối vào tổng kết ở hero và điều hướng đã được sửa sang `/kiem-tra-cuoi-khoa/`, không còn dẫn nhầm tới đề thực hành. |
 | [Web Slide](https://ktzung.github.io/thcs-ai-nghe-an-2026/bai-giang/) | Bộ chuẩn 6 chuyên đề, **132 slide nội dung / 140 màn hình**; đủ **72 mapping lesson–slide** cho tham chiếu câu hỏi. Giữ 13 bộ đọc tài liệu theo môn và **25 mô hình SVG** đã cập nhật, không hạ về bản cũ. |
 
@@ -24,6 +27,7 @@ Website tĩnh HTML/CSS/JavaScript, không cần khóa API. Chạy từ thư mụ
 
 ```sh
 python3.12 scripts/build_studio.py
+python3.12 scripts/expand_course_bank.py
 python3.12 scripts/build_course_assessment.py
 python3.12 scripts/enforce_online_only.py
 python3 -m http.server 8765 --directory docs
@@ -31,7 +35,11 @@ python3 -m http.server 8765 --directory docs
 
 Mở [bản xem cục bộ](http://localhost:8765/). Thứ tự **Studio → kiểm tra cuối khóa → finalizer trực tuyến** là bắt buộc vì các bộ dựng cùng cập nhật lối vào. Sinh lại hai lần với cùng nguồn đã được đối chiếu đầu ra ổn định; không chạy các bộ dựng song song trên cùng checkout. Chi tiết vận hành và bước phát hành tại [docs/deployment.md](docs/deployment.md).
 
-## Kết quả kiểm định bản phát hành
+## Kiểm định cập nhật 200 câu
+
+**894 kiểm tra browser ôn tập PASS** và **1.065 kiểm tra API/SQLite cục bộ PASS**. Hai lượt API trả lời đủ 200 câu đạt 400/400 và 0/400; chặn 199 câu; kiểm khôi phục, quyền riêng tư, khóa/lượt, thống kê và CSV. Bộ kiểm hồi quy Olympia tiếp tục PASS. Đã thao tác trực tiếp trên bản cục bộ: khai báo, lưu/reload, nộp câu cuối từ fixture 199 câu, xem 200 lời giải và xuất CSV theo lớp. Không gửi kết quả thử production. [Rà soát ngân hàng 200](scripts/assessment/bank-200-review.md).
+
+## Bằng chứng bản trước khi nâng lên 200 câu
 
 **8.224 kiểm tra PASS**: Studio 6.296, đa cấp 1.358, kiểm tra cuối khóa 570. Các lượt kiểm không ghi nhận lỗi JavaScript, tải tệp ngoài dự kiến hoặc POST kết quả lên production. Kiểm nội dung native xác nhận 120 câu, **357 phản hồi phương án nhiễu**, 287 tham chiếu, quy tắc tối đa 400 điểm và bảo toàn cách chấm V1–V3. Review: **READY**. Đây là kiểm định nội dung và hành vi phần mềm, không phải số liệu hiệu quả học tập.
 

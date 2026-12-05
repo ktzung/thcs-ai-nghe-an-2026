@@ -1,0 +1,506 @@
+[
+  [
+    1,
+    11,
+    "Lớp tập huấn có người chỉ mang điện thoại. Thông tin khảo sát nào giúp giảng viên chuẩn bị đúng hỗ trợ?",
+    [
+      "Thiết bị, khả năng kết nối và nhiệm vụ muốn thực hiện",
+      "Hãng điện thoại và mức giá khi mua thiết bị",
+      "Số ứng dụng đã cài trên điện thoại cá nhân",
+      "Số giờ dùng mạng xã hội trong ngày"
+    ],
+    "Khảo sát cần phục vụ quyết định tổ chức lớp: thiết bị thực có, kết nối và nhu cầu nhiệm vụ.",
+    [
+      "Giá thiết bị chưa cho biết thực hiện được nhiệm vụ nào.",
+      "Ứng dụng đã cài không thể hiện mức hỗ trợ cần thiết.",
+      "Thời gian mạng xã hội chưa chỉ ra điều kiện thực hành."
+    ],
+    "Giảng viên ghép cặp có máy tính và chuẩn bị thao tác tương ứng trên điện thoại."
+  ],
+  [
+    1,
+    1,
+    "Một giáo viên chọn ‘chưa có dịp thực hiện’ ở mục tự đánh giá. Khi tổng hợp nên xử lý ra sao?",
+    [
+      "Giữ riêng mục này, tính trung bình từ các mục có tự nhận định",
+      "Gán bằng mức 0 để mọi phiếu có cùng mẫu số",
+      "Gán mức trung bình của những người cùng trường",
+      "Loại toàn bộ phiếu vì có một mục chưa được trải nghiệm"
+    ],
+    "Chưa có dịp là thiếu trải nghiệm để tự nhận định, khác với xác nhận chưa biết thực hiện. Cần công bố số mục có dữ liệu.",
+    [
+      "Gán 0 đánh đồng hai loại thông tin khác nhau.",
+      "Điền trung bình tạo ra câu trả lời người học chưa cung cấp.",
+      "Các mục còn lại vẫn có thể cung cấp thông tin hữu ích."
+    ],
+    "Có bốn mục điểm và một mục chưa có dịp thì báo trung bình trên bốn mục cùng một mục giữ riêng."
+  ],
+  [
+    1,
+    4,
+    "Tổ chuyên môn đọc khung năng lực số nhà giáo và khung của học sinh. Cách sử dụng nào phù hợp?",
+    [
+      "Đối chiếu đúng đối tượng, mục tiêu và mô tả của từng khung",
+      "Dùng điểm giáo viên thay cho đánh giá năng lực số học sinh",
+      "Đổi tên đối tượng rồi giữ nguyên mọi chỉ báo của hai khung",
+      "Chọn bộ có ít chỉ báo hơn để dùng cho mọi đối tượng"
+    ],
+    "Các khung hướng đến đối tượng và hành vi khác nhau. Khi thiết kế hoạt động cần xác định rõ đang quan sát ai làm được việc gì.",
+    [
+      "Năng lực của giáo viên không thay cho minh chứng của học sinh.",
+      "Đổi tên không bảo đảm các hành vi tương đương.",
+      "Số lượng chỉ báo không phải căn cứ để thay khung."
+    ],
+    "Giáo viên kiểm chứng nguồn là một việc; học sinh lớp 4 nhận biết nguồn trong nhiệm vụ là một yêu cầu cần thiết kế riêng."
+  ],
+  [
+    1,
+    12,
+    "Sau buổi đầu, tổ có danh sách công cụ rất dài nhưng chưa chọn nhiệm vụ. Cần chốt điều gì để bắt tay thực hành?",
+    [
+      "Một nhiệm vụ, sản phẩm cần có và tiêu chí kiểm tra",
+      "Một danh sách công cụ mới dài hơn danh sách hiện có",
+      "Một tài khoản cho từng công cụ trong danh sách",
+      "Một bảng xếp hạng người biết nhiều tên ứng dụng"
+    ],
+    "Bước chuyển sang thực hành cần nhiệm vụ cụ thể và tiêu chí đầu ra. Danh sách tên công cụ chưa đủ để tổ chức việc học.",
+    [
+      "Thêm tên công cụ chưa xác định nhiệm vụ học tập.",
+      "Tạo tài khoản chưa chứng minh công cụ phù hợp công việc.",
+      "Biết tên ứng dụng không phải sản phẩm cần đạt."
+    ],
+    "Chọn làm một phiếu phản hồi bài viết có ba tiêu chí thay vì học năm công cụ cùng lúc."
+  ],
+  [
+    1,
+    8,
+    "Hai nhóm lớp 5 có điều kiện thiết bị khác nhau nhưng cùng học đọc biểu đồ. Nên chuẩn bị hai phương án thế nào?",
+    [
+      "Giữ mục tiêu và minh chứng chung, điều chỉnh cách thao tác theo thiết bị",
+      "Nhóm có máy học phân tích, nhóm thiếu máy chuyển sang chép khái niệm",
+      "Dùng cùng một ứng dụng rồi hoãn nhiệm vụ của nhóm không mở được",
+      "Đánh giá nhóm có máy cao hơn vì sản phẩm trình bày bằng công nghệ"
+    ],
+    "Điều kiện thiết bị quyết định cách tổ chức, còn mục tiêu đọc và giải thích dữ liệu cần được giữ rõ cho cả hai nhóm.",
+    [
+      "Chép khái niệm làm thay đổi yêu cầu cần đánh giá.",
+      "Phụ thuộc một ứng dụng có thể loại người học khỏi hoạt động.",
+      "Hình thức dùng công nghệ chưa phản ánh mức hiểu biểu đồ."
+    ],
+    "Một nhóm điều chỉnh biểu đồ web; nhóm khác dùng bảng và hình in, đều giải thích sự thay đổi dữ liệu."
+  ],
+  [
+    1,
+    10,
+    "Cặp đôi số muốn biết người được hỗ trợ đã tiến bộ hay chưa. Hoạt động nào cho minh chứng rõ?",
+    [
+      "Để người học tự làm lại nhiệm vụ rồi giải thích các bước",
+      "Nhờ người hỗ trợ trình diễn lại nhanh hơn lần đầu",
+      "So sánh hai người bằng số năm đã dùng máy tính",
+      "Chụp ảnh hai người cùng ngồi bên sản phẩm đã hoàn thành"
+    ],
+    "Tự thực hiện lại và giải thích giúp quan sát khả năng chuyển giao sau hỗ trợ. Minh chứng cần thuộc về người được hỗ trợ.",
+    [
+      "Trình diễn của người hướng dẫn chưa cho thấy người kia tự làm được.",
+      "Thâm niên sử dụng thiết bị không phản ánh thay đổi sau hỗ trợ.",
+      "Ảnh tham gia không thể hiện ai đã thực hiện công việc."
+    ],
+    "Người học tự chia sẻ một tệp đúng quyền và giải thích cách kiểm tra liên kết."
+  ],
+  [
+    1,
+    5,
+    "Giáo viên mầm non muốn vận dụng tài liệu năng lực số của khóa. Điểm cần điều chỉnh trước là gì?",
+    [
+      "Nhiệm vụ, cách tham gia và minh chứng phù hợp độ tuổi trẻ",
+      "Tên các công cụ để trẻ tự tạo nhiều tài khoản hơn",
+      "Thời lượng màn hình để trẻ thao tác giống học sinh THCS",
+      "Mã chỉ báo THCS để ghi vào mọi hoạt động của trẻ"
+    ],
+    "Vận dụng đa cấp cần điều chỉnh theo đặc điểm người học và bối cảnh giáo dục. Mã của cấp khác không tự trở thành yêu cầu phù hợp.",
+    [
+      "Số tài khoản không phải mục tiêu phát triển phù hợp độ tuổi.",
+      "Sao chép cách tham gia của cấp lớn hơn chưa xét đặc điểm trẻ.",
+      "Mã chỉ báo phải được đối chiếu đúng đối tượng và yêu cầu."
+    ],
+    "Trẻ phân loại hình qua màn hình giáo viên điều khiển rồi giải thích bằng lời hoặc thao tác vật thật."
+  ],
+  [
+    1,
+    3,
+    "Một ma trận tích hợp đã có tên bài và mã năng lực. Ô thông tin nào giúp tổ kiểm tra hoạt động thực sự diễn ra?",
+    [
+      "Việc người học làm và minh chứng cần thu trong bài",
+      "Tên phần mềm có giao diện nổi bật nhất",
+      "Số hiệu ứng chuyển động của bài trình chiếu",
+      "Tên người đã tạo tài khoản cho công cụ"
+    ],
+    "Ma trận cần nối địa chỉ tích hợp với hành vi và minh chứng. Nhờ đó tổ có thể đối chiếu kế hoạch với thực tế.",
+    [
+      "Tên phần mềm không mô tả hành vi học tập.",
+      "Hiệu ứng trình chiếu không chứng minh năng lực đã được thực hành.",
+      "Người tạo tài khoản chưa cho biết việc người học thực hiện."
+    ],
+    "Bài Lịch sử yêu cầu đối chiếu hai tư liệu và nộp bảng ghi căn cứ cho nhận định."
+  ],
+  [
+    1,
+    4,
+    "Tài liệu tập huấn dẫn một văn bản nhưng bản tổ đang lưu đã cũ. Trước khi dùng làm căn cứ cần làm gì?",
+    [
+      "Mở nguồn chính thức, kiểm phiên bản và phạm vi áp dụng",
+      "Chọn bản có hình thức đẹp nhất để thuận tiện trình bày",
+      "Nhờ AI điền số hiệu còn thiếu rồi đưa vào kế hoạch",
+      "Dùng bản được chia sẻ nhiều nhất trong nhóm giáo viên"
+    ],
+    "Căn cứ cần được kiểm tra ở nguồn chính thức, gồm hiệu lực, nội dung và đối tượng áp dụng. Mức độ lan truyền không thay cho việc đối chiếu.",
+    [
+      "Hình thức không xác nhận nội dung hoặc hiệu lực.",
+      "AI điền số hiệu không phải bằng chứng pháp lý.",
+      "Nhiều lượt chia sẻ có thể cùng sao chép một bản cũ."
+    ],
+    "Tổ lưu liên kết nguồn chính thức và ngày kiểm tra bên cạnh bản dùng để lập kế hoạch."
+  ],
+  [
+    1,
+    1,
+    "Phiếu đầu vào cho thấy một học viên ít dùng AI nhưng biết kiểm tra nguồn tốt. Cách ghi nhận nào hợp lý?",
+    [
+      "Ghi riêng điểm mạnh kiểm chứng và nhu cầu thao tác AI",
+      "Xếp toàn bộ năng lực số thấp vì ít dùng AI",
+      "Xếp toàn bộ năng lực số cao vì biết kiểm tra nguồn",
+      "Bỏ qua hồ sơ vì hai biểu hiện chưa đồng đều"
+    ],
+    "Năng lực có nhiều thành phần. Ghi nhận theo hành vi giúp chọn hỗ trợ đúng chỗ thay vì gắn một nhãn chung cho mọi việc.",
+    [
+      "Ít dùng AI không đồng nghĩa yếu mọi thành phần số.",
+      "Một điểm mạnh chưa chứng minh thành thạo các việc khác.",
+      "Hồ sơ không đồng đều vẫn là căn cứ điều phối hữu ích."
+    ],
+    "Học viên hỗ trợ đồng nghiệp kiểm nguồn và nhận hướng dẫn thao tác tạo prompt có cấu trúc."
+  ],
+  [
+    1,
+    11,
+    "Giảng viên lọc một lớp có 40 phiếu, trong đó 10 phiếu chọn hỗ trợ làm video. Nên trình bày tỷ lệ thế nào?",
+    [
+      "10/40 phiếu của lớp, tương đương 25% trong phạm vi lọc",
+      "10% vì toàn khóa có 100 người được mời",
+      "25% toàn bộ giáo viên của tỉnh đã cần hỗ trợ video",
+      "10 người duy nhất vì hệ thống nhận 10 lựa chọn"
+    ],
+    "Tỷ lệ cần có mẫu số và phạm vi rõ. Khảo sát không đăng nhập ghi nhận phiếu tự khai, chưa tự xác minh số người duy nhất.",
+    [
+      "Mẫu số người được mời khác số phiếu thuộc phạm vi đang phân tích.",
+      "Một lớp không đại diện sẵn cho toàn bộ giáo viên của tỉnh.",
+      "Số phiếu không tự chứng minh số người duy nhất."
+    ],
+    "Báo cáo ghi rõ: lớp A, 40 phiếu hợp lệ trong bộ lọc, 10 phiếu chọn chủ đề video."
+  ],
+  [
+    1,
+    11,
+    "Muốn đối chiếu khảo sát đầu vào và cuối khóa, học viên nên giữ thông tin nào thống nhất?",
+    [
+      "Mã học viên được cấp và lớp tập huấn đã khai",
+      "Mức tự đánh giá ở hai lần phải giống nhau",
+      "Thứ tự các công cụ đã sử dụng trong phiếu",
+      "Một địa chỉ email bất kỳ của trường"
+    ],
+    "Mã và lớp thống nhất giúp ghép đúng phạm vi. Câu trả lời hai lần cần phản ánh trải nghiệm ở từng thời điểm.",
+    [
+      "Giữ điểm giống nhau làm mất ý nghĩa tự nhận định lại.",
+      "Thứ tự công cụ không định danh cặp phiếu.",
+      "Email bất kỳ không xác nhận hai phiếu thuộc cùng người."
+    ],
+    "Học viên dùng mã NA-027 và lớp THCS-03 ở cả hai lần, tự đánh giá lại theo việc hiện nay làm được."
+  ],
+  [
+    1,
+    4,
+    "Một giáo viên biết tên nhiều sản phẩm AI. Cần thêm minh chứng nào để nhận định khả năng ứng dụng?",
+    [
+      "Thực hiện nhiệm vụ chuyên môn có kiểm tra đầu ra và nêu giới hạn",
+      "Kể thêm các thương hiệu AI vừa xuất hiện",
+      "So sánh số lượng công cụ với đồng nghiệp",
+      "Xác nhận đã đăng ký các gói sử dụng trả phí"
+    ],
+    "Khả năng ứng dụng cần được quan sát qua công việc và quyết định kiểm chứng. Danh sách thương hiệu hay chi phí chưa phản ánh chất lượng sử dụng.",
+    [
+      "Biết tên mới vẫn chưa cho thấy thực hiện được nhiệm vụ.",
+      "So số lượng công cụ chưa xét mục tiêu và chất lượng đầu ra.",
+      "Gói trả phí không bảo đảm quyết định sư phạm đúng."
+    ],
+    "Giáo viên tạo một bộ câu hỏi từ nguồn, tự giải và chỉ ra một câu cần sửa trước khi dùng."
+  ],
+  [
+    1,
+    8,
+    "Khi chạy thử, một học liệu không mở trên thiết bị phổ biến của lớp. Nhóm nên xử lý ra sao trước buổi học?",
+    [
+      "Điều chỉnh định dạng hoặc cách tổ chức rồi thử lại trên thiết bị đó",
+      "Giữ sản phẩm và yêu cầu mọi người đổi thiết bị ngay",
+      "Dùng ảnh chụp để xác nhận sản phẩm tương tác đã đạt",
+      "Chỉ thử tiếp trên máy của người tạo vì máy đó mở được"
+    ],
+    "Học liệu cần dùng được trong điều kiện thực tế. Bước kiểm tra thiết bị phải dẫn đến điều chỉnh và chạy thử lại.",
+    [
+      "Yêu cầu đổi thiết bị chưa xét khả năng tiếp cận của lớp.",
+      "Ảnh chụp không kiểm chứng thao tác tương tác.",
+      "Một máy mở được không bảo đảm cả lớp sử dụng được."
+    ],
+    "Nhóm giảm tài nguyên nặng, chuẩn bị thao tác theo cặp và kiểm lại trên điện thoại phổ biến."
+  ],
+  [
+    2,
+    3,
+    "Một ảnh ngập lụt được chia sẻ như sự kiện hôm nay. Kiểm tra nào giúp xác định ảnh có đúng ngữ cảnh?",
+    [
+      "Tìm nguồn đăng sớm hơn, thời điểm và địa điểm của ảnh",
+      "Đếm số người đã chia sẻ lại bức ảnh",
+      "Nhìn độ nét rồi quyết định ảnh có đáng tin",
+      "Hỏi AI xem ảnh có tạo cảm giác chân thực hay không"
+    ],
+    "Ảnh có thể là ảnh thật nhưng bị gán sai thời gian hoặc địa điểm. Cần truy nguồn và đối chiếu ngữ cảnh.",
+    [
+      "Lượt chia sẻ không xác nhận thời gian và nơi chụp.",
+      "Độ nét không cho biết ngữ cảnh sử dụng đúng hay sai.",
+      "Cảm giác chân thực không thay cho bằng chứng nguồn gốc."
+    ],
+    "Ảnh thực ra được đăng trong một bản tin hai năm trước ở địa phương khác."
+  ],
+  [
+    2,
+    4,
+    "Giáo viên nhận cuộc gọi giọng quen yêu cầu chuyển tiền gấp cho nhà trường. Bước xác minh phù hợp là gì?",
+    [
+      "Liên hệ lại qua kênh chính thức đã biết để xác nhận",
+      "Gọi vào số người gọi vừa gửi trong tin nhắn",
+      "Chuyển một khoản nhỏ trước để thử yêu cầu",
+      "Chuyển tiếp bản ghi cho mọi phụ huynh nhờ nhận diện"
+    ],
+    "Giọng nói có thể bị giả mạo. Xác minh qua kênh độc lập đã biết giúp kiểm tra người yêu cầu và thẩm quyền.",
+    [
+      "Số được gửi kèm có thể vẫn thuộc người giả mạo.",
+      "Chuyển thử vẫn gây giao dịch trước khi xác minh.",
+      "Phát tán bản ghi làm rộng phạm vi dữ liệu và không xác minh thẩm quyền."
+    ],
+    "Giáo viên gọi số văn phòng đã lưu và hỏi người phụ trách tài chính theo quy trình của trường."
+  ],
+  [
+    2,
+    4,
+    "Một tài khoản làm việc có dấu hiệu bị chiếm quyền. Hành động nào giúp hạn chế tổn hại?",
+    [
+      "Báo bộ phận phụ trách, thu hồi phiên lạ và đổi thông tin truy cập theo hướng dẫn",
+      "Đăng mật khẩu cũ lên nhóm để mọi người kiểm tra",
+      "Tiếp tục dùng tài khoản rồi chờ xem có mất tệp không",
+      "Chia sẻ mã xác thực cho người tự xưng hỗ trợ qua tin nhắn"
+    ],
+    "Cần xử lý trong phạm vi quyền và quy trình của đơn vị: báo hỗ trợ, chặn truy cập lạ và bảo vệ lại tài khoản.",
+    [
+      "Công khai mật khẩu làm tăng nguy cơ lộ dữ liệu.",
+      "Chờ đợi có thể để truy cập trái phép tiếp diễn.",
+      "Mã xác thực là thông tin bảo vệ tài khoản, không giao cho người chưa xác minh."
+    ],
+    "Người phụ trách hỗ trợ kiểm phiên đăng nhập, đổi mật khẩu và xem lại quyền chia sẻ đã thay đổi."
+  ],
+  [
+    2,
+    7,
+    "Bản PDF nạp cho trợ lý bị thiếu trang có bảng số liệu. Khi được hỏi về bảng đó, trợ lý nên làm gì?",
+    [
+      "Báo thiếu nguồn và đề nghị bổ sung trang liên quan",
+      "Suy đoán số liệu từ tên tài liệu để trả lời ngay",
+      "Lấy bảng ở tài liệu khác mà không nêu việc thay nguồn",
+      "Khẳng định bản gốc không có bảng vì phần nạp vào không thấy"
+    ],
+    "Nguồn được nạp có thể không đầy đủ. Trợ lý cần phân biệt thiếu dữ liệu đầu vào với kết luận về tài liệu gốc.",
+    [
+      "Tên tài liệu không cung cấp giá trị trong bảng.",
+      "Đổi nguồn không công bố làm mất khả năng đối chiếu.",
+      "Không thấy trong phần nạp vào chưa chứng minh bản gốc không có."
+    ],
+    "Giáo viên bổ sung đúng trang bảng rồi yêu cầu trích vị trí hỗ trợ kết luận."
+  ],
+  [
+    2,
+    7,
+    "Một câu trả lời có ba nhận định nhưng trích dẫn chỉ hỗ trợ nhận định đầu. Giáo viên nên chỉnh thế nào?",
+    [
+      "Giữ nhận định có căn cứ, kiểm riêng hai nhận định còn lại",
+      "Giữ cả ba vì câu trả lời đã có một trích dẫn",
+      "Chép cùng trích dẫn vào cuối từng nhận định",
+      "Bỏ mọi trích dẫn để câu trả lời trông nhất quán"
+    ],
+    "Trích dẫn phải hỗ trợ đúng nội dung gắn với nó. Mỗi nhận định cần được đối chiếu, phần chưa có căn cứ phải được kiểm tra hoặc ghi rõ.",
+    [
+      "Một dẫn chứng không tự bao phủ mọi nhận định.",
+      "Lặp liên kết không làm nguồn hỗ trợ thêm nội dung.",
+      "Bỏ trích dẫn làm mất khả năng kiểm tra phần vốn có căn cứ."
+    ],
+    "Đoạn nguồn nói thời điểm ban hành; hai kết luận về hiệu quả triển khai cần nguồn khác."
+  ],
+  [
+    2,
+    6,
+    "AI tạo ví dụ nghề nghiệp với định kiến giới. Giáo viên cần điều chỉnh ra sao?",
+    [
+      "Rà tính công bằng, thay ví dụ đa dạng và kiểm lại mục tiêu bài học",
+      "Giữ nguyên vì các ví dụ do máy tạo ra",
+      "Đổi màu minh họa rồi dùng nội dung cũ",
+      "Bỏ tên nhân vật nhưng giữ nguyên cách gán vai trò"
+    ],
+    "Giáo viên cần kiểm tra thiên lệch trong nội dung, không chỉ hình thức. Ví dụ cần phù hợp người học và mục tiêu giáo dục.",
+    [
+      "Nguồn do máy tạo không loại bỏ trách nhiệm rà soát.",
+      "Đổi màu không sửa cách gán vai trò thiên lệch.",
+      "Bỏ tên vẫn có thể giữ nguyên định kiến trong mô tả."
+    ],
+    "Ví dụ STEM có cả nữ và nam ở nhiều vai trò, với nhiệm vụ và năng lực được mô tả cụ thể."
+  ],
+  [
+    2,
+    5,
+    "Muốn trình diễn AI nhận xét ảnh bài làm trong buổi tập huấn, phương án nào giảm dữ liệu nhận diện?",
+    [
+      "Dùng bài làm minh họa tự tạo, bỏ thông tin không phục vụ nhiệm vụ",
+      "Dùng ảnh rõ mặt và tên để AI hiểu người học hơn",
+      "Giữ tên trong tên tệp dù đã che trên ảnh",
+      "Đưa nguyên hồ sơ lớp rồi yêu cầu AI tự lọc sau"
+    ],
+    "Cần chuẩn bị dữ liệu phù hợp trước khi đưa vào công cụ. Dữ liệu minh họa không gắn người học thật giúp giảm thông tin không cần thiết.",
+    [
+      "Mặt và tên không cần cho việc trình diễn tiêu chí nhận xét bài làm.",
+      "Tên tệp vẫn có thể chứa thông tin nhận diện.",
+      "Tải hồ sơ trước khi lọc đã làm dữ liệu đi ra ngoài phạm vi cần thiết."
+    ],
+    "Giảng viên gõ một đoạn văn giả lập có lỗi thường gặp, không dùng hồ sơ học sinh thật."
+  ],
+  [
+    2,
+    5,
+    "Trước khi gửi liên kết học liệu của tổ cho học viên, cách kiểm quyền nào phù hợp?",
+    [
+      "Thử liên kết bằng quyền xem của người nhận và rà dữ liệu hiển thị",
+      "Mở liên kết trong tài khoản người tạo rồi kết luận đã chia sẻ đúng",
+      "Cho phép mọi người sửa để tránh lỗi truy cập",
+      "Gửi kèm tài khoản giảng viên để người nhận mở được"
+    ],
+    "Cần kiểm bằng góc nhìn người nhận để biết truy cập được gì và có lộ phần riêng hay không.",
+    [
+      "Tài khoản chủ tệp thường có quyền rộng hơn người nhận.",
+      "Quyền sửa vượt nhu cầu xem học liệu của học viên.",
+      "Chia sẻ tài khoản làm mất ranh giới quyền và trách nhiệm."
+    ],
+    "Liên kết học viên mở phần học liệu, còn bảng khảo sát và nút xuất dữ liệu chỉ xuất hiện ở phiên giảng viên."
+  ],
+  [
+    2,
+    6,
+    "Khi nhờ AI hỗ trợ sửa mã, giáo viên thấy trong ví dụ có khóa truy cập dịch vụ. Nên làm gì trước khi gửi?",
+    [
+      "Bỏ khóa thật, dùng ký hiệu thay thế và mô tả lỗi cần hỗ trợ",
+      "Giữ khóa để AI có thể thử dịch vụ trực tiếp",
+      "Đổi một ký tự trong khóa rồi xem là đã ẩn an toàn",
+      "Chuyển khóa xuống cuối prompt để ít gây chú ý"
+    ],
+    "Thông tin truy cập không cần được gửi để mô tả phần lớn lỗi lập trình. Dùng giá trị thay thế và chỉ cung cấp phần mã liên quan.",
+    [
+      "Gửi khóa thật làm mở rộng nơi lưu thông tin truy cập.",
+      "Thay một ký tự chưa phải cách xử lý và quản lý khóa phù hợp.",
+      "Vị trí trong prompt không bảo vệ nội dung được gửi."
+    ],
+    "Thay giá trị bằng YOUR_API_KEY và đưa thông báo lỗi đã bỏ thông tin riêng."
+  ],
+  [
+    2,
+    2,
+    "Hai trang cùng đưa một thông tin và cùng chép từ một thông cáo. Có thể xem là hai nguồn kiểm chứng độc lập không?",
+    [
+      "Chưa; cần tìm căn cứ độc lập hoặc lần về nguồn gốc phù hợp",
+      "Có; hai địa chỉ web luôn là hai bằng chứng độc lập",
+      "Có; giao diện khác nhau xác nhận hai quá trình nghiên cứu",
+      "Chưa; mọi thông cáo đều không có giá trị sử dụng"
+    ],
+    "Hai nơi đăng lại cùng nội dung có thể chỉ là một chuỗi nguồn. Kiểm chứng cần xét nguồn gốc và mức độc lập của bằng chứng.",
+    [
+      "Địa chỉ khác nhau không bảo đảm nguồn bằng chứng khác nhau.",
+      "Thiết kế trang không chứng minh quá trình tạo thông tin.",
+      "Thông cáo vẫn có thể là nguồn phù hợp cho một số thông tin, cần đọc đúng phạm vi."
+    ],
+    "Nhóm lần về thông cáo gốc và đối chiếu báo cáo dữ liệu có phương pháp riêng."
+  ],
+  [
+    2,
+    9,
+    "AI trả lời một phép tính khoa học với đơn vị chưa nhất quán. Giáo viên nên kiểm ra sao?",
+    [
+      "Tính lại, kiểm đơn vị và đối chiếu giả định với nguồn phù hợp",
+      "Chấp nhận vì kết quả có nhiều chữ số thập phân",
+      "Yêu cầu AI viết lời giải tự tin hơn",
+      "Đổi đơn vị ở đáp số cho khớp mà không tính lại"
+    ],
+    "Độ chính xác cần được kiểm bằng phép tính, đơn vị và giả định. Cách trình bày tự tin hoặc nhiều chữ số không xác nhận kết quả.",
+    [
+      "Nhiều chữ số không chứng minh phép tính và đơn vị đúng.",
+      "Giọng văn không thay cho kiểm tra nội dung.",
+      "Đổi nhãn đơn vị có thể giữ nguyên sai số quy đổi."
+    ],
+    "Đổi cm sang m trước khi tính diện tích rồi so với dữ liệu và công thức của bài học."
+  ],
+  [
+    2,
+    4,
+    "Khi lưu bằng chứng một sự cố trong nhóm lớp, cách làm nào phù hợp?",
+    [
+      "Lưu phần cần thiết, thời điểm và chuyển cho người có trách nhiệm",
+      "Đăng lại toàn bộ bằng chứng lên trang công khai để cảnh báo",
+      "Chỉnh sửa ảnh cho dễ hiểu rồi bỏ bản gốc",
+      "Gửi cho một tài khoản hỗ trợ chưa xác minh"
+    ],
+    "Bằng chứng cần đủ ngữ cảnh cho xử lý và được chia sẻ trong phạm vi trách nhiệm. Tránh phát tán lại thông tin gây tổn hại.",
+    [
+      "Công khai có thể tiếp tục gây tổn hại và lộ dữ liệu.",
+      "Bỏ bản gốc làm khó đối chiếu diễn biến thực tế.",
+      "Tài khoản chưa xác minh không bảo đảm đúng nơi tiếp nhận."
+    ],
+    "Giáo viên lưu đường dẫn, thời điểm và ảnh cần thiết trong kênh tiếp nhận được nhà trường quy định."
+  ],
+  [
+    2,
+    6,
+    "Trước khi cho người học tự dùng một dịch vụ AI, giáo viên cần kiểm điều gì về độ tuổi?",
+    [
+      "Điều kiện của dịch vụ, quy định đơn vị và cách tổ chức phù hợp người học",
+      "Áp một quy tắc độ tuổi tự đoán cho mọi dịch vụ",
+      "Chỉ kiểm xem ứng dụng có cài được trên điện thoại",
+      "Dùng tài khoản của người lớn cho mọi người học"
+    ],
+    "Điều kiện dùng dịch vụ và quy định liên quan cần được đối chiếu trước khi tổ chức. Không thể suy từ khả năng cài đặt sang quyền sử dụng.",
+    [
+      "Các dịch vụ có điều kiện khác nhau, cần kiểm trực tiếp.",
+      "Cài đặt thành công không xác nhận đáp ứng điều kiện sử dụng.",
+      "Dùng tài khoản người khác không tự giải quyết yêu cầu và trách nhiệm dữ liệu."
+    ],
+    "Giáo viên có thể trình diễn bằng dữ liệu minh họa khi cách dùng trực tiếp chưa phù hợp điều kiện lớp."
+  ],
+  [
+    2,
+    6,
+    "Một học liệu do giáo viên biên tập có phần AI gợi ý. Cách ghi nhận nào rõ ràng với đồng nghiệp?",
+    [
+      "Nêu phần AI hỗ trợ, phần đã được giáo viên kiểm và nguồn nội dung",
+      "Ghi toàn bộ tài liệu do AI chịu trách nhiệm",
+      "Bỏ thông tin hỗ trợ vì giáo viên đã sửa văn phong",
+      "Ghi mọi nội dung đều tự sáng tạo dù còn đoạn chưa kiểm"
+    ],
+    "Thông tin về cách sử dụng AI và nguồn giúp người dùng hiểu quá trình tạo học liệu và phần cần kiểm tra; giáo viên vẫn có trách nhiệm với sản phẩm chia sẻ.",
+    [
+      "AI không nhận trách nhiệm chuyên môn thay người biên tập.",
+      "Sửa văn phong chưa làm mất ý nghĩa của việc ghi nhận hỗ trợ.",
+      "Khẳng định tự tạo và đã kiểm khi chưa thực hiện làm sai quá trình."
+    ],
+    "Ghi rằng AI hỗ trợ dàn ý, giáo viên kiểm dữ kiện và trích nguồn dùng trong từng phần."
+  ]
+]

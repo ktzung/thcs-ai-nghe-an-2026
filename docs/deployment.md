@@ -18,7 +18,21 @@ Landing validation passed **46 checks** at 390/768/1280/1440 px: the four sectio
 
 Verify the exact resulting Pages commit and live file hashes at publication; deploying Pages alone does not update the native service.
 
-## Published release · 6 December 2026
+## Full 200-question assessment · 6 December 2026
+
+Current entry: `/kiem-tra-cuoi-khoa/`. Its recorded-exam button opens the native `/kiem-tra-200` route. Each recorded paper contains **all 200 MCQs**, module quotas 34/34/33/33/33/33, two points each, maximum 400. The server saves each choice and position and rejects submission at 0 or 199 answers. Same-browser resume uses a separate signed seven-day guest session; no ChatGPT sign-in is required. Completed attempts freeze their 200-question review.
+
+The static practice defaults to 200 questions; optional shorter/per-module rounds remain formative and browser-local, scored out of 100. Its storage key is versioned separately, retaining old drafts. Source V4 120-question snapshot and Olympia core remain unchanged. Bank `c4020986174d20e1` has 200 correct-answer explanations, 600 distractor explanations and 367 rendered lesson references.
+
+Native full-200 publication: **Site version 14**, source **3d322ac1bc0d712988781e2292fcaab7f0e8a042**; deployment `appgdep_6b14a22375408191b299396ba9cec8af` returned **succeeded**. Runtime secret revision 1 and the original DB binding were retained. The helper-built archive excluded development secrets and test data.
+
+Instructor `/#admin` has separate **200-question** and **Olympia** tabs, preserving existing sign-in and instructor code. The 200-question tab supports cohort/search/date/status filters, active/completed counts, mean submitted score, six-module statistics, full attempt detail and streamed CSV. Shared lock/retake settings apply to both, with attempt counts separate. Native migration `0005_reflective_the_order.sql` adds only `course_attempts` and indexes; no old table or migration is modified. Survey V3 management remains at its existing `/quan-ly` destination.
+
+Validation: 894 browser assertions for practice and 1,065 local API/SQLite checks, including two complete 200-answer papers, 400/400 and 0/400, 199-answer rejection, ownership, resume, lock/limits and private statistics/CSV. Existing game scoring/content/controls passed locally. Manual UI checks used only local synthetic data, including a prepared 199-answer fixture and final UI submission/review/export. No production learner result was created. Canonical Web Slide parity: all 15 runtime files unchanged; Office/PDF download controls remain hidden.
+
+Bank source reproduction: `python3 scripts/expand_course_bank.py` before `build_course_assessment.py`; then run `enforce_online_only.py` last. [Content review](../scripts/assessment/bank-200-review.md) and [implementation plan](../plans/2026-12-06-full-200/plan.md).
+
+## Previous 120-question release (historical)
 
 **Published and verified.** GitHub Pages built commit `e74f58f51e32747ef7b09c72f53953f4692d281a` successfully at `2026-12-05T17:52:45Z` (6 December, 00:52:45 UTC+7). The matching Pages receipt and 26-path live SHA-256 comparison are recorded below. The recorded assessment service independently deployed Site version 13 / game version 4.
 
@@ -38,6 +52,7 @@ Run from the repository root with Python 3.12+. Serialize the generators because
 
 ```sh
 python3.12 scripts/build_studio.py
+python3.12 scripts/expand_course_bank.py
 python3.12 scripts/build_course_assessment.py
 python3.12 scripts/enforce_online_only.py
 ```
