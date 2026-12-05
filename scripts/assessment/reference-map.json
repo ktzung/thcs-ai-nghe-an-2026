@@ -1,0 +1,671 @@
+[
+  {
+    "module": 1,
+    "lesson": 1,
+    "localSlide": 6,
+    "globalSlide": 9,
+    "title": "Khảo sát đầu vào và phân luồng Nhóm A – B – C",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#9"
+  },
+  {
+    "module": 1,
+    "lesson": 2,
+    "localSlide": 6,
+    "globalSlide": 9,
+    "title": "Khảo sát đầu vào và phân luồng Nhóm A – B – C",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#9"
+  },
+  {
+    "module": 1,
+    "lesson": 3,
+    "localSlide": 8,
+    "globalSlide": 11,
+    "title": "Năm trụ cột chuyển đổi số trường THCS",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#11"
+  },
+  {
+    "module": 1,
+    "lesson": 4,
+    "localSlide": 4,
+    "globalSlide": 7,
+    "title": "Khung năng lực số nhà giáo: 6 miền – 20 năng lực thành phần",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#7"
+  },
+  {
+    "module": 1,
+    "lesson": 5,
+    "localSlide": 15,
+    "globalSlide": 18,
+    "title": "Năng lực số học sinh THCS: Trung cấp 1 và Trung cấp 2",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#18"
+  },
+  {
+    "module": 1,
+    "lesson": 6,
+    "localSlide": 16,
+    "globalSlide": 19,
+    "title": "Bốn mạch giáo dục AI: NLa đến NLd",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#19"
+  },
+  {
+    "module": 1,
+    "lesson": 7,
+    "localSlide": 17,
+    "globalSlide": 20,
+    "title": "Tám nhóm nội dung An toàn mạng",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#20"
+  },
+  {
+    "module": 1,
+    "lesson": 8,
+    "localSlide": 19,
+    "globalSlide": 22,
+    "title": "Bối cảnh Nghệ An và hai phương án song hành",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#22"
+  },
+  {
+    "module": 1,
+    "lesson": 9,
+    "localSlide": 17,
+    "globalSlide": 20,
+    "title": "Tám nhóm nội dung An toàn mạng",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#20"
+  },
+  {
+    "module": 1,
+    "lesson": 10,
+    "localSlide": 7,
+    "globalSlide": 10,
+    "title": "Cặp đôi số: cố vấn đồng đẳng một kèm một",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#10"
+  },
+  {
+    "module": 1,
+    "lesson": 11,
+    "localSlide": 20,
+    "globalSlide": 23,
+    "title": "Thực hành: phiếu khảo sát và bảng phân luồng",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#23",
+    "note": "Slide minh họa thực hành khảo sát và phân luồng; việc chọn một bài dạy xuyên suốt là cách tổ chức sản phẩm của hub."
+  },
+  {
+    "module": 1,
+    "lesson": 12,
+    "localSlide": 21,
+    "globalSlide": 24,
+    "title": "Minh chứng và tiêu chí CD01",
+    "moduleTitle": "Cơ sở pháp lý, bối cảnh chuyển đổi số & khung năng lực số cấp THCS",
+    "href": "/bai-giang/#24"
+  },
+  {
+    "module": 2,
+    "lesson": 1,
+    "localSlide": 1,
+    "globalSlide": 27,
+    "title": "Học sinh THCS: nhóm dễ tổn thương nhất trên môi trường mạng",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#27"
+  },
+  {
+    "module": 2,
+    "lesson": 2,
+    "localSlide": 8,
+    "globalSlide": 34,
+    "title": "Quy trình kiểm chứng thông tin SIFT bốn bước",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#34"
+  },
+  {
+    "module": 2,
+    "lesson": 3,
+    "localSlide": 9,
+    "globalSlide": 35,
+    "title": "Thực hành SIFT với tin giả và tin lừa đảo",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#35"
+  },
+  {
+    "module": 2,
+    "lesson": 4,
+    "localSlide": 10,
+    "globalSlide": 36,
+    "title": "Quy trình ứng phó sự cố an toàn mạng bốn bước",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#36"
+  },
+  {
+    "module": 2,
+    "lesson": 5,
+    "localSlide": 15,
+    "globalSlide": 41,
+    "title": "Ẩn danh hóa và che mờ dữ liệu trước khi công khai",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#41"
+  },
+  {
+    "module": 2,
+    "lesson": 6,
+    "localSlide": 16,
+    "globalSlide": 42,
+    "title": "Bộ quy tắc 4 KHÔNG - 3 CÓ khi dùng AI",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#42"
+  },
+  {
+    "module": 2,
+    "lesson": 7,
+    "localSlide": 18,
+    "globalSlide": 44,
+    "title": "Grounded AI và trích dẫn nội tuyến khi tra cứu giảng dạy",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#44",
+    "note": "Tham chiếu nguyên lý tra cứu có nguồn; không phải hướng dẫn thao tác riêng của một công cụ."
+  },
+  {
+    "module": 2,
+    "lesson": 8,
+    "localSlide": 18,
+    "globalSlide": 44,
+    "title": "Grounded AI và trích dẫn nội tuyến khi tra cứu giảng dạy",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#44",
+    "note": "Tham chiếu nguyên lý grounded AI; slide không trình bày thao tác tạo sổ hoặc nạp nguồn trong NotebookLM."
+  },
+  {
+    "module": 2,
+    "lesson": 9,
+    "localSlide": 18,
+    "globalSlide": 44,
+    "title": "Grounded AI và trích dẫn nội tuyến khi tra cứu giảng dạy",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#44",
+    "note": "Tham chiếu nguyên lý trích dẫn nội tuyến; người học vẫn phải mở đoạn nguồn để đối chiếu."
+  },
+  {
+    "module": 2,
+    "lesson": 10,
+    "localSlide": 18,
+    "globalSlide": 44,
+    "title": "Grounded AI và trích dẫn nội tuyến khi tra cứu giảng dạy",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#44",
+    "note": "Tham chiếu nguyên lý giới hạn câu trả lời theo nguồn; slide không phải màn hình kiểm thử NotebookLM."
+  },
+  {
+    "module": 2,
+    "lesson": 11,
+    "localSlide": 20,
+    "globalSlide": 46,
+    "title": "Thực hành: lập sổ tay tri thức pháp lý số",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#46"
+  },
+  {
+    "module": 2,
+    "lesson": 12,
+    "localSlide": 21,
+    "globalSlide": 47,
+    "title": "Bốn minh chứng đầu ra và ngưỡng đạt",
+    "moduleTitle": "An toàn mạng toàn diện, đạo đức AI & tra cứu tri thức có căn cứ",
+    "href": "/bai-giang/#47"
+  },
+  {
+    "module": 3,
+    "lesson": 1,
+    "localSlide": 10,
+    "globalSlide": 59,
+    "title": "Tích hợp đúng địa chỉ vào kế hoạch giáo dục và KHBD",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#59"
+  },
+  {
+    "module": 3,
+    "lesson": 2,
+    "localSlide": 12,
+    "globalSlide": 61,
+    "title": "Ma trận địa chỉ tích hợp năng lực số và ATM",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#61"
+  },
+  {
+    "module": 3,
+    "lesson": 3,
+    "localSlide": 7,
+    "globalSlide": 56,
+    "title": "Ba chủ thể, bốn quan hệ: ai chịu trách nhiệm phần nào",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#56"
+  },
+  {
+    "module": 3,
+    "lesson": 4,
+    "localSlide": 8,
+    "globalSlide": 57,
+    "title": "Câu lệnh bốn thẻ: Vai - Bối cảnh - Việc - Ràng buộc",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#57"
+  },
+  {
+    "module": 3,
+    "lesson": 5,
+    "localSlide": 9,
+    "globalSlide": 58,
+    "title": "Tiến trình tiết học theo mô hình kể chuyện 4C",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#58",
+    "note": "Web Slide dùng 4C: Kết nối – Thách thức – Khám phá – Cuối cùng. Tên lesson cũ Context chỉ là địa chỉ lưu trữ."
+  },
+  {
+    "module": 3,
+    "lesson": 6,
+    "localSlide": 9,
+    "globalSlide": 58,
+    "title": "Tiến trình tiết học theo mô hình kể chuyện 4C",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#58",
+    "note": "Web Slide dùng chặng Thách thức; tên lesson cũ Challenge chỉ là địa chỉ lưu trữ."
+  },
+  {
+    "module": 3,
+    "lesson": 7,
+    "localSlide": 9,
+    "globalSlide": 58,
+    "title": "Tiến trình tiết học theo mô hình kể chuyện 4C",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#58",
+    "note": "Web Slide dùng chặng Khám phá, không dùng Concept làm tên chặng. Giữ số lesson cũ để tương thích địa chỉ."
+  },
+  {
+    "module": 3,
+    "lesson": 8,
+    "localSlide": 9,
+    "globalSlide": 58,
+    "title": "Tiến trình tiết học theo mô hình kể chuyện 4C",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#58",
+    "note": "Web Slide dùng chặng Cuối cùng; tên lesson cũ Conclusion chỉ là địa chỉ lưu trữ."
+  },
+  {
+    "module": 3,
+    "lesson": 9,
+    "localSlide": 15,
+    "globalSlide": 64,
+    "title": "Thiết kế linh hoạt cho đa dạng người học",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#64"
+  },
+  {
+    "module": 3,
+    "lesson": 10,
+    "localSlide": 18,
+    "globalSlide": 67,
+    "title": "Kiểm chứng lỗi sai của AI trong học liệu",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#67"
+  },
+  {
+    "module": 3,
+    "lesson": 11,
+    "localSlide": 16,
+    "globalSlide": 65,
+    "title": "Khung kế hoạch bài dạy tích hợp chuẩn 4C",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#65",
+    "note": "Tham chiếu cấu trúc KHBD; học phần trực tuyến của hub tổ chức phương án hỗ trợ ngay trên web."
+  },
+  {
+    "module": 3,
+    "lesson": 12,
+    "localSlide": 20,
+    "globalSlide": 69,
+    "title": "Thực hành: soạn KHBD phân tầng nhiệm vụ",
+    "moduleTitle": "Sư phạm số thích ứng & thiết kế kế hoạch bài dạy tích hợp",
+    "href": "/bai-giang/#69"
+  },
+  {
+    "module": 4,
+    "lesson": 1,
+    "localSlide": 2,
+    "globalSlide": 76,
+    "title": "Bản quyền số và giấy phép mở Creative Commons",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#76"
+  },
+  {
+    "module": 4,
+    "lesson": 2,
+    "localSlide": 1,
+    "globalSlide": 75,
+    "title": "Học liệu đa phương tiện đạt chuẩn gì",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#75"
+  },
+  {
+    "module": 4,
+    "lesson": 3,
+    "localSlide": 5,
+    "globalSlide": 79,
+    "title": "Quy trình thiết kế infographic học tập",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#79"
+  },
+  {
+    "module": 4,
+    "lesson": 4,
+    "localSlide": 7,
+    "globalSlide": 81,
+    "title": "Tranh minh họa 3D và mô phỏng quá trình",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#81",
+    "note": "Slide minh họa tạo tranh và mô phỏng; không hướng dẫn riêng giao diện Canva hay mọi công cụ âm thanh."
+  },
+  {
+    "module": 4,
+    "lesson": 5,
+    "localSlide": 10,
+    "globalSlide": 84,
+    "title": "Video micro-learning ba phút: kịch bản phân cảnh",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#84"
+  },
+  {
+    "module": 4,
+    "lesson": 6,
+    "localSlide": 11,
+    "globalSlide": 85,
+    "title": "Giọng đọc AI tiếng Việt và phụ đề tự động",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#85"
+  },
+  {
+    "module": 4,
+    "lesson": 7,
+    "localSlide": 18,
+    "globalSlide": 92,
+    "title": "Thực hành: video micro-learning và trò chơi tương tác",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#92",
+    "note": "Tham chiếu thực hành video và trò chơi; cách xuất tệp cụ thể phụ thuộc công cụ đang dùng."
+  },
+  {
+    "module": 4,
+    "lesson": 8,
+    "localSlide": 9,
+    "globalSlide": 83,
+    "title": "Lớp học đảo ngược: cấu trúc và điều kiện",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#83"
+  },
+  {
+    "module": 4,
+    "lesson": 9,
+    "localSlide": 12,
+    "globalSlide": 86,
+    "title": "Trò chơi hóa: cơ chế, động lực và giới hạn",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#86"
+  },
+  {
+    "module": 4,
+    "lesson": 10,
+    "localSlide": 13,
+    "globalSlide": 87,
+    "title": "Trò chơi phân nhánh bằng liên kết và trang web",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#87"
+  },
+  {
+    "module": 4,
+    "lesson": 11,
+    "localSlide": 16,
+    "globalSlide": 90,
+    "title": "Học liệu nhẹ cho máy yếu và ngoại tuyến",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#90",
+    "note": "Tham chiếu học liệu nhẹ và khả năng tiếp cận; nhiệm vụ mới của hub dùng phương án trực tuyến."
+  },
+  {
+    "module": 4,
+    "lesson": 12,
+    "localSlide": 21,
+    "globalSlide": 95,
+    "title": "Minh chứng và tiêu chí CD04",
+    "moduleTitle": "Sáng tạo học liệu đa phương tiện & trò chơi hóa",
+    "href": "/bai-giang/#95"
+  },
+  {
+    "module": 5,
+    "lesson": 1,
+    "localSlide": 2,
+    "globalSlide": 99,
+    "title": "Đánh giá năng lực số qua hành vi và sản phẩm",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#99"
+  },
+  {
+    "module": 5,
+    "lesson": 2,
+    "localSlide": 5,
+    "globalSlide": 102,
+    "title": "Ma trận đặc tả đề kiểm tra: hai chiều nội dung × mức độ",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#102"
+  },
+  {
+    "module": 5,
+    "lesson": 3,
+    "localSlide": 7,
+    "globalSlide": 104,
+    "title": "AI tạo bộ câu hỏi phân hóa: quy trình và kiểm chứng",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#104"
+  },
+  {
+    "module": 5,
+    "lesson": 4,
+    "localSlide": 8,
+    "globalSlide": 105,
+    "title": "Xuất bản đề chuẩn xác từ mã nguồn",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#105"
+  },
+  {
+    "module": 5,
+    "lesson": 5,
+    "localSlide": 3,
+    "globalSlide": 100,
+    "title": "Rubric ba đến năm tiêu chí mô tả hành vi",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#100"
+  },
+  {
+    "module": 5,
+    "lesson": 6,
+    "localSlide": 10,
+    "globalSlide": 107,
+    "title": "Chấm đảm bảo độ tin cậy: neo mẫu và hai chấm",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#107"
+  },
+  {
+    "module": 5,
+    "lesson": 7,
+    "localSlide": 11,
+    "globalSlide": 108,
+    "title": "Phân tích dữ liệu học tập để phát hiện lỗ hổng",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#108"
+  },
+  {
+    "module": 5,
+    "lesson": 8,
+    "localSlide": 13,
+    "globalSlide": 110,
+    "title": "Trợ lý ảo chuyên biệt: kiến trúc và cấu hình",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#110"
+  },
+  {
+    "module": 5,
+    "lesson": 9,
+    "localSlide": 13,
+    "globalSlide": 110,
+    "title": "Trợ lý ảo chuyên biệt: kiến trúc và cấu hình",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#110",
+    "note": "Tham chiếu các lớp cấu hình trợ lý; tên System Instructions trong lesson là một cách triển khai."
+  },
+  {
+    "module": 5,
+    "lesson": 10,
+    "localSlide": 13,
+    "globalSlide": 110,
+    "title": "Trợ lý ảo chuyên biệt: kiến trúc và cấu hình",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#110",
+    "note": "Tham chiếu kiến trúc cấu hình trợ lý; không có hướng dẫn thao tác riêng Gemini Gems hoặc nhánh Skills."
+  },
+  {
+    "module": 5,
+    "lesson": 11,
+    "localSlide": 17,
+    "globalSlide": 114,
+    "title": "Kiểm thử và bảo trì trợ lý ảo dùng chung",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#114",
+    "note": "Slide có bộ kiểm thử rộng hơn; ba ca trong lesson là mức thực hành tối thiểu, không phải toàn bộ bộ kiểm thử."
+  },
+  {
+    "module": 5,
+    "lesson": 12,
+    "localSlide": 21,
+    "globalSlide": 118,
+    "title": "Minh chứng và tiêu chí CD05",
+    "moduleTitle": "Khảo thí số phân hóa & huấn luyện trợ lý ảo chuyên biệt",
+    "href": "/bai-giang/#118"
+  },
+  {
+    "module": 6,
+    "lesson": 1,
+    "localSlide": 1,
+    "globalSlide": 121,
+    "title": "Quản trị số nhân văn: công nghệ phục vụ con người",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#121"
+  },
+  {
+    "module": 6,
+    "lesson": 2,
+    "localSlide": 3,
+    "globalSlide": 123,
+    "title": "Tự động hóa biên bản họp từ file ghi âm",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#123"
+  },
+  {
+    "module": 6,
+    "lesson": 3,
+    "localSlide": 4,
+    "globalSlide": 124,
+    "title": "Truyền thông hai chiều với phụ huynh",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#124"
+  },
+  {
+    "module": 6,
+    "lesson": 4,
+    "localSlide": 5,
+    "globalSlide": 125,
+    "title": "Hướng dẫn phụ huynh dùng công cụ bảo vệ trẻ em trên thiết bị",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#125"
+  },
+  {
+    "module": 6,
+    "lesson": 5,
+    "localSlide": 6,
+    "globalSlide": 126,
+    "title": "Quy trình năm bước lập kế hoạch chuyển đổi số và an toàn mạng toàn trường",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#126"
+  },
+  {
+    "module": 6,
+    "lesson": 6,
+    "localSlide": 7,
+    "globalSlide": 127,
+    "title": "Bảng kiểm tự đánh giá mức độ chuyển đổi số của trường",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#127",
+    "note": "Tham chiếu nguyên lý tự đánh giá theo bằng chứng; không dùng slide này để suy ra một cấu trúc chỉ số pháp quy chưa xác minh."
+  },
+  {
+    "module": 6,
+    "lesson": 7,
+    "localSlide": 8,
+    "globalSlide": 128,
+    "title": "Ma trận RACI: ai làm, ai chịu trách nhiệm, ai được hỏi, ai được biết",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#128"
+  },
+  {
+    "module": 6,
+    "lesson": 8,
+    "localSlide": 15,
+    "globalSlide": 135,
+    "title": "Kho học liệu số dùng chung và quy chế đóng góp",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#135",
+    "note": "Slide về kho học liệu dùng chung; nội dung PLC được bổ trợ bởi CD06 slide 9."
+  },
+  {
+    "module": 6,
+    "lesson": 9,
+    "localSlide": 11,
+    "globalSlide": 131,
+    "title": "Tuần 1 Plan: bản đồ địa chỉ và cặp đôi số",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#131",
+    "note": "Slide neo tuần 1; tuần 2 ở CD06 slide 12, tổng quan chu trình ở slide 10."
+  },
+  {
+    "module": 6,
+    "lesson": 10,
+    "localSlide": 13,
+    "globalSlide": 133,
+    "title": "Tuần 3 Check: thực nghiệm trên lớp và thu dữ liệu đúng cách",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#133",
+    "note": "Slide neo tuần 3; tuần 4 ở CD06 slide 14, tổng quan chu trình ở slide 10."
+  },
+  {
+    "module": 6,
+    "lesson": 11,
+    "localSlide": 16,
+    "globalSlide": 136,
+    "title": "Nghiệm thu hồ sơ theo bốn tiêu chí",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#136"
+  },
+  {
+    "module": 6,
+    "lesson": 12,
+    "localSlide": 17,
+    "globalSlide": 137,
+    "title": "Thực hành: dự thảo kế hoạch chuyển giao bốn tuần",
+    "moduleTitle": "Quản trị số nhân văn, lập kế hoạch hành động & nghiệm thu",
+    "href": "/bai-giang/#137",
+    "note": "Tham chiếu thực hành kế hoạch chuyển giao; phân vai CBQL/GV cần xác định theo công việc của đơn vị."
+  }
+]

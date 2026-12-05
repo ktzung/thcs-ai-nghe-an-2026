@@ -6,7 +6,7 @@ dict(id='LAB21',flag=True,t='Listening Cloze: A Day at School',en='Listening Clo
  pre='Thì hiện tại đơn; từ vựng thói quen hằng ngày.',mis=['Thêm -s cho mọi động từ.','Quên -es/-ies sau brush, go, study.'],dfc='Âm cuối /s/, /z/, /ɪz/ khó nghe.',
  ped='Retrieval practice; phản hồi tức thì; đa phương thức (đọc – nghe).',evid='Số ô đúng sau lần đầu và sau gợi ý.',
  dom='Hiện tại đơn ngôi thứ ba số ít: động từ thêm -s (wakes, plays, starts), thêm -es sau -s, -sh, -ch, -x, -o (brushes, goes), có bất quy tắc has. Cụm “gets up” cũng đúng ở vị trí này. Đoạn văn mức A1–A2.',
- concept='Một ngày của bạn Lan; học sinh vừa nghe vừa điền.',struct=['Đoạn văn 6 chỗ trống','Từ gợi ý','Kiểm tra – gợi ý – đáp án – xóa','Nghe cả đoạn'],visual='Communication Studio: chữ lớn, ô điền nổi bật.',interact='Gõ trực tiếp vào ô; nút nghe.',out='HTML tự chứa, dùng Web Speech API khi trình duyệt hỗ trợ.',cons='Giọng đọc là giọng tổng hợp của thiết bị; có thể khác nhau giữa trình duyệt.',
+ concept='Một ngày của bạn Lan; học sinh vừa nghe vừa điền.',struct=['Đoạn văn 6 chỗ trống','Từ gợi ý','Kiểm tra – gợi ý – đáp án – xóa','Nghe cả đoạn'],visual='Communication Studio: chữ lớn, ô điền nổi bật.',interact='Gõ trực tiếp vào ô; nút nghe.',out='sản phẩm Web, dùng Web Speech API khi trình duyệt hỗ trợ.',cons='Giọng đọc là giọng tổng hợp của thiết bị; có thể khác nhau giữa trình duyệt.',
  chk=['Mỗi ô có đáp án chấp nhận hợp lí.','Câu tự nhiên.'],refine=['Thêm cloze quá khứ đơn.','Thêm câu hỏi nghe hiểu.'],
  vars=[('chude','Chủ đề','daily routine'),('thi','Thì','present simple')],
  before='Hỏi: “What time do you get up?”.',during='Nghe cả đoạn một lần không nhìn chữ, rồi điền.',after='Viết đoạn văn 5 câu về một ngày của em.',

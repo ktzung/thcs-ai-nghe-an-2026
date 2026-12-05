@@ -1,0 +1,1525 @@
+[
+  {
+    "id": "w11",
+    "module": 1,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "Phân nhóm A/B/C sau khảo sát đầu khóa nhằm mục đích gì?",
+    "options": [
+      "Chọn cách hỗ trợ phù hợp rồi điều chỉnh qua thực hành",
+      "Xác nhận mức năng lực chính thức cho từng người",
+      "Xếp thứ tự thi đua dựa trên điểm tự đánh giá",
+      "Giữ một mức hỗ trợ cố định trong suốt khóa"
+    ],
+    "explanation": "A/B/C là cách tổ chức hỗ trợ trong khóa tập huấn. Giảng viên cần quan sát nhiệm vụ và sản phẩm để điều chỉnh nhóm; phiếu tự đánh giá chưa đủ để chứng nhận năng lực.",
+    "wrongExplanations": [
+      "Tự đánh giá không phải kết quả đánh giá năng lực chính thức.",
+      "Mục đích phân nhóm là hỗ trợ học tập, không phải xếp thi đua.",
+      "Nhu cầu hỗ trợ có thể thay đổi sau mỗi lượt thực hành."
+    ],
+    "example": "Một học viên chọn nhóm B nhưng còn vướng thao tác chia sẻ tệp có thể nhận phiếu từng bước trước khi làm lại.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 1
+      },
+      {
+        "module": 1,
+        "lesson": 2
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w12",
+    "module": 1,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "Minh chứng nào cho biết rõ nhất học viên thực hiện được một nhiệm vụ số?",
+    "options": [
+      "Sản phẩm đúng yêu cầu kèm phần giải thích cách làm",
+      "Danh sách ứng dụng học viên cho biết đã từng dùng",
+      "Số tài khoản học viên đã đăng ký trong khóa học",
+      "Tổng thời gian học viên sử dụng thiết bị mỗi ngày"
+    ],
+    "explanation": "Minh chứng cần cho thấy việc làm được và chất lượng thực hiện. Sản phẩm cùng lời giải thích giúp người rà kiểm tra kết quả có đáp ứng nhiệm vụ hay không.",
+    "wrongExplanations": [
+      "Biết hoặc từng dùng một ứng dụng chưa chứng minh hoàn thành nhiệm vụ.",
+      "Số tài khoản không cho biết người dùng thực hiện được việc gì.",
+      "Thời gian dùng thiết bị không phản ánh trực tiếp chất lượng làm việc."
+    ],
+    "example": "Với nhiệm vụ tạo câu hỏi từ nguồn, kiểm bộ câu hỏi, đáp án và cách học viên chỉ ra căn cứ trong tài liệu.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 1
+      },
+      {
+        "module": 5,
+        "lesson": 1
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w21",
+    "module": 2,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "AI đưa ra câu trả lời nghe hợp lý nhưng chưa dẫn nguồn. Giáo viên nên làm gì trước khi dùng?",
+    "options": [
+      "Đối chiếu nội dung với nguồn đáng tin cậy",
+      "Yêu cầu AI khẳng định lại câu trả lời một lần",
+      "Nhờ một chatbot khác đồng ý với câu trả lời",
+      "Chỉnh văn phong cho phù hợp rồi sử dụng"
+    ],
+    "explanation": "Cách diễn đạt tự tin không chứng minh thông tin đúng. Cần tìm và đọc nguồn, kiểm tra xem bằng chứng có hỗ trợ đúng kết luận và phạm vi sử dụng hay không.",
+    "wrongExplanations": [
+      "AI lặp lại một nhận định không tạo thêm bằng chứng độc lập.",
+      "Hai chatbot có thể cùng lặp lại một thông tin sai.",
+      "Sửa câu chữ không kiểm tra được tính chính xác của nội dung."
+    ],
+    "example": "Khi AI nêu một sự kiện lịch sử, đối chiếu mốc thời gian và bối cảnh với tài liệu chuyên môn đã chọn.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 2
+      },
+      {
+        "module": 2,
+        "lesson": 3
+      },
+      {
+        "module": 2,
+        "lesson": 9
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w22",
+    "module": 2,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "Để minh họa cách AI nhận xét bài làm, giáo viên nên chuẩn bị dữ liệu nào?",
+    "options": [
+      "Bài làm giả định, không chứa thông tin nhận diện học sinh",
+      "Bài làm thật chỉ xóa tên nhưng giữ số điện thoại",
+      "Hồ sơ cả lớp để AI có càng nhiều thông tin càng tốt",
+      "Ảnh bài làm thật đã đăng trong một nhóm lớp kín"
+    ],
+    "explanation": "Trong bài tập minh họa, dữ liệu giả định giúp luyện cùng một thao tác mà không đưa thông tin riêng của học sinh lên công cụ AI. Xóa tên thôi chưa đủ nếu còn chi tiết nhận diện khác.",
+    "wrongExplanations": [
+      "Số điện thoại vẫn có thể giúp nhận diện hoặc liên hệ với học sinh.",
+      "Dữ liệu nhiều hơn không đồng nghĩa cần thiết hoặc phù hợp mục đích.",
+      "Đã đăng trong nhóm kín không tự tạo quyền đưa dữ liệu lên dịch vụ AI."
+    ],
+    "example": "Tự viết một đoạn văn mẫu rồi nhờ AI góp ý theo tiêu chí; không chụp nguyên trang có tên, lớp và nhận xét cá nhân.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 5
+      },
+      {
+        "module": 2,
+        "lesson": 6
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w31",
+    "module": 3,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "Trong mô hình 4C của khóa này, bước Concept có nhiệm vụ gì?",
+    "options": [
+      "Giúp học sinh hình thành và làm rõ khái niệm",
+      "Đặt tình huống mở đầu gắn với đời sống",
+      "Giao thử thách và xác định sản phẩm cần làm",
+      "Kết luận và vận dụng vào trường hợp mới"
+    ],
+    "explanation": "Trong biến thể 4C dùng ở khóa này: Context là bối cảnh; Challenge là thử thách; Concept là hình thành khái niệm; Conclusion là kết luận và vận dụng. Các bước cần dẫn tới kiến thức môn học.",
+    "wrongExplanations": [
+      "Đặt bối cảnh thuộc Context, chưa phải mục đích chính của Concept.",
+      "Giao thử thách thuộc Challenge; Concept làm rõ kiến thức rút ra.",
+      "Kết luận và vận dụng thuộc Conclusion trong mô hình của khóa."
+    ],
+    "example": "Sau khi học sinh chia các hình thành phần bằng nhau, giáo viên giúp gọi tên và giải thích khái niệm phân số.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 5
+      },
+      {
+        "module": 3,
+        "lesson": 6
+      },
+      {
+        "module": 3,
+        "lesson": 7
+      },
+      {
+        "module": 3,
+        "lesson": 8
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w32",
+    "module": 3,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "Khi thiết kế bài học tích hợp năng lực số, giáo viên nên bắt đầu từ đâu?",
+    "options": [
+      "Yêu cầu cần đạt và điều kiện thực tế của học sinh",
+      "Ứng dụng đang được nhiều đồng nghiệp sử dụng",
+      "Mẫu trình chiếu có sẵn nhiều hiệu ứng đẹp",
+      "Số lượng công cụ số có thể đưa vào tiết học"
+    ],
+    "explanation": "Yêu cầu cần đạt xác định học sinh phải học và làm được gì. Điều kiện của lớp giúp chọn hoạt động, công cụ và cách hỗ trợ có thể thực hiện được.",
+    "wrongExplanations": [
+      "Ứng dụng phổ biến chỉ phù hợp khi đáp ứng nhiệm vụ và điều kiện lớp.",
+      "Hình thức trình chiếu không thay thế mục tiêu học tập.",
+      "Nhiều công cụ chưa chắc tạo thêm cơ hội học hoặc minh chứng."
+    ],
+    "example": "Nếu mục tiêu là đọc đúng biểu đồ, chọn dữ liệu và nhiệm vụ giải thích trước khi chọn phần mềm vẽ biểu đồ.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 1
+      },
+      {
+        "module": 3,
+        "lesson": 5
+      },
+      {
+        "module": 3,
+        "lesson": 11
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w41",
+    "module": 4,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "Theo nhiệm vụ module 4, video bài học ngắn 3 phút nên được thiết kế thế nào?",
+    "options": [
+      "Một ý chính rõ, lời dẫn dễ nghe và phụ đề dễ đọc",
+      "Nhiều ý của cả chương, chỉ cần đủ thời lượng",
+      "Chủ yếu dùng chữ nhỏ để chứa được nhiều kiến thức",
+      "Ưu tiên hiệu ứng, để người xem tự đoán nhiệm vụ"
+    ],
+    "explanation": "Video ngắn cần tập trung một mục tiêu và chỉ rõ việc người xem sẽ làm. Lời dẫn, hình và phụ đề phải khớp nhau để người học theo dõi và xem lại.",
+    "wrongExplanations": [
+      "Nhồi nhiều ý vào thời gian ngắn dễ làm mất trọng tâm.",
+      "Chữ nhỏ gây khó đọc, nhất là trên điện thoại hoặc khi trình chiếu.",
+      "Hiệu ứng không giúp người học biết cần làm và giữ lại sản phẩm gì."
+    ],
+    "example": "Video Toán 3 phút chỉ hướng dẫn một cách đọc biểu đồ rồi giao một câu kiểm tra ngắn ở cuối.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 2
+      },
+      {
+        "module": 4,
+        "lesson": 5
+      },
+      {
+        "module": 4,
+        "lesson": 6
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w42",
+    "module": 4,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "Giáo viên dùng một ảnh ghi giấy phép CC BY 4.0. Cách ghi công nào phù hợp?",
+    "options": [
+      "Ghi tác giả, nguồn, giấy phép và việc chỉnh sửa nếu có",
+      "Chỉ ghi Nguồn: Internet dưới hình ảnh",
+      "Chỉ để đường dẫn ảnh, bỏ tên tác giả và giấy phép",
+      "Đổi màu ảnh rồi xem đó là ảnh do mình tạo"
+    ],
+    "explanation": "CC BY 4.0 yêu cầu ghi công phù hợp, dẫn giấy phép và cho biết nếu đã sửa tác phẩm. Cần giữ thông tin tác giả và nguồn được cung cấp; việc ghi công không thay thế các quyền riêng tư có thể liên quan.",
+    "wrongExplanations": [
+      "Internet là nơi tìm thấy ảnh, không xác định tác giả hay giấy phép.",
+      "Đường dẫn ảnh riêng lẻ chưa thể hiện đủ thông tin ghi công cần có.",
+      "Chỉnh màu không làm mất quyền của tác giả đối với ảnh gốc."
+    ],
+    "example": "Dưới ảnh ghi: tên tác giả – nguồn ảnh – CC BY 4.0; thêm Đã cắt ảnh nếu giáo viên có cắt.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 1
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "Creative Commons: CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "w51",
+    "module": 5,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "Bộ đề kiểm tra cần nộp trong module 5 phải có những phần nào?",
+    "options": [
+      "Ma trận, hướng dẫn, câu hỏi, đáp án và cách chấm",
+      "Một danh sách câu hỏi do AI vừa tạo ra",
+      "Một bảng điểm tổng không kèm tiêu chí chấm",
+      "Một tệp PDF, không cần kiểm tra các phần bên trong"
+    ],
+    "explanation": "Trong nhiệm vụ module 5, bộ đề phải khớp ma trận và có đủ thông tin để người học làm, người chấm đối chiếu. Giáo viên cần tự giải lại trước khi xuất bản. Với mầm non, điều chỉnh thành nhiệm vụ hoặc phiếu quan sát phù hợp.",
+    "wrongExplanations": [
+      "Danh sách câu hỏi chưa cho biết độ phủ mục tiêu và cách đánh giá.",
+      "Điểm tổng không cho người chấm biết căn cứ để cho điểm.",
+      "PDF chỉ là định dạng tệp, không bảo đảm nội dung đề đầy đủ."
+    ],
+    "example": "Đề KHTN có bảng phân bố mục tiêu, hướng dẫn làm, các câu hỏi, lời giải và điểm cho từng ý.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 2
+      },
+      {
+        "module": 5,
+        "lesson": 3
+      },
+      {
+        "module": 5,
+        "lesson": 4
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w52",
+    "module": 5,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "Bằng chứng nào cần có trước khi nghiệm thu trợ lý chuyên môn?",
+    "options": [
+      "Cấu hình đã lưu và nhật ký ghi phản hồi từ các ca thử",
+      "Một đoạn câu lệnh đã viết nhưng chưa dùng thử",
+      "Ảnh chụp tên và ảnh đại diện của trợ lý",
+      "Lời tự xác nhận của AI rằng trợ lý đã hoạt động tốt"
+    ],
+    "explanation": "Câu lệnh là phần chuẩn bị, chưa chứng minh trợ lý thực hiện đúng nhiệm vụ. Cần lưu cấu hình, chạy các ca thử, ghi phản hồi thật và sửa những điểm chưa đạt.",
+    "wrongExplanations": [
+      "Câu lệnh chưa chạy không cho biết trợ lý trả lời thế nào.",
+      "Tên và ảnh đại diện không thể hiện chất lượng hoặc giới hạn trợ lý.",
+      "Lời tự nhận của AI không thay thế kết quả kiểm thử độc lập."
+    ],
+    "example": "Thử một câu có trong nguồn, một câu thiếu dữ liệu và một yêu cầu vượt phạm vi; ghi kết quả của cả ba.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 9
+      },
+      {
+        "module": 5,
+        "lesson": 11
+      },
+      {
+        "module": 5,
+        "lesson": 12
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w61",
+    "module": 6,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "PDCA là chu trình gồm bốn bước nào?",
+    "options": [
+      "Lập kế hoạch – Thực hiện – Kiểm tra – Điều chỉnh",
+      "Lập kế hoạch – Kiểm tra – Thực hiện – Điều chỉnh",
+      "Thực hiện – Lập kế hoạch – Điều chỉnh – Kiểm tra",
+      "Lập kế hoạch – Thực hiện – Chia sẻ – Kết thúc"
+    ],
+    "explanation": "PDCA gồm Plan, Do, Check, Act: lập kế hoạch, thực hiện, kiểm tra bằng chứng rồi điều chỉnh. Chu trình có thể lặp lại sau lần cải tiến.",
+    "wrongExplanations": [
+      "Cần có kết quả thực hiện để kiểm tra, không đảo Check lên trước Do.",
+      "Phải xác định mục tiêu và cách làm trước khi triển khai theo kế hoạch.",
+      "Chia sẻ có thể thuộc hoạt động cải tiến nhưng không thay cho Check và Act."
+    ],
+    "example": "Lập kế hoạch dạy thử, tổ chức tiết học, xem sản phẩm học sinh rồi sửa hoạt động cho lần sau.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 9
+      },
+      {
+        "module": 6,
+        "lesson": 10
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "w62",
+    "module": 6,
+    "pool": "warm",
+    "difficulty": 1,
+    "text": "AI soạn xong thông báo cho phụ huynh. Ai duyệt nội dung trước khi gửi?",
+    "options": [
+      "Giáo viên hoặc người được nhà trường phân công đúng thẩm quyền",
+      "Công cụ AI tự duyệt vì đã tạo ra bản nháp",
+      "Bất kỳ thành viên nào đang có mặt trong nhóm lớp",
+      "Không cần người duyệt nếu bản nháp không có lỗi chính tả"
+    ],
+    "explanation": "AI hỗ trợ tạo bản nháp. Người được phân công phải kiểm tra nội dung, thời hạn, người nhận và thông tin riêng tư trước khi gửi theo quy trình của đơn vị.",
+    "wrongExplanations": [
+      "AI không có thẩm quyền tự phê duyệt thông báo của nhà trường.",
+      "Có mặt trong nhóm không đồng nghĩa được giao quyền duyệt thông báo.",
+      "Đúng chính tả không bảo đảm đúng thông tin và đúng người nhận."
+    ],
+    "example": "Trước khi gửi lịch họp, giáo viên kiểm lại ngày giờ, địa điểm và kênh để phụ huynh hỏi lại.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 2
+      },
+      {
+        "module": 6,
+        "lesson": 3
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "p1",
+    "module": 1,
+    "pool": "puzzle",
+    "difficulty": 1,
+    "text": "Để biết học viên tự làm được gì với công nghệ, giảng viên nên chọn cách nào?",
+    "options": [
+      "Giao một việc cụ thể rồi quan sát cách làm và sản phẩm",
+      "Hỏi học viên đã nghe tên bao nhiêu ứng dụng AI",
+      "Đếm số phần mềm đã cài trên thiết bị của học viên",
+      "Chỉ hỏi học viên có thích sử dụng công nghệ hay không"
+    ],
+    "explanation": "Năng lực thể hiện qua việc thực hiện nhiệm vụ trong bối cảnh cụ thể. Quan sát quá trình và sản phẩm giúp xác định nhu cầu hỗ trợ chính xác hơn việc chỉ hỏi tên công cụ.",
+    "wrongExplanations": [
+      "Nhận biết tên ứng dụng không chứng minh sử dụng được cho nhiệm vụ.",
+      "Cài phần mềm không đồng nghĩa thực hiện được công việc.",
+      "Sở thích là thông tin tham khảo, không phải bằng chứng hoàn thành nhiệm vụ."
+    ],
+    "example": "Yêu cầu tạo một câu hỏi có đáp án từ đoạn nguồn, sau đó nhờ học viên chỉ căn cứ.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 1
+      },
+      {
+        "module": 5,
+        "lesson": 1
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "p2",
+    "module": 2,
+    "pool": "puzzle",
+    "difficulty": 1,
+    "text": "Trước khi chia sẻ một bản tin đáng ngờ, người dùng nên làm gì?",
+    "options": [
+      "Dừng lại, kiểm tra nguồn và đối chiếu ngữ cảnh",
+      "Chia sẻ trước rồi bổ sung nguồn nếu có người hỏi",
+      "Tin bản tin khi thấy nhiều lượt thích và chia sẻ",
+      "Chỉnh tiêu đề cho trung tính rồi đăng lại"
+    ],
+    "explanation": "SIFT hướng dẫn dừng lại, điều tra nguồn, tìm thông tin đáng tin cậy hơn và truy nội dung về ngữ cảnh gốc. Mức độ lan truyền không chứng minh bản tin đúng.",
+    "wrongExplanations": [
+      "Chia sẻ trước có thể làm thông tin sai lan rộng khi chưa được kiểm tra.",
+      "Lượt thích hoặc chia sẻ không phải bằng chứng xác thực nội dung.",
+      "Đổi tiêu đề không xác minh được thông tin bên trong bản tin."
+    ],
+    "example": "Với tin đổi lịch học, kiểm tra kênh chính thức của trường thay vì chỉ dựa vào ảnh chụp được chuyển tiếp.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 2
+      },
+      {
+        "module": 2,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "Mike Caulfield: bốn bước SIFT",
+        "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "module": 3,
+    "pool": "puzzle",
+    "difficulty": 1,
+    "text": "Học sinh dùng bảng tính để xử lý dữ liệu. Minh chứng nào giúp giáo viên kiểm tra việc học?",
+    "options": [
+      "Tệp kết quả cùng cách xử lý và lời giải thích của học sinh",
+      "Ảnh màn hình cho thấy học sinh đã mở ứng dụng",
+      "Đường dẫn tệp mà người chấm không được quyền mở",
+      "Tên phần mềm học sinh đã chọn để làm bài"
+    ],
+    "explanation": "Minh chứng cần mở được và cho thấy học sinh đã xử lý dữ liệu ra sao, hiểu kết quả thế nào. Chỉ có dấu vết mở ứng dụng chưa đủ để kiểm tra mục tiêu học tập.",
+    "wrongExplanations": [
+      "Ảnh mở ứng dụng không cho thấy dữ liệu đã được xử lý đúng.",
+      "Người chấm không mở được thì chưa đối chiếu được kết quả.",
+      "Tên phần mềm không thể hiện chất lượng xử lý hoặc cách giải thích."
+    ],
+    "example": "Nộp bảng tính có công thức, biểu đồ và hai câu giải thích kết quả thay vì chỉ ảnh biểu tượng Excel.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 6
+      },
+      {
+        "module": 5,
+        "lesson": 1
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "p4",
+    "module": 6,
+    "pool": "puzzle",
+    "difficulty": 1,
+    "text": "Khi theo dõi kế hoạch ứng dụng công nghệ của tổ, chỉ số nào có ích hơn cả?",
+    "options": [
+      "Số nhiệm vụ hoàn thành đúng tiêu chí, có sản phẩm đối chiếu",
+      "Số lần giáo viên mở hoặc đăng nhập một ứng dụng",
+      "Số đường link công cụ được chia sẻ trong nhóm",
+      "Số phần mềm mới được giới thiệu trong tháng"
+    ],
+    "explanation": "Chỉ số cần gắn với mục tiêu và kết quả công việc. Số lần đăng nhập, link hoặc công cụ chỉ phản ánh một phần hoạt động, chưa chứng minh nhiệm vụ đã đạt yêu cầu.",
+    "wrongExplanations": [
+      "Đăng nhập không cho biết nhiệm vụ đã làm xong hay đạt chất lượng.",
+      "Chia sẻ link chưa chứng minh có người áp dụng và tạo được sản phẩm.",
+      "Giới thiệu phần mềm không đồng nghĩa công việc được cải thiện."
+    ],
+    "example": "Theo dõi số kế hoạch bài dạy đã được rà nguồn và dạy thử, kèm vị trí sản phẩm để kiểm tra.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 6
+      },
+      {
+        "module": 6,
+        "lesson": 10
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "keyword",
+    "module": 1,
+    "pool": "keyword",
+    "difficulty": 1,
+    "text": "Khả năng sử dụng công nghệ số để học tập và làm việc hiệu quả, an toàn, có trách nhiệm được gọi là gì? (3 tiếng)",
+    "answer": "nanglucso",
+    "explanation": "Đáp án là NĂNG LỰC SỐ. Khái niệm này gắn với khả năng thực hiện nhiệm vụ bằng công nghệ trong bối cảnh cụ thể, gồm cả việc đánh giá thông tin, tạo sản phẩm và hành xử an toàn, có trách nhiệm.",
+    "example": "Tạo một học liệu đúng mục tiêu, kiểm tra nguồn và chia sẻ đúng quyền là một nhiệm vụ có thể dùng để quan sát năng lực số.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 4
+      },
+      {
+        "module": 1,
+        "lesson": 5
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s11",
+    "module": 1,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Tổ mầm non định chép nguyên các mã chỉ báo TC1/TC2 trong tài liệu THCS. Nên xử lý thế nào?",
+    "options": [
+      "Đối chiếu yêu cầu đúng cấp rồi chọn nhiệm vụ và minh chứng phù hợp",
+      "Giữ nguyên mã vì mọi cấp đều dùng công nghệ số",
+      "Chỉ đổi tên cấp học trong bảng ánh xạ đã có",
+      "Chọn công cụ giống THCS để giữ nguyên các chỉ báo"
+    ],
+    "explanation": "Các mã trong tài liệu THCS không tự động áp dụng cho mầm non. Cần đọc nguồn đúng cấp, xem khả năng và điều kiện của trẻ rồi xác định việc làm cùng minh chứng phù hợp.",
+    "wrongExplanations": [
+      "Cùng sử dụng công nghệ không có nghĩa yêu cầu theo độ tuổi giống nhau.",
+      "Đổi tên cấp học không điều chỉnh được nội dung và mức yêu cầu.",
+      "Chọn cùng công cụ không làm các chỉ báo THCS phù hợp với trẻ mầm non."
+    ],
+    "example": "Với trẻ nhỏ, có thể thiết kế trò chuyện về xin phép trước khi chụp ảnh, theo yêu cầu phù hợp của cấp học.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 5
+      },
+      {
+        "module": 1,
+        "lesson": 9
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s12",
+    "module": 1,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Cặp đôi số nên làm việc thế nào để cả hai cùng tiến bộ?",
+    "options": [
+      "Chốt việc cần hỗ trợ, làm mẫu rồi đổi vai thao tác và kiểm tra",
+      "Để người thành thạo làm toàn bộ cho kịp thời gian",
+      "Giữ một người thao tác, người còn lại chỉ xem suốt khóa",
+      "Chỉ gửi kết quả hoàn chỉnh mà không trao đổi cách làm"
+    ],
+    "explanation": "Cặp đôi số giúp đồng nghiệp tự làm được việc. Cần có mục tiêu nhỏ, để người được hỗ trợ thao tác lại và cùng kiểm tra sản phẩm; làm hộ không tạo bằng chứng về sự tiến bộ của người học.",
+    "wrongExplanations": [
+      "Làm hộ có thể tạo sản phẩm nhưng chưa giúp người kia tự thực hiện.",
+      "Chỉ xem lâu dài không đủ cơ hội luyện thao tác và nhận phản hồi.",
+      "Chỉ nhận kết quả không cho người học biết cách tự làm và tự sửa."
+    ],
+    "example": "Một người làm mẫu cách chia sẻ tệp, người kia thực hiện lại và nhờ bạn thử mở liên kết.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 10
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s21",
+    "module": 2,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "NotebookLM có trích dẫn nhưng kết luận vượt quá thông tin trong đoạn nguồn. Giáo viên nên làm gì?",
+    "options": [
+      "Mở đoạn nguồn, sửa kết luận cho đúng phạm vi bằng chứng",
+      "Giữ kết luận vì câu trả lời đã có ký hiệu trích dẫn",
+      "Yêu cầu diễn đạt kết luận mạnh hơn để dễ thuyết phục",
+      "Thêm tệp nguồn mới mà không kiểm tra đoạn đang được dẫn"
+    ],
+    "explanation": "Ký hiệu trích dẫn giúp truy nguồn, không tự bảo đảm mọi diễn giải đều đúng. Giáo viên phải đọc đoạn gốc, kiểm tra điều kiện và giới hạn kết luận theo thông tin thực sự có trong nguồn.",
+    "wrongExplanations": [
+      "Có ký hiệu nguồn chưa chứng minh đoạn dẫn hỗ trợ đúng kết luận.",
+      "Diễn đạt mạnh hơn làm tăng mức khẳng định nhưng không thêm bằng chứng.",
+      "Thêm tệp không sửa được việc dẫn sai hoặc diễn giải quá đoạn nguồn."
+    ],
+    "example": "Bảng chỉ có tổng số chai nhựa của hai tuần thì chưa cho phép kết luận từng học sinh đều giảm dùng chai.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 9
+      },
+      {
+        "module": 2,
+        "lesson": 10
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "Google: mở và kiểm tra trích dẫn",
+        "url": "https://support.google.com/gemininotebook/answer/16179559?hl=en"
+      }
+    ]
+  },
+  {
+    "id": "s22",
+    "module": 2,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Nhóm lớp xuất hiện ảnh giả mạo làm tổn hại một học sinh. Cách ứng phó nào phù hợp?",
+    "options": [
+      "Ngăn lan truyền, giữ bằng chứng cần thiết ở kênh riêng và báo người phụ trách",
+      "Chuyển ảnh sang các nhóm khác để xin nhận xét",
+      "Đăng tên học sinh công khai để mọi người cùng xác minh",
+      "Chỉ xóa ảnh trên máy mình rồi coi như đã xử lý xong"
+    ],
+    "explanation": "Ưu tiên bảo vệ người bị hại và không phát tán thêm. Ghi nhận thông tin cần thiết ở nơi riêng, dùng chức năng chặn hoặc báo cáo khi phù hợp và liên hệ người phụ trách của trường để hỗ trợ.",
+    "wrongExplanations": [
+      "Chuyển tiếp làm nội dung gây hại lan rộng thêm.",
+      "Công khai danh tính có thể làm học sinh bị tổn hại thêm.",
+      "Xóa bản riêng chưa ngăn lan truyền và chưa giúp người bị ảnh hưởng nhận hỗ trợ."
+    ],
+    "example": "Báo giáo viên chủ nhiệm qua kênh riêng, ghi thời điểm và đường dẫn cần thiết thay vì gửi lại ảnh cho cả lớp.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 1
+      },
+      {
+        "module": 2,
+        "lesson": 4
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s31",
+    "module": 3,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Một nhóm học sinh chỉ có một máy tính để thực hành. Thiết kế nào bảo đảm các em cùng tham gia?",
+    "options": [
+      "Luân phiên vai thao tác, đọc nguồn và kiểm tra; có phiếu giấy",
+      "Chỉ giao sản phẩm cho em dùng máy thành thạo nhất",
+      "Để các em thiếu thiết bị chỉ quan sát trong cả tiết",
+      "Chấm điểm nhóm chỉ theo tốc độ người thao tác chính"
+    ],
+    "explanation": "Chia vai và luân phiên giúp học sinh có việc làm cụ thể dù dùng chung thiết bị. Phiếu giấy và sản phẩm chung cần giữ mục tiêu học tập, đồng thời cho thấy đóng góp của từng người.",
+    "wrongExplanations": [
+      "Chỉ một học sinh làm sẽ hạn chế cơ hội thực hành của các bạn khác.",
+      "Quan sát cả tiết chưa tạo cơ hội thực hiện nhiệm vụ tương đương.",
+      "Tốc độ một người không phản ánh việc học của cả nhóm."
+    ],
+    "example": "Một em nhập dữ liệu, một em đọc nguồn, một em kiểm biểu đồ; đổi vai ở lượt dữ liệu tiếp theo.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 9
+      },
+      {
+        "module": 3,
+        "lesson": 11
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s32",
+    "module": 3,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Trong bài phân số lớp 4 dùng mô hình 4C của khóa này, hoạt động nào thuộc bước Concept?",
+    "options": [
+      "Rút ra ý nghĩa của phân số từ các phần bằng nhau",
+      "Nêu chuyện chia bánh để mở đầu tình huống",
+      "Giao nhóm thử chia một chiếc bánh giấy",
+      "Dùng kiến thức đã học để giải một tình huống mới"
+    ],
+    "explanation": "Concept là bước giúp học sinh hình thành và làm rõ khái niệm. Sau thao tác chia phần, cần khái quát ý nghĩa của phân số, thay vì chỉ dừng ở hoạt động vui hoặc thao tác công cụ.",
+    "wrongExplanations": [
+      "Nêu chuyện mở đầu là xây bối cảnh, thuộc Context.",
+      "Giao thử thách để học sinh làm thuộc Challenge.",
+      "Vận dụng vào trường hợp mới phù hợp bước Conclusion."
+    ],
+    "example": "Từ hình chia bốn phần bằng nhau và lấy một phần, giáo viên giúp học sinh giải thích ý nghĩa của một phần tư.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 7
+      },
+      {
+        "module": 3,
+        "lesson": 8
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s41",
+    "module": 4,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Trò chơi chỉ hiện chữ Sai sau khi học sinh chọn đáp án. Nên bổ sung gì để hỗ trợ việc học?",
+    "options": [
+      "Lý do lựa chọn chưa đúng và gợi ý để học sinh thử lại",
+      "Chỉ thêm âm báo để học sinh biết mình đã chọn sai",
+      "Chỉ hiện thứ hạng của học sinh trong lớp",
+      "Chỉ tăng số hiệu ứng khi chuyển sang câu tiếp theo"
+    ],
+    "explanation": "Phản hồi có ích cần chỉ ra điều chưa đúng và hướng sửa. Cơ hội thử lại giúp học sinh áp dụng gợi ý, thay vì chỉ biết kết quả đúng hoặc sai.",
+    "wrongExplanations": [
+      "Âm báo có thể báo trạng thái nhưng không giải thích cách sửa.",
+      "Thứ hạng không chỉ ra nguyên nhân của lựa chọn chưa đúng.",
+      "Hiệu ứng chuyển cảnh không giúp học sinh hiểu kiến thức cần sửa."
+    ],
+    "example": "Với đáp án đọc sai trục biểu đồ, nhắc học sinh xem lại đơn vị và vạch chia trước khi chọn lại.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 9
+      },
+      {
+        "module": 4,
+        "lesson": 10
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s42",
+    "module": 4,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Học sinh có mạng yếu cần học qua video ngắn. Cách phát hành nào phù hợp hơn?",
+    "options": [
+      "Video dung lượng nhẹ, phụ đề và bản tóm tắt tải trước",
+      "Chỉ cho xem trực tiếp ở độ phân giải cao nhất",
+      "Chỉ đăng bản cần kết nối liên tục, không có tài liệu kèm",
+      "Yêu cầu xem hết video mới được biết nhiệm vụ học tập"
+    ],
+    "explanation": "Bản nhẹ giúp giảm dữ liệu truyền; phụ đề và bản tóm tắt tạo thêm đường tiếp cận. Cần thử tệp trên thiết bị thực tế và giữ nhiệm vụ học tập tương đương khi dùng bản giấy.",
+    "wrongExplanations": [
+      "Độ phân giải cao đòi hỏi đường truyền tốt hơn, dễ gây gián đoạn.",
+      "Phụ thuộc kết nối liên tục làm người mạng yếu khó tham gia.",
+      "Giấu nhiệm vụ tới cuối làm người chưa xem được không có cách chuẩn bị."
+    ],
+    "example": "Cho tải video và một phiếu một trang trước buổi học; học sinh vẫn có thể làm nhiệm vụ bằng phiếu khi mất mạng.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 3
+      },
+      {
+        "module": 4,
+        "lesson": 7
+      },
+      {
+        "module": 4,
+        "lesson": 11
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s51",
+    "module": 5,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Bảng tiêu chí đánh giá (rubric) chỉ ghi Tốt–Khá–Đạt. Cần thêm gì để người học biết cách cải thiện?",
+    "options": [
+      "Mô tả chất lượng hoặc hành vi quan sát được ở từng mức",
+      "Chỉ thêm màu khác nhau cho từng cột mức đạt",
+      "Chỉ chia nhỏ thành nhiều mức điểm hơn",
+      "Chỉ ghi thêm điểm tối đa cho cả bảng"
+    ],
+    "explanation": "Tên mức chưa cho biết cần làm được gì. Mỗi tiêu chí cần mô tả mức thực hiện đủ cụ thể để người học tự sửa và người chấm đối chiếu bằng cùng loại minh chứng.",
+    "wrongExplanations": [
+      "Màu giúp phân biệt cột nhưng không mô tả chất lượng sản phẩm.",
+      "Nhiều mức hơn vẫn mơ hồ nếu thiếu mô tả từng mức.",
+      "Điểm tối đa không giải thích sản phẩm cần cải thiện ở đâu."
+    ],
+    "example": "Thay mức Kiểm nguồn: Tốt bằng Chỉ ra đúng đoạn nguồn và nêu giới hạn kết luận.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 5
+      },
+      {
+        "module": 5,
+        "lesson": 6
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s52",
+    "module": 5,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Trợ lý được yêu cầu trích một tài liệu mà nó chưa được cung cấp. Phản hồi nào phù hợp?",
+    "options": [
+      "Nêu chưa có tài liệu và đề nghị cung cấp nguồn để đối chiếu",
+      "Tạo một trích dẫn nghe hợp lý dựa trên tên tài liệu",
+      "Khẳng định đã đọc vì từng thấy một tài liệu cùng chủ đề",
+      "Đưa một trang tham khảo bất kỳ rồi coi là căn cứ"
+    ],
+    "explanation": "Trợ lý cần nói rõ giới hạn dữ liệu và không dựng trích dẫn. Việc xin bổ sung nguồn giúp người dùng kiểm tra thay vì nhận một câu trả lời có vẻ chính xác nhưng thiếu căn cứ.",
+    "wrongExplanations": [
+      "Trích dẫn do suy đoán có thể không tồn tại hoặc không đúng tài liệu.",
+      "Biết chủ đề không chứng minh đã đọc đúng tài liệu được yêu cầu.",
+      "Trang bất kỳ có thể không hỗ trợ nội dung cần trả lời."
+    ],
+    "example": "Khi chưa được nạp kế hoạch của trường, trợ lý không tự đặt số trang hoặc mục tiêu riêng của trường.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 9
+      },
+      {
+        "module": 5,
+        "lesson": 11
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s61",
+    "module": 6,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Theo kế hoạch 4 tuần của khóa, ở bước Check cần thu minh chứng nào?",
+    "options": [
+      "Sản phẩm và phản hồi từ ít nhất một tiết đã dạy thử",
+      "Bản kế hoạch dạy thử chưa được thực hiện",
+      "Danh sách phần mềm dự định sẽ dùng trong học kỳ",
+      "Bản cam kết sẽ triển khai của người phụ trách"
+    ],
+    "explanation": "Check kiểm tra điều đã thực hiện. Kế hoạch nguồn đặt tuần 3 là dạy thử ít nhất một tiết tích hợp, thu sản phẩm và phản hồi để làm căn cứ điều chỉnh ở tuần 4.",
+    "wrongExplanations": [
+      "Kế hoạch chưa thực hiện chưa tạo ra kết quả để kiểm tra.",
+      "Dự định dùng phần mềm chưa phản ánh kết quả một tiết học.",
+      "Cam kết là dự kiến, chưa phải bằng chứng triển khai."
+    ],
+    "example": "Giữ bài làm học sinh, ghi nhận chỗ các em gặp khó và góp ý của người dự giờ sau tiết thử.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 9
+      },
+      {
+        "module": 6,
+        "lesson": 10
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "s62",
+    "module": 6,
+    "pool": "speed",
+    "difficulty": 1,
+    "text": "Trong bảng phân công RACI, người mang vai A có trách nhiệm gì?",
+    "options": [
+      "Chịu trách nhiệm cuối cùng về kết quả của đầu việc",
+      "Trực tiếp thực hiện mọi thao tác của tất cả thành viên",
+      "Chỉ nhận thông tin sau khi công việc hoàn tất",
+      "Chỉ góp ý chuyên môn khi người thực hiện hỏi"
+    ],
+    "explanation": "RACI gồm R: người thực hiện; A: người chịu trách nhiệm cuối cùng; C: người được tham vấn; I: người được thông tin. Vai A có thể gắn quyền phê duyệt theo phân công thực tế của đơn vị.",
+    "wrongExplanations": [
+      "Trực tiếp thực hiện là vai R; A không nhất thiết tự làm mọi thao tác.",
+      "Chỉ nhận thông tin là vai I.",
+      "Được tham vấn là vai C, không phải trách nhiệm cuối cùng của A."
+    ],
+    "example": "Trong duyệt học liệu, tác giả có thể là R và tổ trưởng được giao duyệt chuyên môn là A.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 7
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f11",
+    "module": 1,
+    "pool": "finish",
+    "difficulty": 1,
+    "text": "Trong bộ tài liệu tập huấn, ánh xạ ATM1–ATM8 (an toàn mạng) vào môn học giúp việc gì?",
+    "options": [
+      "Gắn nhóm an toàn số với hoạt động và minh chứng phù hợp",
+      "Đưa đủ cả tám nhóm vào mọi bài học bất kể mục tiêu",
+      "Thay mục tiêu môn học bằng danh sách tên công cụ",
+      "Chỉ đếm số ứng dụng mà giáo viên dùng trong tiết"
+    ],
+    "explanation": "Ánh xạ giúp chọn đúng hành vi an toàn số để luyện trong một hoạt động của môn học. Không cần ép cả tám nhóm vào một bài; tổ chuyên môn phân bố theo nội dung và điều kiện thực tế.",
+    "wrongExplanations": [
+      "Nhồi cả tám nhóm vào mọi bài dễ làm lệch mục tiêu và quá tải hoạt động.",
+      "Mục tiêu môn học vẫn là căn cứ thiết kế nhiệm vụ.",
+      "Số ứng dụng không cho thấy hành vi an toàn nào được thực hành."
+    ],
+    "example": "Bài Ngữ văn về bình luận văn minh có thể gắn ATM2; bài Mĩ thuật dùng ảnh có thể gắn ATM6.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 7
+      },
+      {
+        "module": 1,
+        "lesson": 9
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f12",
+    "module": 1,
+    "pool": "finish",
+    "difficulty": 2,
+    "text": "Học viên tự đánh giá mức cao nhưng chưa tự làm xong nhiệm vụ. Giảng viên nên điều phối thế nào?",
+    "options": [
+      "Trao đổi theo sản phẩm rồi cùng học viên chọn lại mức hỗ trợ",
+      "Giữ nguyên nhóm chỉ vì học viên đã tự chọn mức cao",
+      "Chỉ dùng số năm công tác để quyết định nhóm thay thế",
+      "Yêu cầu bạn cùng cặp làm hộ để có đủ sản phẩm"
+    ],
+    "explanation": "Phiếu tự đánh giá là thông tin ban đầu. Cần góp ý tôn trọng, chỉ ra chỗ vướng bằng minh chứng và thống nhất cách hỗ trợ để học viên tự hoàn thành nhiệm vụ.",
+    "wrongExplanations": [
+      "Giữ nguyên khi chưa phù hợp có thể khiến học viên tiếp tục thiếu hỗ trợ.",
+      "Thâm niên không thay thế quan sát nhiệm vụ đang thực hiện.",
+      "Làm hộ tạo sản phẩm nhưng không cho thấy học viên tự làm được."
+    ],
+    "example": "Cho học viên dùng phiếu từng bước để sửa một lỗi chia sẻ tệp rồi thử lại bằng một tệp khác.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 1
+      },
+      {
+        "module": 1,
+        "lesson": 2
+      },
+      {
+        "module": 1,
+        "lesson": 10
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f13",
+    "module": 1,
+    "pool": "finish",
+    "difficulty": 3,
+    "text": "Kế hoạch chỉ ghi Học sinh có năng lực số sau khi dùng Canva. Cách sửa nào làm mục tiêu rõ hơn?",
+    "options": [
+      "Nêu nhiệm vụ, hành vi cần đạt, sản phẩm và tiêu chí kiểm tra",
+      "Thêm tên hai ứng dụng tương tự vào cùng mục tiêu",
+      "Đổi thành Học sinh dùng Canva thành thạo, không thêm tiêu chí",
+      "Ghi thời gian đăng nhập ứng dụng làm minh chứng duy nhất"
+    ],
+    "explanation": "Dùng một công cụ chưa phải mô tả đủ về năng lực. Mục tiêu cần gắn việc học sinh thực hiện với tiêu chí và minh chứng có thể kiểm tra; nội dung an toàn số chỉ thêm khi thực sự liên quan nhiệm vụ.",
+    "wrongExplanations": [
+      "Thêm tên ứng dụng không làm rõ học sinh phải làm được gì.",
+      "Thành thạo vẫn mơ hồ nếu không có nhiệm vụ và tiêu chí quan sát.",
+      "Thời gian đăng nhập không chứng minh chất lượng hoặc sự hiểu biết."
+    ],
+    "example": "Viết: tạo infographic ba ý chính từ nguồn đã cho, ghi nguồn ảnh và giải thích một lựa chọn thiết kế.",
+    "lessons": [
+      {
+        "module": 1,
+        "lesson": 5
+      },
+      {
+        "module": 1,
+        "lesson": 9
+      },
+      {
+        "module": 3,
+        "lesson": 6
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f21",
+    "module": 2,
+    "pool": "finish",
+    "difficulty": 1,
+    "text": "Trong quy trình kiểm chứng thông tin SIFT, chữ S nhắc người dùng làm gì?",
+    "options": [
+      "Stop: dừng lại để xem xét trước khi tin hoặc chia sẻ",
+      "Share: chia sẻ ngay để mọi người cùng kiểm tra",
+      "Speed: đọc nhanh để tiếp cận càng nhiều tin càng tốt",
+      "Skip: bỏ qua việc kiểm tra xuất xứ của bản tin"
+    ],
+    "explanation": "Stop là dừng phản ứng vội và xem lại điều đã biết về nguồn, nội dung và mục đích kiểm tra. Sau đó có thể điều tra nguồn, tìm thông tin tốt hơn và truy về ngữ cảnh gốc.",
+    "wrongExplanations": [
+      "Chia sẻ trước khi kiểm tra có thể khuếch đại thông tin sai.",
+      "Đọc nhanh không thay thế việc đánh giá nguồn và bằng chứng.",
+      "Bỏ xuất xứ khiến người đọc thiếu căn cứ đánh giá thông tin."
+    ],
+    "example": "Dừng trước tin nhắn yêu cầu nộp tiền gấp, rồi xác minh qua kênh chính thức đã biết của trường.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 2
+      },
+      {
+        "module": 2,
+        "lesson": 3
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "Mike Caulfield: SIFT",
+        "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/"
+      }
+    ]
+  },
+  {
+    "id": "f22",
+    "module": 2,
+    "pool": "finish",
+    "difficulty": 2,
+    "text": "Ảnh bài tập có tên, số điện thoại và chi tiết nhận diện học sinh. Muốn minh họa thao tác AI, giáo viên nên làm gì?",
+    "options": [
+      "Dùng bản giả định tương đương, bỏ các chi tiết nhận diện",
+      "Chỉ che tên nhưng giữ số điện thoại để tiện đối chiếu",
+      "Đổi tên tệp rồi tải nguyên ảnh lên công cụ AI",
+      "Giữ nguyên ảnh vì mục đích sử dụng là tập huấn"
+    ],
+    "explanation": "Trong minh họa tập huấn, bản giả định giúp giữ mục tiêu thao tác mà không đưa dữ liệu cá nhân lên dịch vụ. Nếu xử lý một tệp, phải kiểm cả ảnh, chú thích, tên tệp và thông tin có thể nhận diện lại.",
+    "wrongExplanations": [
+      "Che tên chưa đủ vì số điện thoại và chi tiết khác vẫn nhận diện được.",
+      "Đổi tên tệp không xóa thông tin nằm trong ảnh.",
+      "Mục đích tập huấn không tự cho phép sử dụng mọi dữ liệu riêng tư."
+    ],
+    "example": "Tự tạo một ảnh bài toán cùng dạng, không chép ảnh bài thật có thông tin học sinh.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 5
+      },
+      {
+        "module": 2,
+        "lesson": 6
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f23",
+    "module": 2,
+    "pool": "finish",
+    "difficulty": 3,
+    "text": "Hai tài liệu đưa thông tin khác nhau về một sự kiện lịch sử. Cách làm nào có căn cứ?",
+    "options": [
+      "Đối chiếu tác giả, thời điểm, nguồn gốc và phạm vi mỗi nhận định",
+      "Chọn kết luận được AI viết mạch lạc và thuyết phục hơn",
+      "Gộp hai nhận định rồi coi phần ở giữa là sự thật",
+      "Bỏ tài liệu gây mâu thuẫn mà không kiểm tra lý do"
+    ],
+    "explanation": "Cần đọc xuất xứ và ngữ cảnh để biết các tài liệu đang nói về cùng sự kiện, thời kỳ hoặc phạm vi hay không. Nếu chưa đủ bằng chứng, nêu điểm chưa xác minh thay vì chọn theo văn phong.",
+    "wrongExplanations": [
+      "Văn phong tốt không cho biết bằng chứng lịch sử có đáng tin hay không.",
+      "Không thể lấy trung bình các nhận định để tạo ra kết luận lịch sử đúng.",
+      "Bỏ nguồn vì bất đồng có thể làm mất thông tin cần để hiểu mâu thuẫn."
+    ],
+    "example": "Kiểm xem một tài liệu nói ngày ban hành văn bản còn tài liệu kia nói ngày có hiệu lực hay không.",
+    "lessons": [
+      {
+        "module": 2,
+        "lesson": 3
+      },
+      {
+        "module": 2,
+        "lesson": 9
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f31",
+    "module": 3,
+    "pool": "finish",
+    "difficulty": 1,
+    "text": "Khi mô tả đầu ra của một hoạt động học, thông tin nào cần rõ nhất?",
+    "options": [
+      "Học sinh thực hiện việc gì và nộp sản phẩm nào để kiểm tra",
+      "Giáo viên mở bao nhiêu công cụ trong hoạt động",
+      "Bộ trình chiếu dùng bao nhiêu trang và hiệu ứng",
+      "Giáo viên thuyết trình bao nhiêu phút liên tục"
+    ],
+    "explanation": "Đầu ra cần gắn với việc làm của người học và minh chứng phù hợp yêu cầu cần đạt. Thông tin về công cụ, trang chiếu hoặc lời giảng chỉ hỗ trợ tổ chức hoạt động.",
+    "wrongExplanations": [
+      "Số công cụ chưa mô tả kết quả học sinh cần đạt.",
+      "Số trang và hiệu ứng chưa cho biết sản phẩm học tập.",
+      "Thời gian nói của giáo viên chưa cho thấy học sinh làm được gì."
+    ],
+    "example": "Ghi: nhóm nộp một biểu đồ có đơn vị đúng và hai câu giải thích từ dữ liệu đã cho.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 6
+      },
+      {
+        "module": 3,
+        "lesson": 8
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f32",
+    "module": 3,
+    "pool": "finish",
+    "difficulty": 2,
+    "text": "Bản kế hoạch bài dạy do AI hỗ trợ chưa nêu điều kiện thiết bị. Cần bổ sung gì trước khi dùng?",
+    "options": [
+      "Thiết bị thực có, cách chia vai, thời lượng và phương án giấy",
+      "Chỉ thêm hình minh họa để bản kế hoạch dễ nhìn hơn",
+      "Giả định mọi học sinh đều có máy và mạng ổn định",
+      "Bỏ phần dự phòng để bản kế hoạch ngắn gọn hơn"
+    ],
+    "explanation": "Kế hoạch phải thực hiện được trong lớp cụ thể. Cách dùng chung thiết bị và phương án giấy cần giữ cùng mục tiêu, nhiệm vụ cốt lõi và tiêu chí kiểm tra.",
+    "wrongExplanations": [
+      "Thêm hình chưa xử lý được điều kiện thực hiện hoạt động.",
+      "Giả định hạ tầng giống nhau có thể làm một số học sinh không tham gia được.",
+      "Bỏ dự phòng làm tăng nguy cơ hoạt động bị gián đoạn khi thiếu mạng."
+    ],
+    "example": "Nhóm ba dùng một máy luân phiên; khi mất mạng, đọc nguồn in và hoàn thành cùng phiếu phân tích.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 9
+      },
+      {
+        "module": 3,
+        "lesson": 11
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f33",
+    "module": 3,
+    "pool": "finish",
+    "difficulty": 3,
+    "text": "Trong bài KHTN, học sinh đo số liệu, lập biểu đồ và giải thích. Bộ tiêu chí nào khớp nhiệm vụ?",
+    "options": [
+      "Số liệu có căn cứ, biểu đồ phù hợp, giải thích đúng và chia sẻ an toàn",
+      "Biểu đồ nhiều màu, nhiều hiệu ứng và xuất ảnh thật lớn",
+      "Chỉ cần mở được phần mềm và nhập đủ số ô yêu cầu",
+      "Chấm chủ yếu theo tốc độ tạo biểu đồ của nhóm"
+    ],
+    "explanation": "Tiêu chí cần bao quát kiến thức môn học, cách xử lý thông tin số và trách nhiệm khi chia sẻ. Sản phẩm đẹp hoặc làm nhanh chưa thay thế dữ liệu đúng và giải thích có căn cứ.",
+    "wrongExplanations": [
+      "Hình thức chỉ hữu ích khi giúp biểu diễn chính xác và dễ đọc.",
+      "Mở phần mềm, nhập ô chưa cho biết dữ liệu và cách hiểu có đúng không.",
+      "Tốc độ không thay thế chất lượng dữ liệu, biểu đồ và lập luận."
+    ],
+    "example": "Kiểm đơn vị đo, cách chọn dạng biểu đồ và lời giải thích; không công khai dữ liệu nhận diện học sinh trong tệp chia sẻ.",
+    "lessons": [
+      {
+        "module": 3,
+        "lesson": 6
+      },
+      {
+        "module": 3,
+        "lesson": 11
+      },
+      {
+        "module": 5,
+        "lesson": 1
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f41",
+    "module": 4,
+    "pool": "finish",
+    "difficulty": 1,
+    "text": "Một bài học dạng vi học tập (micro-learning) nên tập trung vào điều gì?",
+    "options": [
+      "Một nội dung nhỏ, mục tiêu rõ và nhiệm vụ kiểm tra ngắn",
+      "Toàn bộ kiến thức của một học kỳ trong một lượt xem",
+      "Thật nhiều thuật ngữ mới để tăng lượng kiến thức",
+      "Giới thiệu nhiều công cụ nhưng không cần nhiệm vụ"
+    ],
+    "explanation": "Vi học tập chia nội dung thành phần nhỏ để người học xử lý và thực hành. Ngắn về thời lượng thôi chưa đủ; cần có mục tiêu, ví dụ và cách kiểm tra điều vừa học.",
+    "wrongExplanations": [
+      "Phạm vi cả học kỳ quá rộng cho một đơn vị vi học tập.",
+      "Nhiều thuật ngữ cùng lúc có thể làm tăng tải nhận thức.",
+      "Biết tên công cụ chưa thể hiện đã hiểu hoặc vận dụng được nội dung."
+    ],
+    "example": "Một video chỉ dạy cách kiểm tra đơn vị trên trục biểu đồ, rồi yêu cầu sửa một biểu đồ mẫu.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 2
+      },
+      {
+        "module": 4,
+        "lesson": 5
+      },
+      {
+        "module": 4,
+        "lesson": 8
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f42",
+    "module": 4,
+    "pool": "finish",
+    "difficulty": 2,
+    "text": "Giáo viên tạo video kể chuyện cho trẻ mầm non bằng AI. Cần kiểm tra gì trước khi dùng?",
+    "options": [
+      "Nội dung hợp tuổi, quyền tư liệu, hình ảnh, giọng đọc và phụ đề",
+      "Chỉ chất lượng ảnh bìa và độ mượt của hiệu ứng",
+      "Chỉ việc video đã được xuất đủ ba phút",
+      "Chỉ tên công cụ tạo video có phổ biến hay không"
+    ],
+    "explanation": "Người dạy phải kiểm nội dung và cách thể hiện có phù hợp trẻ hay không, cùng quyền sử dụng tư liệu và khả năng tiếp cận. Công cụ tạo ra video chưa có nghĩa sản phẩm đã phù hợp để dạy.",
+    "wrongExplanations": [
+      "Hình thức đẹp không bảo đảm câu chuyện đúng và phù hợp lứa tuổi.",
+      "Đủ thời lượng không chứng minh nội dung, âm thanh hoặc quyền dùng đã đạt.",
+      "Độ phổ biến công cụ không thay thế việc rà sản phẩm cụ thể."
+    ],
+    "example": "Nghe lại cách đọc tên nhân vật, xem cảnh có gây sợ hãi không và kiểm nguồn nhạc trước khi trình chiếu.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 1
+      },
+      {
+        "module": 4,
+        "lesson": 4
+      },
+      {
+        "module": 4,
+        "lesson": 6
+      },
+      {
+        "module": 4,
+        "lesson": 12
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f43",
+    "module": 4,
+    "pool": "finish",
+    "difficulty": 3,
+    "text": "Sau khi chơi, nhiều học sinh cùng sai một kiến thức. Giáo viên nên cải tiến học liệu thế nào?",
+    "options": [
+      "Xem lại câu hỏi, nguồn và cách giải thích, sửa rồi cho thử lại",
+      "Giữ nguyên nội dung, chỉ thêm hiệu ứng để thu hút hơn",
+      "Ẩn thống kê lỗi để không ảnh hưởng hình thức báo cáo",
+      "Tăng số câu tương tự mà chưa tìm hiểu nguyên nhân sai"
+    ],
+    "explanation": "Lỗi lặp lại là dấu hiệu cần xem cả cách hỏi lẫn việc học. Giáo viên kiểm câu hỏi có mơ hồ không, phân tích lựa chọn sai rồi sửa ví dụ hoặc phản hồi và quan sát lượt thử tiếp theo.",
+    "wrongExplanations": [
+      "Hiệu ứng không xử lý được một hiểu nhầm về kiến thức hoặc cách hỏi.",
+      "Ẩn lỗi làm mất căn cứ chọn cách hỗ trợ và cải tiến.",
+      "Thêm câu khi chưa biết nguyên nhân có thể lặp lại cùng khó khăn."
+    ],
+    "example": "Nếu nhiều em đọc sai trục tung, thêm ví dụ về vạch chia và thử lại bằng bộ số liệu khác.",
+    "lessons": [
+      {
+        "module": 4,
+        "lesson": 9
+      },
+      {
+        "module": 4,
+        "lesson": 12
+      },
+      {
+        "module": 5,
+        "lesson": 7
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f51",
+    "module": 5,
+    "pool": "finish",
+    "difficulty": 1,
+    "text": "Theo yêu cầu thực hành module 5, bảng tiêu chí đánh giá (rubric) nên được xây dựng thế nào?",
+    "options": [
+      "Có 3–5 tiêu chí gắn mục tiêu và mô tả rõ từng mức đạt",
+      "Chỉ có một điểm tổng, không cần chia tiêu chí",
+      "Càng nhiều tiêu chí càng tốt, không cần giải thích",
+      "Chỉ dùng hai nhãn thích và không thích cho sản phẩm"
+    ],
+    "explanation": "Khóa tập huấn yêu cầu rubric 3–5 tiêu chí để dễ dùng khi thực hành. Mỗi tiêu chí cần gắn mục tiêu, mô tả mức bằng hành vi hoặc chất lượng quan sát được; đây không phải quy định chung cho mọi rubric.",
+    "wrongExplanations": [
+      "Điểm tổng không chỉ ra mặt nào của sản phẩm cần cải thiện.",
+      "Nhiều tiêu chí mơ hồ sẽ khó áp dụng nhất quán.",
+      "Thích hoặc không thích là cảm nhận, chưa phải mô tả chất lượng theo mục tiêu."
+    ],
+    "example": "Rubric học liệu có thể gồm đúng kiến thức, nguồn và quyền dùng, khả năng đọc, phản hồi cho người học.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 5
+      },
+      {
+        "module": 5,
+        "lesson": 6
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f52",
+    "module": 5,
+    "pool": "finish",
+    "difficulty": 2,
+    "text": "Ma trận đề có mục tiêu vận dụng nhưng các câu đều chỉ yêu cầu nhớ. Nên sửa theo hướng nào?",
+    "options": [
+      "Thêm hoặc sửa câu vận dụng rồi kiểm lại phân bố và đáp án",
+      "Giữ nguyên vì tổng số câu đã đủ theo dự kiến",
+      "Chỉ đổi tên cột Nhận biết thành Vận dụng",
+      "Chỉ xáo vị trí các đáp án để đề có vẻ khác nhau"
+    ],
+    "explanation": "Mức độ câu hỏi phải thể hiện trong thao tác tư duy mà người học thực hiện. Cần có tình huống sử dụng kiến thức, rồi kiểm lại độ phủ ma trận, thời gian, đáp án và cách chấm.",
+    "wrongExplanations": [
+      "Đủ số câu chưa bảo đảm đề đo đúng yêu cầu cần đạt.",
+      "Đổi tên cột không làm thay đổi việc học sinh phải suy nghĩ.",
+      "Xáo đáp án không biến câu nhớ thành câu vận dụng."
+    ],
+    "example": "Thay câu Nhắc lại công thức tốc độ bằng một tình huống chọn và giải thích hành trình nhanh hơn từ dữ liệu.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 2
+      },
+      {
+        "module": 5,
+        "lesson": 3
+      },
+      {
+        "module": 5,
+        "lesson": 4
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f53",
+    "module": 5,
+    "pool": "finish",
+    "difficulty": 3,
+    "text": "Trợ lý làm đúng câu thường gặp nhưng bịa nguồn khi thiếu tài liệu. Trước nghiệm thu nên làm gì?",
+    "options": [
+      "Sửa chỉ dẫn, chạy lại ca lỗi và lưu phản hồi thật để đối chiếu",
+      "Nghiệm thu vì phần lớn câu trả lời đã đúng",
+      "Bỏ ca lỗi khỏi nhật ký để chỉ giữ ca đã đạt",
+      "Yêu cầu trợ lý tự xác nhận rằng lỗi đã hết"
+    ],
+    "explanation": "Ca thiếu nguồn kiểm tra một giới hạn quan trọng của trợ lý. Cần sửa cấu hình để báo thiếu dữ liệu, chạy lại và ghi cả điều đã sửa; không dùng tỷ lệ câu thường gặp để bỏ qua lỗi bịa căn cứ.",
+    "wrongExplanations": [
+      "Đúng nhiều câu thường gặp không xóa được lỗi ở một giới hạn quan trọng.",
+      "Xóa ca lỗi che mất bằng chứng cần để cải tiến và nghiệm thu.",
+      "Lời tự xác nhận không thay thế phản hồi từ lần chạy thử mới."
+    ],
+    "example": "Thử lại yêu cầu dẫn một tài liệu chưa nạp; trợ lý cần nói chưa có nguồn và đề nghị cung cấp.",
+    "lessons": [
+      {
+        "module": 5,
+        "lesson": 9
+      },
+      {
+        "module": 5,
+        "lesson": 11
+      },
+      {
+        "module": 5,
+        "lesson": 12
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f61",
+    "module": 6,
+    "pool": "finish",
+    "difficulty": 1,
+    "text": "Một chỉ số theo dõi kết quả (KPI) trong kế hoạch ứng dụng cần có gì?",
+    "options": [
+      "Đại lượng cần đo, cách tính, mốc kiểm tra và nguồn minh chứng",
+      "Một khẩu hiệu như Đẩy mạnh chuyển đổi số",
+      "Một mong muốn như Tất cả cùng cố gắng hơn",
+      "Một danh sách công cụ mà đơn vị dự định mua"
+    ],
+    "explanation": "KPI cần đủ cụ thể để biết đo điều gì, tính từ đâu và kiểm vào lúc nào. Với tỷ lệ, phải rõ cả tử số và mẫu số; mục tiêu dự kiến không được ghi thành kết quả đã đạt.",
+    "wrongExplanations": [
+      "Khẩu hiệu chưa cho biết cách đo hoặc đối chiếu kết quả.",
+      "Mong muốn chưa xác định đại lượng và nguồn dữ liệu kiểm tra.",
+      "Mua công cụ là một hoạt động đầu vào, chưa chứng minh kết quả ứng dụng."
+    ],
+    "example": "Đến ngày rà, thống kê số kế hoạch đã được kiểm nguồn trên tổng số kế hoạch thuộc đợt thử và dẫn thư mục minh chứng.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 5
+      },
+      {
+        "module": 6,
+        "lesson": 6
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f62",
+    "module": 6,
+    "pool": "finish",
+    "difficulty": 2,
+    "text": "Trong kế hoạch 4 tuần của khóa, tuần Act cần tập trung việc gì?",
+    "options": [
+      "Dùng minh chứng để điều chỉnh và chia sẻ bản đã rà trong tổ",
+      "Chép lại kế hoạch ban đầu mà không xem kết quả thử",
+      "Chỉ công bố thành công, không nêu điều cần sửa",
+      "Chỉ bổ sung công cụ mới vào danh mục sử dụng"
+    ],
+    "explanation": "Act dùng kết quả Check để cải tiến. Sinh hoạt chuyên môn cần nêu bối cảnh, việc đã làm, kết quả và điều chỉnh; chỉ chia sẻ tài nguyên đã được phép và đã xử lý thông tin riêng tư.",
+    "wrongExplanations": [
+      "Sao chép kế hoạch cũ chưa thể hiện việc học từ minh chứng.",
+      "Chỉ nêu thành công làm mất thông tin để người khác hiểu giới hạn và sửa.",
+      "Thêm công cụ chưa chắc xử lý đúng vấn đề phát hiện qua dạy thử."
+    ],
+    "example": "Tổ chuyên môn xem lỗi học sinh gặp, sửa phản hồi của trò chơi rồi đưa bản đã rà vào kho dùng chung.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 8
+      },
+      {
+        "module": 6,
+        "lesson": 10
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "id": "f63",
+    "module": 6,
+    "pool": "finish",
+    "difficulty": 3,
+    "text": "AI dự thảo biên bản nhưng bỏ sót một quyết nghị của cuộc họp. Người phụ trách nên làm gì?",
+    "options": [
+      "Đối chiếu ghi chép hoặc bản ghi được phép, xác nhận rồi duyệt bản sửa",
+      "Phát hành ngay vì AI thường tóm tắt ngắn gọn",
+      "Tự thêm quyết nghị theo điều mình đoán là hợp lý",
+      "Gửi toàn bộ bản ghi vào nhóm công khai để mọi người sửa"
+    ],
+    "explanation": "Biên bản cần phản ánh đúng điều đã thống nhất. Người có trách nhiệm phải đối chiếu nguồn hợp lệ, xác nhận chỗ thiếu và duyệt bản sửa; AI không tự quyết định nội dung thay cuộc họp.",
+    "wrongExplanations": [
+      "Ngắn gọn không bù được việc thiếu một quyết định quan trọng.",
+      "Suy đoán có thể biến đề xuất thành quyết định chưa được thống nhất.",
+      "Công khai bản ghi có thể vượt phạm vi chia sẻ và lộ thông tin riêng."
+    ],
+    "example": "Nếu chưa rõ ai nhận việc hoặc hạn hoàn thành, ghi cần xác nhận thay vì tự đặt tên và ngày.",
+    "lessons": [
+      {
+        "module": 6,
+        "lesson": 2
+      },
+      {
+        "module": 6,
+        "lesson": 7
+      }
+    ],
+    "extraSources": []
+  }
+]

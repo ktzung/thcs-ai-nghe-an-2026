@@ -1,16 +1,22 @@
 /** Browser QA for the Studio: every artifact runs, interacts and (optionally) produces a real thumbnail. */
-import fs from 'node:fs/promises';import path from 'node:path';
-const {chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright');
-const root=path.resolve(import.meta.dirname,'..'),site=path.join(root,'docs/studio'),BASE=process.env.BASE_URL||'http://localhost:8766/studio/';
+import fs from 'node:fs/promises';import path from 'node:path';import vm from 'node:vm';import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);let playwright;
+try{playwright=process.env.PLAYWRIGHT_MODULE?await import(process.env.PLAYWRIGHT_MODULE):require('playwright')}catch(error){if(process.env.PLAYWRIGHT_MODULE)throw error;playwright=require('/Users/ktdung/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright')}
+const {chromium}=playwright;
+const root=path.resolve(import.meta.dirname,'..'),site=path.join(root,'docs/studio'),BASE=(process.env.BASE_URL||'http://127.0.0.1:8850/studio/').replace(/\/?$/,'/');
 const list=JSON.parse(await fs.readFile(path.join(root,'.build/studio/resources.json'),'utf8'));
 const THUMBS=process.argv.includes('--thumbs');
+const data={window:{}};vm.createContext(data);for(const f of await fs.readdir(path.join(site,'data')))if(/^r-.*\.js$/.test(f))vm.runInContext(await fs.readFile(path.join(site,'data',f),'utf8'),data);
+const full=JSON.parse(JSON.stringify(data.window.STUDIO_RES));
+
 const browser=await chromium.launch({headless:true,executablePath:process.env.BROWSER_EXECUTABLE||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
-const problems=[];let checks=0;const ok=(c,m)=>{checks++;if(!c)problems.push(m)};
+const problems=[];let checks=0,unexpectedDownloads=0;const ok=(c,m)=>{checks++;if(!c)problems.push(m)};
 const ctx=await browser.newContext({viewport:{width:1100,height:900}});const page=await ctx.newPage();let cur='';
-page.on('pageerror',e=>problems.push(cur+' pageerror '+e));page.on('console',m=>{if(m.type()==='error'&&!/favicon/.test(m.location().url))problems.push(cur+' console '+m.text()+' '+m.location().url)});page.on('requestfailed',r=>problems.push(cur+' requestfailed '+r.url()));
+page.on('download',()=>{unexpectedDownloads++;problems.push(cur+' unexpected learner download')});
+page.on('pageerror',e=>problems.push(cur+' pageerror '+e));page.on('console',m=>{if(m.type()==='error'&&!/favicon/.test(m.location().url))problems.push(cur+' console '+m.text()+' '+m.location().url)});page.on('requestfailed',r=>{if(!/ERR_ABORTED/.test(r.failure()?.errorText||''))problems.push(cur+' requestfailed '+r.url())});
 async function interact(type){
  return page.evaluate((type)=>{const r=document.querySelector('.sx');const log=[];const fire=(e)=>e.dispatchEvent(new Event('input',{bubbles:true}));
-  const text=()=>r.innerText;
+  const snapshot=()=>JSON.stringify({html:r.innerHTML,values:[...r.querySelectorAll('input,select,textarea')].map(e=>[e.value,e.checked])});const before=snapshot(),observer=new MutationObserver(()=>{});observer.observe(r,{subtree:true,childList:true,attributes:true,characterData:true});
   if(type==='sim'){const rs=[...r.querySelectorAll('input[type=range]')];for(const i of rs){for(const v of [i.min,i.max,i.value]){i.value=v;fire(i);if(/NaN|undefined|Infinity/.test(r.innerText))log.push('bad text at '+i.id+'='+v)}}
     const d=[...r.querySelectorAll('path.line')].map(p=>p.getAttribute('d'));if(r.querySelector('svg.sx-svg')&&(!d.length||d.some(x=>/NaN/.test(x))))log.push('chart path invalid');}
   if(type==='sort'){const groups=[...r.querySelectorAll('.bins')];groups.forEach(g=>g.querySelector('input').click());[...r.querySelectorAll('.btn')].find(b=>b.textContent==='Kiểm tra').click();if(!/Đúng \d+\/\d+/.test(r.innerText))log.push('no sort result');[...r.querySelectorAll('.btn')].find(b=>/giải thích/.test(b.textContent)).click();}
@@ -33,28 +39,47 @@ async function interact(type){
   if(type==='infographic'){const cards=[...r.querySelectorAll('.sx-info-card')];if(!cards.length)log.push('no infographic cards');if(cards[1]){cards[1].click();if(!r.querySelector('.dg-detail h4'))log.push('no infographic detail')}const q=r.querySelector('.sx-q');if(q){q.querySelector('input').click();q.querySelector('.btn').click();if(!q.querySelector('.fb.ok,.fb.bad'))log.push('no infographic check fb')}}
   if(type==='circuit'){const ch=[...r.querySelectorAll('.sx-filters .chip')];ch.forEach(c=>c.click());const sw=[...r.querySelectorAll('.sx-actions .btn')].find(b=>/Công tắc/.test(b.textContent));if(sw){sw.click();if(!/0 A/.test(r.innerText))log.push('open switch not 0 A');sw.click()}if(/NaN|undefined|Infinity/.test(r.innerText))log.push('circuit NaN')}
   if(type==='datachart'){const bars=[...r.querySelectorAll('.sx-dchart .dc-bar')];if(!bars.length)log.push('no datachart bars');if(bars[1])bars[1].dispatchEvent(new Event('click'));if(!r.querySelector('.dg-detail h4'))log.push('no datachart detail');const sb=[...r.querySelectorAll('.sx-actions .btn')].find(b=>/Sắp xếp/.test(b.textContent));if(sb)sb.click();if(/NaN|undefined/.test(r.innerText))log.push('datachart NaN')}
-  return log},type)}
-for(const it of list){cur=it.uid;await page.goto(BASE+it.file,{waitUntil:'load'});await page.evaluate(()=>document.fonts.ready);
+  const mutations=observer.takeRecords();observer.disconnect();if(snapshot()===before&&mutations.length===0)log.push('interaction caused no actual product DOM or control change');return log},type)}
+async function assessment(it,where){
+ const info=await page.evaluate(resource=>{const banks=window.StudioAssessment.bank(resource),by=Object.fromEntries(banks.map(q=>[q.id,q])),wrap=document.querySelector('[data-assessment]'),cards=[...wrap.querySelectorAll('.sa-question')],ids=cards.map(q=>q.dataset.questionId);const log=[];
+  if(banks.length<12)log.push('bank has fewer than12');if(new Set(banks.map(q=>q.id)).size!==banks.length)log.push('duplicate bank IDs');if(ids.length!==8||new Set(ids).size!==8)log.push('round not eight unique questions');
+  if(banks.some(q=>!q.q||!q.why||!q.reference||new Set(q.options).size!==q.options.length||q.answer<0||q.answer>=q.options.length))log.push('invalid question/feedback');
+  const first=cards[0],q=by[ids[0]],correct=first.querySelector('input[value="'+q.answer+'"]'),wrong=first.querySelector('input[value="'+((q.answer+1)%q.options.length)+'"]');
+  correct.click();if(!first.classList.contains('sa-correct')||!first.querySelector('.sa-feedback.ok'))log.push('correct feedback missing');wrong.click();if(first.classList.contains('sa-correct')||!first.querySelector('.sa-feedback.bad'))log.push('wrong feedback does not replace correct');correct.click();if(!first.classList.contains('sa-correct'))log.push('wrong-to-correct retry broken');
+  cards.forEach(c=>c.querySelector('input[value="'+by[c.dataset.questionId].answer+'"]')?.click());if(wrap.querySelector('[data-assessment-progress]').dataset.answered!=='8'||!(/8.*khớp/.test(wrap.querySelector('[data-assessment-progress]').textContent)))log.push('all-eight tally failed');
+  wrap.querySelector('[data-assessment-retry]').click();if(wrap.querySelector('input:checked')||wrap.querySelector('[data-assessment-progress]').dataset.answered!=='0')log.push('retry did not clear answers');if(JSON.stringify([...wrap.querySelectorAll('.sa-question')].map(q=>q.dataset.questionId))!==JSON.stringify(ids))log.push('retry changed question set');
+  wrap.querySelector('[data-assessment-new]').click();const next=[...wrap.querySelectorAll('.sa-question')].map(q=>q.dataset.questionId);if(next.length!==8||new Set(next).size!==8||next.every(id=>ids.includes(id)))log.push('new round did not draw a fresh set');
+  return{log,checks:12};},full[it.uid]);checks+=info.checks;info.log.forEach(m=>problems.push(it.uid+' '+where+' assessment '+m));
+}
+try{
+for(const it of list){cur=it.uid;try{console.log('artifact',it.uid);await page.goto(BASE+it.file,{waitUntil:'load'});await page.evaluate(()=>document.fonts.ready);
  const empty=await page.evaluate(()=>document.querySelector('.sx').children.length);ok(empty>0,it.uid+' showcase empty');
  const logs=await interact(it.type);logs.forEach(l=>problems.push(it.uid+' '+l));checks+=1;
- if(THUMBS){await page.goto(BASE+it.file,{waitUntil:'load'});await page.addStyleTag({content:'.sx-predict,.st-aim,.sx-intro{display:none!important}'});await page.evaluate(()=>document.fonts.ready);const box=await page.locator('body').boundingBox();await page.screenshot({path:path.join(site,it.thumb),type:'jpeg',quality:82,clip:{x:0,y:0,width:1100,height:Math.min(690,Math.max(400,box.height))}})}}
+ await page.waitForFunction(()=>window.LearningSharing?.mode==='online-only');
+ const exports=await page.evaluate(()=>[...document.querySelectorAll('a,button,input[type=button],input[type=submit]')].filter(e=>!e.closest('[hidden]')&&getComputedStyle(e).display!=='none'&&getComputedStyle(e).visibility!=='hidden'&&!!e.getClientRects().length).filter(e=>{const t=(e.textContent||e.value||e.getAttribute('aria-label')||'').trim();return e.hasAttribute('download')||(/^(tải|xuất|in|download|export|print)(?:\s|\/|$)/i.test(t)&&!/^tải lại(?:\s|$)/i.test(t))||/\.(zip|pdf|pptx?|docx?|xlsx?|md|txt|json|csv)(?:[?#]|$)/i.test(e.getAttribute('href')||'');}).map(e=>({text:e.textContent.trim(),href:e.getAttribute('href')})));
+ ok(exports.length===0,it.uid+' visible learner export '+JSON.stringify(exports));
+ await assessment(it,'standalone');
+ if(THUMBS){await page.goto(BASE+it.file,{waitUntil:'load'});await page.addStyleTag({content:'.sx-predict,.st-aim,.sx-intro{display:none!important}'});await page.evaluate(()=>document.fonts.ready);const box=await page.locator('body').boundingBox();await page.screenshot({path:path.join(site,it.thumb),type:'jpeg',quality:82,clip:{x:0,y:0,width:1100,height:Math.min(690,Math.max(400,box.height))}})}
+ }catch(error){problems.push(it.uid+' artifact exception '+(error.stack||error));}}
 // application
-cur='app';await page.goto(BASE,{waitUntil:'load'});await page.waitForSelector('.st-subj');ok(await page.locator('.st-subj').count()===14,'hub: 14 subject tiles');
-ok(await page.locator('.st-card').count()>=108,'hub gallery shows 108+ cards');
+cur='app';await page.goto(BASE,{waitUntil:'load'});await page.waitForSelector('.st-subj');const subjectCount=await page.evaluate(()=>window.STUDIO.subjects.length);ok(await page.locator('.st-subj').count()>=subjectCount,'hub: every subject has an entry');
+ok(await page.locator('.st-card').count()>=list.length,'hub gallery exposes every resource');
 await page.fill('input[type=search]','nhị phân');ok(await page.locator('.st-grid .st-card').count()>=1,'search finds nhị phân');
 const slugs=[...new Set(list.map(x=>x.uid.split('.')[0]))];
-for(const slug of slugs){cur='subject '+slug;await page.goto(BASE+'#/mon/'+slug,{waitUntil:'load'});await page.waitForSelector('.st-hero');ok(await page.locator('.st-card').count()>=5,slug+' subject cards')}
-for(const it of list){cur='detail '+it.uid;await page.goto(BASE+'#/r/'+it.uid,{waitUntil:'load'});await page.waitForSelector('.st-dh',{timeout:8000});
+for(const slug of slugs){cur='subject '+slug;await page.goto(BASE+'#/mon/'+slug,{waitUntil:'load'});await page.waitForSelector('.st-hero');ok(await page.locator('.st-card').count()>=list.filter(x=>x.uid.startsWith(slug+'.')).length,slug+' subject cards')}
+for(const it of list){cur='detail '+it.uid;try{console.log('detail',it.uid);await page.goto(BASE+'#/r/'+it.uid,{waitUntil:'load'});await page.waitForSelector('.st-dh',{timeout:8000});
  const info=await page.evaluate(async()=>{const tabs=[...document.querySelectorAll('.st-tabs [role=tab]')];const out={tabs:tabs.length,prompt:{}};
   tabs[2].click();const chips=[...document.querySelectorAll('#panel-prompt .chip')];for(const c of chips){c.click();out.prompt[c.textContent]=document.querySelector('#panel-prompt .st-prompt').innerText}
   tabs[3].click();out.builder=document.querySelector('#panel-tuy-chinh .st-prompt').innerText;out.fields=document.querySelectorAll('#panel-tuy-chinh .st-form input,#panel-tuy-chinh .st-form textarea').length;
   const f=document.querySelector('#f-lop');f.value='';f.dispatchEvent(new Event('input',{bubbles:true}));out.warn=!document.querySelector('#panel-tuy-chinh .st-warn').hidden;out.missMark=!!document.querySelector('#panel-tuy-chinh .st-prompt .miss');
   tabs[1].click();tabs[4].click();tabs[5].click();out.checks=document.querySelectorAll('#panel-kiem-chung .st-chk input').length;return out});
- ok(info.tabs===6,it.uid+' six tabs');const p=info.prompt;
+ ok(info.tabs===7,it.uid+' seven tabs');await page.locator('#tab-tu-kiem').click();await assessment(it,'detail');const p=info.prompt;
  ok(Object.keys(p).length===5,it.uid+' five prompt types');for(const k in p){ok(p[k].length>300&&!/undefined|\[object/.test(p[k]),it.uid+' prompt '+k+' malformed')}
  ok(!/\{\{|CHƯA ĐIỀN/.test(p['Filled Prompt']),it.uid+' filled prompt has gaps');ok(/\{\{lop\}\}/.test(p['Master Prompt'])&&p['Master Prompt'].includes('15. ITERATION'),it.uid+' master template');
- ok(info.fields>=7,it.uid+' builder fields');ok(info.warn&&info.missMark,it.uid+' missing-field warning');ok(info.checks>=8,it.uid+' qa checklist')}
-await browser.close();
+ ok(info.fields>=7,it.uid+' builder fields');ok(info.warn&&info.missMark,it.uid+' missing-field warning');ok(info.checks>=8,it.uid+' qa checklist')
+ }catch(error){problems.push(it.uid+' detail exception '+(error.stack||error));}}
+}catch(error){problems.push(cur+' suite exception '+(error.stack||error));}
+finally{await browser.close();}
 await fs.mkdir(path.join(root,'.build/studio'),{recursive:true});
-const report={passed:problems.length===0,checks,resources:list.length,thumbs:THUMBS,problems};await fs.writeFile(path.join(root,'.build/studio/qa-report.json'),JSON.stringify(report,null,2));
+const report={passed:problems.length===0,checks,resources:list.length,unexpectedDownloads,thumbs:THUMBS,problems};await fs.writeFile(path.join(root,'.build/studio/qa-report.json'),JSON.stringify(report,null,2));
 console.log(JSON.stringify({passed:report.passed,checks,resources:list.length,problems:problems.slice(0,40)},null,1));process.exit(problems.length?1:0);

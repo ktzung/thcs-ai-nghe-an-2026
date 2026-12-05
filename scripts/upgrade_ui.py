@@ -19,12 +19,12 @@ def section(page, *, id=None, cls=None):
 def header(prefix='',active=''):
     nav=[
         ('khoa-hoc.html','Khóa học','course'),
-        ('studio/','Studio 13 môn','studio'),
+        ('studio/','Studio đa cấp','studio'),
         ('truc-quan/','Trực quan','visual'),
         ('mon-hoc/','Mẫu Word/PPT','subjects'),
         ('hoc-lieu.html','Tài liệu & Prompt','resources'),
         ('khao-sat.html','Khảo sát','survey'),
-        ('de-thi/','Đề thi','exam'),
+        ('kiem-tra-cuoi-khoa/','Kiểm tra cuối khóa','exam'),
     ]
     mark='<svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M5 9c7-2 12-1 17 3 5-4 10-5 17-3v27c-7-2-12-1-17 3-5-4-10-5-17-3V9Z" stroke="currentColor" stroke-width="2.3"/><path d="M22 12v27M10 18h7m10 0h7M10 24h7m10 0h7" stroke="currentColor" stroke-width="2"/><circle cx="35" cy="8" r="6" fill="#e3b968" stroke="white" stroke-width="2"/></svg>'
     links=''.join(f'<a href="{prefix+p}" {"aria-current=\"page\"" if active==key else ""} data-online="{BASE+p}" {"data-local-subjects" if key=="subjects" else ""}>{label}</a>' for p,label,key in nav)

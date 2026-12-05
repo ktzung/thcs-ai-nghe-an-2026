@@ -6,7 +6,7 @@ dict(id='LAB21',flag=True,t='Chọn vật liệu làm khung giá sách',en='Mate
  pre='Tính chất cơ bản của vật liệu.',mis=['Vật liệu bền nhất luôn là tốt nhất.','Chi phí không quan trọng ở thiết kế học sinh.'],dfc='Đánh đổi giữa các tiêu chí.',
  ped='Thiết kế kĩ thuật; ra quyết định đa tiêu chí; học qua dự án.',evid='Bảng tiêu chí và lí do chọn.',
  dom='Bốn phương án: gỗ ép (MDF), tre, ống nhựa PVC, thép hộp. Tiêu chí: độ bền chịu tải, chi phí, dễ gia công ở trường, thân thiện môi trường, an toàn khi gia công. Điểm 1–5 là điểm minh họa cho thảo luận, không phải số liệu đo; giáo viên điều chỉnh theo vật liệu địa phương và điều kiện xưởng.',
- concept='Một dự án nhỏ ở xưởng trường: nhóm chọn vật liệu cho khung giá sách mini.',struct=['Năm tiêu chí','Bốn vật liệu','Trọng số','Bảng điểm chỉnh được','Độ nhạy'],visual='Xưởng thiết kế kĩ thuật: bảng cam đồng.',interact='Kéo trọng số, chỉnh điểm.',out='HTML tự chứa.',cons='An toàn gia công đặt thành một tiêu chí riêng.',
+ concept='Một dự án nhỏ ở xưởng trường: nhóm chọn vật liệu cho khung giá sách mini.',struct=['Năm tiêu chí','Bốn vật liệu','Trọng số','Bảng điểm chỉnh được','Độ nhạy'],visual='Xưởng thiết kế kĩ thuật: bảng cam đồng.',interact='Kéo trọng số, chỉnh điểm.',out='sản phẩm Web.',cons='An toàn gia công đặt thành một tiêu chí riêng.',
  chk=['Điểm được giải thích bằng lí do.','Có tiêu chí an toàn.'],refine=['Thêm chi phí cụ thể bằng đồng.','Thêm vật liệu tái chế.'],
  vars=[('sanpham','Sản phẩm','khung giá sách mini'),('vatlieu','Vật liệu','gỗ ép, tre, PVC, thép hộp')],
  before='Hỏi: “Vật liệu nào bền nhất? Có phải luôn tốt nhất?”.',during='Nhóm đặt trọng số theo nhu cầu riêng của nhóm và chọn vật liệu.',after='Viết một câu: “Chúng tôi chọn… vì… dù…”.',
