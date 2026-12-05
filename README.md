@@ -4,15 +4,15 @@ Website học liệu cho chương trình **Phát triển năng lực số và s�
 
 **Website:** [ktzung.github.io/thcs-ai-nghe-an-2026](https://ktzung.github.io/thcs-ai-nghe-an-2026/).
 
-## Bản cập nhật 06/12/2026 · đã kiểm định, chờ cập nhật GitHub Pages
+## Bản cập nhật 06/12/2026 · đã phát hành
 
-Đây là trạng thái của bản ứng viên trong checkout. Lập trình, kiểm thử và review đã hoàn tất; dịch vụ bài thi có lưu kết quả đã triển khai Site version13 (game version4). Quét bí mật cuối, commit/push và cập nhật GitHub Pages còn chờ. Các đường dẫn dưới đây là đích sử dụng của bản cập nhật, chưa phải biên nhận triển khai.
+GitHub Pages đã phát hành commit [`e74f58f`](https://github.com/ktzung/thcs-ai-nghe-an-2026/commit/e74f58f51e32747ef7b09c72f53953f4692d281a) thành công lúc **00:52:45 ngày 06/12/2026 (UTC+7)**; [run 47550309355](https://github.com/ktzung/thcs-ai-nghe-an-2026/actions/runs/47550309355) và Pages build `1435144681` cùng xác nhận đúng SHA. Kiểm tra live lúc 00:53:07 đối chiếu **26 đường dẫn/tệp chính**, đều HTTP 200 và khớp SHA-256 với bản đã kiểm định. Dịch vụ bài thi có lưu kết quả đã triển khai **Site version 13 / game version 4** riêng biệt.
 
 | Phân hệ | Nội dung và cách sử dụng |
 | --- | --- |
 | [Studio đa cấp](https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/) | **161 tài nguyên / 14 nhóm / 21 kiểu sản phẩm**: Mầm non 8, Tiểu học 14, THCS 124, THPT 15. Hợp nhất 124 mẫu hiện hành, gồm STEM, với 37 mẫu đa cấp. Mỗi sản phẩm có 7 tab; phần tự kiểm có ngân hàng **12–22 câu**, **8 câu/lượt**. |
 | [Kiểm tra cuối khóa](https://ktzung.github.io/thcs-ai-nghe-an-2026/kiem-tra-cuoi-khoa/) | Ngân hàng nguồn **120 câu / 20 câu mỗi chuyên đề**; 119 trắc nghiệm và 1 từ khóa. Ôn tổng hợp mặc định **36 câu, 6 câu/chuyên đề**, điểm **100**, trộn câu và phương án; giải thích, xem lại, làm lại và lưu nháp trong trình duyệt. **Lượt ôn cục bộ chưa gửi kết quả cho giảng viên.** |
-| [Bài thi có lưu kết quả](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#olympia) | Dịch vụ native riêng: **20 câu / 4 vòng / tối đa 400 điểm**. Bản ứng viên dùng game version 4; giữ snapshot 47 câu v3 và cách chấm theo phiên bản để bảo toàn lượt cũ. Giới hạn lượt, khóa/mở và dữ liệu lớp tiếp tục theo dịch vụ này. |
+| [Bài thi có lưu kết quả](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#olympia) | Dịch vụ native riêng: **20 câu / 4 vòng / tối đa 400 điểm**. Bản đã triển khai dùng game version 4; giữ snapshot 47 câu v3 và cách chấm theo phiên bản để bảo toàn lượt cũ. Giới hạn lượt, khóa/mở và dữ liệu lớp tiếp tục theo dịch vụ này. |
 | [Đề thực hành theo môn](https://ktzung.github.io/thcs-ai-nghe-an-2026/de-thi/) | Giữ nguyên nhiệm vụ sản phẩm thực hành. Lối vào tổng kết ở hero và điều hướng đã được sửa sang `/kiem-tra-cuoi-khoa/`, không còn dẫn nhầm tới đề thực hành. |
 | [Web Slide](https://ktzung.github.io/thcs-ai-nghe-an-2026/bai-giang/) | Bộ chuẩn 6 chuyên đề, **132 slide nội dung / 140 màn hình**; đủ **72 mapping lesson–slide** cho tham chiếu câu hỏi. Giữ 13 bộ đọc tài liệu theo môn và **25 mô hình SVG** đã cập nhật, không hạ về bản cũ. |
 
@@ -31,11 +31,11 @@ python3 -m http.server 8765 --directory docs
 
 Mở [bản xem cục bộ](http://localhost:8765/). Thứ tự **Studio → kiểm tra cuối khóa → finalizer trực tuyến** là bắt buộc vì các bộ dựng cùng cập nhật lối vào. Sinh lại hai lần với cùng nguồn đã được đối chiếu đầu ra ổn định; không chạy các bộ dựng song song trên cùng checkout. Chi tiết vận hành và bước phát hành tại [docs/deployment.md](docs/deployment.md).
 
-## Kết quả kiểm định bản ứng viên
+## Kết quả kiểm định bản phát hành
 
-**8.219 kiểm tra PASS**: Studio 6.296, đa cấp 1.358, kiểm tra cuối khóa 565. Các lượt kiểm không ghi nhận lỗi JavaScript, tải tệp ngoài dự kiến hoặc POST kết quả lên production. Kiểm nội dung native xác nhận 120 câu, **357 phản hồi phương án nhiễu**, 287 tham chiếu, quy tắc tối đa 400 điểm và bảo toàn cách chấm V1–V3. Review: **READY**. Đây là kiểm định nội dung và hành vi phần mềm, không phải số liệu hiệu quả học tập.
+**8.224 kiểm tra PASS**: Studio 6.296, đa cấp 1.358, kiểm tra cuối khóa 570. Các lượt kiểm không ghi nhận lỗi JavaScript, tải tệp ngoài dự kiến hoặc POST kết quả lên production. Kiểm nội dung native xác nhận 120 câu, **357 phản hồi phương án nhiễu**, 287 tham chiếu, quy tắc tối đa 400 điểm và bảo toàn cách chấm V1–V3. Review: **READY**. Đây là kiểm định nội dung và hành vi phần mềm, không phải số liệu hiệu quả học tập.
 
-Bằng chứng cục bộ nằm ở `.build/studio/qa-report.json`, `.build/studio/all-levels-report.json`, `.build/assessment/qa-course-report.json`; ngân hàng và mapping nguồn tại `scripts/assessment/`. [Kế hoạch](plans/2026-12-06-course-assessment/plan.md) còn mở đến khi có biên nhận xuất bản đúng commit; [nhật ký quyết định](docs/journals/2026-12-06-course-assessment.md) ghi ba quyết định duy trì.
+Bằng chứng cục bộ nằm ở `.build/studio/qa-report.json`, `.build/studio/all-levels-report.json`, `.build/assessment/qa-course-report.json`; ngân hàng và mapping nguồn tại `scripts/assessment/`. Quét bí mật trên 666 tệp thay đổi, gồm 91 tệp mới, và kiểm phạm vi staging đã PASS. [Kế hoạch](plans/2026-12-06-course-assessment/plan.md) hoàn tất theo biên nhận xuất bản đúng commit; [nhật ký quyết định](docs/journals/2026-12-06-course-assessment.md) ghi ba quyết định duy trì. Điều hướng thẻ chính và menu đã được kiểm lại trên bản phát hành `e74f58f`; đề thực hành giữ lối vào riêng. Chỉnh khoảng trắng cuối trong nhãn câu hỏi ở commit [`e998b58`](https://github.com/ktzung/thcs-ai-nghe-an-2026/commit/e998b58) giữ nguyên ngân hàng và JavaScript, với đầu ra dựng lại ổn định.
 
 Các tệp câu hỏi phiên bản cũ trong `scripts/assessment/` là nguồn đối chiếu có thể xem trong repository; chúng không được chép vào Pages và không phải ngân hàng bí mật. Kết quả học viên thực sự lưu trong cơ sở dữ liệu riêng của native Site, không nằm trong repository.
 

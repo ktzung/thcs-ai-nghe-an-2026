@@ -2,15 +2,15 @@
 
 Platform: GitHub Pages, repository `ktzung/thcs-ai-nghe-an-2026`; branch `main`, published directory `/docs`. The recorded survey and Olympia service is a separate ChatGPT Site. Static files have no runtime API secret.
 
-## Current release candidate · 6 December 2026
+## Published release · 6 December 2026
 
-**Implementation, local tests and review are complete; publication is pending.** Final secret scan, commit/push, native Site publication and a matching-commit Pages receipt remain release gates. The URLs here identify intended destinations; they do not assert that this candidate is live.
+**Published and verified.** GitHub Pages built commit `e74f58f51e32747ef7b09c72f53953f4692d281a` successfully at `2026-12-05T17:52:45Z` (6 December, 00:52:45 UTC+7). The matching Pages receipt and 26-path live SHA-256 comparison are recorded below. The recorded assessment service independently deployed Site version 13 / game version 4.
 
 | Entry | Contract |
 | --- | --- |
 | [Studio](https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/) | 161 resources / 14 groups / 21 product types; levels `mn=8`, `th=14`, `thcs=124`, `thpt=15`. Preserve the latest 124-resource set including STEM and add the 37 all-level resources. Seven tabs per product, with a 12–22-question assessment pool and 8 questions per round. |
 | [Course knowledge check](https://ktzung.github.io/thcs-ai-nghe-an-2026/kiem-tra-cuoi-khoa/) | Source bank: 120 questions, 20 per module, comprising 119 MCQs and one keyword. The static practice UI uses the 119 MCQs; its default round balances 36 questions at six per module and scores out of 100. Drafts, answers and review stay browser-local; practice is not a submitted class result. |
-| [Recorded Olympia](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#olympia) | Separate native service: 20 questions in four rounds, maximum 400 points. Candidate game version 4 freezes the 47-question v3 bank for historic attempts; keep version-specific grading, records, access rules and attempt limits. |
+| [Recorded Olympia](https://nghe-an-hoc-lieu-so-2026.hieu-ta-chi-7423.chatgpt.site/#olympia) | Separate native service: 20 questions in four rounds, maximum 400 points. Deployed game version 4 freezes the 47-question v3 bank for historic attempts; keep version-specific grading, records, access rules and attempt limits. |
 | [Practical assignments](https://ktzung.github.io/thcs-ai-nghe-an-2026/de-thi/) | Preserve the subject product briefs. The homepage hero and shared navigation now target the knowledge-check route; practical assignments remain separately linked. |
 | [Primary Web slides](https://ktzung.github.io/thcs-ai-nghe-an-2026/bai-giang/) | Preserve all 132 canonical content slides / 140 viewer screens, 72 lesson mappings, 13 document readers and the current 25 SVG models. |
 
@@ -54,23 +54,34 @@ Set `PLAYWRIGHT_MODULE` and `BROWSER_EXECUTABLE` to the local Playwright module 
 | --- | --- |
 | `.build/studio/qa-report.json` | PASS, 6,296 checks across 161 resources; zero unexpected downloads. |
 | `.build/studio/all-levels-report.json` | PASS, 1,358 checks; zero page errors, failed local assets or downloads. |
-| `.build/assessment/qa-course-report.json` | PASS, 565 checks over 119 practice MCQs sourced from 120 authored questions; zero errors or non-GET requests. Recorded-service navigation was intercepted, with no production result submission. |
+| `.build/assessment/qa-course-report.json` | PASS, 570 checks over 119 practice MCQs sourced from 120 authored questions; zero errors or non-GET requests. Recorded-service navigation was intercepted, with no production result submission. |
 | Native content and scoring review | PASS: 120 questions, 357 wrong-option feedback entries, 287 references, 400-point rules and V1–V3 grading/data preservation. |
 
-The combined browser count is **8,219 PASS**. Code review is **READY**. These receipts cover implementation and regression behavior, not classroom effectiveness. They do not replace the pending deployment receipt.
+The combined browser count is **8,224 PASS**. Code review is **READY**. These receipts cover implementation and regression behavior, not classroom effectiveness. Public deployment is established separately by the receipts below.
 
-## Remaining release gates
+Browser smoke also opened the live Studio preschool example with seven tabs, its eight-question assessment and reset/new-round controls; the knowledge check displayed a question, explanatory feedback and Web Slide references. The native version-4 intake opened without a production attempt.
 
-1. Scan the final diff for secrets and confirm only intended release files are staged; keep QA receipts and historical comparison snapshots out of Pages assets, and never stage credentials.
-2. Commit the verified source, push the intended `main:/docs` release, and publish the corresponding native Site candidate through its service workflow. Preserve native records and settings.
-3. Inspect `gh api repos/ktzung/thcs-ai-nghe-an-2026/pages/builds/latest` until the build succeeds and its commit equals the pushed release SHA.
-4. Smoke-test the live homepage links, knowledge check, Studio, canonical slides and recorded-service navigation without creating a production attempt or sending test results. Record the exact deployed commit before declaring publication complete.
+The final production browser smoke clicked both the prominent homepage card and the menu knowledge-check entry: each opened a visible question with four options; starting a new round displayed question 1/36.
+
+## Release receipts
+
+| Gate | Evidence |
+| --- | --- |
+| Final scope and secret scan | PASS across 666 changed files, including 91 untracked files; staged bytes matched the scanned files. No credentials, learner results, private build outputs or new native server code were staged. `git diff --cached --check` passed. |
+| Source and fast-forward push | Implementation [`5aebd82`](https://github.com/ktzung/thcs-ai-nghe-an-2026/commit/5aebd820ddc800bb7f6439b5155c54bde54e76d1); release tip `e74f58f51e32747ef7b09c72f53953f4692d281a`, pushed to `main` without rewriting history. |
+| GitHub Pages | [Actions run 47550309355](https://github.com/ktzung/thcs-ai-nghe-an-2026/actions/runs/47550309355) succeeded; [Pages build 1435144681](https://api.github.com/repos/ktzung/thcs-ai-nghe-an-2026/pages/builds/1435144681) is `built` at the exact release SHA, updated `2026-12-05T17:52:45Z`. |
+| Live files | At `2026-12-05T17:53:07Z`, all 26 checked paths returned HTTP 200 and matched committed SHA-256 bytes: homepage, knowledge-check HTML/bank/JS/CSS, Studio catalog and engines/assessment/workbench, STEM and preschool examples/preview, visual model assets, primary slides and the online-only guard. Live catalog: 161 resources / 14 groups / 21 types. |
+| Recorded assessment service | Site version 13: `DEPLOY SUCCEEDED`, source prefix `bb9acd64`; production footer `olympia-4`, 20 questions / 400 points. Anonymous admin-data and game-admin probes remained denied (401 / 403); public policy returned 200. Existing records and settings were retained; no production test result was submitted. |
+| Final entry-point correction | [`e74f58f`](https://github.com/ktzung/thcs-ai-nghe-an-2026/commit/e74f58f51e32747ef7b09c72f53953f4692d281a) routes the prominent homepage card to visible knowledge questions, preserves the separate practical link and aligns navigation `href`/`data-online`. Enhanced course QA passed 570 checks. |
+| Final copy corrections | [`e998b58`](https://github.com/ktzung/thcs-ai-nghe-an-2026/commit/e998b58) corrects four spacing issues in labels/templates. Two rebuilds produced stable output; bank version `4479b87263f18bb8`, JavaScript and CSS were unchanged. |
+
+For future releases, repeat the scope/secret scan and matching-commit Pages check, then verify live files without creating production attempts. Keep QA receipts private, historic comparison snapshots outside Pages assets and native records/settings intact.
 
 Rollback uses a new revert commit, not history rewriting. Keep the latest STEM/all-level union, old learning URLs and version-specific question banks when diagnosing a release; do not replace them wholesale with older source snapshots.
 
 ## Historical deployment notes · superseded where stated above
 
-The following sections preserve previous build and release history. Older downloads, print/export instructions, resource counts and offline checks apply to those historical releases only. The current rebuild order, online-only sharing contract and pending publication state above take precedence.
+The following sections preserve previous build and release history. Older downloads, print/export instructions, resource counts and offline checks apply to those historical releases only. The current rebuild order, online-only sharing contract and release receipts above take precedence.
 
 Platform: GitHub Pages, repository `ktzung/thcs-ai-nghe-an-2026`.
 
