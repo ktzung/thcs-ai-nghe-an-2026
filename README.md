@@ -6,6 +6,8 @@ Website học liệu cho chương trình **Phát triển năng lực số và s�
 
 ## Bản hiện hành · khảo sát V3 và bài tổng kết 200 câu
 
+Đã phát hành lên GitHub Pages: [`f3c00c0`](https://github.com/ktzung/thcs-ai-nghe-an-2026/commit/f3c00c0fba3dd5aa47c4211d2f63fbb37384f361), [run 47584233606](https://github.com/ktzung/thcs-ai-nghe-an-2026/actions/runs/47584233606) thành công, Pages xác nhận đúng SHA lúc **06:47:36 ngày 06/12/2026 (UTC+7)**. Đã đối chiếu **10/10 tệp live** HTTP 200 và SHA-256 khớp bản đã kiểm. Dịch vụ bài 200 câu triển khai **Site version 14** riêng; khảo sát **Site version 6 / phiếu 3.0**.
+
 Khảo sát mới V3 đã phát hành ở dịch vụ hiện có: **53 câu đầu vào, 4 phần, dùng cho mọi cấp học**, khai báo họ tên/đơn vị/lớp/cấp học và không cần đăng nhập ChatGPT. Trang quản lý giữ dữ liệu V1/V2, lọc lớp/cấp học và xuất CSV/Excel/PDF riêng cho giảng viên.
 
 Bài tổng kết được nâng lên **đủ 200 câu mỗi lượt**, 34–34–33–33–33–33 theo 6 chuyên đề. Máy chủ lưu từng câu và chỉ cho nộp khi đã trả lời đủ 200; tối đa **400 điểm**. Phần ôn tập mặc định 200 câu, có thể chọn lượt ngắn; lượt ôn cục bộ quy đổi 100 điểm và chưa gửi thống kê. Có 200 lời giải, **600 giải thích phương án nhiễu** và 367 liên kết bài học.
