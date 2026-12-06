@@ -1,0 +1,4735 @@
+{
+  "schemaVersion": 1,
+  "profiles": [
+    {
+      "id": "toan-th-5",
+      "subject": "Toán",
+      "level": "Tiểu học",
+      "grade": "5",
+      "title": "Toán · Tiểu học lớp 5",
+      "topics": [
+        {
+          "id": "toan-th-5-so",
+          "title": "Phân số và số thập phân"
+        },
+        {
+          "id": "toan-th-5-hinh-do",
+          "title": "Đo lường và hình học"
+        }
+      ],
+      "subjectKey": "toan"
+    },
+    {
+      "id": "ngu-van-thcs-8",
+      "subject": "Ngữ văn",
+      "level": "THCS",
+      "grade": "8",
+      "title": "Ngữ văn · THCS lớp 8",
+      "topics": [
+        {
+          "id": "ngu-van-thcs-8-doc",
+          "title": "Đọc hiểu ngữ liệu tự biên soạn"
+        },
+        {
+          "id": "ngu-van-thcs-8-viet",
+          "title": "Tiếng Việt và viết đoạn"
+        }
+      ],
+      "subjectKey": "ngu-van"
+    },
+    {
+      "id": "khtn-thcs-6",
+      "subject": "Khoa học tự nhiên",
+      "level": "THCS",
+      "grade": "6",
+      "title": "Khoa học tự nhiên · THCS lớp 6",
+      "topics": [
+        {
+          "id": "khtn-thcs-6-chat",
+          "title": "Chất, hỗn hợp và chuyển thể"
+        },
+        {
+          "id": "khtn-thcs-6-song",
+          "title": "Tế bào và thế giới sống"
+        }
+      ],
+      "subjectKey": "khoa-hoc-tu-nhien"
+    },
+    {
+      "id": "tieng-anh-thpt-10",
+      "subject": "Tiếng Anh",
+      "level": "THPT",
+      "grade": "10",
+      "title": "Tiếng Anh · THPT lớp 10",
+      "topics": [
+        {
+          "id": "tieng-anh-thpt-10-community",
+          "title": "Everyday life and community"
+        },
+        {
+          "id": "tieng-anh-thpt-10-learning",
+          "title": "Learning and clear communication"
+        }
+      ],
+      "subjectKey": "tieng-anh"
+    },
+    {
+      "id": "tin-hoc-thpt-10",
+      "subject": "Tin học",
+      "level": "THPT",
+      "grade": "10",
+      "title": "Tin học · THPT lớp 10",
+      "topics": [
+        {
+          "id": "tin-hoc-thpt-10-du-lieu",
+          "title": "Thông tin, dữ liệu và an toàn số"
+        },
+        {
+          "id": "tin-hoc-thpt-10-thuat-toan",
+          "title": "Thuật toán và kiểm thử"
+        }
+      ],
+      "subjectKey": "tin-hoc"
+    },
+    {
+      "id": "gv-mam-non",
+      "subject": "Nghiệp vụ Mầm non",
+      "level": "Mầm non",
+      "grade": "Giáo viên",
+      "title": "Nghiệp vụ giáo viên Mầm non · tình huống chuyên môn",
+      "topics": [
+        {
+          "id": "gv-mam-non-quan-sat",
+          "title": "Quan sát và hỗ trợ trẻ qua chơi"
+        },
+        {
+          "id": "gv-mam-non-to-chuc",
+          "title": "Tổ chức hoạt động và phối hợp gia đình"
+        }
+      ],
+      "subjectKey": "nghiep-vu-mam-non"
+    }
+  ],
+  "questions": [
+    {
+      "id": "toan-th-5-so-tn01",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "NB",
+      "text": "Phân số nào bằng 3/4?",
+      "options": [
+        "6/8",
+        "6/12",
+        "3/8",
+        "9/16"
+      ],
+      "correctIndex": 0,
+      "answer": "6/8",
+      "explanation": "Nhân cả tử và mẫu của 3/4 với 2 được 6/8. 6/12 bằng 1/2; 3/8 và 9/16 có giá trị khác 3/4.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tn02",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "NB",
+      "text": "Trong số thập phân 2,407, chữ số 4 ở hàng nào?",
+      "options": [
+        "Hàng phần nghìn",
+        "Hàng phần mười",
+        "Hàng đơn vị",
+        "Hàng phần trăm"
+      ],
+      "correctIndex": 1,
+      "answer": "Hàng phần mười",
+      "explanation": "Chữ số đầu tiên sau dấu phẩy ở hàng phần mười. Trong 2,407, các chữ số 4, 0, 7 lần lượt ở hàng phần mười, phần trăm, phần nghìn.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tn03",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "NB",
+      "text": "Số 0,6 viết thành phân số thập phân là phương án nào?",
+      "options": [
+        "60/10",
+        "1/6",
+        "6/10",
+        "6/100"
+      ],
+      "correctIndex": 2,
+      "answer": "6/10",
+      "explanation": "0,6 là sáu phần mười nên bằng 6/10. Những phân số còn lại lần lượt bằng 0,06; 6; 6.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tn04",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "NB",
+      "text": "Khi cộng hai phân số khác mẫu, cách đưa về phép cộng đã học là gì?",
+      "options": [
+        "Cộng hai tử rồi cộng hai mẫu",
+        "Giữ tử của phân số lớn hơn rồi cộng hai mẫu",
+        "Nhân hai tử và giữ nguyên một mẫu",
+        "Quy đồng mẫu số rồi cộng các tử và giữ mẫu chung"
+      ],
+      "correctIndex": 3,
+      "answer": "Quy đồng mẫu số rồi cộng các tử và giữ mẫu chung",
+      "explanation": "Quy đồng tạo các phần cùng đơn vị để cộng. Cộng mẫu hoặc chọn tùy ý một tử không bảo toàn giá trị phép cộng.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tn05",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "TH",
+      "text": "Nhận định nào giải thích đúng vì sao 0,7 lớn hơn 0,65?",
+      "options": [
+        "0,7 = 0,70 và 70 phần trăm lớn hơn 65 phần trăm",
+        "7 nhỏ hơn 65 nên 0,7 lớn hơn 0,65",
+        "Số có ít chữ số sau dấu phẩy luôn lớn hơn",
+        "0,7 có chữ số 7 ở hàng phần trăm"
+      ],
+      "correctIndex": 0,
+      "answer": "0,7 = 0,70 và 70 phần trăm lớn hơn 65 phần trăm",
+      "explanation": "Viết 0,7 thành 0,70 giúp so sánh cùng hàng. Không thể so riêng 7 với 65 hoặc chỉ đếm số chữ số; chữ số 7 nằm ở hàng phần mười.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tn06",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "TH",
+      "text": "Kết quả của 5/6 − 1/3 là bao nhiêu?",
+      "options": [
+        "2/3",
+        "1/2",
+        "4/3",
+        "1/6"
+      ],
+      "correctIndex": 1,
+      "answer": "1/2",
+      "explanation": "1/3 = 2/6 nên 5/6 − 2/6 = 3/6 = 1/2. Trừ trực tiếp mẫu hoặc quy đồng sai dẫn tới các kết quả khác; 4/3, 1/6 và 2/3 đều không bằng hiệu đã cho.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tn07",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "TH",
+      "text": "Tổng 3,5 + 0,48 bằng bao nhiêu?",
+      "options": [
+        "3,548",
+        "8,3",
+        "3,98",
+        "3,53"
+      ],
+      "correctIndex": 2,
+      "answer": "3,98",
+      "explanation": "Viết 3,5 = 3,50 rồi cộng theo từng hàng được 3,98. Ghép chữ số hoặc đặt các hàng không thẳng nhau làm sai giá trị.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tn08",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "VD",
+      "text": "Bình có 1,5 lít nước. Lan rót ra 0,35 lít rồi 0,4 lít. Bình còn bao nhiêu lít?",
+      "options": [
+        "0,35 lít",
+        "1,25 lít",
+        "2,25 lít",
+        "0,75 lít"
+      ],
+      "correctIndex": 3,
+      "answer": "0,75 lít",
+      "explanation": "Lượng đã rót là 0,35 + 0,4 = 0,75 lít; còn 1,5 − 0,75 = 0,75 lít. Cộng vào lượng ban đầu hoặc bỏ một lần rót là không đúng tình huống.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tn09",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "VD",
+      "text": "Lớp có 35 học sinh; 2/5 số học sinh tham gia đội trồng cây. Đội có bao nhiêu học sinh?",
+      "options": [
+        "14 học sinh",
+        "7 học sinh",
+        "21 học sinh",
+        "70 học sinh"
+      ],
+      "correctIndex": 0,
+      "answer": "14 học sinh",
+      "explanation": "Một phần năm của 35 là 7; hai phần năm là 7 × 2 = 14. 7 mới là một phần; 21 là phần còn lại; 70 chưa chia theo mẫu số.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tn10",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TN",
+      "level": "VD",
+      "text": "Dải ruy băng dài 2,4 m. Mai dùng 3/4 chiều dài dải. Phần chưa dùng dài bao nhiêu?",
+      "options": [
+        "1,6 m",
+        "0,6 m",
+        "1,8 m",
+        "0,8 m"
+      ],
+      "correctIndex": 1,
+      "answer": "0,6 m",
+      "explanation": "Phần chưa dùng bằng 1/4 chiều dài: 2,4 : 4 = 0,6 m. 1,8 m là phần đã dùng, không phải phần còn lại.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tl01",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TL",
+      "level": "NB",
+      "text": "Viết 0,375 thành phân số thập phân, nêu ý nghĩa của mẫu số rồi rút gọn phân số đó.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "0,375 = 375/1000 vì có 375 phần nghìn. Chia cả tử và mẫu cho 125 được 3/8.",
+      "explanation": "Ba chữ số sau dấu phẩy xác định đơn vị phần nghìn. Rút gọn phải chia cả tử và mẫu cho cùng một số khác 0.",
+      "rubric": [
+        {
+          "criterion": "Viết đúng phân số 375/1000.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích đúng đơn vị phần nghìn hoặc mẫu 1000.",
+          "weight": 1
+        },
+        {
+          "criterion": "Rút gọn đúng thành 3/8.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tl02",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TL",
+      "level": "TH",
+      "text": "Một bạn nói: 0,8 bé hơn 0,75 vì 8 bé hơn 75. Em hãy sửa kết luận và giải thích bằng cách viết hai số có cùng số chữ số sau dấu phẩy.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Kết luận đúng là 0,8 > 0,75. Ta có 0,8 = 0,80; so sánh 80 phần trăm với 75 phần trăm thì 80 lớn hơn 75.",
+      "explanation": "Thêm chữ số 0 tận cùng phần thập phân không đổi giá trị. Cần so các hàng tương ứng, không so hai chuỗi chữ số tách khỏi vị trí.",
+      "rubric": [
+        {
+          "criterion": "Viết đúng 0,8 = 0,80.",
+          "weight": 1
+        },
+        {
+          "criterion": "Kết luận đúng 0,8 > 0,75.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích so sánh cùng hàng, không chỉ dựa vào 8 và 75.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tl03",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TL",
+      "level": "TH",
+      "text": "Tính 7/8 − 1/4 và giải thích vì sao cần đưa hai phân số về cùng mẫu.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "1/4 = 2/8; 7/8 − 2/8 = 5/8. Cùng mẫu giúp hai phân số biểu thị các phần có cùng kích thước để trừ số phần.",
+      "explanation": "Không trừ mẫu số; mẫu chung biểu thị đơn vị phần được dùng trong phép trừ.",
+      "rubric": [
+        {
+          "criterion": "Quy đồng đúng 1/4 = 2/8.",
+          "weight": 1
+        },
+        {
+          "criterion": "Tính đúng kết quả 5/8.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích đúng ý nghĩa cùng đơn vị phần.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tl04",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TL",
+      "level": "VD",
+      "text": "Một lớp có 40 bạn, 3/5 số bạn chọn trồng rau, các bạn còn lại chọn trồng hoa. Tính số bạn của mỗi nhóm và kiểm tra bằng tổng hai nhóm.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Nhóm rau: 40 : 5 × 3 = 24 bạn. Nhóm hoa: 40 − 24 = 16 bạn. Kiểm tra: 24 + 16 = 40 bạn.",
+      "explanation": "Phân số áp dụng cho tổng số 40 bạn; hai nhóm không trùng và gồm toàn bộ lớp theo đề.",
+      "rubric": [
+        {
+          "criterion": "Tính đúng 24 bạn trồng rau.",
+          "weight": 1
+        },
+        {
+          "criterion": "Tính đúng 16 bạn trồng hoa.",
+          "weight": 1
+        },
+        {
+          "criterion": "Kiểm tra đúng tổng 40 và ghi đơn vị bạn.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-so-tl05",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-so",
+      "type": "TL",
+      "level": "VD",
+      "text": "Có 4,5 kg gạo. Chia vào 4 túi, mỗi túi 0,75 kg; phần còn lại để trong hộp. Tính lượng gạo trong hộp và kiểm tra kết quả.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Bốn túi có 0,75 × 4 = 3 kg. Hộp có 4,5 − 3 = 1,5 kg. Kiểm tra 3 + 1,5 = 4,5 kg.",
+      "explanation": "Phải tính tổng lượng đã chia rồi mới lấy lượng ban đầu trừ đi.",
+      "rubric": [
+        {
+          "criterion": "Tính đúng 3 kg trong bốn túi.",
+          "weight": 1
+        },
+        {
+          "criterion": "Tính đúng 1,5 kg còn lại.",
+          "weight": 1
+        },
+        {
+          "criterion": "Kiểm tra đúng bằng phép cộng và ghi đơn vị kg.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn01",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "NB",
+      "text": "Một mét vuông bằng bao nhiêu xentimét vuông?",
+      "options": [
+        "100 000 cm²",
+        "10 000 cm²",
+        "100 cm²",
+        "1 000 cm²"
+      ],
+      "correctIndex": 1,
+      "answer": "10 000 cm²",
+      "explanation": "1 m = 100 cm nên diện tích hình vuông cạnh 1 m là 100 × 100 = 10 000 cm²; không dùng hệ số đổi độ dài cho diện tích.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn02",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "NB",
+      "text": "Công thức tính diện tích tam giác có độ dài đáy a và chiều cao tương ứng h là gì?",
+      "options": [
+        "(a + h) : 2",
+        "a × 2 + h × 2",
+        "a × h : 2",
+        "a × h"
+      ],
+      "correctIndex": 2,
+      "answer": "a × h : 2",
+      "explanation": "Diện tích tam giác bằng một nửa tích đáy và chiều cao tương ứng. a × h là diện tích hình chữ nhật có cùng đáy và chiều cao.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn03",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "NB",
+      "text": "Khối hộp chữ nhật có bao nhiêu mặt?",
+      "options": [
+        "4 mặt",
+        "8 mặt",
+        "12 mặt",
+        "6 mặt"
+      ],
+      "correctIndex": 3,
+      "answer": "6 mặt",
+      "explanation": "Khối hộp chữ nhật có ba cặp mặt đối diện, tổng cộng sáu mặt. 8 là số đỉnh; 12 là số cạnh.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn04",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "NB",
+      "text": "Đơn vị nào đo thể tích?",
+      "options": [
+        "cm³",
+        "cm",
+        "cm²",
+        "kg"
+      ],
+      "correctIndex": 0,
+      "answer": "cm³",
+      "explanation": "cm³ đo số khối lập phương đơn vị cạnh 1 cm. cm đo độ dài, cm² đo diện tích, kg đo khối lượng.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn05",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "TH",
+      "text": "Hình chữ nhật dài 8 cm, rộng 5 cm có chu vi bao nhiêu?",
+      "options": [
+        "80 cm",
+        "26 cm",
+        "40 cm",
+        "13 cm"
+      ],
+      "correctIndex": 1,
+      "answer": "26 cm",
+      "explanation": "Chu vi là tổng độ dài bốn cạnh: (8 + 5) × 2 = 26 cm. 40 là giá trị diện tích, phải kèm đơn vị cm².",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn06",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "TH",
+      "text": "Hình thang có hai đáy 6 cm và 10 cm, chiều cao 4 cm. Diện tích bằng bao nhiêu?",
+      "options": [
+        "40 cm²",
+        "16 cm²",
+        "32 cm²",
+        "64 cm²"
+      ],
+      "correctIndex": 2,
+      "answer": "32 cm²",
+      "explanation": "Diện tích bằng (6 + 10) × 4 : 2 = 32 cm². 64 chưa chia 2; chỉ dùng một đáy làm mất dữ kiện.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn07",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "TH",
+      "text": "Cùng một hình tròn, bán kính tăng gấp đôi. Chu vi thay đổi thế nào?",
+      "options": [
+        "Tăng gấp bốn",
+        "Không đổi",
+        "Giảm một nửa",
+        "Tăng gấp đôi"
+      ],
+      "correctIndex": 3,
+      "answer": "Tăng gấp đôi",
+      "explanation": "Chu vi C = 2 × r × π, nên tỉ lệ thuận với bán kính. Tăng gấp bốn là quan hệ của diện tích khi bán kính tăng gấp đôi.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn08",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "VD",
+      "text": "Một phòng dài 6 m, rộng 4 m được lát kín bằng gạch vuông cạnh 0,5 m. Bỏ qua mạch và hao hụt, cần bao nhiêu viên?",
+      "options": [
+        "96 viên",
+        "48 viên",
+        "24 viên",
+        "12 viên"
+      ],
+      "correctIndex": 0,
+      "answer": "96 viên",
+      "explanation": "Phòng có diện tích 24 m²; mỗi viên có diện tích 0,25 m². Số viên là 24 : 0,25 = 96; có thể kiểm bằng 12 hàng × 8 viên.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn09",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "VD",
+      "text": "Bể hình hộp chữ nhật dài 40 cm, rộng 25 cm, cao 30 cm. Nước sâu 20 cm. Thể tích nước là bao nhiêu?",
+      "options": [
+        "2 000 cm³",
+        "20 000 cm³",
+        "30 000 cm³",
+        "1 000 cm³"
+      ],
+      "correctIndex": 1,
+      "answer": "20 000 cm³",
+      "explanation": "Thể tích nước dùng chiều cao cột nước: 40 × 25 × 20 = 20 000 cm³. 30 000 cm³ là thể tích toàn bể khi đầy.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tn10",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TN",
+      "level": "VD",
+      "text": "Hai vườn hình chữ nhật cùng diện tích 24 m²: vườn A dài 6 m, rộng 4 m; vườn B dài 8 m, rộng 3 m. Vườn nào cần hàng rào dài hơn, không tính cổng?",
+      "options": [
+        "Vườn A dài hơn 2 m",
+        "Vườn B dài hơn 4 m",
+        "Vườn B dài hơn 2 m",
+        "Hai vườn cần hàng rào bằng nhau"
+      ],
+      "correctIndex": 2,
+      "answer": "Vườn B dài hơn 2 m",
+      "explanation": "Chu vi A là 20 m; B là 22 m. Cùng diện tích không buộc chu vi bằng nhau; B hơn A 2 m.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tl01",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TL",
+      "level": "NB",
+      "text": "Viết công thức tính thể tích hình hộp chữ nhật; nói rõ ba đại lượng và yêu cầu về đơn vị.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "V = a × b × h, với a là chiều dài, b là chiều rộng, h là chiều cao. Ba độ dài dùng cùng đơn vị; thể tích dùng đơn vị khối tương ứng.",
+      "explanation": "Các phép nhân đếm số khối đơn vị theo ba chiều của hình hộp.",
+      "rubric": [
+        {
+          "criterion": "Nêu đúng công thức V = a × b × h.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích đúng ba kích thước dài, rộng, cao.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu cùng đơn vị độ dài và đơn vị thể tích là đơn vị khối.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tl02",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TL",
+      "level": "TH",
+      "text": "Một bạn tính diện tích tam giác đáy 12 cm, cao 5 cm là 60 cm². Hãy chỉ ra bước thiếu và tính đúng.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Bạn đã tính 12 × 5 nhưng chưa chia 2. Diện tích đúng: 12 × 5 : 2 = 30 cm².",
+      "explanation": "Tam giác có diện tích bằng nửa hình chữ nhật có cùng đáy và chiều cao tương ứng.",
+      "rubric": [
+        {
+          "criterion": "Chỉ rõ thiếu phép chia 2.",
+          "weight": 1
+        },
+        {
+          "criterion": "Tính đúng 30 cm².",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích đúng quan hệ đáy–cao hoặc nửa hình chữ nhật.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tl03",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TL",
+      "level": "TH",
+      "text": "Đổi 2,3 m² ra dm² rồi giải thích vì sao không chỉ nhân với 10.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "1 m² = 100 dm² nên 2,3 m² = 230 dm². Vì 1 m = 10 dm ở mỗi chiều, diện tích phải nhân 10 × 10 = 100.",
+      "explanation": "Đơn vị diện tích tăng theo bình phương hệ số đổi độ dài.",
+      "rubric": [
+        {
+          "criterion": "Nêu đúng 1 m² = 100 dm².",
+          "weight": 1
+        },
+        {
+          "criterion": "Đổi đúng 230 dm².",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích đúng hai chiều tạo hệ số 100.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tl04",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TL",
+      "level": "VD",
+      "text": "Một vườn hình thang có hai đáy 18 m và 12 m, cao 8 m. Người ta dùng 1/4 diện tích làm lối đi. Tính diện tích còn lại để trồng cây.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Diện tích vườn: (18 + 12) × 8 : 2 = 120 m². Lối đi: 120 : 4 = 30 m². Trồng cây: 120 − 30 = 90 m².",
+      "explanation": "Cần tính diện tích cả vườn trước khi lấy một phần diện tích dành cho lối đi.",
+      "rubric": [
+        {
+          "criterion": "Tính đúng diện tích vườn 120 m².",
+          "weight": 1
+        },
+        {
+          "criterion": "Tính đúng lối đi 30 m² hoặc phần còn lại là 3/4.",
+          "weight": 1
+        },
+        {
+          "criterion": "Tính đúng diện tích trồng cây 90 m².",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "toan-th-5-hinh-do-tl05",
+      "profileId": "toan-th-5",
+      "topicId": "toan-th-5-hinh-do",
+      "type": "TL",
+      "level": "VD",
+      "text": "Hộp chữ nhật bên trong dài 30 cm, rộng 20 cm, cao 10 cm. Xếp kín bằng các khối lập phương cạnh 5 cm, không chồng vượt hộp. Cần bao nhiêu khối? Giải thích cách xếp.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Theo chiều dài xếp 30 : 5 = 6 khối, chiều rộng 20 : 5 = 4 khối, chiều cao 10 : 5 = 2 lớp. Tổng 6 × 4 × 2 = 48 khối.",
+      "explanation": "Các kích thước hộp chia hết cho cạnh khối nên xếp kín được, không có khoảng dư theo giả định đề.",
+      "rubric": [
+        {
+          "criterion": "Xác định đúng 6 khối theo dài và 4 khối theo rộng.",
+          "weight": 1
+        },
+        {
+          "criterion": "Xác định đúng 2 lớp theo chiều cao.",
+          "weight": 1
+        },
+        {
+          "criterion": "Tính đúng tổng 48 khối và gắn với cách xếp.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn01",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "NB",
+      "text": "Đọc ngữ liệu tự biên soạn: “Tôi đặt chiếc cặp xuống hiên rồi chạy ra đón bà.” Câu chuyện được kể ở ngôi nào?",
+      "options": [
+        "Ngôi thứ hai, người kể gọi bạn",
+        "Không có người kể chuyện",
+        "Ngôi thứ nhất, người kể xưng tôi",
+        "Ngôi thứ ba, người kể giấu mình"
+      ],
+      "correctIndex": 2,
+      "answer": "Ngôi thứ nhất, người kể xưng tôi",
+      "explanation": "Đại từ tôi chỉ người kể trực tiếp tham gia sự việc. Những phương án khác không phù hợp dấu hiệu xưng hô trong câu.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn02",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "NB",
+      "text": "Ngữ liệu tự biên soạn: “Sáng nào, ông cũng ra vườn xem những chồi non.” Cụm từ nào trực tiếp nêu thời gian?",
+      "options": [
+        "Ông",
+        "Ra vườn",
+        "Những chồi non",
+        "Sáng nào"
+      ],
+      "correctIndex": 3,
+      "answer": "Sáng nào",
+      "explanation": "Sáng nào xác định thời gian lặp lại; ông là người thực hiện, ra vườn là hoạt động và những chồi non là đối tượng quan sát.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn03",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "NB",
+      "text": "Ngữ liệu tự biên soạn: “Ngọn gió tinh nghịch kéo chiếc lá chạy qua sân.” Biện pháp nổi bật là gì?",
+      "options": [
+        "Nhân hóa",
+        "Liệt kê số liệu",
+        "So sánh có từ như",
+        "Nói giảm nói tránh"
+      ],
+      "correctIndex": 0,
+      "answer": "Nhân hóa",
+      "explanation": "Gió được gán tính tinh nghịch và hành động kéo, lá được gán hành động chạy như người. Câu không có chuỗi số liệu hoặc phép so sánh có từ như.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn04",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "NB",
+      "text": "Ngữ liệu tự biên soạn: “Đọc sách cần đi cùng suy nghĩ. Khi ghi lại điều chưa hiểu, ta có câu hỏi để đọc sâu hơn.” Câu nào nêu trực tiếp luận điểm chính?",
+      "options": [
+        "Để đọc sâu hơn.",
+        "Đọc sách cần đi cùng suy nghĩ.",
+        "Khi ghi lại điều chưa hiểu.",
+        "Ta có câu hỏi."
+      ],
+      "correctIndex": 1,
+      "answer": "Đọc sách cần đi cùng suy nghĩ.",
+      "explanation": "Câu đầu nêu nhận định bao quát; phần sau giải thích một cách thực hiện. Các mảnh câu còn lại không nêu trọn luận điểm chính.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn05",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "TH",
+      "text": "Ngữ liệu tự biên soạn: “Nam chuyển những cuốn truyện xuống ngăn thấp. Em nhỏ bước vào đã tự lấy được sách, không còn phải gọi anh.” Việc chuyển sách có tác dụng nào được ngữ liệu hỗ trợ rõ nhất?",
+      "options": [
+        "Chứng tỏ Nam không muốn em đọc sách",
+        "Giúp tủ sách nặng hơn trước",
+        "Giúp em nhỏ tự tiếp cận sách",
+        "Làm số lượng sách trong tủ tăng lên"
+      ],
+      "correctIndex": 2,
+      "answer": "Giúp em nhỏ tự tiếp cận sách",
+      "explanation": "Chi tiết em nhỏ tự lấy được sách cho thấy ngăn thấp giúp tiếp cận dễ hơn. Không có dữ kiện về thêm sách, khối lượng tủ hoặc ngăn cản đọc.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn06",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "TH",
+      "text": "Ngữ liệu tự biên soạn: “Mẹ chưa nói gì, chỉ đặt bên bàn học một cốc nước ấm. Tôi thôi cau có, kéo ghế ngồi lại.” Sự thay đổi nào của nhân vật tôi được thể hiện?",
+      "options": [
+        "Từ bình tĩnh chuyển sang giận dữ hơn",
+        "Từ vui vẻ chuyển sang bỏ học vĩnh viễn",
+        "Từ mệt mỏi chuyển sang khoe thành tích",
+        "Từ bực bội chuyển sang bình tĩnh hơn"
+      ],
+      "correctIndex": 3,
+      "answer": "Từ bực bội chuyển sang bình tĩnh hơn",
+      "explanation": "Thôi cau có và ngồi lại là dấu hiệu dịu xuống. Đoạn không cho biết thành tích, quyết định bỏ học hay trạng thái giận tăng lên.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn07",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "TH",
+      "text": "Ngữ liệu tự biên soạn: “Khi vứt rác vào mương, dòng chảy dễ bị cản. Vì vậy, nhóm học sinh thống nhất đặt thùng rác và nhắc nhau bỏ rác đúng chỗ.” Quan hệ giữa hai câu là gì?",
+      "options": [
+        "Nêu vấn đề rồi nêu biện pháp ứng phó",
+        "Nêu hai sự việc hoàn toàn không liên quan",
+        "Nêu kết quả rồi phủ nhận nguyên nhân",
+        "Chỉ miêu tả hình dáng của thùng rác"
+      ],
+      "correctIndex": 0,
+      "answer": "Nêu vấn đề rồi nêu biện pháp ứng phó",
+      "explanation": "Câu đầu chỉ nguy cơ từ việc vứt rác; câu sau đưa cách ứng phó, có từ nối vì vậy. Đoạn không phủ nhận nguy cơ hoặc chỉ tả vật.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn08",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "VD",
+      "text": "Ngữ liệu tự biên soạn: “Sau một tuần đặt giỏ giấy dùng lại, lớp đã tận dụng mặt trắng để nháp. Những tờ còn sạch không bị bỏ ngay.” Muốn lập luận việc này giảm lãng phí, nên dùng chi tiết nào làm bằng chứng trực tiếp?",
+      "options": [
+        "Lớp chắc chắn đã tiết kiệm được một triệu đồng",
+        "Lớp tận dụng mặt trắng của giấy để nháp",
+        "Giỏ giấy có màu xanh rất đẹp",
+        "Mọi trường đều dùng cùng loại giỏ giấy"
+      ],
+      "correctIndex": 1,
+      "answer": "Lớp tận dụng mặt trắng của giấy để nháp",
+      "explanation": "Chi tiết tận dụng mặt trắng trực tiếp cho thấy giấy được dùng thêm. Ba phương án kia không được ngữ liệu cung cấp, đặc biệt con số tiền không có căn cứ.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn09",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "VD",
+      "text": "Ngữ liệu tự biên soạn: “Những cuộc trò chuyện bên bếp đã nhóm lửa cho ước mơ đi học của chị.” Trong câu này, hiểu “nhóm lửa” thế nào phù hợp nhất?",
+      "options": [
+        "Làm bếp nóng lên để nấu cơm",
+        "Kết luận chị đã tốt nghiệp đại học",
+        "Khơi dậy và nuôi dưỡng mong muốn đi học",
+        "Đốt cháy sách vở của người chị"
+      ],
+      "correctIndex": 2,
+      "answer": "Khơi dậy và nuôi dưỡng mong muốn đi học",
+      "explanation": "Cụm từ gắn với ước mơ nên mang nghĩa khơi dậy động lực. Không nên hiểu thành đốt vật thật hoặc suy ra kết quả tốt nghiệp chưa được kể.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tn10",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TN",
+      "level": "VD",
+      "text": "Hai câu tự biên soạn: A. “Minh đến muộn nên không làm việc.” B. “Minh đến muộn nhưng xin nhận phần dọn bàn cuối buổi.” Nếu chỉ dựa vào câu B, nhận xét nào có căn cứ hơn?",
+      "options": [
+        "Minh chưa bao giờ đến đúng giờ trong năm học",
+        "Minh là người duy nhất làm mọi việc của lớp",
+        "Minh đến muộn nên chắc chắn không muốn hợp tác",
+        "Minh vẫn chủ động nhận một việc sau khi đến muộn"
+      ],
+      "correctIndex": 3,
+      "answer": "Minh vẫn chủ động nhận một việc sau khi đến muộn",
+      "explanation": "Câu B có hành động xin nhận việc, hỗ trợ nhận xét về sự chủ động trong tình huống này. Không đủ dữ kiện để khái quát cả năm hoặc phủ nhận hợp tác.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tl01",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TL",
+      "level": "NB",
+      "text": "Đọc đoạn tự biên soạn: “Tôi cùng An đến thư viện. An chọn một tập truyện, còn tôi ghi lại ba câu hỏi về cuốn sách sẽ đọc.” Xác định ngôi kể, hai nhân vật được nhắc và một việc nhân vật tôi thực hiện.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Ngôi thứ nhất, người kể xưng tôi. Hai nhân vật là tôi và An. Nhân vật tôi ghi lại ba câu hỏi về cuốn sách sẽ đọc.",
+      "explanation": "Đáp án dựa vào từ xưng hô và hành động được nêu trực tiếp; không cần đoán tên thật của người kể.",
+      "rubric": [
+        {
+          "criterion": "Xác định đúng ngôi thứ nhất.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng hai nhân vật tôi và An.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng việc tôi ghi ba câu hỏi.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tl02",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TL",
+      "level": "TH",
+      "text": "Đoạn tự biên soạn: “Khi bạn đọc vấp, Hạ không cười. Hạ chỉ vào dòng chữ và chờ bạn thử lại.” Nêu một phẩm chất hoặc thái độ của Hạ, dẫn chi tiết và giải thích mối liên hệ.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Có thể nhận xét Hạ kiên nhẫn, tôn trọng hoặc hỗ trợ bạn. Chi tiết không cười, chỉ dòng chữ và chờ thử lại cho thấy Hạ tránh làm bạn xấu hổ và tạo cơ hội bạn tự đọc.",
+      "explanation": "Chấp nhận cách gọi phẩm chất khác nếu có chi tiết đúng và giải thích hợp lý; không đòi trùng một từ mẫu.",
+      "rubric": [
+        {
+          "criterion": "Nêu thái độ hoặc phẩm chất phù hợp ngữ liệu.",
+          "weight": 1
+        },
+        {
+          "criterion": "Dẫn được ít nhất một chi tiết đúng.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích rõ chi tiết hỗ trợ nhận xét, không suy diễn trái đoạn.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tl03",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TL",
+      "level": "TH",
+      "text": "Đoạn tự biên soạn: “Lớp hay quên tắt quạt khi ra về. Nhóm trực nhật đặt một thẻ nhắc cạnh cửa. Sau đó, mỗi buổi nhóm kiểm cửa sổ, đèn và quạt trước khi khóa lớp.” Trình bày vấn đề, giải pháp và việc kiểm tra trong đoạn.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Vấn đề: hay quên tắt quạt. Giải pháp: đặt thẻ nhắc cạnh cửa. Kiểm tra: nhóm trực nhật xem cửa sổ, đèn và quạt trước khi khóa lớp.",
+      "explanation": "Ba phần cho thấy từ nhận diện vấn đề đến hành động và kiểm lại; không tự thêm số tiền điện đã tiết kiệm.",
+      "rubric": [
+        {
+          "criterion": "Nêu đúng vấn đề quên tắt quạt.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng giải pháp thẻ nhắc.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng hoạt động kiểm trước khi khóa lớp.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tl04",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TL",
+      "level": "VD",
+      "text": "Ngữ liệu tự biên soạn: “Ở góc đọc, sách khó tìm vì xếp lẫn. Nhóm của My dán nhãn chủ đề, rồi hỏi các bạn xem nhãn đã dễ hiểu chưa.” Viết khoảng 80–100 chữ nêu ý nghĩa của việc lắng nghe góp ý, có dùng một chi tiết trong đoạn.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Bài có thể nêu: góp ý từ người dùng giúp nhận ra điều người làm chưa thấy, chẳng hạn nhãn chủ đề có dễ hiểu hay không. Cần dẫn hành động nhóm My hỏi bạn, giải thích ích lợi và kết luận phù hợp. Chấp nhận quan điểm khác có căn cứ.",
+      "explanation": "Đây là đoạn nghị luận ngắn từ ngữ liệu đã cho; không yêu cầu bịa khảo sát hoặc số liệu để tăng sức thuyết phục.",
+      "rubric": [
+        {
+          "criterion": "Nêu quan điểm rõ về ý nghĩa lắng nghe góp ý.",
+          "weight": 1
+        },
+        {
+          "criterion": "Dùng chi tiết đúng từ đoạn và giải thích được liên hệ.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đoạn khoảng 80–100 chữ, mạch lạc, diễn đạt phù hợp.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-doc-tl05",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-doc",
+      "type": "TL",
+      "level": "VD",
+      "text": "Ngữ liệu tự biên soạn: “Chiếc ghế ở hành lang còn ướt. Bình định ngồi xuống, nhưng Lan kéo tay bạn rồi lấy khăn lau.” Một ý kiến cho rằng Lan chỉ muốn ngăn Bình nghỉ. Hãy viết 4–6 câu phản hồi, dùng bằng chứng và nêu giới hạn điều có thể kết luận.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Có thể phản hồi: ghế còn ướt và Lan lấy khăn lau cho thấy hành động có khả năng nhằm giúp bạn tránh ngồi ướt. Nhận xét Lan chỉ muốn ngăn nghỉ chưa bao quát chi tiết. Tuy nhiên, đoạn chưa kể lời nói hoặc suy nghĩ của Lan nên không nên khẳng định mọi động cơ của nhân vật.",
+      "explanation": "Cần phân biệt nhận xét có căn cứ với việc đoán chắc ý định chưa được kể.",
+      "rubric": [
+        {
+          "criterion": "Dẫn đúng chi tiết ghế ướt và/hoặc lấy khăn lau.",
+          "weight": 1
+        },
+        {
+          "criterion": "Lập luận hợp lý để xem lại ý kiến đã nêu.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu giới hạn suy luận và trình bày 4–6 câu rõ ý.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn01",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "NB",
+      "text": "Trong câu tự biên soạn “Mưa rơi lộp bộp trên mái”, từ nào mô phỏng âm thanh?",
+      "options": [
+        "Mưa",
+        "Trên",
+        "Mái",
+        "Lộp bộp"
+      ],
+      "correctIndex": 3,
+      "answer": "Lộp bộp",
+      "explanation": "Lộp bộp gợi âm thanh mưa rơi, là từ tượng thanh. Các từ còn lại gọi sự vật hoặc quan hệ vị trí.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn02",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "NB",
+      "text": "Dấu hai chấm trong câu tự biên soạn “Mai nói: Tôi sẽ thử lại.” có chức năng gì?",
+      "options": [
+        "Báo trước lời nói trực tiếp của Mai",
+        "Kết thúc hoàn toàn văn bản",
+        "Nối hai tiếng của một từ",
+        "Báo hiệu một phép tính chia"
+      ],
+      "correctIndex": 0,
+      "answer": "Báo trước lời nói trực tiếp của Mai",
+      "explanation": "Đứng sau Mai nói, dấu hai chấm báo phần lời được dẫn. Chức năng phải xét theo ngữ cảnh, không theo hình dạng dấu trong toán học.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn03",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "NB",
+      "text": "Trong một đoạn văn nghị luận, câu nêu ý kiến bao quát để các câu khác triển khai thường được gọi là gì?",
+      "options": [
+        "Danh mục tài liệu",
+        "Câu chủ đề",
+        "Lời chào",
+        "Chú thích ảnh"
+      ],
+      "correctIndex": 1,
+      "answer": "Câu chủ đề",
+      "explanation": "Câu chủ đề thể hiện ý chính của đoạn. Lời chào, chú thích và danh mục có chức năng khác, không trực tiếp đặt luận điểm bao quát của đoạn.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn04",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "NB",
+      "text": "Cặp từ nào thể hiện trực tiếp quan hệ nguyên nhân – kết quả?",
+      "options": [
+        "Nếu… thì…",
+        "Không những… mà còn…",
+        "Vì… nên…",
+        "Tuy… nhưng…"
+      ],
+      "correctIndex": 2,
+      "answer": "Vì… nên…",
+      "explanation": "Vì… nên… nối nguyên nhân với kết quả. Tuy… nhưng… chỉ tương phản; nếu… thì… thiên về điều kiện; không những… mà còn… bổ sung tăng tiến.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn05",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "TH",
+      "text": "Hai câu tự biên soạn: “Tủ sách đã mở lại. Điều đó khiến các bạn vui.” Cụm “điều đó” thay cho nội dung nào?",
+      "options": [
+        "Mọi cuốn sách trong cả trường",
+        "Việc các bạn đang buồn",
+        "Tên của người quản lý thư viện",
+        "Việc tủ sách đã mở lại"
+      ],
+      "correctIndex": 3,
+      "answer": "Việc tủ sách đã mở lại",
+      "explanation": "Điều đó hồi chỉ sự việc nêu ở câu trước: tủ sách mở lại. Không có dữ kiện để thay bằng người quản lý hoặc mọi cuốn sách.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn06",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "TH",
+      "text": "Câu tự biên soạn “Qua buổi trao đổi đã giúp em hiểu bài hơn” cần sửa thế nào để có chủ ngữ rõ và giữ ý?",
+      "options": [
+        "Buổi trao đổi đã giúp em hiểu bài hơn.",
+        "Qua buổi trao đổi đã giúp hiểu bài hơn.",
+        "Qua buổi trao đổi và đã giúp em hiểu bài hơn.",
+        "Đã giúp em hiểu bài hơn qua."
+      ],
+      "correctIndex": 0,
+      "answer": "Buổi trao đổi đã giúp em hiểu bài hơn.",
+      "explanation": "Bỏ qua ở đầu làm buổi trao đổi thành chủ ngữ, kết hợp vị ngữ đã giúp em hiểu bài hơn. Các phương án khác vẫn thiếu hoặc làm rối cấu trúc.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn07",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "TH",
+      "text": "Đoạn tự biên soạn: “Cần trả sách đúng hẹn. Khi sách được trả đúng hạn, bạn khác có cơ hội mượn. Vì vậy, mỗi người nên ghi ngày trả.” Câu thứ hai có vai trò gì?",
+      "options": [
+        "Chuyển sang miêu tả hình dáng cuốn sách",
+        "Giải thích lý do cho ý kiến trả sách đúng hẹn",
+        "Phủ nhận ý kiến trong câu đầu",
+        "Đưa số liệu từ một khảo sát toàn quốc"
+      ],
+      "correctIndex": 1,
+      "answer": "Giải thích lý do cho ý kiến trả sách đúng hẹn",
+      "explanation": "Câu thứ hai chỉ lợi ích của việc trả đúng hạn, làm rõ lý do của câu đầu. Đoạn không có số liệu hoặc nội dung phủ nhận.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn08",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "VD",
+      "text": "Cần viết thông báo ngắn về buổi trao đổi sách ngày 12/12, lúc 15 giờ tại lớp 8A. Phương án nào đáp ứng đủ dữ kiện đã cho?",
+      "options": [
+        "15 giờ ngày 12/12, cả trường bắt buộc đến sân vận động.",
+        "Lớp 8A tổ chức đi tham quan lúc 15 giờ ngày 12/12.",
+        "15 giờ ngày 12/12, lớp 8A tổ chức trao đổi sách tại phòng học lớp 8A.",
+        "Một hôm nào đó, mọi người cùng trao đổi sách."
+      ],
+      "correctIndex": 2,
+      "answer": "15 giờ ngày 12/12, lớp 8A tổ chức trao đổi sách tại phòng học lớp 8A.",
+      "explanation": "Phương án đúng giữ đủ hoạt động, thời gian và địa điểm. Các phương án khác thiếu dữ kiện hoặc tự thay đổi nơi chốn, đối tượng hay hoạt động.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn09",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "VD",
+      "text": "Muốn bổ sung bằng chứng cho ý kiến “Cần giữ lối đi trong lớp thông thoáng”, câu nào phù hợp và không bịa số liệu?",
+      "options": [
+        "Theo mọi nhà khoa học, lớp nào cũng có đúng 17 chiếc cặp chắn lối.",
+        "Vì em thấy chữ thông thoáng nghe rất hay.",
+        "Bàn học làm bằng gỗ và có màu nâu.",
+        "Khi cặp đặt chắn lối, các bạn phải vòng tránh; đặt cặp đúng chỗ giúp đi lại thuận tiện."
+      ],
+      "correctIndex": 3,
+      "answer": "Khi cặp đặt chắn lối, các bạn phải vòng tránh; đặt cặp đúng chỗ giúp đi lại thuận tiện.",
+      "explanation": "Câu đúng đưa tình huống cụ thể liên quan lối đi và lý giải. Khẳng định toàn thể kèm số 17 không có nguồn; hai câu còn lại không hỗ trợ luận điểm.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tn10",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TN",
+      "level": "VD",
+      "text": "Để phản hồi lịch sự ý kiến “Không cần đọc lại bản nháp”, câu nào vừa nêu quan điểm khác vừa có lý do?",
+      "options": [
+        "Mình nghĩ vẫn nên đọc lại vì có thể phát hiện chỗ thiếu ý hoặc diễn đạt chưa rõ.",
+        "Bạn nói thế thì chắc chắn không biết viết văn.",
+        "Mình không đồng ý, nhưng không cần giải thích.",
+        "Ai cũng phải làm đúng như mình vì mình luôn đúng."
+      ],
+      "correctIndex": 0,
+      "answer": "Mình nghĩ vẫn nên đọc lại vì có thể phát hiện chỗ thiếu ý hoặc diễn đạt chưa rõ.",
+      "explanation": "Phản hồi đúng tập trung vào ý kiến và nêu lý do cụ thể, không công kích con người. Lịch sự không có nghĩa là bỏ phần lập luận.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tl01",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TL",
+      "level": "NB",
+      "text": "Nêu ba thành phần thông tin cần có trong một thông báo mời tham gia hoạt động: hoạt động gì, khi nào, ở đâu. Viết một câu tự biên soạn có đủ cả ba.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Ba phần: tên hoặc nội dung hoạt động; thời gian; địa điểm. Ví dụ: 14 giờ ngày 15/12, lớp 8B trao đổi sách tại phòng đọc của lớp.",
+      "explanation": "Ví dụ có thể thay ngày giờ và địa điểm vì đề yêu cầu tự biên soạn, nhưng phải đủ ba loại thông tin.",
+      "rubric": [
+        {
+          "criterion": "Nêu hoặc thể hiện rõ hoạt động.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu hoặc thể hiện rõ thời gian.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu hoặc thể hiện rõ địa điểm.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tl02",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TL",
+      "level": "TH",
+      "text": "Hai câu tự biên soạn: “Em thích đọc ở thư viện. Ở đó, em có thể tìm sách và hỏi người hướng dẫn.” Giải thích “ở đó” chỉ nơi nào và vì sao cách dùng này tạo liên kết.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Ở đó chỉ thư viện được nêu trước. Cách thay thế giúp nối câu sau với câu trước, giữ cùng địa điểm và tránh lặp nguyên từ thư viện.",
+      "explanation": "Cần dựa vào quan hệ giữa hai câu, không gọi ở đó là tên riêng hoặc đối tượng mới.",
+      "rubric": [
+        {
+          "criterion": "Xác định đúng ở đó chỉ thư viện.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích được sự nối tiếp cùng địa điểm giữa hai câu.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu tác dụng tránh lặp hoặc giữ mạch ý.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tl03",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TL",
+      "level": "TH",
+      "text": "Sửa câu tự biên soạn “Nhờ lời góp ý của bạn đã làm đoạn văn rõ hơn” để chủ ngữ rõ. Giải thích cách sửa, không thay đổi ý chính.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Có thể sửa: “Lời góp ý của bạn đã làm đoạn văn rõ hơn.” Bỏ Nhờ để Lời góp ý của bạn làm chủ ngữ, phần sau nêu tác động. Cũng chấp nhận cách bổ sung chủ ngữ phù hợp mà giữ ý.",
+      "explanation": "Không chỉ xóa tùy tiện; cần chỉ được bộ phận chủ ngữ và việc nó kết hợp với vị ngữ.",
+      "rubric": [
+        {
+          "criterion": "Viết một câu sửa đúng ngữ pháp và giữ ý.",
+          "weight": 1
+        },
+        {
+          "criterion": "Chỉ được chủ ngữ trong câu đã sửa.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích được lỗi thiếu chủ ngữ hoặc cách khôi phục cấu trúc.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tl04",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TL",
+      "level": "VD",
+      "text": "Viết đoạn 80–100 chữ đề xuất một việc giúp góc đọc của lớp dễ sử dụng hơn. Nêu vấn đề giả định, giải pháp và cách hỏi phản hồi; không trình bày số liệu giả định như kết quả khảo sát thật.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Có thể giả định sách xếp lẫn chủ đề, đề xuất dán nhãn hoặc sơ đồ và hỏi vài bạn tìm thử. Đoạn cần nêu rõ đây là tình huống dự kiến, giải pháp gắn vấn đề và cách kiểm có thực hiện được.",
+      "explanation": "Không có duy nhất một giải pháp đúng; đánh giá độ phù hợp và liên kết của các phần, không chấm theo việc trùng mẫu.",
+      "rubric": [
+        {
+          "criterion": "Nêu rõ vấn đề và phân biệt giả định với dữ liệu đã có.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất giải pháp phù hợp kèm cách thu phản hồi.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đoạn khoảng 80–100 chữ, mạch lạc và dùng ngôn ngữ phù hợp.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "ngu-van-thcs-8-viet-tl05",
+      "profileId": "ngu-van-thcs-8",
+      "topicId": "ngu-van-thcs-8-viet",
+      "type": "TL",
+      "level": "VD",
+      "text": "Một bản nháp tự biên soạn viết: “Lớp cần tiết kiệm giấy. Việc đó rất tốt. Vì rất tốt nên cần làm.” Hãy viết lại thành 4–6 câu có quan điểm, lý do cụ thể và một ví dụ; không bịa số liệu.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Bài sửa cần giữ ý tiết kiệm giấy, thay lời lặp bằng lý do như tận dụng mặt còn trắng hoặc giảm bỏ phí; thêm ví dụ thực hiện và câu kết hợp lý. Không bắt buộc khẳng định một con số tiết kiệm.",
+      "explanation": "Lập luận cần bổ sung nội dung hỗ trợ, không chỉ đổi từ rất tốt thành từ khen khác.",
+      "rubric": [
+        {
+          "criterion": "Giữ quan điểm rõ và bỏ được lập luận vòng quanh.",
+          "weight": 1
+        },
+        {
+          "criterion": "Có lý do cụ thể cùng ví dụ thực sự liên quan.",
+          "weight": 1
+        },
+        {
+          "criterion": "Viết 4–6 câu liên kết, không đưa số liệu vô căn cứ.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn01",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "NB",
+      "text": "Ở áp suất thường và nhiệt độ khoảng 25 °C, nước tinh khiết tồn tại chủ yếu ở thể nào?",
+      "options": [
+        "Thể lỏng",
+        "Thể rắn",
+        "Thể khí",
+        "Cả ba thể có lượng bằng nhau"
+      ],
+      "correctIndex": 0,
+      "answer": "Thể lỏng",
+      "explanation": "Trong điều kiện đã nêu, nước chủ yếu ở thể lỏng. Không thể chỉ vì nước có thể chuyển thể mà kết luận ba thể luôn có lượng bằng nhau.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn02",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "NB",
+      "text": "Mẫu nào được dùng làm ví dụ về chất tinh khiết, theo giả định không có tạp chất?",
+      "options": [
+        "Nước bùn",
+        "Nước cất chỉ gồm nước",
+        "Nước biển",
+        "Nước chanh có đường"
+      ],
+      "correctIndex": 1,
+      "answer": "Nước cất chỉ gồm nước",
+      "explanation": "Nước cất lý tưởng chỉ gồm một chất. Nước biển, nước chanh và nước bùn gồm nhiều chất nên là hỗn hợp.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn03",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "NB",
+      "text": "Sự chuyển từ thể lỏng sang thể khí được gọi chung là gì?",
+      "options": [
+        "Sự ngưng tụ",
+        "Sự nóng chảy",
+        "Sự hóa hơi",
+        "Sự đông đặc"
+      ],
+      "correctIndex": 2,
+      "answer": "Sự hóa hơi",
+      "explanation": "Hóa hơi là chuyển từ lỏng sang khí. Đông đặc là lỏng sang rắn; ngưng tụ là khí sang lỏng; nóng chảy là rắn sang lỏng.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn04",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "NB",
+      "text": "Dụng cụ nào dùng để đo khối lượng của một mẫu vật?",
+      "options": [
+        "Nhiệt kế",
+        "Ống đong chỉ có vạch thể tích",
+        "Đồng hồ bấm giây",
+        "Cân"
+      ],
+      "correctIndex": 3,
+      "answer": "Cân",
+      "explanation": "Cân đo khối lượng. Nhiệt kế đo nhiệt độ, ống đong đo thể tích chất lỏng, đồng hồ bấm giây đo thời gian.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn05",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "TH",
+      "text": "Sau khi khuấy đường vào nước, không còn nhìn thấy hạt đường nhưng nước có vị ngọt. Giải thích nào phù hợp?",
+      "options": [
+        "Đường đã hòa tan và vẫn có trong nước",
+        "Đường đã bị hủy hoàn toàn thành không khí",
+        "Nước đã biến toàn bộ thành đường",
+        "Đường không còn tồn tại vì mắt không nhìn thấy"
+      ],
+      "correctIndex": 0,
+      "answer": "Đường đã hòa tan và vẫn có trong nước",
+      "explanation": "Hòa tan không có nghĩa chất tan biến mất. Vị ngọt là dấu hiệu đường còn trong dung dịch; không có căn cứ để nói tạo không khí hoặc biến toàn bộ nước thành đường.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn06",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "TH",
+      "text": "Dùng giấy lọc thông thường lọc nước muối đã hòa tan hoàn toàn. Vì sao không thu được muối riêng trên giấy?",
+      "options": [
+        "Mọi chất tan đều là chất khí",
+        "Muối hòa tan đi cùng nước qua giấy lọc",
+        "Giấy lọc biến muối thành nước",
+        "Muối luôn bay hơi ngay khi chạm giấy"
+      ],
+      "correctIndex": 1,
+      "answer": "Muối hòa tan đi cùng nước qua giấy lọc",
+      "explanation": "Lọc thông thường giữ hạt rắn không tan có kích thước phù hợp, không tách muối đang hòa tan. Nó không biến đổi muối thành nước hoặc khí.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn07",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "TH",
+      "text": "Băng tan thành nước rồi được làm lạnh để đông lại. Nhận định nào đúng về sự chuyển thể này?",
+      "options": [
+        "Khối lượng chắc chắn tăng gấp đôi sau mỗi lần",
+        "Đông lại chứng minh băng không phải là nước",
+        "Chất vẫn là nước, trạng thái thay đổi",
+        "Nước đã biến thành hai chất mới"
+      ],
+      "correctIndex": 2,
+      "answer": "Chất vẫn là nước, trạng thái thay đổi",
+      "explanation": "Trong chuyển thể này, chất vẫn là nước. Không có dữ kiện về thêm bớt chất, nên không thể khẳng định khối lượng tăng gấp đôi.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn08",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "VD",
+      "text": "Hỗn hợp gồm cát không tan và muối ăn tan trong nước. Trình tự nguyên tắc nào tách được cát rồi thu muối?",
+      "options": [
+        "Chỉ dùng nam châm hút cả muối lẫn cát",
+        "Lọc hỗn hợp khô rồi coi phần qua giấy là muối tinh khiết",
+        "Cho thêm cát để muối tự biến mất",
+        "Thêm nước, khuấy cho muối tan, lọc cát, làm bay hơi nước trong dịch lọc"
+      ],
+      "correctIndex": 3,
+      "answer": "Thêm nước, khuấy cho muối tan, lọc cát, làm bay hơi nước trong dịch lọc",
+      "explanation": "Tính tan khác nhau cho phép hòa tan muối rồi lọc cát; làm bay hơi nước thu phần muối. Thao tác có gia nhiệt nếu thực hiện phải theo hướng dẫn an toàn của giáo viên.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn09",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "VD",
+      "text": "Một cốc nước lạnh có thành cốc nguyên vẹn. Mặt ngoài xuất hiện giọt nước dù chưa rót tràn. Giải thích phù hợp nhất là gì?",
+      "options": [
+        "Hơi nước trong không khí ngưng tụ trên mặt cốc lạnh",
+        "Nước trong cốc xuyên qua mọi thành thủy tinh nguyên vẹn",
+        "Thủy tinh tự biến thành nước",
+        "Nước bên ngoài cốc chỉ do nước đá biến thành kim loại"
+      ],
+      "correctIndex": 0,
+      "answer": "Hơi nước trong không khí ngưng tụ trên mặt cốc lạnh",
+      "explanation": "Bề mặt lạnh làm hơi nước trong không khí ngưng tụ. Cần phân biệt nguồn hơi nước bên ngoài với giả thuyết cốc rò không được tình huống hỗ trợ.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tn10",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TN",
+      "level": "VD",
+      "text": "Hòa tan hoàn toàn 20 g muối trong 80 g nước. Không làm đổ, không bay hơi, không thêm chất khác. Khối lượng dung dịch là bao nhiêu?",
+      "options": [
+        "20 g",
+        "100 g",
+        "80 g",
+        "60 g"
+      ],
+      "correctIndex": 1,
+      "answer": "100 g",
+      "explanation": "Khối lượng dung dịch bằng tổng muối và nước: 20 + 80 = 100 g trong các điều kiện đã nêu. Hòa tan không làm muối mất khối lượng.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tl01",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TL",
+      "level": "NB",
+      "text": "Nêu tên ba thể thường gặp của nước và cho một ví dụ tương ứng với mỗi thể.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Rắn: nước đá; lỏng: nước trong cốc; khí: hơi nước. Mây hoặc làn trắng nhìn thấy thường gồm giọt nước nhỏ, không nên đồng nhất với hơi nước thuần túy.",
+      "explanation": "Ví dụ phải phân biệt trạng thái của nước; hơi nước ở thể khí không phải mọi làn trắng có thể nhìn thấy.",
+      "rubric": [
+        {
+          "criterion": "Nêu đúng thể rắn và ví dụ nước đá.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng thể lỏng và ví dụ phù hợp.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng thể khí là hơi nước, không nhầm với khói.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tl02",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TL",
+      "level": "TH",
+      "text": "Giải thích vì sao nước muối trong suốt vẫn là hỗn hợp. Nêu hai thành phần và cho biết mắt thường có đủ để kết luận một mẫu là chất tinh khiết không.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Nước muối gồm nước và muối hòa tan nên là hỗn hợp. Trong suốt không đồng nghĩa chỉ có một chất; nhìn bằng mắt thường không đủ kết luận tinh khiết.",
+      "explanation": "Một hỗn hợp có thể đồng nhất và trong suốt. Phải căn cứ thành phần, không chỉ màu sắc hoặc độ trong.",
+      "rubric": [
+        {
+          "criterion": "Nêu đúng hai thành phần nước và muối.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích hỗn hợp vì có nhiều chất.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng nhìn trong suốt chưa chứng minh tinh khiết.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tl03",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TL",
+      "level": "TH",
+      "text": "Cùng lượng đường, hai cốc có cùng lượng nước và cùng nhiệt độ. Một cốc được khuấy, một cốc không khuấy. Muốn kiểm tác động của khuấy đến thời gian tan, cần giữ và so sánh điều gì?",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Giữ lượng nước, lượng đường, nhiệt độ và loại đường tương đương; thay đổi việc khuấy theo cách xác định. So thời gian để đường tan hết với cùng cách xác định điểm kết thúc.",
+      "explanation": "Chỉ thay một yếu tố chính giúp diễn giải khác biệt. Không được vừa thay nhiệt độ vừa thay lượng đường rồi quy mọi kết quả cho khuấy.",
+      "rubric": [
+        {
+          "criterion": "Nêu ít nhất hai yếu tố cần giữ như nhau.",
+          "weight": 1
+        },
+        {
+          "criterion": "Xác định yếu tố thay đổi là khuấy.",
+          "weight": 1
+        },
+        {
+          "criterion": "So sánh thời gian tan theo cùng tiêu chí kết thúc.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tl04",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TL",
+      "level": "VD",
+      "text": "Có mẫu nước lẫn cát không tan. Hãy đề xuất cách thu phần nước trong hơn, nêu giới hạn của kết quả và nói có được coi ngay là nước uống an toàn không.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Có thể để lắng rồi gạn hoặc dùng giấy lọc phù hợp để giữ cát. Cách này giảm hạt rắn không tan nhưng không bảo đảm loại chất tan hoặc vi sinh vật. Không coi ngay phần nước trong là nước uống an toàn.",
+      "explanation": "Độ trong chỉ là một đặc điểm quan sát, không phải chứng nhận chất lượng nước uống; đề chỉ yêu cầu tách hỗn hợp ở mức mô hình học tập.",
+      "rubric": [
+        {
+          "criterion": "Đề xuất cách lắng/gạn hoặc lọc hợp lý.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu giới hạn với chất tan hoặc vi sinh vật.",
+          "weight": 1
+        },
+        {
+          "criterion": "Kết luận đúng không dùng độ trong để xác nhận nước uống an toàn.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-chat-tl05",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-chat",
+      "type": "TL",
+      "level": "VD",
+      "text": "Lớp đặt hai đĩa giống nhau, mỗi đĩa 10 mL nước, trong cùng phòng. Một đĩa ở nơi có luồng gió, một đĩa ở nơi ít gió. Hãy nêu dự đoán, cách thu dữ liệu và một điều cần kiểm soát để khảo sát sự bay hơi.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Dự đoán nước ở nơi có gió bay hơi nhanh hơn. Đo lượng nước còn lại hoặc khối lượng tại các mốc thời gian như nhau. Giữ diện tích đĩa, lượng nước đầu và điều kiện nhiệt độ tương đương; nên lặp lại trước khi khái quát.",
+      "explanation": "Dự đoán không được trình bày thành kết quả đã đo. Cần cách đo cùng thang và hạn chế thay đổi nhiều điều kiện cùng lúc.",
+      "rubric": [
+        {
+          "criterion": "Nêu dự đoán gắn với yếu tố gió, phân biệt với kết quả thực đo.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất phép đo và mốc thời gian so sánh được.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu ít nhất một biến kiểm soát phù hợp hoặc cách lặp lại.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn01",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "NB",
+      "text": "Đơn vị cấu tạo cơ bản của cơ thể sống là gì?",
+      "options": [
+        "Tinh thể muối",
+        "Tế bào",
+        "Hòn sỏi",
+        "Giọt mưa"
+      ],
+      "correctIndex": 1,
+      "answer": "Tế bào",
+      "explanation": "Tế bào là đơn vị cấu tạo cơ bản của cơ thể sống. Sỏi, giọt nước và tinh thể không phải đơn vị tổ chức của cơ thể sống.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn02",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "NB",
+      "text": "Cơ thể nào sau đây là ví dụ cơ thể đơn bào?",
+      "options": [
+        "Một con mèo",
+        "Một cây xoài",
+        "Một vi khuẩn",
+        "Một cây đậu trưởng thành"
+      ],
+      "correctIndex": 2,
+      "answer": "Một vi khuẩn",
+      "explanation": "Một vi khuẩn có tổ chức cơ thể ở mức một tế bào. Cây và mèo gồm nhiều tế bào biệt hóa.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn03",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "NB",
+      "text": "Bộ phận nào bao bọc tế bào và tham gia kiểm soát trao đổi chất với môi trường?",
+      "options": [
+        "Mái che",
+        "Rễ cây",
+        "Mạch điện",
+        "Màng tế bào"
+      ],
+      "correctIndex": 3,
+      "answer": "Màng tế bào",
+      "explanation": "Màng tế bào tạo ranh giới và tham gia kiểm soát chất ra vào. Rễ là cơ quan của cây, không phải bộ phận có ở mọi tế bào.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn04",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "NB",
+      "text": "Ở tế bào lá xanh, bào quan chứa sắc tố giúp thực hiện quang hợp là gì?",
+      "options": [
+        "Lục lạp",
+        "Nhân tế bào",
+        "Màng tế bào",
+        "Thành tế bào"
+      ],
+      "correctIndex": 0,
+      "answer": "Lục lạp",
+      "explanation": "Lục lạp chứa sắc tố quang hợp. Các bộ phận còn lại có chức năng khác; không phải mọi tế bào thực vật đều có lục lạp.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn05",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "TH",
+      "text": "Phương án nào sắp xếp từ đơn giản đến phức tạp trong cơ thể đa bào?",
+      "options": [
+        "Cơ quan → mô → hệ cơ quan → tế bào → cơ thể",
+        "Tế bào → mô → cơ quan → hệ cơ quan → cơ thể",
+        "Cơ thể → tế bào → hệ cơ quan → mô → cơ quan",
+        "Mô → tế bào → cơ thể → cơ quan → hệ cơ quan"
+      ],
+      "correctIndex": 1,
+      "answer": "Tế bào → mô → cơ quan → hệ cơ quan → cơ thể",
+      "explanation": "Các tế bào có liên quan tạo mô; các mô tạo cơ quan; các cơ quan phối hợp thành hệ, các hệ tạo cơ thể. Không đảo cấp tổ chức tùy ý.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn06",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "TH",
+      "text": "Một kính hiển vi có thị kính 10× và vật kính 40×. Độ phóng đại tổng là bao nhiêu?",
+      "options": [
+        "30×",
+        "4×",
+        "400×",
+        "50×"
+      ],
+      "correctIndex": 2,
+      "answer": "400×",
+      "explanation": "Độ phóng đại tổng bằng tích hai độ phóng đại: 10 × 40 = 400. Không cộng hoặc lấy hiệu thị kính và vật kính.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn07",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "TH",
+      "text": "Khi so tế bào thực vật điển hình với tế bào động vật điển hình, nhận định nào phù hợp?",
+      "options": [
+        "Tế bào động vật không có màng tế bào",
+        "Mọi tế bào thực vật đều có lục lạp",
+        "Tế bào động vật không cần trao đổi chất",
+        "Tế bào thực vật có thành tế bào; tế bào động vật không có thành tế bào"
+      ],
+      "correctIndex": 3,
+      "answer": "Tế bào thực vật có thành tế bào; tế bào động vật không có thành tế bào",
+      "explanation": "Cả hai có màng tế bào; thành tế bào là đặc điểm của tế bào thực vật trong so sánh này. Không phải mọi tế bào thực vật có lục lạp.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn08",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "VD",
+      "text": "Muốn so ảnh hưởng của nước đến hai cây đậu tương tự, thiết kế nào giảm yếu tố gây nhiễu?",
+      "options": [
+        "Giữ ánh sáng, đất và chậu tương tự; thay đổi lượng nước có kiểm soát",
+        "Đổi cả loại cây, loại đất, ánh sáng và lượng nước",
+        "Chỉ chọn cây cao nhất rồi kết luận nước gây mọi khác biệt",
+        "Đặt một chậu ngoài trời, một chậu trong tủ rồi cho lượng nước khác nhau"
+      ],
+      "correctIndex": 0,
+      "answer": "Giữ ánh sáng, đất và chậu tương tự; thay đổi lượng nước có kiểm soát",
+      "explanation": "Giữ các yếu tố khác tương đương giúp xem xét ảnh hưởng của lượng nước. Thay đồng thời nhiều yếu tố khiến khó quy khác biệt cho yếu tố cần khảo sát.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn09",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "VD",
+      "text": "Khi quan sát tiêu bản, hình còn mờ. Học sinh nên làm gì để làm rõ hình một cách an toàn theo hướng dẫn?",
+      "options": [
+        "Nhìn qua kính khi chưa có tiêu bản rồi ghi kết quả tưởng tượng",
+        "Điều chỉnh ánh sáng và ốc vi cấp, tránh để vật kính chạm tiêu bản",
+        "Ấn vật kính sát mạnh vào tiêu bản",
+        "Đập nhẹ kính để hình tự dịch chuyển"
+      ],
+      "correctIndex": 1,
+      "answer": "Điều chỉnh ánh sáng và ốc vi cấp, tránh để vật kính chạm tiêu bản",
+      "explanation": "Điều chỉnh đúng ánh sáng và lấy nét giúp quan sát; tránh va chạm vật kính–tiêu bản. Không dùng lực hoặc ghi điều chưa quan sát.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tn10",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TN",
+      "level": "VD",
+      "text": "Nhóm thấy nấm mọc trên một mẫu thức ăn và muốn ghi chép khoa học. Cách nào phù hợp?",
+      "options": [
+        "Ngửi sát để so mức độ phát triển",
+        "Khẳng định ngay mọi nấm đều có lợi vì một số nấm dùng làm thực phẩm",
+        "Quan sát bên ngoài vật chứa đóng, ghi ngày và hình dạng, không nếm hoặc ngửi sát",
+        "Nếm mẫu để xác định tên loài"
+      ],
+      "correctIndex": 2,
+      "answer": "Quan sát bên ngoài vật chứa đóng, ghi ngày và hình dạng, không nếm hoặc ngửi sát",
+      "explanation": "Quan sát an toàn và ghi điều nhìn thấy phù hợp khảo sát. Không nếm/ngửi sát mẫu không rõ, không suy từ vài nấm có ích thành mọi nấm có ích.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tl01",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TL",
+      "level": "NB",
+      "text": "Nêu ba thành phần cơ bản thường mô tả khi học cấu tạo tế bào: phần bao bọc, phần bên trong và phần chứa vật chất di truyền.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Màng tế bào; chất tế bào; nhân hoặc vùng nhân chứa vật chất di truyền, tùy loại tế bào.",
+      "explanation": "Không bắt mọi tế bào đều có nhân hoàn chỉnh; tế bào vi khuẩn có vùng nhân.",
+      "rubric": [
+        {
+          "criterion": "Nêu đúng màng tế bào.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng chất tế bào.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng nhân hoặc vùng nhân và vai trò chứa vật chất di truyền.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tl02",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TL",
+      "level": "TH",
+      "text": "Vì sao cây đậu là cơ thể đa bào còn một vi khuẩn được xem là cơ thể đơn bào? Trả lời bằng số tế bào và mức phối hợp chức năng.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Cây đậu gồm nhiều tế bào, có các nhóm tế bào tạo mô và cơ quan phối hợp. Một vi khuẩn là một tế bào thực hiện các chức năng sống của cơ thể nó.",
+      "explanation": "Kích thước nhìn thấy lớn hay nhỏ không phải tiêu chí duy nhất; điều chính là số tế bào tạo cơ thể.",
+      "rubric": [
+        {
+          "criterion": "Nêu cây đậu gồm nhiều tế bào.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu một vi khuẩn là một tế bào.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích sự phối hợp mô/cơ quan ở cây hoặc chức năng sống trong một tế bào vi khuẩn.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tl03",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TL",
+      "level": "TH",
+      "text": "Một bạn cho rằng tế bào thực vật chỉ cần thành tế bào, không cần màng tế bào. Hãy sửa nhận định và phân biệt hai bộ phận ở mức khái quát.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Tế bào thực vật có cả thành và màng. Thành giúp tạo hình, nâng đỡ; màng bao bọc và kiểm soát trao đổi chất. Không thay bộ phận này bằng bộ phận kia.",
+      "explanation": "Thành nằm bên ngoài màng trong mô hình tế bào thực vật điển hình; hai bộ phận có vai trò khác nhau.",
+      "rubric": [
+        {
+          "criterion": "Khẳng định đúng có cả thành và màng.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu được vai trò nâng đỡ/tạo hình của thành.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu được vai trò bao bọc/kiểm soát trao đổi của màng.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tl04",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TL",
+      "level": "VD",
+      "text": "Một nhóm ghi: “Cây A cao hơn cây B, vậy phân bón là nguyên nhân.” Nhưng hai cây khác giống và ở nơi có ánh sáng khác nhau. Hãy chỉ ra hai yếu tố gây nhiễu và đề xuất sửa thiết kế.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Giống cây và ánh sáng là hai yếu tố cùng khác. Chọn cây tương tự cùng giống, bố trí ánh sáng/đất/nước tương đương rồi thay lượng hoặc loại phân bón cần khảo sát có kiểm soát; ghi số đo theo thời gian và lặp lại.",
+      "explanation": "Quan sát hai cây khác nhiều điều kiện chưa cô lập được ảnh hưởng của phân bón.",
+      "rubric": [
+        {
+          "criterion": "Chỉ đúng yếu tố giống cây.",
+          "weight": 1
+        },
+        {
+          "criterion": "Chỉ đúng yếu tố ánh sáng.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất thiết kế giữ các yếu tố khác tương đương và chỉ thay yếu tố khảo sát.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "khtn-thcs-6-song-tl05",
+      "profileId": "khtn-thcs-6",
+      "topicId": "khtn-thcs-6-song",
+      "type": "TL",
+      "level": "VD",
+      "text": "Khi dùng kính hiển vi, em nhìn được tế bào nhưng chưa xác định được mọi bộ phận. Hãy lập một ghi chép gồm điều quan sát được, điều chưa rõ và một bước kiểm tra tiếp; không tự vẽ thêm như thể đã nhìn thấy.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Ghi hình dạng hoặc ranh giới thực sự quan sát được; đánh dấu bộ phận chưa phân biệt rõ thay vì khẳng định không có. Kiểm bằng chỉnh nét/ánh sáng hoặc đối chiếu mẫu chuẩn và hỏi giáo viên. Hình vẽ phân biệt quan sát trực tiếp với chú thích tham khảo.",
+      "explanation": "Không thấy rõ không đồng nghĩa bộ phận không tồn tại; báo cáo khoa học cần giữ giới hạn quan sát.",
+      "rubric": [
+        {
+          "criterion": "Mô tả hoặc chỉ cách ghi điều đã quan sát, không bịa chi tiết.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu rõ ít nhất một điều chưa chắc và không suy thành không tồn tại.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất bước kiểm phù hợp, an toàn và phân biệt chú thích tham khảo.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn01",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "NB",
+      "text": "Choose the correct form: “Mia usually ___ to school with her sister.”",
+      "options": [
+        "walking",
+        "are walk",
+        "walks",
+        "walk"
+      ],
+      "correctIndex": 2,
+      "answer": "walks",
+      "explanation": "The subject Mia is third-person singular; the present simple verb takes -s. Usually signals a regular action, not a complete progressive form.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn02",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "NB",
+      "text": "Which word means a person who works willingly to help others without being paid?",
+      "options": [
+        "Customer",
+        "Passenger",
+        "Competitor",
+        "Volunteer"
+      ],
+      "correctIndex": 3,
+      "answer": "Volunteer",
+      "explanation": "Volunteer matches unpaid, willing help. A customer buys something, a passenger travels, and a competitor takes part in a contest.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn03",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "NB",
+      "text": "Choose the correct form: “Look! The students ___ the school garden now.”",
+      "options": [
+        "are cleaning",
+        "cleans",
+        "is clean",
+        "cleaned yesterday"
+      ],
+      "correctIndex": 0,
+      "answer": "are cleaning",
+      "explanation": "Look and now indicate an action happening at the time of speaking. The plural subject takes are cleaning; the other forms do not fit the sentence.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn04",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "NB",
+      "text": "Choose the correct word: “How ___ books did the club collect?”",
+      "options": [
+        "a",
+        "many",
+        "much",
+        "little"
+      ],
+      "correctIndex": 1,
+      "answer": "many",
+      "explanation": "Books is a plural countable noun, so how many asks about its number. Much and little are used with uncountable quantity in this use.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn05",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "TH",
+      "text": "What does “You should bring a reusable bottle” mainly express?",
+      "options": [
+        "A description of an action happening now",
+        "A question about the bottle’s price",
+        "Advice about a helpful action",
+        "A report that the bottle was lost"
+      ],
+      "correctIndex": 2,
+      "answer": "Advice about a helpful action",
+      "explanation": "Should + base verb commonly gives advice. The sentence does not report a past loss, describe a progressive action or ask a price.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn06",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "TH",
+      "text": "Read the self-written sentence: “We stayed inside because the rain was heavy.” Why did they stay inside?",
+      "options": [
+        "Because they wanted to buy rain",
+        "Because the room was empty",
+        "Because the rain had not started",
+        "Because it was raining heavily"
+      ],
+      "correctIndex": 3,
+      "answer": "Because it was raining heavily",
+      "explanation": "Because introduces the reason: heavy rain. The other reasons are not supplied by the sentence.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn07",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "TH",
+      "text": "Choose the sentence closest in meaning to “No one in this group is taller than Mai.”",
+      "options": [
+        "Mai is at least as tall as everyone else in this group.",
+        "Everyone in the group is taller than Mai.",
+        "Mai is shorter than every other member.",
+        "Mai is the only person in the school."
+      ],
+      "correctIndex": 0,
+      "answer": "Mai is at least as tall as everyone else in this group.",
+      "explanation": "The original says no group member exceeds Mai’s height; a tie is possible. It does not prove Mai is uniquely tallest or describe the whole school.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn08",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "VD",
+      "text": "Read this self-written notice: “Book exchange: Saturday, 9–11 a.m., Room 2. Bring up to three books. No food is sold.” Which plan follows the notice?",
+      "options": [
+        "Meet at Room 5 on Saturday at noon.",
+        "Come to Room 2 at 10 a.m. on Saturday with two books.",
+        "Come on Sunday at 10 a.m. with two books.",
+        "Bring five books and expect to buy lunch there."
+      ],
+      "correctIndex": 1,
+      "answer": "Come to Room 2 at 10 a.m. on Saturday with two books.",
+      "explanation": "The correct plan fits the day, time, room and maximum of three books. The others change the notice or assume food is available.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn09",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "VD",
+      "text": "A self-written message says: “I can help from 2 to 4, but I must leave at 4.” The organiser needs help from 3 to 5. Which reply uses only the available information?",
+      "options": [
+        "You cannot help at any time between 3 and 5.",
+        "You are free from 1 to 5.",
+        "You can help from 3 to 4; we need someone else after 4.",
+        "You can stay until 5 because the organiser needs you."
+      ],
+      "correctIndex": 2,
+      "answer": "You can help from 3 to 4; we need someone else after 4.",
+      "explanation": "The overlap between 2–4 and 3–5 is 3–4. The message does not permit extending the stated departure time.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tn10",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TN",
+      "level": "VD",
+      "text": "Your friend writes, “I want to join the clean-up, but I do not know where to meet.” Which reply best answers the actual question?",
+      "options": [
+        "I also like music and painting.",
+        "You should never ask about meeting places.",
+        "The clean-up was interesting last year.",
+        "We meet at the school gate at 8 a.m.; I can wait there with you."
+      ],
+      "correctIndex": 3,
+      "answer": "We meet at the school gate at 8 a.m.; I can wait there with you.",
+      "explanation": "The reply supplies a meeting place and time and offers relevant help. The other responses avoid the missing information or discourage a reasonable question.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tl01",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TL",
+      "level": "NB",
+      "text": "Write four English sentences about a student’s regular weekday routine. Use the present simple and at least one frequency word such as usually or often. The student may be fictional.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Example: “Linh usually gets up at six. She walks to school with her brother. She studies in the afternoon. She often reads before bed.” Other sensible routines are accepted.",
+      "explanation": "The target is regular action in the present simple; the example is invented, not a claim about a real learner.",
+      "rubric": [
+        {
+          "criterion": "Write four relevant sentences about a regular weekday routine.",
+          "weight": 1
+        },
+        {
+          "criterion": "Use present-simple forms with generally correct subject–verb agreement.",
+          "weight": 1
+        },
+        {
+          "criterion": "Use at least one frequency word appropriately and keep meaning clear.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tl02",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TL",
+      "level": "TH",
+      "text": "Correct “He go to the club every Friday.” Explain briefly why the verb changes. You may explain in Vietnamese or English.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "“He goes to the club every Friday.” He is third-person singular; an affirmative present-simple sentence takes goes, not go.",
+      "explanation": "Every Friday marks a repeated action. Do not change the time meaning merely to avoid the agreement rule.",
+      "rubric": [
+        {
+          "criterion": "Correct go to goes.",
+          "weight": 1
+        },
+        {
+          "criterion": "Retain a grammatical sentence with the repeated-action meaning.",
+          "weight": 1
+        },
+        {
+          "criterion": "Explain third-person singular agreement in the present simple.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tl03",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TL",
+      "level": "TH",
+      "text": "Read the self-written text: “Our group chose the nearby park because everyone could walk there. We wanted all members to join.” State the reason for choosing the park and explain how it supports the group’s aim.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "They chose it because everyone could walk there. This made participation more accessible and supported the aim of allowing all members to join. An answer must not invent free buses or membership fees.",
+      "explanation": "The reason and aim are both in the text. A relevant inference connects walking access with participation.",
+      "rubric": [
+        {
+          "criterion": "Identify that everyone could walk to the park.",
+          "weight": 1
+        },
+        {
+          "criterion": "Link this reason to the aim of all members joining.",
+          "weight": 1
+        },
+        {
+          "criterion": "Give a clear response without adding unsupported facts.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tl04",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TL",
+      "level": "VD",
+      "text": "Write a 50–70-word English reply to this self-written invitation: “Please help sort books on Sunday, 8–11 a.m. Can you join?” You are available only from 9 to 11. State your availability, offer help and ask one useful question.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Accept replies that politely say the writer can come from 9 to 11, offer to sort books or do a related task, and ask about the meeting place, preparation or contact person. Do not promise to arrive at 8.",
+      "explanation": "The response must adapt the invitation to the availability constraint instead of copying a generic acceptance.",
+      "rubric": [
+        {
+          "criterion": "State the correct availability, Sunday 9–11, without promising 8 a.m.",
+          "weight": 1
+        },
+        {
+          "criterion": "Offer relevant help and ask one practical question.",
+          "weight": 1
+        },
+        {
+          "criterion": "Write about 50–70 words in clear, reasonably accurate English.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-community-tl05",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-community",
+      "type": "TL",
+      "level": "VD",
+      "text": "A self-written notice says, “Collect used notebooks, but only if they still have blank pages.” Write 4–6 English sentences explaining this condition to a younger student and suggesting what to check before donating.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "The response should explain that used notebooks are accepted when blank pages remain, suggest checking pages and removing personal information, and avoid saying all used notebooks are accepted. Equivalent clear advice is accepted.",
+      "explanation": "Only if states a necessary condition; the explanation should preserve it while using accessible language.",
+      "rubric": [
+        {
+          "criterion": "Preserve the condition that notebooks must still have blank pages.",
+          "weight": 1
+        },
+        {
+          "criterion": "Suggest at least one relevant check before donating.",
+          "weight": 1
+        },
+        {
+          "criterion": "Write 4–6 understandable, connected English sentences.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn01",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "NB",
+      "text": "Which adjective means “able to be trusted”?",
+      "options": [
+        "Crowded",
+        "Silent",
+        "Expensive",
+        "Reliable"
+      ],
+      "correctIndex": 3,
+      "answer": "Reliable",
+      "explanation": "Reliable describes something or someone that can be trusted. The other adjectives refer to crowding, sound and price.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn02",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "NB",
+      "text": "Choose the comparative form: “This summary is ___ than the first one.”",
+      "options": [
+        "clearer",
+        "clearest",
+        "clear",
+        "most clear of all"
+      ],
+      "correctIndex": 0,
+      "answer": "clearer",
+      "explanation": "Than calls for a comparative, clearer. Clearest and most…of all are superlative patterns; clear alone does not mark comparison here.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn03",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "NB",
+      "text": "Choose the correct past form: “Yesterday, we ___ our notes after class.”",
+      "options": [
+        "reviewing",
+        "reviewed",
+        "review",
+        "reviews"
+      ],
+      "correctIndex": 1,
+      "answer": "reviewed",
+      "explanation": "Yesterday places the completed action in the past. Reviewed is the regular past form; the remaining forms do not complete this sentence as a past statement.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn04",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "NB",
+      "text": "Which connector directly signals contrast in “___ the text was short, it was difficult”?",
+      "options": [
+        "So",
+        "Therefore",
+        "Although",
+        "Because"
+      ],
+      "correctIndex": 2,
+      "answer": "Although",
+      "explanation": "Although introduces a contrast between short length and difficulty. Because marks a reason; so and therefore express a result in different structures.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn05",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "TH",
+      "text": "Read the self-written text: “Lan made a checklist and shared it with the group. They used it before submitting their work.” What does the second “it” refer to?",
+      "options": [
+        "Lan",
+        "The whole group",
+        "The classroom",
+        "The checklist"
+      ],
+      "correctIndex": 3,
+      "answer": "The checklist",
+      "explanation": "Used it refers back to the checklist, the object that can guide checking. Lan and the group are people, not the thing used in this context.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn06",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "TH",
+      "text": "Choose the meaning of “Unless you save your draft, you may lose your changes.”",
+      "options": [
+        "If you do not save, your changes may be lost.",
+        "If you save, you will certainly lose all changes.",
+        "Saving makes every change impossible.",
+        "You have already lost every draft."
+      ],
+      "correctIndex": 0,
+      "answer": "If you do not save, your changes may be lost.",
+      "explanation": "Unless means if not. May expresses possibility; neither the original nor the paraphrase guarantees a loss or states that it already happened.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn07",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "TH",
+      "text": "Read the self-written text: “The article is recent, but it gives no evidence for its main claim.” Which conclusion is supported?",
+      "options": [
+        "The author has proved the claim in detail.",
+        "A recent date alone does not show that the claim is well supported.",
+        "Every recent article must be false.",
+        "Evidence is unnecessary when an article is new."
+      ],
+      "correctIndex": 1,
+      "answer": "A recent date alone does not show that the claim is well supported.",
+      "explanation": "The contrast distinguishes recency from supporting evidence. Missing evidence does not by itself prove the claim false; it limits what can be justified.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn08",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "VD",
+      "text": "Self-written survey data: 12 students chose reading, 8 chose videos, and 5 chose audio. Each student chose one option. Which statement is accurate?",
+      "options": [
+        "Audio was chosen by more students than reading.",
+        "Videos were chosen by exactly half of the students.",
+        "Reading was chosen by the largest group, 12 of 25 students.",
+        "All 25 students chose reading."
+      ],
+      "correctIndex": 2,
+      "answer": "Reading was chosen by the largest group, 12 of 25 students.",
+      "explanation": "Total = 25; 12 is greater than 8 and 5. Twelve of 25 is not all; 8 of 25 is not one half.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn09",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "VD",
+      "text": "You receive the message “Send the file soon”, but no deadline is given. Which response best clarifies the task politely?",
+      "options": [
+        "I will choose any deadline and never check it.",
+        "Your message is useless, so I will ignore it.",
+        "I have sent a different file to everyone.",
+        "Could you tell me the deadline and the file format you need?"
+      ],
+      "correctIndex": 3,
+      "answer": "Could you tell me the deadline and the file format you need?",
+      "explanation": "The question seeks the missing deadline and format while staying respectful. The other replies either avoid clarification or claim an unrequested action.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tn10",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TN",
+      "level": "VD",
+      "text": "A self-written source says, “In our class trial, six of ten students preferred short videos.” Which summary keeps the original scope?",
+      "options": [
+        "Six of ten students in that class trial preferred short videos.",
+        "All students everywhere learn best from videos.",
+        "The trial proves videos always produce the highest scores.",
+        "Only four students took part in the trial."
+      ],
+      "correctIndex": 0,
+      "answer": "Six of ten students in that class trial preferred short videos.",
+      "explanation": "The accurate summary retains the sample and preference claim. It does not convert preference into achievement, generalise to all students or alter the sample size.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tl01",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TL",
+      "level": "NB",
+      "text": "Write the past-simple forms of check, plan and study.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "check → checked; plan → planned; study → studied.",
+      "explanation": "Check takes -ed; plan doubles the final consonant in this form; study changes consonant + y to -ied.",
+      "rubric": [
+        {
+          "criterion": "Write checked correctly.",
+          "weight": 1
+        },
+        {
+          "criterion": "Write planned correctly.",
+          "weight": 1
+        },
+        {
+          "criterion": "Write studied correctly.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tl02",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TL",
+      "level": "TH",
+      "text": "Explain the difference between “The source is new” and “The source supports this claim.” Give one thing you would check to decide whether the source supports the claim. You may answer in Vietnamese or English.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "New concerns date; supports the claim concerns whether relevant evidence or content actually justifies the specific statement. Check the original passage, its data or its stated limits rather than the date alone.",
+      "explanation": "A new source can be relevant or irrelevant; a date by itself is not evidence for every claim.",
+      "rubric": [
+        {
+          "criterion": "Distinguish recency from evidential support.",
+          "weight": 1
+        },
+        {
+          "criterion": "Name a concrete check of the passage, evidence or scope.",
+          "weight": 1
+        },
+        {
+          "criterion": "Explain without assuming all new sources are true or false.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tl03",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TL",
+      "level": "TH",
+      "text": "Read the self-written sentences: “The group wanted a shorter report. However, they kept the evidence table.” Explain the contrast and state what cannot be concluded about the final length.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "They wanted brevity but still retained evidence. We cannot infer the exact final word count or that the report became longer, because no lengths are given.",
+      "explanation": "However signals a contrast; it does not supply a numerical measurement.",
+      "rubric": [
+        {
+          "criterion": "Explain the wish to shorten the report.",
+          "weight": 1
+        },
+        {
+          "criterion": "Explain that the evidence table was still retained.",
+          "weight": 1
+        },
+        {
+          "criterion": "State a justified limit, such as no exact final word count.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tl04",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TL",
+      "level": "VD",
+      "text": "Using only these self-written data, write 50–70 English words summarising a survey: 30 students; 15 prefer group study, 9 individual study, 6 have no preference. Include one limitation and do not claim a method improves scores.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "A suitable summary gives all three counts, notes group study was the largest preference, and limits the conclusion to these 30 students or to preference rather than learning effects. The counts sum to 30; no achievement comparison is supplied.",
+      "explanation": "The task combines accurate reporting with a scope limit. A preference survey cannot by itself prove a score improvement.",
+      "rubric": [
+        {
+          "criterion": "Report the three counts correctly and identify the largest group.",
+          "weight": 1
+        },
+        {
+          "criterion": "State a valid limitation without inventing learning effects.",
+          "weight": 1
+        },
+        {
+          "criterion": "Write about 50–70 words in clear, connected English.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tieng-anh-thpt-10-learning-tl05",
+      "profileId": "tieng-anh-thpt-10",
+      "topicId": "tieng-anh-thpt-10-learning",
+      "type": "TL",
+      "level": "VD",
+      "text": "Write a 50–70-word English message asking a classmate to revise a shared paragraph. You found an unsupported number and an unclear pronoun. Explain both issues politely and suggest a next step.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Accept messages that point out the number needs a source and the pronoun needs a clear referent; suggest checking the original source and replacing or clarifying the pronoun. Tone should invite revision rather than blame the writer.",
+      "explanation": "A useful revision request identifies concrete problems and an achievable action; general praise or criticism alone does not meet the task.",
+      "rubric": [
+        {
+          "criterion": "Identify both the unsupported number and unclear pronoun.",
+          "weight": 1
+        },
+        {
+          "criterion": "Suggest practical checks or revisions and use a respectful tone.",
+          "weight": 1
+        },
+        {
+          "criterion": "Write about 50–70 words with understandable language and organisation.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn01",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "NB",
+      "text": "Đơn vị nhỏ nhất trong biểu diễn nhị phân thường chỉ nhận giá trị 0 hoặc 1 là gì?",
+      "options": [
+        "Bit",
+        "Byte",
+        "Tệp",
+        "Thư mục"
+      ],
+      "correctIndex": 0,
+      "answer": "Bit",
+      "explanation": "Bit có hai giá trị nhị phân. Byte gồm nhiều bit; tệp và thư mục là đơn vị tổ chức dữ liệu, không phải đơn vị nhị phân nhỏ nhất.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn02",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "NB",
+      "text": "Một byte gồm bao nhiêu bit?",
+      "options": [
+        "100 bit",
+        "8 bit",
+        "2 bit",
+        "10 bit"
+      ],
+      "correctIndex": 1,
+      "answer": "8 bit",
+      "explanation": "Theo quy ước dùng trong bài học, một byte gồm tám bit. Không suy từ cách viết số thập phân để đổi thành mười hoặc một trăm bit.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn03",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "NB",
+      "text": "Số nhị phân 101 có giá trị thập phân nào?",
+      "options": [
+        "6",
+        "101",
+        "5",
+        "3"
+      ],
+      "correctIndex": 2,
+      "answer": "5",
+      "explanation": "101₂ = 1 × 2² + 0 × 2¹ + 1 × 2⁰ = 5. Không đọc nguyên chuỗi 101 như số thập phân.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn04",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "NB",
+      "text": "Bộ nhớ RAM thông thường đang làm việc có đặc điểm nào khi mất điện?",
+      "options": [
+        "Tự động in mọi dữ liệu ra giấy",
+        "Luôn giữ vĩnh viễn mọi trạng thái mà không cần nguồn",
+        "Tự biến thành ổ đĩa sao lưu độc lập",
+        "Dữ liệu chưa được lưu ra nơi lưu trữ bền vững có thể mất"
+      ],
+      "correctIndex": 3,
+      "answer": "Dữ liệu chưa được lưu ra nơi lưu trữ bền vững có thể mất",
+      "explanation": "RAM thông thường là bộ nhớ khả biến, không phải nơi giữ bền vững dữ liệu khi mất nguồn. Việc lưu tệp cần thực hiện qua hệ thống lưu trữ phù hợp.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn05",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "TH",
+      "text": "Bảng chỉ ghi các số 18, 20, 19. Bổ sung nhãn “nhiệt độ, °C, đo lúc 8 giờ” có tác dụng gì?",
+      "options": [
+        "Cung cấp ngữ cảnh để hiểu ý nghĩa dữ liệu",
+        "Chứng minh các số tự động hoàn toàn chính xác",
+        "Đổi mọi số thành nhiệt độ cơ thể người",
+        "Xóa nhu cầu kiểm cách đo và thời điểm"
+      ],
+      "correctIndex": 0,
+      "answer": "Cung cấp ngữ cảnh để hiểu ý nghĩa dữ liệu",
+      "explanation": "Nhãn giúp biết đại lượng, đơn vị và thời điểm. Ngữ cảnh không tự bảo đảm phép đo đúng hoặc cho biết đối tượng là cơ thể người.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn06",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "TH",
+      "text": "Hai tệp văn bản có cùng số ký tự nhưng dùng cách mã hóa khác nhau. Kết luận nào hợp lý?",
+      "options": [
+        "Mã hóa không liên quan việc lưu ký tự thành dữ liệu",
+        "Chưa thể khẳng định dung lượng bằng nhau chỉ từ số ký tự",
+        "Chắc chắn dung lượng bằng nhau vì một ký tự luôn là một byte",
+        "Tệp có tiếng Việt luôn có dung lượng bằng không"
+      ],
+      "correctIndex": 1,
+      "answer": "Chưa thể khẳng định dung lượng bằng nhau chỉ từ số ký tự",
+      "explanation": "Số byte phụ thuộc cách mã hóa và ký tự cụ thể, ngoài các thành phần khác của tệp. Cùng số ký tự chưa đủ suy ra cùng dung lượng.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn07",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "TH",
+      "text": "Sao lưu một tệp thành bản khác trên cùng ổ đĩa có giới hạn chính nào?",
+      "options": [
+        "Bản sao luôn biến nội dung thành công khai",
+        "Ổ đĩa chắc chắn không bao giờ hỏng sau khi có hai bản",
+        "Cả hai bản có thể cùng mất nếu ổ đĩa hỏng",
+        "Không thể mở hai bản có tên khác nhau"
+      ],
+      "correctIndex": 2,
+      "answer": "Cả hai bản có thể cùng mất nếu ổ đĩa hỏng",
+      "explanation": "Hai tệp trên cùng thiết bị chưa độc lập trước lỗi thiết bị. Sao lưu cần cân nhắc nơi lưu khác và cách khôi phục; đổi tên không bảo vệ trước mọi sự cố.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn08",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "VD",
+      "text": "Mỗi ảnh có dung lượng đúng 2 MB; một thư mục trống còn chỗ cho 20 MB. Bỏ qua phần phụ trội, có lưu đủ 12 ảnh không?",
+      "options": [
+        "Có; chỉ cần 14 MB",
+        "Có; luôn lưu đủ vì ảnh tự nén khi chép",
+        "Không; cần đúng 120 MB",
+        "Không; cần 24 MB, vượt 4 MB"
+      ],
+      "correctIndex": 3,
+      "answer": "Không; cần 24 MB, vượt 4 MB",
+      "explanation": "12 × 2 = 24 MB, lớn hơn 20 MB là 4 MB. Đề không cho phép giả định ảnh tự nén.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn09",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "VD",
+      "text": "Muốn chia sẻ bảng kết quả giả định để tập phân tích, lựa chọn nào giảm dữ liệu nhận diện không cần thiết?",
+      "options": [
+        "Dùng bảng tự dựng với mã giả và chỉ các trường phục vụ bài tập",
+        "Giữ tên thật, số điện thoại rồi đổi màu các ô",
+        "Gửi cả hồ sơ gốc để người nhận tự bỏ thông tin riêng",
+        "Xóa tên nhưng giữ mọi chi tiết độc nhất có thể nhận ra người thật"
+      ],
+      "correctIndex": 0,
+      "answer": "Dùng bảng tự dựng với mã giả và chỉ các trường phục vụ bài tập",
+      "explanation": "Bảng giả định và dữ liệu tối thiểu đáp ứng mục tiêu thực hành. Đổi màu hoặc chỉ xóa tên không xử lý các trường nhận diện còn lại.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tn10",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TN",
+      "level": "VD",
+      "text": "Một tin nhắn lạ xin mật khẩu để “kiểm tra tài khoản học tập”. Cách phản hồi phù hợp nhất là gì?",
+      "options": [
+        "Nhấp mọi liên kết trong tin để xem trang nào trông đẹp nhất",
+        "Không gửi mật khẩu; xác minh yêu cầu qua đầu mối chính thức đã biết",
+        "Gửi mật khẩu rồi đổi sau vì người xin dùng lời lịch sự",
+        "Gửi mật khẩu vào nhóm để nhiều người cùng kiểm tra"
+      ],
+      "correctIndex": 1,
+      "answer": "Không gửi mật khẩu; xác minh yêu cầu qua đầu mối chính thức đã biết",
+      "explanation": "Mật khẩu là thông tin xác thực cần giữ kín. Xác minh qua kênh đã biết giúp tránh phụ thuộc vào lời tự giới thiệu hoặc giao diện của tin nhắn lạ.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tl01",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TL",
+      "level": "NB",
+      "text": "Nêu ý nghĩa bit, byte và tính số bit trong 3 byte.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Bit là đơn vị nhị phân nhận 0 hoặc 1; một byte gồm 8 bit. Ba byte bằng 3 × 8 = 24 bit.",
+      "explanation": "Phân biệt tên đơn vị với số lượng. Bài không dùng các quy ước kB/KiB để tránh nhập nhằng hệ số.",
+      "rubric": [
+        {
+          "criterion": "Mô tả đúng bit và hai giá trị 0, 1.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng một byte bằng 8 bit.",
+          "weight": 1
+        },
+        {
+          "criterion": "Tính đúng 3 byte bằng 24 bit.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tl02",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TL",
+      "level": "TH",
+      "text": "Một bạn khẳng định: “Bảng có đủ số liệu nghĩa là thông tin đã đúng.” Hãy phân biệt dữ liệu với cách diễn giải và nêu hai điều cần kiểm trước khi kết luận.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Dữ liệu là các giá trị hoặc biểu diễn đã thu; thông tin gắn với ý nghĩa trong ngữ cảnh. Cần kiểm nguồn/cách thu, đơn vị, thời điểm, đối tượng hoặc tính đầy đủ. Có nhiều giá trị không tự chứng minh chúng đúng hoặc được hiểu đúng.",
+      "explanation": "Chấp nhận hai phép kiểm cụ thể phù hợp; không coi chỉ tăng số dòng là kiểm độ tin cậy.",
+      "rubric": [
+        {
+          "criterion": "Phân biệt được dữ liệu với ý nghĩa có ngữ cảnh.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu một phép kiểm nguồn hoặc cách thu cụ thể.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu thêm một phép kiểm khác về đơn vị, thời điểm, đối tượng hoặc tính đầy đủ.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tl03",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TL",
+      "level": "TH",
+      "text": "Giải thích vì sao bản sao trên cùng ổ đĩa chưa bảo vệ tốt trước lỗi ổ đĩa. Đề xuất một hướng sao lưu và một cách kiểm bản sao dùng được.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Ổ đĩa hỏng có thể làm mất cả hai bản. Có thể lưu bản sao ở thiết bị hoặc nơi lưu độc lập phù hợp quyền truy cập. Thử mở hoặc phục hồi bản sao để kiểm nội dung, không chỉ xem có tên tệp.",
+      "explanation": "Không có phương án bảo đảm tuyệt đối; cần độc lập với rủi ro chính và kiểm khả năng khôi phục.",
+      "rubric": [
+        {
+          "criterion": "Giải thích đúng rủi ro cùng thiết bị.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất nơi sao lưu độc lập phù hợp.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu bước thử mở hoặc phục hồi để xác nhận khả dụng.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tl04",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TL",
+      "level": "VD",
+      "text": "Một bảng dùng để tập thống kê có các cột: tên thật, số điện thoại, môn chọn, điểm câu hỏi. Hãy thiết kế bản giả định dùng trong lớp và giải thích cột nào bỏ, giữ hoặc thay.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Tự dựng dữ liệu, bỏ tên thật và số điện thoại, dùng mã giả nếu cần nối các câu trả lời, giữ môn chọn và điểm câu hỏi theo mục tiêu. Nói rõ các giá trị là giả định, không chép sự việc riêng để người khác nhận ra cá nhân.",
+      "explanation": "Mã hóa tên không tự bảo đảm ẩn danh nếu còn chi tiết liên kết; dùng dữ liệu tự dựng phù hợp hơn cho minh họa.",
+      "rubric": [
+        {
+          "criterion": "Loại thông tin liên hệ và tên thật khỏi bản thực hành.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giữ hoặc tự tạo đúng các trường cần cho mục tiêu thống kê.",
+          "weight": 1
+        },
+        {
+          "criterion": "Ghi rõ giả định và giải thích giới hạn nhận diện từ các chi tiết kết hợp.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-du-lieu-tl05",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-du-lieu",
+      "type": "TL",
+      "level": "VD",
+      "text": "Theo quy ước của bài, mỗi bản ghi chiếm đúng 200 byte và có 500 bản ghi. Bỏ qua phần phụ trội. Hãy tính tổng byte, tính số bit và kiểm có vừa vùng lưu 90 000 byte không.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Tổng: 200 × 500 = 100 000 byte. Số bit: 100 000 × 8 = 800 000 bit. Không vừa 90 000 byte; thiếu 10 000 byte.",
+      "explanation": "Dùng đúng giả định của bài, không lẫn byte với bit hoặc tự giả định nén dữ liệu.",
+      "rubric": [
+        {
+          "criterion": "Tính đúng tổng 100 000 byte.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đổi đúng thành 800 000 bit.",
+          "weight": 1
+        },
+        {
+          "criterion": "Kết luận không vừa và chỉ đúng thiếu 10 000 byte.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn01",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "NB",
+      "text": "Mô tả nào phù hợp nhất với thuật toán trong bài học cơ bản?",
+      "options": [
+        "Một danh sách hình ảnh không liên quan nhiệm vụ",
+        "Một dãy bước rõ ràng để giải một bài toán xác định",
+        "Một tên tệp bất kỳ không có nội dung",
+        "Một kết quả đoán mà không nêu cách làm"
+      ],
+      "correctIndex": 1,
+      "answer": "Một dãy bước rõ ràng để giải một bài toán xác định",
+      "explanation": "Thuật toán mô tả các bước thực hiện để đạt đầu ra từ đầu vào theo bài toán. Chỉ tên tệp hoặc một lời đoán chưa nêu quy trình giải.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn02",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "NB",
+      "text": "Trong giả mã, “nếu điều kiện đúng thì làm A, ngược lại làm B” là cấu trúc nào?",
+      "options": [
+        "Lưu trữ ảnh",
+        "Nén tệp",
+        "Rẽ nhánh",
+        "Chỉ tuần tự, không xét điều kiện"
+      ],
+      "correctIndex": 2,
+      "answer": "Rẽ nhánh",
+      "explanation": "Cấu trúc chọn đường thực hiện theo điều kiện là rẽ nhánh. Nó khác việc chỉ làm liên tiếp các bước không xét điều kiện.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn03",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "NB",
+      "text": "Trong giả mã, ký hiệu “x := 7” có nghĩa gì?",
+      "options": [
+        "Kiểm tra x có bằng 7 hay không",
+        "Tăng x thêm 7 trong mọi trường hợp",
+        "Xóa biến x khỏi mọi chương trình",
+        "Gán giá trị 7 cho biến x"
+      ],
+      "correctIndex": 3,
+      "answer": "Gán giá trị 7 cho biến x",
+      "explanation": "Dấu := được quy ước ở đây là phép gán, thay giá trị x bằng 7. Nó không phải phép so sánh hoặc tự động cộng thêm.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn04",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "NB",
+      "text": "Cấu trúc nào thích hợp để thực hiện cùng một thao tác cho từng phần tử của một danh sách hữu hạn?",
+      "options": [
+        "Vòng lặp duyệt danh sách",
+        "Một câu thông báo không thao tác dữ liệu",
+        "Chỉ đổi tên danh sách",
+        "Một phép so sánh không gắn hành động"
+      ],
+      "correctIndex": 0,
+      "answer": "Vòng lặp duyệt danh sách",
+      "explanation": "Vòng lặp duyệt áp dụng thao tác cho từng phần tử. Đổi tên hoặc chỉ thông báo không thực hiện yêu cầu đó.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn05",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "TH",
+      "text": "Theo thứ tự giả mã: x := 2; x := x + 3; x := x × 2. Giá trị cuối của x là gì?",
+      "options": [
+        "12",
+        "10",
+        "8",
+        "7"
+      ],
+      "correctIndex": 1,
+      "answer": "10",
+      "explanation": "Sau hai bước đầu x bằng 5; bước cuối gấp đôi 5 thành 10. Phải dùng giá trị mới sau mỗi lần gán.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn06",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "TH",
+      "text": "Giả mã đặt s := 0, sau đó với mỗi số k trong danh sách [1, 2, 3] thực hiện s := s + k. Giá trị s cuối là gì?",
+      "options": [
+        "0",
+        "123",
+        "6",
+        "3"
+      ],
+      "correctIndex": 2,
+      "answer": "6",
+      "explanation": "s lần lượt là 1, 3, 6. Thuật toán cộng các số, không chỉ đếm phần tử hay ghép chuỗi ký tự.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn07",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "TH",
+      "text": "Giả mã: nếu điểm ≥ 5 thì in “Đạt”, ngược lại in “Chưa đạt”. Với điểm bằng 5, kết quả nào được in?",
+      "options": [
+        "Chưa đạt",
+        "Cả hai dòng luôn được in",
+        "Không thể chạy vì 5 là số nguyên",
+        "Đạt"
+      ],
+      "correctIndex": 3,
+      "answer": "Đạt",
+      "explanation": "Điều kiện có dấu ≥ nên bao gồm bằng 5. Cấu trúc rẽ nhánh chỉ chọn một nhánh theo điều kiện ở đây.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn08",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "VD",
+      "text": "Chương trình đúng phải chấp nhận số n khi n ≥ 10. Bộ dữ liệu nào tập trung kiểm ranh giới tốt nhất?",
+      "options": [
+        "9, 10, 11",
+        "100, 200, 300",
+        "1, 2, 3",
+        "10, 10, 10"
+      ],
+      "correctIndex": 0,
+      "answer": "9, 10, 11",
+      "explanation": "9 và 11 nằm hai phía, 10 nằm đúng ranh giới; bộ này dễ phát hiện nhầm > thành ≥. Chỉ lặp một giá trị hoặc kiểm xa ngưỡng có thể bỏ sót lỗi.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn09",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "VD",
+      "text": "Thuật toán tìm số lớn nhất đặt max := 0 rồi chỉ thay max khi gặp số lớn hơn. Với danh sách [-7, -3, -9], lỗi nào xảy ra?",
+      "options": [
+        "Số lớn nhất phải là -9 vì có trị tuyệt đối lớn nhất",
+        "Trả 0 dù số lớn nhất trong danh sách là -3",
+        "Trả -3 nên thuật toán đã đúng cho mọi trường hợp",
+        "Không có số nào trong danh sách nên không cần kiểm"
+      ],
+      "correctIndex": 1,
+      "answer": "Trả 0 dù số lớn nhất trong danh sách là -3",
+      "explanation": "Khởi tạo 0 làm mọi số âm không vượt max. Cần khởi tạo từ phần tử đầu khi danh sách không rỗng hoặc xử lý điều kiện thích hợp.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tn10",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TN",
+      "level": "VD",
+      "text": "Cần đếm số lớn hơn 5 trong [5, 8, 2, 7]. Một bản nháp dùng điều kiện số ≥ 5. Nhận xét nào đúng?",
+      "options": [
+        "Bản nháp đếm 1 vì bỏ số 8",
+        "Cả hai điều kiện đều đếm tất cả 4 số",
+        "Bản nháp đếm 3 thay vì 2 vì nhận nhầm số 5",
+        "Hai điều kiện luôn cho kết quả giống nhau"
+      ],
+      "correctIndex": 2,
+      "answer": "Bản nháp đếm 3 thay vì 2 vì nhận nhầm số 5",
+      "explanation": "Điều kiện > 5 chỉ nhận 8 và 7; ≥ 5 nhận thêm 5. Đây là lỗi biên, không phải lỗi độ dài danh sách.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tl01",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TL",
+      "level": "NB",
+      "text": "Với bài toán tính diện tích hình chữ nhật, nêu đầu vào, đầu ra và một bước xử lý ở mức giả mã. Giả sử hai kích thước dương và cùng đơn vị.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Đầu vào: chiều dài a và chiều rộng b. Xử lý S := a × b. Đầu ra: diện tích S với đơn vị bình phương tương ứng.",
+      "explanation": "Phải phân biệt dữ liệu được cung cấp với kết quả cần tính; giả định đầu vào được ghi rõ để bài toán xác định.",
+      "rubric": [
+        {
+          "criterion": "Nêu đúng đầu vào a, b.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng phép xử lý nhân a × b.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu đúng đầu ra diện tích và đơn vị bình phương.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tl02",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TL",
+      "level": "TH",
+      "text": "Theo giả mã: a := 4; b := a + 2; a := b − 1. Ghi giá trị a, b cuối cùng và giải thích thứ tự thực hiện.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Sau bước một a = 4. Bước hai b = 6. Bước ba a = 5, b vẫn bằng 6. Kết quả cuối a = 5, b = 6.",
+      "explanation": "Phép gán b nhận giá trị tại thời điểm thực hiện, không tạo liên kết khiến b tự đổi theo a về sau.",
+      "rubric": [
+        {
+          "criterion": "Tính đúng b = 6 ở bước hai.",
+          "weight": 1
+        },
+        {
+          "criterion": "Tính đúng a cuối = 5, b cuối = 6.",
+          "weight": 1
+        },
+        {
+          "criterion": "Giải thích các phép gán thực hiện tuần tự, b không tự tính lại.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tl03",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TL",
+      "level": "TH",
+      "text": "Một bạn cho rằng chạy đúng một bộ dữ liệu là đủ chứng minh chương trình đúng. Hãy giải thích giới hạn và nêu hai nhóm ca thử khác nhau.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Một ca chỉ kiểm một tình huống, có thể bỏ sót lỗi ở ranh giới hoặc cấu trúc đầu vào khác. Nên thử ca thông thường và ca ranh giới; tùy bài còn có rỗng, một phần tử, giá trị lặp hoặc đầu vào không hợp lệ.",
+      "explanation": "Ca thử phải liên quan điều kiện bài toán; không chỉ thay nhiều số nằm cùng một vùng.",
+      "rubric": [
+        {
+          "criterion": "Nêu đúng một ca không bao quát mọi trường hợp.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu được một nhóm ca như thông thường kèm ý nghĩa.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu nhóm ca khác như ranh giới hoặc rỗng nếu phù hợp bài toán.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tl04",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TL",
+      "level": "VD",
+      "text": "Viết giả mã tìm số lớn nhất của danh sách không rỗng, có thể toàn số âm. Nêu khởi tạo, bước duyệt và kết quả với [-4, -8, -2].",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Đặt max là phần tử đầu. Duyệt các phần tử còn lại; nếu phần tử > max thì gán max bằng phần tử đó. Xuất max. Với [-4, -8, -2], kết quả là -2.",
+      "explanation": "Khởi tạo từ dữ liệu thật tránh lỗi chọn 0 khi mọi số đều âm. Giả định danh sách không rỗng là một phần của bài.",
+      "rubric": [
+        {
+          "criterion": "Khởi tạo đúng từ phần tử đầu, không tùy ý bằng 0.",
+          "weight": 1
+        },
+        {
+          "criterion": "Duyệt và cập nhật max theo so sánh đúng.",
+          "weight": 1
+        },
+        {
+          "criterion": "Cho kết quả -2 và nêu được điều kiện danh sách không rỗng.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "tin-hoc-thpt-10-thuat-toan-tl05",
+      "profileId": "tin-hoc-thpt-10",
+      "topicId": "tin-hoc-thpt-10-thuat-toan",
+      "type": "TL",
+      "level": "VD",
+      "text": "Thiết kế thuật toán đếm số chẵn trong một danh sách số nguyên, kể cả 0 và số âm. Viết giả mã và một ca thử có kết quả dự kiến.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Đặt dem := 0. Với mỗi n trong danh sách, nếu n chia hết cho 2 thì dem := dem + 1. Xuất dem. Ví dụ [-2, 0, 3, 4] có ba số chẵn, kết quả 3.",
+      "explanation": "Tính chẵn dựa vào chia hết cho 2; 0 và số âm chẵn vẫn được đếm. Ca thử cần cho thấy xử lý các trường hợp này.",
+      "rubric": [
+        {
+          "criterion": "Khởi tạo biến đếm và duyệt toàn bộ danh sách.",
+          "weight": 1
+        },
+        {
+          "criterion": "Dùng đúng điều kiện chia hết cho 2 và tăng đếm.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đưa ca thử có 0 hoặc số âm chẵn, kèm kết quả đúng.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn01",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "NB",
+      "text": "Trong ghi chép chuyên môn, câu nào mô tả hành vi quan sát được thay vì gán nhãn trẻ?",
+      "options": [
+        "Trẻ thông minh nhất lớp trong mọi hoạt động.",
+        "Trẻ không có khả năng hợp tác từ trước đến nay.",
+        "Trong góc xây dựng, trẻ đặt ba khối chồng lên nhau rồi thử lại khi tháp đổ.",
+        "Trẻ lười và chắc chắn không muốn học."
+      ],
+      "correctIndex": 2,
+      "answer": "Trong góc xây dựng, trẻ đặt ba khối chồng lên nhau rồi thử lại khi tháp đổ.",
+      "explanation": "Câu đúng nêu bối cảnh và hành động cụ thể có thể đối chiếu. Các câu còn lại gán đặc tính hoặc khái quát vượt điều đã quan sát.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn02",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "NB",
+      "text": "Đối tượng được đánh giá trong bộ tình huống chuyên môn Mầm non này là ai?",
+      "options": [
+        "Trẻ qua một bài thi viết xếp hạng",
+        "Gia đình qua số tiền mua học liệu",
+        "Trẻ qua tốc độ chép đáp án mẫu",
+        "Giáo viên qua cách phân tích và lựa chọn hỗ trợ"
+      ],
+      "correctIndex": 3,
+      "answer": "Giáo viên qua cách phân tích và lựa chọn hỗ trợ",
+      "explanation": "Câu hỏi kiểm năng lực quyết định chuyên môn của giáo viên. Không chuyển bộ câu hỏi này thành bài thi viết tính điểm hoặc xếp hạng trẻ.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn03",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "NB",
+      "text": "Một ghi chép quan sát hữu ích thường cần những yếu tố nào?",
+      "options": [
+        "Bối cảnh, hành vi cụ thể và thời điểm quan sát",
+        "Chỉ một từ xếp loại chung",
+        "Tên ứng dụng và màu nền của biểu mẫu",
+        "Một dự đoán về nghề nghiệp tương lai của trẻ"
+      ],
+      "correctIndex": 0,
+      "answer": "Bối cảnh, hành vi cụ thể và thời điểm quan sát",
+      "explanation": "Bối cảnh và thời điểm giúp hiểu hành vi, so các lần quan sát. Nhãn chung hoặc dự đoán tương lai không thay minh chứng thực tế.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn04",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "NB",
+      "text": "“Hỗ trợ vừa đủ” trong hoạt động chơi được hiểu phù hợp nhất là gì?",
+      "options": [
+        "Đưa cùng một lời giải cho mọi trẻ trong mọi tình huống",
+        "Gợi ý cần thiết để trẻ tiếp tục thử, rồi giảm hỗ trợ khi phù hợp",
+        "Giáo viên làm thay toàn bộ để sản phẩm luôn đẹp",
+        "Không quan sát và để trẻ tự xử lý mọi khó khăn"
+      ],
+      "correctIndex": 1,
+      "answer": "Gợi ý cần thiết để trẻ tiếp tục thử, rồi giảm hỗ trợ khi phù hợp",
+      "explanation": "Giáo viên điều chỉnh gợi ý theo biểu hiện của trẻ, giữ cơ hội thử và chủ động. Làm thay hoặc bỏ hỗ trợ hoàn toàn đều không đáp ứng ý nghĩa này.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn05",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "TH",
+      "text": "Một trẻ im lặng trong buổi kể chuyện nhưng chủ động nói ở góc chơi. Nhận định nào có căn cứ nhất?",
+      "options": [
+        "Chỉ tính biểu hiện trong buổi kể chuyện, bỏ mọi quan sát khác",
+        "Một lần nói ở góc chơi chứng minh trẻ không bao giờ cần hỗ trợ",
+        "Cần xem thêm các bối cảnh và cách hỗ trợ trước khi khái quát khả năng giao tiếp",
+        "Có thể kết luận ngay trẻ không biết nói"
+      ],
+      "correctIndex": 2,
+      "answer": "Cần xem thêm các bối cảnh và cách hỗ trợ trước khi khái quát khả năng giao tiếp",
+      "explanation": "Biểu hiện giao tiếp thay đổi theo bối cảnh. Hai quan sát gợi nhu cầu tìm hiểu điều kiện hỗ trợ, không đủ cho nhãn tuyệt đối hay chẩn đoán.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn06",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "TH",
+      "text": "Giáo viên thấy trẻ xếp được đồ vật theo màu nhưng chưa giải thích bằng lời. Cách đọc minh chứng nào phù hợp?",
+      "options": [
+        "Chưa nói được nghĩa là chắc chắn chưa phân loại được",
+        "Xếp đúng một lần chứng minh mọi kỹ năng ngôn ngữ đều đã đạt",
+        "Nên bỏ quan sát thao tác và chỉ hỏi trẻ thuộc định nghĩa",
+        "Đã có hành động phân loại; cần xem thêm cách diễn đạt và mức hỗ trợ"
+      ],
+      "correctIndex": 3,
+      "answer": "Đã có hành động phân loại; cần xem thêm cách diễn đạt và mức hỗ trợ",
+      "explanation": "Thao tác và diễn đạt bằng lời là hai loại biểu hiện liên quan nhưng không đồng nhất. Cần ghi trẻ làm gì và có hỗ trợ nào trước khi kết luận.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn07",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "TH",
+      "text": "Gia đình nói trẻ hay tự cất đồ ở nhà, còn ở lớp giáo viên chưa thấy. Bước chuyên môn nào phù hợp?",
+      "options": [
+        "Trao đổi bối cảnh ở nhà và quan sát thêm cơ hội tương tự ở lớp",
+        "Kết luận gia đình nói sai vì ở lớp chưa quan sát được",
+        "Bỏ mọi quan sát ở lớp vì gia đình đã xác nhận",
+        "Cho trẻ làm bài viết để quyết định bên nào đúng"
+      ],
+      "correctIndex": 0,
+      "answer": "Trao đổi bối cảnh ở nhà và quan sát thêm cơ hội tương tự ở lớp",
+      "explanation": "Hai nguồn có thể phản ánh điều kiện khác nhau. Trao đổi cụ thể và tạo cơ hội quan sát giúp hiểu, thay vì buộc một nguồn phải sai.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn08",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "VD",
+      "text": "Ở góc xây dựng, trẻ thử dựng tháp hai lần đều đổ và bắt đầu nản. Hỗ trợ ban đầu nào giữ cơ hội trẻ tự thử?",
+      "options": [
+        "Chê sản phẩm để trẻ cố hơn trong lượt sau",
+        "Hỏi trẻ muốn đổi phần chân tháp thế nào, gợi chọn khối lớn rồi chờ trẻ làm",
+        "Xây sẵn toàn bộ tháp và yêu cầu trẻ nhận là mình làm",
+        "Dẹp ngay góc chơi để không còn sản phẩm đổ"
+      ],
+      "correctIndex": 1,
+      "answer": "Hỏi trẻ muốn đổi phần chân tháp thế nào, gợi chọn khối lớn rồi chờ trẻ làm",
+      "explanation": "Gợi ý vào phần chân tháp giúp trẻ thử một thay đổi có ý nghĩa mà vẫn tự thao tác. Làm thay, chê hoặc đóng hoạt động không tạo cùng cơ hội học.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn09",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "VD",
+      "text": "Nhóm có trẻ mới làm quen tiếng Việt và chưa muốn trả lời bằng lời. Giáo viên nên tổ chức lựa chọn thế nào?",
+      "options": [
+        "Kết luận trẻ không hiểu mọi nhiệm vụ vì chưa nói nhiều",
+        "Không cho tham gia đến khi nói giống các bạn",
+        "Cho chỉ, ghép hoặc chọn tranh, kết hợp lời nói ngắn và quan sát phản ứng",
+        "Chỉ chấp nhận câu trả lời dài đúng mẫu trước cả lớp"
+      ],
+      "correctIndex": 2,
+      "answer": "Cho chỉ, ghép hoặc chọn tranh, kết hợp lời nói ngắn và quan sát phản ứng",
+      "explanation": "Đa dạng cách biểu đạt giúp quan sát hiểu biết mà không đồng nhất khả năng nói tiếng Việt với toàn bộ việc hiểu. Vẫn cần hỗ trợ ngôn ngữ phù hợp từng trẻ.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tn10",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TN",
+      "level": "VD",
+      "text": "Muốn biết gợi ý mới có giúp trẻ tự cất đồ hơn không, giáo viên nên thu minh chứng nào?",
+      "options": [
+        "Chỉ chụp một ảnh kệ đồ đẹp rồi kết luận mọi trẻ tiến bộ",
+        "Đếm số biểu mẫu giáo viên đã điền thay cho hành động của trẻ",
+        "Nhờ công cụ tự khẳng định gợi ý chắc chắn hiệu quả",
+        "Quan sát vài cơ hội tương tự, ghi mức tự làm và loại gợi ý đã dùng"
+      ],
+      "correctIndex": 3,
+      "answer": "Quan sát vài cơ hội tương tự, ghi mức tự làm và loại gợi ý đã dùng",
+      "explanation": "Các lần quan sát tương tự và mức hỗ trợ giúp theo dõi thay đổi có căn cứ. Ảnh kệ hoặc số biểu mẫu chưa cho thấy trẻ tự làm tới đâu.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tl01",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TL",
+      "level": "NB",
+      "text": "Nêu ba yếu tố giáo viên nên ghi khi quan sát một tình huống chơi: bối cảnh, hành vi và mức hỗ trợ. Cho ví dụ ngắn tự biên soạn.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Ví dụ: ở góc xếp hình, trẻ thử đặt hai khối lên nhau; sau câu hỏi “con muốn đổi khối nào?”, trẻ đổi khối dưới. Ghi rõ trẻ tự làm gì và gợi ý nào đã được dùng.",
+      "explanation": "Bài đánh giá cách ghi chép của giáo viên, không yêu cầu chấm điểm trẻ.",
+      "rubric": [
+        {
+          "criterion": "Nêu hoặc thể hiện bối cảnh hoạt động.",
+          "weight": 1
+        },
+        {
+          "criterion": "Mô tả hành vi cụ thể, không chỉ gán nhãn.",
+          "weight": 1
+        },
+        {
+          "criterion": "Ghi rõ mức hoặc loại hỗ trợ trong ví dụ.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tl02",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TL",
+      "level": "TH",
+      "text": "Giải thích vì sao một lần trẻ không tham gia hoạt động chưa đủ để kết luận trẻ không có khả năng. Nêu hai thông tin cần tìm thêm.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Một lần có thể chịu ảnh hưởng của sự quen thuộc, cách giao nhiệm vụ, trạng thái hoặc môi trường. Cần xem biểu hiện ở thời điểm/bối cảnh khác và điều kiện hỗ trợ, sở thích hoặc cách trẻ thể hiện. Không chẩn đoán từ tình huống đơn lẻ.",
+      "explanation": "Chấp nhận thông tin bổ sung khác phù hợp, miễn không dùng phán đoán thay bằng chứng.",
+      "rubric": [
+        {
+          "criterion": "Nêu giới hạn của quan sát đơn lẻ.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất một thông tin về bối cảnh hoặc thời điểm khác.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất thêm thông tin về hỗ trợ, cách giao nhiệm vụ hoặc cách thể hiện.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tl03",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TL",
+      "level": "TH",
+      "text": "Một ghi chép viết: “Trẻ bướng, không chịu chia sẻ.” Hãy chuyển thành mô tả một tình huống giả định có thể quan sát và nói điều gì còn cần tìm hiểu.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Có thể viết: “Trong lượt chơi ghép hình, khi bạn xin một miếng, trẻ giữ miếng trước ngực và nói chưa xong.” Cần tìm hiểu trẻ đã hiểu cách luân phiên chưa, đang dùng miếng để làm gì và phản ứng khi được gợi ý.",
+      "explanation": "Không coi tình huống tự dựng là sự việc của một trẻ thật; mục đích là sửa cách ghi từ nhãn sang mô tả.",
+      "rubric": [
+        {
+          "criterion": "Viết hành vi cụ thể thay nhãn bướng.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu rõ bối cảnh và phân biệt dữ liệu giả định.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất điều cần tìm hiểu mà không kết luận động cơ chắc chắn.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tl04",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TL",
+      "level": "VD",
+      "text": "Hai trẻ tranh cùng một đồ chơi. Viết kế hoạch xử lý ngắn của giáo viên, gồm bảo đảm an toàn, tìm hiểu nhu cầu và hỗ trợ lượt chơi; không dùng phạt làm nhục.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Giáo viên đến gần, ngăn hành động có nguy cơ gây đau và nói bình tĩnh; nghe/quan sát nhu cầu từng trẻ. Gợi cách thay phiên với dấu hiệu lượt dễ hiểu hoặc lựa chọn đồ tương tự; theo dõi để điều chỉnh. Không ép một kịch bản khi chưa xem tình huống.",
+      "explanation": "Đánh giá trình tự chuyên môn và sự tôn trọng, không đòi câu thoại trùng mẫu.",
+      "rubric": [
+        {
+          "criterion": "Ưu tiên an toàn và phản hồi bình tĩnh, không làm nhục.",
+          "weight": 1
+        },
+        {
+          "criterion": "Có bước tìm hiểu nhu cầu hoặc điều đang xảy ra với từng trẻ.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất cách lượt chơi/đồ thay thế và theo dõi phù hợp.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-quan-sat-tl05",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-quan-sat",
+      "type": "TL",
+      "level": "VD",
+      "text": "Muốn hỗ trợ trẻ kể lại việc đã làm ở góc chơi, hãy thiết kế hai mức gợi ý và cách rút bớt hỗ trợ. Nêu minh chứng sẽ quan sát, không cho trẻ làm bài thi viết.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Mức đầu có thể dùng ảnh hoạt động không nhận diện hoặc đồ vật kèm câu hỏi ngắn; mức sau chỉ hỏi mở “con đã làm gì trước?”. Khi trẻ tự diễn đạt hoặc chỉ theo trình tự, giảm câu hỏi/đồ gợi. Ghi phần trẻ tự nêu và hỗ trợ còn cần.",
+      "explanation": "Có thể chấp nhận cử chỉ, chỉ tranh và lời nói phù hợp; không đồng nhất kể chuyện với viết hoặc xếp hạng.",
+      "rubric": [
+        {
+          "criterion": "Thiết kế hai mức gợi ý có độ hỗ trợ khác nhau.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu dấu hiệu và cách rút bớt khi trẻ tự chủ hơn.",
+          "weight": 1
+        },
+        {
+          "criterion": "Chọn minh chứng quan sát phù hợp, không thi viết/xếp hạng trẻ.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn01",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "NB",
+      "text": "Mục tiêu hoạt động nào diễn đạt thành biểu hiện giáo viên có thể quan sát?",
+      "options": [
+        "Trẻ phát triển toàn diện ngay sau một buổi",
+        "Mọi trẻ luôn đạt kết quả giống nhau không cần hỗ trợ",
+        "Trẻ được xếp hạng bằng số ứng dụng đã mở",
+        "Trẻ chọn hai vật cùng màu trong bộ đồ chơi phù hợp và thể hiện lựa chọn"
+      ],
+      "correctIndex": 3,
+      "answer": "Trẻ chọn hai vật cùng màu trong bộ đồ chơi phù hợp và thể hiện lựa chọn",
+      "explanation": "Mục tiêu đúng nêu hành động và đối tượng cụ thể có thể quan sát. Các phát biểu còn lại quá rộng, tuyệt đối hoặc không phù hợp đánh giá qua hoạt động.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn02",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "NB",
+      "text": "Trước khi đưa học liệu số vào hoạt động, giáo viên cần làm gì?",
+      "options": [
+        "Xem trước nội dung, mục tiêu, khả năng tiếp cận và điều kiện sử dụng",
+        "Dùng ngay chỉ vì hình ảnh có nhiều màu sắc",
+        "Tin mọi lời đọc vì do máy tạo ra",
+        "Chỉ đếm số hiệu ứng rồi quyết định chất lượng"
+      ],
+      "correctIndex": 0,
+      "answer": "Xem trước nội dung, mục tiêu, khả năng tiếp cận và điều kiện sử dụng",
+      "explanation": "Giáo viên cần kiểm sự phù hợp của học liệu và cách tổ chức, không lấy màu sắc, nguồn tạo tự động hoặc hiệu ứng làm bảo đảm chất lượng.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn03",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "NB",
+      "text": "Dữ liệu nào phù hợp nhất để tập thử công cụ tạo nhận xét trong buổi bồi dưỡng?",
+      "options": [
+        "Bảng ghi sức khỏe cá nhân chưa xác định quyền sử dụng",
+        "Tình huống giả định không gắn với trẻ thật",
+        "Hồ sơ thật có họ tên và số điện thoại gia đình",
+        "Ảnh riêng của trẻ lấy từ nhóm lớp"
+      ],
+      "correctIndex": 1,
+      "answer": "Tình huống giả định không gắn với trẻ thật",
+      "explanation": "Dữ liệu giả định thường đủ để thực hành cách nhận xét và tránh đưa thông tin riêng của trẻ vào công cụ. Bài không yêu cầu xử lý hồ sơ thật.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn04",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "NB",
+      "text": "Một thông báo hoạt động gửi gia đình cần có thông tin cốt lõi nào?",
+      "options": [
+        "Danh sách công khai khó khăn riêng của từng trẻ",
+        "Một lời hứa rằng mọi trẻ chắc chắn đạt cùng kết quả",
+        "Việc sẽ làm, thời gian, điều cần chuẩn bị và cách hỏi lại",
+        "Chỉ hình trang trí và một khẩu hiệu chung"
+      ],
+      "correctIndex": 2,
+      "answer": "Việc sẽ làm, thời gian, điều cần chuẩn bị và cách hỏi lại",
+      "explanation": "Thông báo cần giúp gia đình hiểu và phối hợp, đồng thời có đầu mối hỏi. Không dùng thông báo chung để công khai hồ sơ riêng hay hứa kết quả tuyệt đối.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn05",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "TH",
+      "text": "Hoạt động cho trẻ chọn vật theo hình dạng nhưng học liệu có nhiều chữ nhỏ. Điều chỉnh nào gắn đúng mục tiêu?",
+      "options": [
+        "Tăng số chữ để giải thích thật đầy đủ mọi thuật ngữ",
+        "Chỉ chấm khả năng đọc chữ nhỏ để đánh giá nhận hình",
+        "Giữ nguyên vì chữ càng nhiều thì học liệu càng có ích",
+        "Dùng hình rõ, vật hoặc biểu tượng dễ phân biệt và lời hướng dẫn ngắn"
+      ],
+      "correctIndex": 3,
+      "answer": "Dùng hình rõ, vật hoặc biểu tượng dễ phân biệt và lời hướng dẫn ngắn",
+      "explanation": "Mục tiêu là lựa chọn theo hình dạng, nên hình và cách thao tác phải dễ tiếp cận. Chữ nhỏ có thể tạo rào cản không liên quan mục tiêu.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn06",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "TH",
+      "text": "Phụ huynh hỏi vì sao trẻ chưa mang về một sản phẩm giống mẫu của bạn. Phản hồi nào phù hợp?",
+      "options": [
+        "Trao đổi quá trình trẻ đã thử, minh chứng và hỗ trợ tiếp theo thay vì chỉ so sản phẩm",
+        "Khẳng định sản phẩm giống nhau là dấu hiệu duy nhất của việc học",
+        "Công khai sản phẩm của mọi trẻ kèm thứ hạng để gia đình tự xem",
+        "Nhờ công cụ viết kết luận trẻ chậm mà không kiểm quan sát"
+      ],
+      "correctIndex": 0,
+      "answer": "Trao đổi quá trình trẻ đã thử, minh chứng và hỗ trợ tiếp theo thay vì chỉ so sản phẩm",
+      "explanation": "Sản phẩm là một phần minh chứng; quá trình thử và mức hỗ trợ giúp gia đình hiểu việc học. Tránh xếp hạng hoặc gán nhãn từ một mẫu.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn07",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "TH",
+      "text": "Trong hoạt động khám phá, giáo viên hỏi mở rồi chờ trẻ thử. Tác dụng sư phạm phù hợp nhất là gì?",
+      "options": [
+        "Thay toàn bộ hoạt động chơi bằng việc chép lời giải",
+        "Tạo thời gian trẻ lựa chọn, thể hiện và thử cách giải quyết",
+        "Bảo đảm mọi trẻ phải nói cùng một câu ngay lập tức",
+        "Làm giáo viên không còn trách nhiệm quan sát"
+      ],
+      "correctIndex": 1,
+      "answer": "Tạo thời gian trẻ lựa chọn, thể hiện và thử cách giải quyết",
+      "explanation": "Chờ có chủ đích sau câu hỏi mở cho trẻ cơ hội xử lý và thử; giáo viên vẫn quan sát, hỗ trợ khi cần. Không coi chờ là bỏ mặc.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn08",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "VD",
+      "text": "Đồ vật chuẩn bị cho góc chơi có chi tiết rời nhỏ, chưa rõ phù hợp với nhóm trẻ. Giáo viên nên làm gì trước hoạt động?",
+      "options": [
+        "Chỉ nhắc một lần rồi coi mọi rủi ro đã được xử lý",
+        "Để các chi tiết nhỏ ở nơi trẻ dễ lấy vì thuận tiện hơn",
+        "Tạm không dùng, kiểm tính phù hợp và thay bằng vật liệu an toàn hơn nếu cần",
+        "Phát ngay để trẻ tự xác định chi tiết nào nguy hiểm"
+      ],
+      "correctIndex": 2,
+      "answer": "Tạm không dùng, kiểm tính phù hợp và thay bằng vật liệu an toàn hơn nếu cần",
+      "explanation": "Cần kiểm và giảm nguy cơ trước khi đưa vật liệu cho trẻ; lời nhắc không thay việc chọn vật phù hợp và giám sát. Không cần quy định số tuổi hay kích thước pháp lý để xử lý tình huống này.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn09",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "VD",
+      "text": "Một đoạn kể chuyện tự động thêm chi tiết làm nhân vật bị chế giễu vì khác biệt. Trước khi dùng, giáo viên cần làm gì?",
+      "options": [
+        "Giữ nguyên vì chi tiết gây cười sẽ thu hút trẻ",
+        "Chỉ tăng âm lượng để trẻ nghe rõ hơn",
+        "Không xem lại vì nội dung do công cụ tạo thường trung lập",
+        "Sửa hoặc thay đoạn, kiểm lại thông điệp và cách tổ chức trao đổi phù hợp"
+      ],
+      "correctIndex": 3,
+      "answer": "Sửa hoặc thay đoạn, kiểm lại thông điệp và cách tổ chức trao đổi phù hợp",
+      "explanation": "Giáo viên chịu trách nhiệm thông điệp và an toàn tâm lý. Cần kiểm nội dung, tránh dùng khác biệt làm đối tượng chế giễu; âm lượng không sửa được thông điệp.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tn10",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TN",
+      "level": "VD",
+      "text": "Muốn chia sẻ kinh nghiệm tổ chức góc chơi cho đồng nghiệp trên web, gói minh chứng nào phù hợp nhất?",
+      "options": [
+        "Mục tiêu, cách bố trí, ghi chép đã giảm nhận diện và điều chỉnh sau thử",
+        "Toàn bộ hồ sơ cá nhân của trẻ để người xem tự chọn",
+        "Chỉ ảnh lớp thật có mặt và tên trẻ kèm lời khen",
+        "Một khẳng định hiệu quả cao không có mô tả quá trình"
+      ],
+      "correctIndex": 0,
+      "answer": "Mục tiêu, cách bố trí, ghi chép đã giảm nhận diện và điều chỉnh sau thử",
+      "explanation": "Gói minh chứng cần cho người khác hiểu và dùng lại cách làm, đồng thời tránh chia sẻ dữ liệu nhận diện không cần thiết. Lời khen hoặc hồ sơ riêng không thay mô tả chuyên môn.",
+      "rubric": [],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tl01",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TL",
+      "level": "NB",
+      "text": "Nêu ba phần giáo viên cần chuẩn bị cho một hoạt động chơi có học liệu: mục tiêu quan sát, vật liệu/cách tổ chức và cách ghi nhận.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Mục tiêu nêu biểu hiện muốn quan sát; chuẩn bị vật liệu phù hợp và cách tổ chức tham gia; chọn ghi chép hoặc sản phẩm để đối chiếu. Không biến thành bài thi viết của trẻ.",
+      "explanation": "Ba phần giúp liên kết điều muốn hỗ trợ với hoạt động và bằng chứng, thay vì chỉ liệt kê thiết bị.",
+      "rubric": [
+        {
+          "criterion": "Nêu mục tiêu dưới dạng biểu hiện có thể quan sát.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu vật liệu và/hoặc cách tổ chức phù hợp.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu cách ghi nhận minh chứng qua hoạt động.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tl02",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TL",
+      "level": "TH",
+      "text": "Giải thích vì sao học liệu đẹp chưa đủ để quyết định dùng trong lớp Mầm non. Nêu hai phép kiểm cụ thể trước khi tổ chức.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Hình đẹp không bảo đảm đúng nội dung, phù hợp nhóm trẻ hoặc dễ tham gia. Cần kiểm một mục tiêu cụ thể với lời dẫn/hình và kiểm điều kiện như nhìn/nghe, thao tác hoặc vật liệu; có thể thử trước với đồng nghiệp.",
+      "explanation": "Chấp nhận các phép kiểm khác phù hợp miễn gắn mục tiêu và khả năng sử dụng, không chỉ tăng hiệu ứng.",
+      "rubric": [
+        {
+          "criterion": "Giải thích được giới hạn của vẻ đẹp hình thức.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu phép kiểm nội dung hoặc mục tiêu cụ thể.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu phép kiểm khả năng tiếp cận/cách tổ chức hoặc điều kiện an toàn.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tl03",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TL",
+      "level": "TH",
+      "text": "Một bản nháp nhận xét viết: “Trẻ luôn không hợp tác.” Giáo viên chỉ có một quan sát trẻ chưa nhận lượt chơi. Hãy sửa cách diễn đạt và nêu bước kiểm thêm trước khi trao đổi với gia đình.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Đổi thành mô tả có bối cảnh: “Trong lượt chơi này, trẻ chưa nhận lời mời đổi lượt.” Quan sát thêm tình huống khác, cách giao nhiệm vụ và hỗ trợ; trao đổi riêng với gia đình để hiểu điều kiện, không dùng một lần để kết luận luôn không hợp tác.",
+      "explanation": "Không cần thay nhãn tiêu cực bằng một nhãn tích cực thiếu căn cứ; cần giữ phạm vi của minh chứng.",
+      "rubric": [
+        {
+          "criterion": "Sửa từ khái quát tuyệt đối sang hành vi có bối cảnh.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu cách thu thêm quan sát hoặc xem lại mức hỗ trợ.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất trao đổi tôn trọng, không chẩn đoán hay xếp hạng từ một lần.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tl04",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TL",
+      "level": "VD",
+      "text": "Thiết kế hoạt động phân loại đồ chơi theo một thuộc tính cho nhóm có cách giao tiếp khác nhau. Nêu nhiệm vụ, hai cách trẻ có thể thể hiện và cách giáo viên ghi nhận để điều chỉnh.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Có thể dùng các khối lớn an toàn, giao tìm vật cùng màu hoặc cùng dạng. Trẻ được chỉ/đặt vật vào nhóm hoặc nói lựa chọn. Giáo viên ghi tiêu chí trẻ đã dùng và gợi ý cần thiết, rồi đổi mức hỗ trợ; không buộc trẻ viết đáp án.",
+      "explanation": "Chọn một thuộc tính rõ giúp tránh nhập nhằng; hỗ trợ nhiều cách thể hiện nhưng vẫn quan sát cùng mục tiêu.",
+      "rubric": [
+        {
+          "criterion": "Thiết kế nhiệm vụ có một thuộc tính và vật liệu phù hợp.",
+          "weight": 1
+        },
+        {
+          "criterion": "Cho ít nhất hai cách thể hiện đáp ứng cùng mục tiêu.",
+          "weight": 1
+        },
+        {
+          "criterion": "Nêu ghi nhận hành vi/mức hỗ trợ và cách điều chỉnh, không thi viết.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "id": "gv-mam-non-to-chuc-tl05",
+      "profileId": "gv-mam-non",
+      "topicId": "gv-mam-non-to-chuc",
+      "type": "TL",
+      "level": "VD",
+      "text": "Viết kế hoạch ngắn phối hợp gia đình khi lớp muốn khuyến khích trẻ tự cất đồ. Gồm thông báo tôn trọng, một việc gia đình có thể thử và cách trao đổi minh chứng không công khai hồ sơ riêng.",
+      "options": [],
+      "correctIndex": null,
+      "answer": "Thông báo nêu mục tiêu hỗ trợ tự cất đồ, không so sánh trẻ. Gia đình có thể bố trí nơi để đồ rõ và chờ trẻ thử với gợi ý vừa đủ. Trao đổi riêng mô tả hành động, thời điểm và mức giúp đỡ, không yêu cầu đăng ảnh mặt/tên hoặc xếp hạng lên nhóm chung.",
+      "explanation": "Chấp nhận cách phối hợp khác phù hợp điều kiện gia đình, giữ tinh thần hỗ trợ và dữ liệu tối thiểu.",
+      "rubric": [
+        {
+          "criterion": "Thông báo rõ mục tiêu, tôn trọng và không so sánh/xếp hạng.",
+          "weight": 1
+        },
+        {
+          "criterion": "Đề xuất một việc nhỏ gia đình có thể thử phù hợp.",
+          "weight": 1
+        },
+        {
+          "criterion": "Có cách phản hồi riêng bằng minh chứng cần thiết, tránh lộ hồ sơ.",
+          "weight": 1
+        }
+      ],
+      "source": "Tự biên soạn để thực hành; giáo viên đối chiếu mục tiêu trước khi dùng.",
+      "reviewStatus": "reviewed",
+      "archived": false,
+      "revision": 1,
+      "updatedAt": "2026-12-06T00:00:00Z"
+    }
+  ]
+}

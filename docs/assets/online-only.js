@@ -18,6 +18,9 @@
  function blocked(el){
   if(el.hasAttribute('data-learning-download-hidden'))return true;
   if(el.closest('[data-instructor-statistics]'))return false;
+  // The instructor requested real exports from the question-bank application.
+  // This exception covers its generated work only, not copies of course resources.
+  if(el.hasAttribute('data-user-output')&&el.closest('[data-question-bank-app]')&&/\/ngan-hang-cau-hoi(?:\/index\.html)?\/?$/.test(location.pathname))return false;
   if(el.matches('[download],[data-export],[data-print],[data-download-version],#print-work,#formula-export'))return true;
   if(el.matches('[data-export="html"],[data-export="pdf"],button[data-print],#nv-artifact-print,#download-model'))return true;
   if(el.matches('.app-download,.download-section,.download-choices,.home-download,.office-more,#tai-ve'))return true;

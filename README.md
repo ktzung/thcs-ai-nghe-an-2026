@@ -27,7 +27,9 @@ Bài tổng kết được nâng lên **đủ 200 câu mỗi lượt**, 34–34�
 
 [Đề D, prompt và demo](https://ktzung.github.io/thcs-ai-nghe-an-2026/de-thi/ngan-hang-cau-hoi.html) là lựa chọn sản phẩm dùng chung cho các môn/cấp học, được bổ sung ở danh sách đề thực hành; A/B/C của 13 môn giữ nguyên. Học viên tạo ứng dụng chạy được: quản lý ít nhất 30 câu (20 TN + 10 TL), ma trận và nhiều mã đề, quốc hiệu/tiêu ngữ và tham số động, PDF/DOCX thật, bản HS/GV riêng và luồng in. Có quy trình sáu bước, năm prompt điền theo môn/lớp/nguồn, 12 ca nghiệm thu và rubric 100 điểm.
 
-Demo trên Web dùng 12 câu Toán 8 tự biên soạn để thử tiêu đề, ma trận, trộn và đáp án. Đây là mẫu đối chiếu trong đề; các chức năng quản lý kho, lưu/khôi phục và xuất PDF/DOCX/in đầy đủ là đầu ra học viên phải xây dựng và thử. Bối cảnh prompt lưu cục bộ, không gửi lên máy chủ. Không thêm nút tải học liệu cho học viên hoặc thay đổi dữ liệu/quyền giảng viên.
+[Ứng dụng mẫu hoàn chỉnh](https://ktzung.github.io/thcs-ai-nghe-an-2026/ngan-hang-cau-hoi/) có **180 câu / 6 kho**, gồm Toán 5, Ngữ văn 8, KHTN 6, Tiếng Anh 10, Tin học 10 và tình huống chuyên môn GV mầm non. Có thêm môn/lớp, CRUD và duyệt câu, ma trận, nhiều mã đề, tiêu ngữ động, chốt phiên bản, PDF/DOCX thật, ZIP bộ đề, in và sao lưu/khôi phục JSON có xem trước xung đột. Mỗi kho có 20 TN + 10 TL, hai chủ đề, ba mức; câu TL có đáp án và rubric. Chỉ câu đã duyệt/chưa lưu trữ được chọn.
+
+Dữ liệu tự nhập lưu **trên trình duyệt**, không gửi lên máy chủ và không đồng bộ nhiều người. Sao lưu trước khi đổi thiết bị hoặc xóa dữ liệu. PDF nhúng Be Vietnam Pro; DOCX dùng Times New Roman. Nút in mở hộp thoại hệ điều hành để chọn máy in; không tự xác nhận in giấy thành công. Theo yêu cầu riêng của đề D, chỉ cho xuất/in **sản phẩm do người dùng tạo tại ứng dụng này**; học liệu cũ tiếp tục chia sẻ trực tuyến, quyền thống kê/xuất của giảng viên giữ nguyên. Demo nhanh 12 câu Toán 8 và năm prompt vẫn ở trang đề D.
 
 ## Chạy và dựng bản hiện hành
 

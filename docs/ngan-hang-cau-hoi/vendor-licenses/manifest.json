@@ -1,0 +1,224 @@
+{
+  "format": "ESM",
+  "runtimeNetworkRequests": false,
+  "exports": [
+    "exportPdf(paper, kind, fonts): Promise<Uint8Array>",
+    "exportDocx(paper, kind): Promise<Uint8Array>",
+    "exportZip(entries): Uint8Array"
+  ],
+  "font": {
+    "pdf": "Be Vietnam Pro, embedded subset, SIL OFL 1.1",
+    "docx": "Times New Roman, native editable text; no embedded proprietary font"
+  },
+  "packages": [
+    {
+      "name": "@pdf-lib/fontkit",
+      "version": "1.1.1",
+      "license": "MIT",
+      "notices": [
+        "pdf-lib-fontkit-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "@pdf-lib/standard-fonts",
+      "version": "1.0.0",
+      "license": "MIT",
+      "notices": [
+        "@pdf-lib_standard-fonts@1.0.0-LICENSE.md.txt"
+      ]
+    },
+    {
+      "name": "@pdf-lib/upng",
+      "version": "1.0.1",
+      "license": "MIT",
+      "notices": [
+        "@pdf-lib_upng@1.0.1-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "core-util-is",
+      "version": "1.0.3",
+      "license": "MIT",
+      "notices": [
+        "core-util-is@1.0.3-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "docx",
+      "version": "9.6.1",
+      "license": "MIT",
+      "notices": [
+        "docx@9.6.1-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "fflate",
+      "version": "0.8.2",
+      "license": "MIT",
+      "notices": [
+        "fflate@0.8.2-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "hash.js",
+      "version": "1.1.7",
+      "license": "MIT",
+      "notices": [
+        "hash.js@1.1.7-README-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "immediate",
+      "version": "3.0.6",
+      "license": "MIT",
+      "notices": [
+        "immediate@3.0.6-LICENSE.txt.txt"
+      ]
+    },
+    {
+      "name": "inherits",
+      "version": "2.0.4",
+      "license": "ISC",
+      "notices": [
+        "inherits@2.0.4-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "isarray",
+      "version": "1.0.0",
+      "license": "MIT",
+      "notices": [
+        "isarray@1.0.0-README-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "jszip",
+      "version": "3.10.1",
+      "license": "(MIT OR GPL-3.0-or-later)",
+      "notices": [
+        "jszip@3.10.1-LICENSE.markdown.txt"
+      ]
+    },
+    {
+      "name": "lie",
+      "version": "3.3.0",
+      "license": "MIT",
+      "notices": [
+        "lie@3.3.0-license.md.txt"
+      ]
+    },
+    {
+      "name": "minimalistic-assert",
+      "version": "1.0.1",
+      "license": "ISC",
+      "notices": [
+        "minimalistic-assert@1.0.1-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "nanoid",
+      "version": "5.1.16",
+      "license": "MIT",
+      "notices": [
+        "nanoid@5.1.16-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "pako",
+      "version": "1.0.11",
+      "license": "(MIT AND Zlib)",
+      "notices": [
+        "pako@1.0.11-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "pdf-lib",
+      "version": "1.17.1",
+      "license": "MIT",
+      "notices": [
+        "pdf-lib@1.17.1-LICENSE.md.txt"
+      ]
+    },
+    {
+      "name": "process-nextick-args",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        "process-nextick-args@2.0.1-license.md.txt"
+      ]
+    },
+    {
+      "name": "readable-stream",
+      "version": "2.3.8",
+      "license": "MIT",
+      "notices": [
+        "readable-stream@2.3.8-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "safe-buffer",
+      "version": "5.1.2",
+      "license": "MIT",
+      "notices": [
+        "safe-buffer@5.1.2-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "sax",
+      "version": "1.6.1",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "sax@1.6.1-LICENSE.md.txt"
+      ]
+    },
+    {
+      "name": "setimmediate",
+      "version": "1.0.5",
+      "license": "MIT",
+      "notices": [
+        "setimmediate@1.0.5-LICENSE.txt.txt"
+      ]
+    },
+    {
+      "name": "string_decoder",
+      "version": "1.1.1",
+      "license": "MIT",
+      "notices": [
+        "string_decoder@1.1.1-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "tslib",
+      "version": "1.14.1",
+      "license": "0BSD",
+      "notices": [
+        "tslib@1.14.1-LICENSE.txt.txt"
+      ]
+    },
+    {
+      "name": "util-deprecate",
+      "version": "1.0.2",
+      "license": "MIT",
+      "notices": [
+        "util-deprecate@1.0.2-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "xml-js",
+      "version": "1.6.11",
+      "license": "MIT",
+      "notices": [
+        "xml-js@1.6.11-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "xml",
+      "version": "1.0.1",
+      "license": "MIT",
+      "notices": [
+        "xml@1.0.1-LICENSE.txt"
+      ]
+    }
+  ],
+  "missingLicenseFiles": []
+}
