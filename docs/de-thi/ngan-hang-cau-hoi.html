@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đề thực hành D · Ứng dụng ngân hàng câu hỏi và sinh đề</title>
+<meta name="description" content="Xây dựng ứng dụng quản lý câu hỏi trắc nghiệm, tự luận và sinh đề cho môn đang dạy. Có prompt mẫu, cấu hình tiêu ngữ, PDF, DOCX, in, demo và thang chấm 100 điểm.">
+<meta name="theme-color" content="#153553">
+<link rel="canonical" href="https://ktzung.github.io/thcs-ai-nghe-an-2026/de-thi/ngan-hang-cau-hoi.html">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/ui.css?v=qb-practical-20261206.1">
+<link rel="stylesheet" href="de-thi.css?v=qb-practical-20261206.1">
+<link rel="stylesheet" href="question-bank-assignment.css?v=20261206.1">
+<script defer src="../assets/ui.js?v=qb-practical-20261206.1"></script>
+<script type="module" src="question-bank-assignment.js?v=20261206.1"></script>
+<style data-online-policy>[data-learning-download-hidden]{display:none!important}</style><script defer src="../assets/online-only.js?v=20261206"></script></head>
+<body data-ui-version="3">
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="app-header"><div class="app-header-inner"><a class="app-brand" href="../index.html" data-home><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M5 9c7-2 12-1 17 3 5-4 10-5 17-3v27c-7-2-12-1-17 3-5-4-10-5-17-3V9Z" stroke="currentColor" stroke-width="2.3"/><path d="M22 12v27M10 18h7m10 0h7M10 24h7m10 0h7" stroke="currentColor" stroke-width="2"/><circle cx="35" cy="8" r="6" fill="#e3b968" stroke="white" stroke-width="2"/></svg><span>Sư phạm số<small>THCS · NGHỆ AN 2026</small></span></a><button type="button" class="app-menu-toggle" aria-expanded="false" aria-controls="app-nav">Danh mục <span aria-hidden="true">☰</span></button><nav id="app-nav" aria-label="Điều hướng chính"><a href="../khoa-hoc.html"  data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/khoa-hoc.html" >Khóa học</a><a href="../studio/"  data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/studio/" >Studio đa cấp</a><a href="../truc-quan/"  data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/truc-quan/" >Trực quan</a><a href="../mon-hoc/" data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/mon-hoc/" data-local-subjects>Mẫu Word/PPT</a><a href="../hoc-lieu.html"  data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/hoc-lieu.html" >Tài liệu & Prompt</a><a href="../khao-sat.html"  data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/khao-sat.html" >Khảo sát</a><a href="../kiem-tra-cuoi-khoa/"  data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/kiem-tra-cuoi-khoa/" >Kiểm tra cuối khóa</a></nav></div></header>
+<main id="main" class="de-thi qb-assignment">
+<nav class="crumbs" aria-label="Vị trí trang"><a href="../index.html">Trang chủ</a><span>/</span><a href="index.html">Đề thực hành</a><span>/</span><span>Ứng dụng ngân hàng câu hỏi</span></nav>
+<header class="qb-hero">
+ <div><p class="eyebrow">ĐỀ THỰC HÀNH D · SẢN PHẨM CÔNG NGHỆ CỦA GIÁO VIÊN</p>
+ <h1>Từ kho câu hỏi<br>đến đề thi <em>dùng được.</em></h1>
+ <p class="qb-lead">Xây dựng ứng dụng quản lý câu hỏi trắc nghiệm, tự luận và sinh đề đa dạng cho chính môn thầy/cô đang dạy.</p>
+ <p>Điền bối cảnh, dùng prompt để tạo bản đầu, thử bằng dữ liệu thật của nhiệm vụ và đối chiếu từng đầu ra. Nộp <strong>ứng dụng chạy được cùng bộ đề đã xuất</strong>.</p>
+ <div class="hero-actions"><a class="btn primary" href="#prompt">Điền bối cảnh và lấy prompt</a><a class="btn ghost" href="#demo">Thử cấu hình và mã đề mẫu</a></div>
+ <p class="muted">Cá nhân hoặc cặp đôi theo phân công · Thang 100 điểm · Gợi ý 180 phút dựng và thử bản đầu; hoàn thiện ở nhà</p></div>
+ <figure class="qb-visual" aria-label="Quy trình từ ngân hàng câu hỏi qua ma trận đến nhiều mã đề, PDF, Word và bản in">
+  <div class="qb-window-title"><i></i><span>ỨNG DỤNG CỦA THẦY/CÔ</span><b>Đề thực hành D</b></div>
+  <div class="qb-bank-picture"><span class="qb-small-label">NGÂN HÀNG CÓ KIỂM DUYỆT</span><strong>30 câu</strong><div><span>20 trắc nghiệm</span><span>10 tự luận</span></div></div>
+  <svg viewBox="0 0 360 128" role="img" aria-label="Từ ngân hàng qua ma trận rồi chọn thành hai mã đề"><path d="M180 0v16m0 38v16M80 70h200M80 70v16m200-16v16" fill="none" stroke="#91b4af" stroke-width="2"/><g fill="#e7f3ef"><rect x="104" y="18" width="152" height="36" rx="6"/><rect x="12" y="88" width="136" height="34" rx="6"/><rect x="212" y="88" width="136" height="34" rx="6"/></g><g fill="#154b47" text-anchor="middle" font-size="13" font-family="sans-serif"><text x="180" y="41">Ma trận</text><text x="80" y="110">Mã 101</text><text x="280" y="110">Mã 102</text></g></svg>
+  <div class="qb-file-picture"><span><b>PDF</b> Bản dùng ngay</span><span><b>DOCX</b> Bản chỉnh sửa</span><span><b>A4</b> Hộp thoại in</span></div>
+  <figcaption>Đề học sinh và đáp án/hướng dẫn chấm được tạo thành hai bản riêng.</figcaption>
+ </figure>
+</header>
+<nav class="qb-jump" aria-label="Trong đề thực hành"><a href="#de-bai">Yêu cầu</a><a href="#quy-trinh">6 bước thực hiện</a><a href="#prompt">Prompt mẫu</a><a href="#demo">Demo cấu hình</a><a href="#nghiem-thu">Nghiệm thu và chấm</a></nav>
+
+<section id="de-bai" class="exam-section">
+ <p class="eyebrow">BÀI TOÁN THỰC TẾ</p><h2>Một công cụ dùng lại cho nhiều lần kiểm tra</h2>
+ <p>Thầy/cô đang có câu hỏi rải rác trong nhiều tệp. Hãy tạo ứng dụng để tìm, sửa, phân loại, chọn câu theo ma trận và xuất nhiều mã đề nhất quán với đáp án. Giảng viên có thể giao <strong>đề D như một lựa chọn sản phẩm</strong> bên cạnh các nhóm A/B/C; không yêu cầu làm đồng thời tất cả các lựa chọn.</p>
+ <div class="qb-outcomes"><article><strong>30+</strong><span>Câu hỏi của một môn</span><small>Ít nhất 20 TN + 10 TL, từ 2 chủ đề, có 3 mức độ</small></article><article><strong>2+</strong><span>Mã đề kiểm thử</span><small>Trộn câu, trộn phương án, giữ đúng đáp án</small></article><article><strong>4 bản</strong><span>Đầu ra cho mỗi mã</span><small>Đề HS và đáp án GV, mỗi bản có PDF + DOCX</small></article><article><strong>1 app</strong><span>Mở được, thao tác được</span><small>Có hướng dẫn chạy, lưu và khôi phục dữ liệu</small></article></div>
+ <div class="qb-table-wrap"><table class="qb-table"><caption>Đầu vào và sản phẩm phải nhìn thấy</caption><thead><tr><th>Đầu vào cần chuẩn bị</th><th>Đầu ra để đối chiếu</th></tr></thead><tbody>
+ <tr><td>Môn, lớp/cấp học, chủ đề, yêu cầu cần đạt; nguồn được phép sử dụng.</td><td>Ngân hàng đã rà: mã câu, chủ đề, mức độ, đáp án/rubric và trạng thái duyệt.</td></tr>
+ <tr><td>Ma trận số câu theo chủ đề × mức độ × dạng; điểm và thời lượng.</td><td>Đề khớp ma trận, đủ câu, đủ điểm; báo rõ ô thiếu câu khi chưa sinh được.</td></tr>
+ <tr><td>Đơn vị, trường, quốc hiệu/tiêu ngữ, tên kỳ kiểm tra, năm học, mã đề.</td><td>Tiêu đề đổi theo cấu hình, nhất quán trong xem trước, PDF, DOCX và bản in.</td></tr>
+ <tr><td>Chế độ sinh mã đề và quy tắc trùng câu; nguồn câu hỏi được duyệt.</td><td>Hai mã có bảng đối chiếu mã câu, vị trí, đáp án và điểm; bản đề đã chốt giữ phiên bản riêng.</td></tr>
+ </tbody></table></div>
+ <details class="qb-details" open><summary>Chức năng bắt buộc của ứng dụng học viên xây dựng</summary><div class="qb-requirements">
+ <article><h3>1. Kho câu hỏi có cấu trúc</h3><p>Thêm, xem, sửa, lưu trữ/khôi phục câu; tìm kiếm, lọc theo môn–lớp–chủ đề–mức độ–dạng. Mỗi câu có ID ổn định, nội dung, nguồn, ghi chú kiểm chứng và trạng thái nháp/đã duyệt. Chỉ lấy câu đã duyệt để sinh đề.</p><p>TN một đáp án đúng: bốn phương án khác nhau, đúng một khóa. TL: đáp án gợi ý, tiêu chí chấm và điểm thành phần. Có thể đính kèm hình/công thức nếu môn cần; phải thử được trên các bản xuất.</p></article>
+ <article><h3>2. Ma trận và nhiều kiểu sinh đề</h3><p>Cấu hình số câu, điểm theo chủ đề/mức độ/dạng; tổng điểm và thời lượng. Có hai chế độ: <strong>cùng bộ câu, khác thứ tự</strong>; hoặc <strong>chọn câu khác theo cùng ma trận</strong>, với giới hạn trùng câu do giáo viên chọn. Có mã bộ trộn để tái tạo.</p><p>Không lặp ID trong một đề. Nếu ngân hàng thiếu, báo chính xác ô ma trận và số câu thiếu; không tự lặp, tự hạ yêu cầu hoặc tự tạo thêm câu chưa duyệt. TL có thể giữ vị trí và thứ tự tiểu ý theo lựa chọn.</p></article>
+ <article><h3>3. Quốc hiệu, tiêu ngữ và tham số động</h3><p>Cho bật/tắt và sửa quốc hiệu/tiêu ngữ; đổi cơ quan, trường, tên đợt kiểm tra, học kỳ, năm học, môn, lớp, thời lượng, hướng dẫn, họ tên/lớp học sinh để trống, mã đề và chân trang. Không mặc định mọi đề đều cần quốc hiệu.</p><p>Cấu hình thêm số mã, mã bắt đầu, khổ A4, lề, phông/cỡ chữ, cách đánh số câu, khoảng trống TL, quy tắc hiển thị điểm và trộn phương án. Lưu được cấu hình để dùng lại.</p></article>
+ <article><h3>4. PDF, DOCX và in thực tế</h3><p>PDF mở được, chữ tiếng Việt có dấu và nội dung đọc được; DOCX là tệp Word thật có thể sửa, không đổi đuôi HTML thành DOCX. Tách đề HS khỏi đáp án/hướng dẫn GV. Tên tệp có môn–lớp–mã–loại bản.</p><p>Nút in mở hộp thoại in của trình duyệt/hệ điều hành để người dùng chọn máy in, số bản và trang. Kiểm ngắt trang, số trang, hình/công thức và hàng bảng; tránh câu/phương án mất ở chân trang. PDF không thay thế việc kiểm DOCX và bản in.</p></article>
+ <article><h3>5. Đáp án luôn đi cùng mã đề</h3><p>Khi trộn A/B/C/D, khóa đáp án phải đi theo phương án gốc, không giữ nguyên chữ cái. Mỗi mã có bảng đáp án TN và hướng dẫn chấm TL với tổng điểm đúng. Bản đề đã chốt lưu nội dung câu, khóa và cấu hình tại thời điểm sinh; sửa kho sau đó không âm thầm đổi bản đã chốt.</p><p>Bản đề HS xuất ra không chứa đáp án, kể cả chữ trắng, đoạn ẩn, chú thích hoặc trang phụ. Bản tự luyện có phản hồi là một chế độ riêng nếu làm mở rộng.</p></article>
+ <article><h3>6. Lưu dữ liệu và báo lỗi rõ ràng</h3><p>Lưu sau thao tác, tải lại trang còn dữ liệu; có sao lưu/khôi phục ngân hàng và cấu hình. Khi nhập tệp, kiểm schema, ID trùng, nội dung, khóa TN và tổng điểm rubric TL; xem trước xung đột trước khi chọn cách xử lý, không ghi đè lặng lẽ.</p><p>Dữ liệu demo do thầy/cô tự biên soạn hoặc có quyền dùng; không đưa hồ sơ học sinh vào công cụ AI. Nếu triển khai nhiều người dùng, cần máy chủ và quyền truy cập phù hợp; không dùng mã quản trị viết trong JavaScript để bảo vệ ngân hàng.</p></article>
+ </div></details>
+ <div class="note"><strong>Phạm vi đánh giá do giáo viên quyết định.</strong> Ma trận, tỉ lệ TN/TL, mức độ và thời lượng trong đề này là cấu hình thực hành. Thầy/cô đối chiếu kế hoạch kiểm tra của môn và nhà trường trước khi dùng cho lớp thật.</div>
+ <details class="qb-details"><summary>Vận dụng đa môn, đa cấp</summary><div class="qb-table-wrap"><table class="qb-table"><thead><tr><th>Bối cảnh</th><th>Cách chuyển thành sản phẩm</th><th>Điểm phải kiểm</th></tr></thead><tbody>
+ <tr><td>Mầm non</td><td>Ngân hàng tình huống chuyên môn cho GV; mẫu phiếu quan sát hoạt động của trẻ và hướng dẫn ghi nhận.</td><td>Không chuyển ví dụ thành bài thi viết tính điểm cho trẻ. Điều chỉnh thao tác và minh chứng theo độ tuổi.</td></tr>
+ <tr><td>Tiểu học · Toán/Tiếng Việt</td><td>Chọn câu theo phép tính, đọc hiểu hoặc yêu cầu của bài đang dạy; câu ngắn, hình rõ, chừa chỗ trình bày.</td><td>Ngữ liệu đúng lớp; phông, khoảng viết và đáp án có thể kiểm từng bước.</td></tr>
+ <tr><td>THCS · Toán/KHTN/Ngữ văn</td><td>Gắn công thức, đơn vị, biểu đồ hoặc ngữ liệu tự biên soạn; sinh đề và rubric TL theo mục tiêu.</td><td>Công thức không vỡ; câu liên quan cùng ngữ liệu được giữ thành nhóm khi trộn.</td></tr>
+ <tr><td>THPT · Ngoại ngữ/Lịch sử/Tin học</td><td>Nhóm câu đọc hiểu, phân tích nguồn hoặc đọc mã; tạo các mã đề có cùng ma trận do tổ duyệt.</td><td>Không trộn mất thứ tự câu dẫn–câu con; giữ định dạng đoạn văn, nguồn và mã lệnh.</td></tr>
+ </tbody></table></div></details>
+</section>
+
+<section id="quy-trinh" class="exam-section"><p class="eyebrow">CẦM TAY CHỈ VIỆC</p><h2>Sáu bước, mỗi bước có thứ để kiểm</h2>
+ <ol class="qb-workflow">
+ <li><div><b>15 phút · Chốt nhiệm vụ</b><p>Chọn môn, lớp, 2 chủ đề và người sử dụng. Viết ma trận, thang điểm, mẫu tiêu đề.</p></div><span>Đầu ra: bản yêu cầu một trang</span></li>
+ <li><div><b>35 phút · Làm kho câu hỏi</b><p>Dùng 6 câu tự biên soạn để dựng và thử thêm/sửa/lọc/lưu trước. Đổi vai: một người làm, một người kiểm.</p></div><span>Đầu ra: kho thử 6 câu và bản lưu</span></li>
+ <li><div><b>45 phút · Làm bộ sinh đề</b><p>Thử ma trận nhỏ, trộn và kiểm khóa; chủ động chọn một cấu hình thiếu câu để xem báo lỗi.</p></div><span>Đầu ra: 2 mã và bảng đối chiếu</span></li>
+ <li><div><b>35 phút · Làm bản xuất</b><p>Đổi tiêu ngữ, xem trước, xuất đủ PDF/DOCX của HS/GV. Mở lại từng tệp; kiểm hộp thoại in.</p></div><span>Đầu ra: 8 tệp dùng được cho 2 mã</span></li>
+ <li><div><b>35 phút · Kiểm chéo</b><p>Đổi máy/cặp kiểm. Thử 12 ca dưới đây, bổ sung kho lên 30 câu đã rà; sửa lỗi có minh chứng.</p></div><span>Đầu ra: biên bản thử và danh sách lỗi</span></li>
+ <li><div><b>15 phút · Bàn giao</b><p>Đóng gói mã nguồn, dữ liệu, bản xuất và hướng dẫn. Trình diễn từ mở kho đến sinh đề và xem bản xuất.</p></div><span>Đầu ra: hồ sơ sản phẩm, demo 5 phút</span></li>
+ </ol><p class="muted">Đây là thời lượng gợi ý cho bản đầu, không thay lịch 6 buổi. Có thể chia bước 2–4 cho buổi thực hành, bước 5–6 hoàn thiện sau tập huấn.</p>
+ <p class="qb-reference">Xem lại: <a href="../bai-giang/#49">Chuyên đề 3 · Thiết kế hoạt động</a> · <a href="../bai-giang/#74">Chuyên đề 4 · Học liệu</a> · <a href="../bai-giang/#97">Chuyên đề 5 · Khảo thí và trợ lý</a> · <a href="../bai-giang/#120">Chuyên đề 6 · Nghiệm thu</a>.</p>
+</section>
+
+<section id="prompt" class="exam-section">
+ <p class="eyebrow">TẠO SẢN PHẨM CÙNG TRỢ LÝ VIẾT MÃ</p><h2>Điền bối cảnh, sao chép prompt, thử từng phần</h2>
+ <p>Dùng trợ lý có khả năng tạo và chạy mã. Đọc lại trước khi gửi; phần chưa có nguồn hoặc yêu cầu cần đạt phải được hỏi lại. Prompt không thay cho việc giáo viên kiểm duyệt câu hỏi.</p>
+ <form id="qb-context" class="qb-context" aria-label="Bối cảnh tạo ứng dụng" data-qb-ready hidden>
+  <label>Môn / lĩnh vực<input name="subject" maxlength="100" placeholder="Ví dụ: Toán"></label>
+  <label>Cấp học<select name="level"><option value="">Chọn cấp học</option><option>Mầm non</option><option>Tiểu học</option><option>THCS</option><option>THPT</option><option>Liên cấp / Khác</option></select></label>
+  <label>Lớp / đối tượng<input name="grade" maxlength="80" placeholder="Ví dụ: lớp 8 hoặc giáo viên mầm non"></label>
+  <label>Trường / đơn vị<input name="school" maxlength="160" placeholder="Dùng tên minh họa nếu đang thử"></label>
+  <label>Chủ đề / yêu cầu cần đạt<textarea name="goals" rows="3" maxlength="1800" placeholder="Ít nhất 2 chủ đề, hành vi cần đánh giá và giới hạn nội dung"></textarea></label>
+  <label>Nguồn được phép dùng<textarea name="sources" rows="3" maxlength="1500" placeholder="Tên tài liệu, trang/mục hoặc ngữ liệu tự biên soạn; cung cấp nội dung cho agent"></textarea></label>
+  <label>Ma trận và quy tắc sinh đề<textarea name="matrix" rows="3" maxlength="1800" placeholder="Chủ đề × mức độ × dạng; số câu, điểm, thời lượng, số mã và mức trùng cho phép"></textarea></label>
+  <label>Mẫu tiêu đề / tiêu ngữ<textarea name="heading" rows="3" maxlength="1200" placeholder="Cơ quan, trường, quốc hiệu/tiêu ngữ nếu dùng, kỳ kiểm tra, năm học"></textarea></label>
+  <label>Môi trường sử dụng<select name="runtime"><option value="">Chọn môi trường</option><option>Máy cá nhân của giáo viên, dữ liệu cục bộ</option><option>Máy tính của tổ chuyên môn, có sao lưu</option><option>Web nhiều giáo viên, cần máy chủ và phân quyền</option></select></label>
+ </form><p id="qb-draft-status" class="muted" role="status">Các ô bối cảnh chỉ lưu trong trình duyệt này; không gửi dữ liệu lên máy chủ.</p>
+ <details class="qb-details qb-prompt" open><summary>Prompt 1 · Giao việc để tạo ứng dụng hoàn chỉnh</summary>
+ <pre id="qb-prompt-master" tabindex="0">Bạn là kỹ sư phần mềm và chuyên gia kiểm tra đánh giá, làm việc cùng giáo viên. Hãy XÂY DỰNG ứng dụng Web quản lý ngân hàng câu hỏi trắc nghiệm một đáp án đúng và tự luận, sinh đề đa dạng cho môn tôi dạy. Tạo mã chạy được, không chỉ mô tả giao diện hoặc kế hoạch.
+
+BỐI CẢNH
+- Môn/lĩnh vực: [MON]; cấp học: [CAP]; lớp/đối tượng: [LOP].
+- Đơn vị: [TRUONG].
+- Chủ đề và yêu cầu cần đạt: [MUC_TIEU].
+- Nguồn và phạm vi được phép dùng: [NGUON].
+- Ma trận, điểm, thời lượng, số mã, quy tắc trùng câu: [MA_TRAN].
+- Mẫu tiêu đề/quốc hiệu/tiêu ngữ: [TIEU_DE].
+- Môi trường sử dụng: [MOI_TRUONG].
+
+CÁCH LÀM
+1. Nếu còn ô trống hoặc mâu thuẫn, hỏi tối đa 5 câu quan trọng trước khi dựng dữ liệu chuyên môn. Không tự đoán chương trình, số trang, yêu cầu cần đạt hoặc cấu trúc đề bắt buộc. Có thể dùng bộ câu tự biên soạn GẮN NHÃN MINH HỌA để thử phần mềm, tách khỏi kho được duyệt.
+2. Đề xuất một phương án triển khai đơn giản phù hợp môi trường; nêu cách mở, nơi lưu dữ liệu và giới hạn. Dùng thư viện xuất tệp được duy trì và đọc tài liệu chính thức; không cần API AI để chạy ứng dụng. Nếu cần cài đặt, cung cấp lệnh rõ ràng và cách kiểm.
+3. Dựng từng lát cắt có thể chạy: kho câu hỏi → sinh đề → tiêu đề động → PDF/DOCX/in → sao lưu/khôi phục. Sau mỗi phần, chạy thử, chỉ rõ kết quả và lỗi còn lại.
+
+CHỨC NĂNG BẮT BUỘC
+A. Ngân hàng: thêm/xem/sửa/lưu trữ/khôi phục; tìm và lọc. Schema có ID ổn định, môn, lớp, chủ đề, yêu cầu cần đạt, dạng TN/TL, mức độ NB/TH/VD, nội dung, nguồn, trạng thái nháp/đã duyệt, phiên bản. TN có 4 phương án khác nhau và đúng một khóa. TL có đáp án, rubric và điểm thành phần. Nhóm ngữ liệu/câu con không bị tách hoặc đảo sai khi trộn.
+B. Dữ liệu: lưu bền sau tải lại; nhập có kiểm schema, ID trùng và xem trước xung đột; sao lưu/khôi phục. Không ghi đè hoặc xóa dữ liệu lặng lẽ. Chỉ câu đã duyệt được dùng để sinh đề.
+C. Ma trận: cấu hình theo chủ đề × mức độ × dạng, số câu/điểm, tổng điểm và thời lượng. Khi thiếu, báo đúng ô và số lượng; không lặp câu hoặc tự giảm yêu cầu. Chặn tổng điểm sai.
+D. Sinh ít nhất 2 mã: chế độ cùng bộ câu trộn thứ tự; chế độ chọn bộ câu khác theo cùng ma trận và giới hạn trùng được chọn. Không trùng ID trong một đề. Lưu mã bộ trộn để tái tạo, trộn phương án và cập nhật khóa theo phương án gốc. Cho giữ thứ tự TL và nhóm câu theo cấu hình.
+E. Tiêu đề động: bật/tắt/sửa quốc hiệu và tiêu ngữ; cơ quan/trường, kỳ kiểm tra, học kỳ/năm học, môn/lớp, thời lượng, mã đề, hướng dẫn, chân trang. Cấu hình A4/lề/phông/cỡ chữ, đánh số, điểm và khoảng viết TL; lưu mẫu dùng lại. Chừa ô họ tên/lớp HS, không điền dữ liệu thật.
+F. Xem trước và xuất PDF, DOCX THẬT có thể mở/sửa. Mỗi mã xuất riêng đề HS và đáp án/hướng dẫn GV ở cả hai định dạng. Không đổi đuôi HTML thành DOCX. PDF dùng phông hỗ trợ tiếng Việt, kiểm công thức/hình nếu có. Đánh trang, ngắt trang có kiểm; tránh cắt phương án hoặc rubric. Tên tệp có môn–lớp–mã–loại bản.
+G. In: mở hộp thoại in để người dùng chọn máy in, trang và số bản. Không báo đã in khi chỉ mở hộp thoại. Bản đề HS không chứa đáp án trong nội dung, chú thích, chữ ẩn hoặc trang phụ.
+H. Bản đã chốt: lưu bản sao nội dung câu, thứ tự, khóa, rubric và cấu hình. Sửa câu trong ngân hàng không làm thay đổi đề/đáp án đã chốt; có bảng đối chiếu theo mã câu.
+I. Hiển thị lỗi và trạng thái lưu đúng thực tế. Dữ liệu nhập được hiển thị như văn bản, không thực thi HTML/mã. Nếu dùng chung nhiều tài khoản, đặt xác thực và phân quyền trên máy chủ; không nhúng mật khẩu quản trị trong mã phía trình duyệt.
+
+DỮ LIỆU VÀ NGHIỆM THU
+- Bắt đầu bằng 6 câu minh họa; sau khi luồng chạy tốt, chuẩn bị tối thiểu 30 câu (20 TN, 10 TL), 2 chủ đề, 3 mức độ và rà thủ công theo nguồn tôi cung cấp.
+- Kiểm: thêm/sửa/lọc/lưu/reload; nhập lỗi; ID trùng; thiếu ô ma trận; tổng điểm; cùng seed tái tạo; trộn đúng khóa; không lặp; đổi tiêu ngữ; đề HS không lộ đáp án; PDF/DOCX mở lại; bản in A4; đề đã chốt không đổi sau sửa kho; sao lưu và khôi phục.
+- Tạo ít nhất 2 mã và đủ 8 tệp: 2 mã × (đề HS + đáp án GV) × (PDF + DOCX). Kèm bảng đối chiếu mã, ma trận và câu đã chọn. Khi chưa có máy in, ghi “đã kiểm xem trước in; chưa kiểm máy in vật lý”.
+- Giao toàn bộ mã nguồn, dữ liệu/cấu hình mẫu, hướng dẫn chạy, kết quả kiểm thực tế và giới hạn. Không khẳng định tính năng đã đạt khi chưa thử.
+- Nêu phần cần giáo viên duyệt; tôi chịu trách nhiệm nội dung và việc sử dụng trong lớp.</pre>
+ <div class="qb-copy-row" data-qb-ready hidden><button type="button" class="btn primary" data-qb-copy="qb-prompt-master">Sao chép prompt tạo ứng dụng</button><span class="qb-copy-status" role="status"></span></div></details>
+ <details class="qb-details qb-prompt"><summary>Prompt 2 · Bổ sung kho câu hỏi theo môn và nguồn</summary><pre id="qb-prompt-bank" tabindex="0">Môn [MON], cấp [CAP], lớp/đối tượng [LOP]. Hãy bổ sung ngân hàng theo mục tiêu [MUC_TIEU] và ma trận [MA_TRAN].
+Chỉ dùng nội dung tôi cung cấp hoặc câu tự biên soạn có nhãn minh họa; nguồn: [NGUON]. Nếu chưa có tài liệu, hỏi lại; không tự ghi số trang hoặc nguồn đã kiểm.
+Đầu ra tối thiểu 20 TN + 10 TL, có 2 chủ đề và 3 mức độ. Chia từng đợt 6 câu để tôi duyệt. TN: câu dẫn rõ, một đáp án đúng, 3 nhiễu có lý do sai. TL: đáp án, các cách giải/diễn đạt chấp nhận, rubric với tổng điểm đúng. Mỗi câu gắn ID, chủ đề, mục tiêu, dạng, mức độ, nguồn và trạng thái NHÁP.
+Kiểm câu trùng nghĩa, thiếu dữ kiện, hai đáp án có thể đúng, đáp án sai, mức độ đặt không đúng yêu cầu tư duy. Đưa bảng vấn đề để tôi quyết định sửa/giữ; chỉ chuyển ĐÃ DUYỆT khi tôi xác nhận.
+Nếu đối tượng mầm non: tạo tình huống chuyên môn cho giáo viên hoặc phiếu quan sát phù hợp độ tuổi; không biến thành bài thi viết tính điểm cho trẻ.</pre><div class="qb-copy-row" data-qb-ready hidden><button type="button" class="btn ghost" data-qb-copy="qb-prompt-bank">Sao chép prompt bổ sung câu</button><span class="qb-copy-status" role="status"></span></div></details>
+ <details class="qb-details qb-prompt"><summary>Prompt 3 · Kiểm bộ trộn, ma trận và đáp án</summary><pre id="qb-prompt-generator" tabindex="0">Kiểm bộ sinh đề bằng ca thử có kết quả mong đợi, không chỉ đọc mã.
+1. Cùng ngân hàng, cấu hình và seed: nội dung/thứ tự/mã đề phải tái tạo.
+2. Mọi đề khớp số câu theo từng ô ma trận và tổng điểm; không có ID lặp. Nếu thiếu, báo đúng ô trước khi sinh.
+3. Với mỗi câu TN đã trộn, đối chiếu TEXT đáp án gốc với chữ cái mới. Thử đủ mọi vị trí A/B/C/D, không chỉ một lượt ngẫu nhiên.
+4. TL và nhóm ngữ liệu giữ quy tắc thứ tự; các thành phần rubric cộng đúng điểm câu.
+5. Phân biệt chế độ cùng bộ câu với chế độ chọn bộ khác. Kiểm giới hạn trùng giữa các mã và báo khi ngân hàng không đáp ứng.
+6. Sau khi chốt đề, sửa câu gốc; bản đề/khóa đã chốt phải giữ nguyên. Báo bảng mã đề–số câu–ID–đáp án–điểm–phiên bản, kết quả thực tế và lỗi cần sửa.</pre><div class="qb-copy-row" data-qb-ready hidden><button type="button" class="btn ghost" data-qb-copy="qb-prompt-generator">Sao chép prompt kiểm bộ sinh đề</button><span class="qb-copy-status" role="status"></span></div></details>
+ <details class="qb-details qb-prompt"><summary>Prompt 4 · Hoàn thiện PDF, DOCX, tiêu ngữ và in</summary><pre id="qb-prompt-export" tabindex="0">Hoàn thiện luồng xem trước → PDF/DOCX → mở lại → in cho ứng dụng. Mẫu tiêu đề: [TIEU_DE]; môn [MON], lớp [LOP]; cấu hình đề: [MA_TRAN].
+- Đổi tất cả trường đầu đề, thử bật/tắt quốc hiệu/tiêu ngữ, 2 mã và 2 thời lượng; kiểm cùng giá trị trên xem trước và từng tệp.
+- Xuất 8 tệp cho 2 mã: đề HS và đáp án GV, mỗi loại có PDF và DOCX thật. Tách luồng tạo dữ liệu bản HS ngay từ nội dung, không chỉ dùng CSS ẩn đáp án.
+- Mở lại từng PDF và DOCX; kiểm dấu tiếng Việt, ký hiệu, công thức/hình, mã, điểm, thứ tự câu, số trang, khoảng viết TL và ngắt trang. DOCX phải sửa được bằng Word hoặc phần mềm tương thích.
+- Nút in mở hộp thoại hệ thống. Không tự chọn máy, không tự gửi in, không báo in thành công khi chưa có bằng chứng. Nếu không có máy in vật lý, ghi giới hạn đó.
+- Trường tiêu đề dài, văn bản có dấu ngoặc, ký hiệu &amp; và &lt; phải hiển thị đúng dạng văn bản. Ghi kết quả từng tệp, không dùng ảnh chụp giao diện làm bằng chứng thay cho tệp mở được.</pre><div class="qb-copy-row" data-qb-ready hidden><button type="button" class="btn ghost" data-qb-copy="qb-prompt-export">Sao chép prompt kiểm bản xuất</button><span class="qb-copy-status" role="status"></span></div></details>
+ <details class="qb-details qb-prompt"><summary>Prompt 5 · Chạy nghiệm thu và bàn giao</summary><pre id="qb-prompt-acceptance" tabindex="0">Đóng vai người kiểm thử ứng dụng vừa xây. Dùng bản sao dữ liệu minh họa, không dùng dữ liệu học sinh thật.
+Chạy 12 nhóm ca trong đề thực hành, ghi: đầu vào, bước thao tác, kết quả mong đợi, kết quả thực tế, bằng chứng, lỗi và lần thử lại. Tách rõ PASS/FAIL/CHƯA KIỂM, không tự điền PASS từ việc đọc mã.
+Thử nhập lỗi, trùng ID, thiếu câu, điểm sai, dữ liệu trình duyệt bị chặn, lưu/reload, sao lưu/khôi phục và đổi tiêu đề dài. Kiểm PDF/DOCX đã mở lại và trạng thái hộp thoại in. Báo các giới hạn còn lại.
+Bàn giao cấu trúc 00-thong-tin, 10-cau-lenh, 20-san-pham và 30-kiem-tra. Có hướng dẫn cài/chạy, dữ liệu 30 câu, cấu hình ma trận, mã nguồn, 2 mã đề với đủ bản HS/GV, seed và bảng đối chiếu. Hãy hướng dẫn giáo viên demo 5 phút: tìm/sửa một câu → sinh 2 mã → đổi tiêu ngữ → mở PDF/DOCX → mở hộp thoại in.</pre><div class="qb-copy-row" data-qb-ready hidden><button type="button" class="btn ghost" data-qb-copy="qb-prompt-acceptance">Sao chép prompt nghiệm thu</button><span class="qb-copy-status" role="status"></span></div></details>
+ <noscript><p class="note">Các prompt và tiêu chí vẫn đọc được. Bật JavaScript để điền bối cảnh, sao chép và chạy demo.</p></noscript>
+</section>
+
+<section id="demo" class="exam-section"><p class="eyebrow">SẢN PHẨM MẪU ĐỂ ĐỐI CHIẾU</p><h2>Đổi cấu hình, sinh thử, kiểm lại</h2>
+ <p>Demo trực tuyến dùng <strong>12 câu Toán lớp 8 tự biên soạn</strong>: 8 TN + 4 TL về phương trình và lập phương trình. Cấu hình mẫu tạo 2 mã, mỗi mã 4 TN × 1 điểm + 2 TL × 3 điểm = 10 điểm. Các tham số này dùng để thử phần mềm.</p>
+ <p class="muted">Demo minh họa tiêu đề, ma trận, trộn và đối chiếu đáp án. Sản phẩm học viên nộp cần có kho 30 câu, quản lý/lưu dữ liệu và các tệp PDF/DOCX cùng luồng in đã thử thực tế.</p>
+ <div id="qb-demo-root" data-qb-ready hidden>
+ <form id="qb-demo-form" class="qb-demo-form">
+ <fieldset><legend>Đầu đề có thể thay đổi</legend><div class="qb-context">
+ <label>Cơ quan / đơn vị<input name="authority" value="ĐƠN VỊ MINH HỌA" maxlength="160"></label><label>Trường<input name="school" value="TRƯỜNG THỰC HÀNH" maxlength="160"></label>
+ <label>Quốc hiệu<input name="nation" value="CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM" maxlength="200"></label><label>Tiêu ngữ<input name="motto" value="Độc lập – Tự do – Hạnh phúc" maxlength="200"></label>
+ <label>Tên đợt kiểm tra<input name="examTitle" value="BÀI KIỂM TRA MINH HỌA" maxlength="180"></label><label>Năm học<input name="year" value="2026–2027" maxlength="60"></label>
+ <label>Thời lượng (phút)<input name="minutes" type="number" min="5" max="240" step="1" value="30" required></label>
+ <label class="qb-check"><input name="showMotto" type="checkbox" checked><span>Hiện quốc hiệu và tiêu ngữ</span></label>
+ </div></fieldset>
+ <fieldset><legend>Ma trận minh họa · một nhóm nội dung Toán 8</legend><p class="muted">Sản phẩm đầy đủ cần thêm chiều chủ đề. NB: Nhận biết · TH: Thông hiểu · VD: Vận dụng.</p>
+ <div class="qb-matrix"><label>TN · NB<input name="tnNB" type="number" min="0" max="8" value="2" required></label><label>TN · TH<input name="tnTH" type="number" min="0" max="8" value="1" required></label><label>TN · VD<input name="tnVD" type="number" min="0" max="8" value="1" required></label><label>TL · TH<input name="tlTH" type="number" min="0" max="4" value="1" required></label><label>TL · VD<input name="tlVD" type="number" min="0" max="4" value="1" required></label></div>
+ <div class="qb-context"><label>Điểm mỗi câu TN<input name="tnPoints" type="number" min="0.25" max="20" step="0.25" value="1" required></label><label>Điểm mỗi câu TL<input name="tlPoints" type="number" min="0.25" max="20" step="0.25" value="3" required></label><label>Tổng điểm khai báo<input name="scale" type="number" min="0.25" max="100" step="0.25" value="10" required></label><label>Số mã đề<select name="variants"><option value="1">1 mã</option><option value="2" selected>2 mã</option></select></label><label>Mã bắt đầu<input name="firstCode" inputmode="numeric" pattern="[0-9]{1,4}" maxlength="4" value="101" required></label><label>Mã bộ trộn<input name="seed" maxlength="80" value="NGHE-AN-2026" required></label><label class="qb-check"><input name="disjoint" type="checkbox" checked><span>Không trùng câu giữa các mã</span></label><label class="qb-check"><input name="shuffleOptions" type="checkbox" checked><span>Trộn thứ tự phương án TN</span></label></div>
+ </fieldset><div class="qb-copy-row"><button class="btn primary" type="submit">Sinh đề minh họa</button><button class="btn ghost" type="button" id="qb-demo-reset">Khôi phục cấu hình mẫu</button></div>
+ </form><p id="qb-demo-status" role="status" aria-live="polite"></p>
+ <div id="qb-demo-output"></div>
+ <details class="qb-details"><summary>Xem 12 câu trong ngân hàng minh họa</summary><div id="qb-demo-bank"></div></details>
+ </div>
+ <div class="qb-demo-steps"><article><b>Thử 1 · Tiêu ngữ động</b><p>Đổi trường, tiêu ngữ hoặc bỏ chọn hiển thị; sinh lại và kiểm phần đầu đề.</p></article><article><b>Thử 2 · Thiếu câu</b><p>Đặt TN–NB = 1 và TN–VD = 2, giữ các ô khác và 2 mã không trùng. Tổng vẫn 10 điểm nhưng kho chỉ có 2 câu TN–VD, cần 4 nên phải báo thiếu.</p></article><article><b>Thử 3 · Sai tổng điểm</b><p>Đổi tổng điểm khai báo thành 9; số câu/điểm vẫn cộng 10 nên phải chặn sinh.</p></article><article><b>Thử 4 · Khóa đáp án</b><p>Đổi seed, sinh lại; mở bản đối chiếu và so nội dung phương án đúng với chữ A/B/C/D mới.</p></article></div>
+</section>
+
+<section id="nghiem-thu" class="exam-section"><p class="eyebrow">THỬ TRƯỚC KHI CÔNG NHẬN ĐẠT</p><h2>12 ca nghiệm thu có đầu ra mong đợi</h2>
+ <p>Ghi bằng chứng và kết quả thực tế. Những ca chưa có thiết bị hoặc chưa chạy phải ghi <strong>chưa kiểm</strong>; bảng kiểm không tự gửi kết quả hoặc tự chấm điểm.</p>
+ <div class="qb-table-wrap"><table class="qb-table"><thead><tr><th>Ca thử</th><th>Thao tác</th><th>Kết quả phải thấy</th></tr></thead><tbody>
+ <tr><td>01 · Kho và lưu</td><td>Thêm, sửa, tìm/lọc, lưu trữ/khôi phục; tải lại.</td><td>Đúng câu, đúng trạng thái, ID ổn định; dữ liệu còn nguyên và thông báo lưu đúng.</td></tr>
+ <tr><td>02 · Dữ liệu không hợp lệ</td><td>Nhập TN thiếu khóa/hai khóa, TL sai tổng rubric, ID trùng; thử nhập tệp lỗi.</td><td>Chặn mục lỗi, chỉ rõ lý do và xung đột; không mất dữ liệu hiện có.</td></tr>
+ <tr><td>03 · Câu được duyệt</td><td>Trộn câu nháp và câu đã duyệt trong kho.</td><td>Bộ sinh chỉ lấy đúng phạm vi và trạng thái được phép.</td></tr>
+ <tr><td>04 · Ma trận đủ/thiếu</td><td>Đếm từng ô; cố tình yêu cầu vượt kho một ô.</td><td>Đủ thì khớp; thiếu thì báo ô, cần/có/thiếu; không sinh đề giả đủ.</td></tr>
+ <tr><td>05 · Điểm và thời lượng</td><td>Đổi cấu hình; thử tổng điểm không khớp hoặc thời lượng âm.</td><td>Chặn cấu hình sai, tổng điểm khớp đề/đáp án và thời lượng đổi đúng.</td></tr>
+ <tr><td>06 · Mã và bộ trộn</td><td>Cùng seed sinh lại; đổi seed; thử quy tắc trùng giữa mã.</td><td>Tái tạo đúng; không lặp trong đề; đúng chế độ và giới hạn trùng đã chọn.</td></tr>
+ <tr><td>07 · Khóa và nhóm câu</td><td>Đối chiếu từng phương án TN sau trộn, rubric TL, nhóm ngữ liệu.</td><td>Khóa theo phương án đúng; nhóm không đứt; rubric cộng đúng điểm.</td></tr>
+ <tr><td>08 · Đầu đề động</td><td>Đổi toàn bộ trường, bật/tắt tiêu ngữ, dùng tên trường dài.</td><td>Cùng giá trị, không đè chữ ở xem trước, PDF, DOCX và in.</td></tr>
+ <tr><td>09 · PDF và DOCX</td><td>Mở lại đủ 8 tệp của 2 mã, sửa một DOCX.</td><td>Chữ/ký hiệu/công thức/hình và trang đúng; DOCX sửa được; đúng mã/tên tệp.</td></tr>
+ <tr><td>10 · Bản HS và in</td><td>Tìm nội dung đáp án trong bản HS; mở hộp thoại in A4; thử máy in nếu có.</td><td>Bản HS không chứa lời giải; in/xem trước rõ; ghi riêng tình trạng kiểm máy in vật lý.</td></tr>
+ <tr><td>11 · Bản đã chốt</td><td>Sinh và chốt, rồi sửa/xóa lưu trữ câu gốc.</td><td>Đề và hướng dẫn chấm đã chốt giữ nội dung/phiên bản ban đầu.</td></tr>
+ <tr><td>12 · Sao lưu và lỗi lưu</td><td>Khôi phục vào kho thử, so số câu/config; chặn lưu trữ trình duyệt hoặc ngắt kết nối nếu có máy chủ.</td><td>Khôi phục khớp; lỗi có thông báo, không báo đã lưu hoặc làm mất nội dung đang sửa.</td></tr>
+ </tbody></table></div>
+ <details class="qb-details"><summary>Thang chấm riêng cho đề D · 100 điểm</summary><div class="qb-table-wrap"><table class="qb-table"><thead><tr><th>Tiêu chí</th><th>Điểm</th><th>Minh chứng</th></tr></thead><tbody>
+ <tr><td>Ngân hàng và chất lượng chuyên môn</td><td>20</td><td>30 câu đúng cấu trúc, ít nhất 2 chủ đề/3 mức độ, có nguồn/rà soát; quản lý và lưu được.</td></tr>
+ <tr><td>Ma trận, sinh đề và đáp án</td><td>25</td><td>2 mã khớp yêu cầu, không lặp, xử lý thiếu; trộn đúng khóa, rubric và nhóm câu; bản đã chốt nhất quán.</td></tr>
+ <tr><td>Tiêu ngữ và tham số động</td><td>10</td><td>Đổi đầu đề, mã, thời lượng, điểm và định dạng; lưu/áp dụng lại cấu hình đúng.</td></tr>
+ <tr><td>PDF, DOCX và luồng in</td><td>20</td><td>Đủ 8 tệp mở được; DOCX sửa được; đề HS/GV tách; A4 rõ và hộp thoại in hoạt động.</td></tr>
+ <tr><td>Nghiệm thu và độ tin cậy</td><td>15</td><td>Biên bản 12 ca với trạng thái trung thực; có bằng chứng sửa/giữ; sao lưu/khôi phục và lỗi được xử lý.</td></tr>
+ <tr><td>Prompt, hướng dẫn và trình diễn</td><td>10</td><td>Prompt thực tế/các lượt sửa; cách chạy và dữ liệu; demo từ kho đến bản xuất.</td></tr>
+ </tbody></table></div><p class="note">Mức đạt gợi ý: từ 60/100, đồng thời ứng dụng chạy được, sinh đủ 2 mã đúng khóa/điểm, tách bản HS/GV và có PDF/DOCX mở được. Thiếu một đầu ra cốt lõi hoặc còn lỗi kiến thức/đáp án cần khắc phục rồi kiểm lại trước khi công nhận đạt. Giảng viên công bố cách áp dụng cho lớp trước khi giao bài.</p></details>
+ <h3>Hồ sơ cần nộp và demo 5 phút</h3><ol class="qb-submission"><li><code>00-thong-tin.md</code> · Môn/lớp, mục tiêu, nguồn, ma trận và môi trường.</li><li><code>10-cau-lenh.md</code> · Prompt đã dùng, thay đổi và lý do; 1–2 ảnh minh chứng.</li><li><code>20-san-pham/</code> · Mã nguồn, hướng dẫn chạy, kho/config mẫu, bản đã chốt và 8 tệp PDF/DOCX của 2 mã; bảng đối chiếu. Không kèm mật khẩu/khóa truy cập.</li><li><code>30-kiem-tra.md</code> · 12 ca với PASS/FAIL/CHƯA KIỂM, bằng chứng, lỗi và ít nhất 3 quyết định rà soát.</li></ol>
+ <p>Gửi một thư mục hoặc gói hồ sơ theo kênh và hạn giảng viên thông báo. Trang này hướng dẫn thực hành, không nhận bài và không tự ghi điểm. Phần ôn/thi <a href="../kiem-tra-cuoi-khoa/">200 câu kiến thức</a> vẫn giữ riêng.</p>
+</section>
+<footer class="exam-foot"><a href="index.html">Các đề thực hành theo môn</a><a href="../kiem-tra-cuoi-khoa/">Bài kiểm tra kiến thức 200 câu</a><span>Đề D · cập nhật 06/12/2026</span></footer>
+</main>
+<footer class="app-footer"><div><a class="app-footer-brand" href="../index.html" data-home>Sư phạm số THCS</a><p>Nghệ An 2026 · Học liệu bồi dưỡng và thực hành</p></div><nav aria-label="Thông tin học liệu"><a href="../prompts.html" data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/prompts.html">Master Prompt</a><a data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/versions/" data-learning-download-hidden hidden>Phiên bản trước</a><a data-online="https://ktzung.github.io/thcs-ai-nghe-an-2026/resources/GHI_CHU_HOC_LIEU.txt" data-learning-download-hidden hidden>Nguồn & ghi chú</a><a href="https://github.com/ktzung/thcs-ai-nghe-an-2026">GitHub</a></nav><p class="app-local-note">Các mẫu giúp giáo viên chuẩn bị, đối chiếu và điều chỉnh cho lớp học. Nội dung trong xưởng chỉ lưu trên thiết bị; khảo sát trực tuyến có luồng gửi riêng.</p></footer>
+</body></html>

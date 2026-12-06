@@ -1,0 +1,63 @@
+import assert from 'node:assert/strict';
+import {readFile,mkdir,writeFile} from 'node:fs/promises';
+import {demoBank,cells,generateDemo,rubricPoints} from '../docs/de-thi/question-bank-core.mjs';
+const base={tnNB:2,tnTH:1,tnVD:1,tlTH:1,tlVD:1,tnPoints:1,tlPoints:3,scale:10,minutes:30,variants:2,firstCode:'101',seed:'NGHE-AN-2026',disjoint:true,shuffleOptions:true};
+let checks=0;
+const eq=(a,b,label)=>{assert.deepEqual(a,b,label);checks++;};
+const ok=(a,label)=>{assert.ok(a,label);checks++;};
+const throws=(raw,pattern,bank=demoBank)=>{assert.throws(()=>generateDemo({...base,...raw},bank),pattern);checks++;};
+const original=JSON.stringify(demoBank),by=Object.fromEntries(demoBank.map(q=>[q.id,q]));
+eq(demoBank.length,12,'12 authored demo questions');eq(new Set(demoBank.map(q=>q.id)).size,12,'unique IDs');
+eq(demoBank.filter(q=>q.type==='TN').length,8,'8 MCQ');eq(demoBank.filter(q=>q.type==='TL').length,4,'4 essays');
+const correctText=['4','7','11','−4','5','4','6 cm','10.000 đồng'];
+eq(demoBank.filter(q=>q.type==='TN').map(q=>q.options[q.correct]),correctText,'independently calculated MCQ solutions');
+for(const q of demoBank.filter(q=>q.type==='TN'))eq(new Set(q.options).size,4,q.id+' distinct options');
+const keys=new Set();
+for(let run=0;run<120;run++){
+ const config={...base,seed:'test-'+run},result=generateDemo(config);
+ eq(result,generateDemo(config),'same seed reproduces the complete papers');
+ eq(result.uniqueCount,12,'two disjoint papers cover 12 distinct IDs');
+ eq(result.papers.map(p=>p.code),['101','102'],'codes correct');
+ for(const paper of result.papers){
+  eq(paper.questions.length,6,'six questions');eq(new Set(paper.questions.map(q=>q.id)).size,6,'no duplicate ID within paper');
+  eq(paper.questions.reduce((n,q)=>n+q.points,0),10,'ten-point paper');
+  for(const cell of cells)eq(paper.questions.filter(q=>q.type===cell.type&&q.level===cell.level).length,base[cell.key],'exact matrix cell');
+  for(const q of paper.questions)if(q.type==='TN'){
+   eq(q.options[q.correct],by[q.id].options[by[q.id].correct],'key follows original answer text');
+   eq(q.options.slice().sort(),by[q.id].options.slice().sort(),'options preserved');
+   keys.add(q.correct);
+  }else eq(rubricPoints(q.points,q.rubric.length).reduce((n,v)=>n+Math.round(v*100),0),Math.round(q.points*100),'rubric total');
+ }
+}
+eq([...keys].sort(),[0,1,2,3],'correct answers appear in every letter position');
+eq(JSON.stringify(demoBank),original,'generation never mutates the bank');
+eq(generateDemo({...base,shuffleOptions:false}).papers.flatMap(p=>p.questions.filter(q=>q.type==='TN')).every(q=>q.correct===0),true,'option shuffle can be disabled');
+eq(generateDemo({...base,firstCode:'007'}).papers.map(p=>p.code),['007','008'],'leading zeroes preserved');
+throws({tnNB:1,tnVD:2},/TN · Vận dụng cần 4 câu, kho có 2, thiếu 2/);
+throws({scale:9},/khác tổng khai báo/);throws({minutes:-1},/Thời lượng/);
+throws({tnNB:1.5},/Nhận biết/);throws({tnPoints:1.1},/bội số/);
+throws({firstCode:'9999'},/mã cuối/);throws({seed:''},/Mã bộ trộn/);
+throws({scale:Infinity},/Tổng điểm/);throws({variants:3},/Số mã/);
+throws({tnNB:0,tnTH:0,tnVD:0,tlTH:0,tlVD:0},/ít nhất một câu/);
+throws({},/ID trùng/,[...demoBank,demoBank[0]]);
+throws({},/TN · Nhận biết cần 4 câu, kho có 3/ ,demoBank.map((q,i)=>i?{...q}:{...q,status:'draft'}));
+const repeat=generateDemo({...base,disjoint:false,tnNB:1,tnVD:2});
+eq(repeat.papers.length,2,'overlap mode allows smaller shared pool while meeting each matrix');
+const edited=structuredClone(demoBank),frozen=generateDemo(base,edited),copy=JSON.stringify(frozen);
+edited[0].text='Changed later';edited[0].options.reverse();eq(JSON.stringify(frozen),copy,'generated snapshot stays independent of later bank edits');
+for(const points of [.25,.5,1,2.75,3,10])eq(rubricPoints(points,3).reduce((n,p)=>n+Math.round(p*100),0),Math.round(points*100),'fractional rubric cents preserved');
+const source=await readFile(new URL('./de-thi/question-bank-assignment.html',import.meta.url),'utf8');
+const rendered=await readFile(new URL('../docs/de-thi/ngan-hang-cau-hoi.html',import.meta.url),'utf8');
+eq((rendered.match(/<h1>/g)||[]).length,1,'single page title');
+eq((source.match(/id="qb-prompt-/g)||[]).length,5,'five prompt templates');
+ok(!rendered.includes('@@HEADER@@')&&!rendered.includes('@@FOOTER@@'),'shared shell resolved');
+const rubric=source.split('Thang chấm riêng cho đề D')[1].split('</table>')[0];
+eq([...rubric.matchAll(/<td>(\d+)<\/td>/g)].reduce((n,m)=>n+Number(m[1]),0),100,'assignment rubric totals 100');
+const cases=source.split('12 ca nghiệm thu có đầu ra mong đợi')[1].split('</table>')[0];
+eq((cases.match(/<tr><td>\d{2} ·/g)||[]).length,12,'twelve acceptance scenarios');
+const landing=await readFile(new URL('../docs/de-thi/index.html',import.meta.url),'utf8');
+eq((landing.match(/QUESTION-BANK-ASSIGNMENT:START/g)||[]).length,1,'one landing feature');
+ok(landing.includes('href="ngan-hang-cau-hoi.html"'),'landing opens the new assignment');
+await mkdir(new URL('../.build/question-bank-assignment/',import.meta.url),{recursive:true});
+await writeFile(new URL('../.build/question-bank-assignment/core-report.json',import.meta.url),JSON.stringify({passed:true,checks,randomSeeds:120,prompts:5,acceptanceScenarios:12,productionSubmissions:0},null,2));
+console.log(JSON.stringify({passed:true,checks,randomSeeds:120,prompts:5,acceptanceScenarios:12}));

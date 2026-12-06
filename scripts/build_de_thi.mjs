@@ -98,3 +98,7 @@ await writeFile(join(OUT,'index.html'),indexPage(list,sh));
 // Machine-readable, public content for the reproducible blank dossier packer.
 await writeFile(join(OUT,'tai-ve','ho-so-data.json'),JSON.stringify(list.map(d=>({slug:d.slug,ten:d.ten,checks:[...CHECKS,...d.tuKiemTra],nhom:d.nhom.map(n=>({ma:n.ma,ten:n.ten,moTa:n.moTa})),rubric:RUBRIC.map(([ten,diem])=>({ten,diem}))})),null,2)+'\n');
 console.log(`Built ${list.length} subject exams + index (${VERSION})`);
+
+// Preserve the shared question-bank application assignment on every rebuild.
+const {integrateQuestionBankAssignment}=await import('./build_question_bank_assignment.mjs');
+await integrateQuestionBankAssignment();

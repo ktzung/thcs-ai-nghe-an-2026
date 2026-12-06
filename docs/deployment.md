@@ -2,6 +2,16 @@
 
 Platform: GitHub Pages, repository `ktzung/thcs-ai-nghe-an-2026`; branch `main`, published directory `/docs`. The recorded survey and Olympia service is a separate ChatGPT Site. Static files have no runtime API secret.
 
+
+## Question-bank application practical assignment D · 6 December 2026
+
+Public route: `/de-thi/ngan-hang-cau-hoi.html`; the practical assignment landing features it alongside the existing 13-subject A/B/C briefs. The new assignment requires a working teacher application: 30 reviewed questions (20 MCQ, 10 essay), a topic/level/type matrix, multiple exam codes, configurable headings/motto, real PDF/DOCX student/teacher outputs and a print-dialog flow. It includes five context-aware prompts, a six-step process, twelve acceptance scenarios and a separate 100-point rubric.
+
+The public demo is deliberately bounded to an authored 12-question Math 8 bank and the configuration/generation/review workflow; it does not claim that the learner's full CRUD/storage/PDF/DOCX/printing assignment is implemented. It checks exact matrix quotas, totals, availability, per-paper uniqueness, optional cross-paper disjointness, seeded reproduction and answer remapping. Student previews omit review nodes; the public answer demo is formative, not a confidential exam service. Context drafts stay browser-local; rendering uses text nodes. Existing online-only sharing and instructor data services are unchanged.
+
+Source brief: `scripts/de-thi/question-bank-assignment.html`. Build/integrate with `node scripts/build_question_bank_assignment.mjs`, then `python3 scripts/enforce_online_only.py`. `build_de_thi.mjs` calls the integrator so regeneration retains the new assignment. Run `node scripts/check_question_bank_assignment.mjs` for generator/content checks. Browser QA covers context substitution/copy/reload, header changes, two codes, missing-bank and wrong-total errors, answer review and responsive layout. No production learner data is submitted.
+
+
 ## Survey V3 entry-point contract
 
 The [survey landing](https://ktzung.github.io/thcs-ai-nghe-an-2026/khao-sat.html) keeps the existing native survey origin and QR code. The public form is not hosted by GitHub Pages; publish its matching native Site version before updating this entry point.

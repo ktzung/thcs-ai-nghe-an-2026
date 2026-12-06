@@ -23,6 +23,12 @@ Bài tổng kết được nâng lên **đủ 200 câu mỗi lượt**, 34–34�
 
 **Học trực tuyến:** bản hiện hành không cung cấp nút tải, in hoặc xuất bản sao tài nguyên cho học viên. Duy trì xem và tương tác trên web, sao chép prompt, lưu nháp tại thiết bị và quyền thống kê/xuất dữ liệu của giảng viên. Các gói và hướng dẫn ngoại tuyến trong phần lịch sử phía dưới không định nghĩa chính sách hiện tại; không khôi phục các nút đó khi dựng lại.
 
+## Đề thực hành D · ứng dụng ngân hàng câu hỏi
+
+[Đề D, prompt và demo](https://ktzung.github.io/thcs-ai-nghe-an-2026/de-thi/ngan-hang-cau-hoi.html) là lựa chọn sản phẩm dùng chung cho các môn/cấp học, được bổ sung ở danh sách đề thực hành; A/B/C của 13 môn giữ nguyên. Học viên tạo ứng dụng chạy được: quản lý ít nhất 30 câu (20 TN + 10 TL), ma trận và nhiều mã đề, quốc hiệu/tiêu ngữ và tham số động, PDF/DOCX thật, bản HS/GV riêng và luồng in. Có quy trình sáu bước, năm prompt điền theo môn/lớp/nguồn, 12 ca nghiệm thu và rubric 100 điểm.
+
+Demo trên Web dùng 12 câu Toán 8 tự biên soạn để thử tiêu đề, ma trận, trộn và đáp án. Đây là mẫu đối chiếu trong đề; các chức năng quản lý kho, lưu/khôi phục và xuất PDF/DOCX/in đầy đủ là đầu ra học viên phải xây dựng và thử. Bối cảnh prompt lưu cục bộ, không gửi lên máy chủ. Không thêm nút tải học liệu cho học viên hoặc thay đổi dữ liệu/quyền giảng viên.
+
 ## Chạy và dựng bản hiện hành
 
 Website tĩnh HTML/CSS/JavaScript, không cần khóa API. Chạy từ thư mục gốc repository, dùng Python 3.12+ cho các bộ dựng:
